@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deutsch B2 Karteikarten</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <span id="stats"></span>
+      <span class="controls">
+        <select id="filter" aria-label="Word type">
+          <option value="all">All</option>
+          <option value="noun">Nouns</option>
+          <option value="verb">Verbs</option>
+          <option value="other">Other</option>
+        </select>
+        <label><input type="checkbox" id="missedOnly"> missed only</label>
+        <label><input type="checkbox" id="hideEx"> hide example</label>
+      </span>
+    </header>
+
+    <section id="card" aria-live="polite">
+      <div id="badge"></div>
+      <h1 id="word"></h1>
+      <div id="example"></div>
+      <div id="rows"></div>
+    </section>
+
+    <div class="actions">
+      <button id="reveal">Reveal all <kbd>Space</kbd></button>
+      <button id="missed" class="bad">Missed <kbd>M</kbd></button>
+      <button id="next" class="good">Knew it <kbd>→</kbd></button>
+    </div>
+
+    <footer>
+      <button id="export">Copy progress</button>
+      <button id="import">Paste progress</button>
+      <button id="reset">Reset</button>
+      <span id="msg"></span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

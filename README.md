@@ -39,3 +39,10 @@ Pipeline (scripts in `tools/`, caches in `.cache/`, which is not committed):
 6. Every non-`✓` entry went through a second review pass that compared the LLM translation with Wiktionary and DWDS side by side and kept, corrected or flagged it. Review output is in `.cache/review_out/`.
 
 `✓` is a weak check: one shared word counts as agreement. It catches wrong senses and wrong genders, not missing senses or nuance.
+
+## Flashcard app
+
+`docs/` is a static flashcard site for GitHub Pages (Settings → Pages → Deploy from branch → `main` / `/docs`). It shows a random ✓ entry that has an example, and each field (translation, article and plural, or Präsens/Präteritum/Perfekt) stays hidden until you reveal it. Progress (missed / known counts) is stored in the browser's `localStorage`; "Copy progress" and "Paste progress" move it between devices.
+
+- `python3 tools/build_cards.py` regenerates `docs/cards.json` from `b2-wortschatz-translations.md`. Verb forms missing from the list are downloaded from Wiktionary into `.cache/wikt/` (about a minute the first time).
+- Preview locally: `python3 -m http.server -d docs`, then open http://localhost:8000.

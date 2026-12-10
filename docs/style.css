@@ -1,0 +1,38 @@
+:root {
+  --bg: #f6f5f1; --fg: #1d1d1b; --card: #fff; --muted: #77756e; --line: #e2e0d8;
+  --accent: #2a5db0; --good: #2f7d4f; --bad: #b3402f;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17181a; --fg: #ececea; --card: #212327; --muted: #9a9892; --line: #35373c; --accent: #7aa7ee; --good: #5cb883; --bad: #e07a68; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.45 system-ui, sans-serif; }
+main { max-width: 620px; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 14px; }
+.controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+select, button { font: inherit; }
+select { padding: 2px 4px; }
+
+#card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin: 16px 0; }
+#badge { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+#word { margin: 4px 0 12px; font-size: 2.4rem; line-height: 1.15; overflow-wrap: anywhere; }
+#example { color: var(--muted); font-style: italic; margin-bottom: 8px; }
+#example div { margin: 4px 0; }
+
+.row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); min-height: 52px; }
+.row .label { width: 110px; flex: none; font-size: 13px; color: var(--muted); }
+.row .value { flex: 1; font-size: 1.1rem; }
+.row button { width: 100%; text-align: left; background: none; border: 1px dashed var(--line); color: var(--muted); border-radius: 8px; padding: 8px 10px; cursor: pointer; }
+.row button:hover { border-color: var(--accent); color: var(--accent); }
+.row .value.shown { color: var(--fg); }
+
+.actions { display: flex; gap: 8px; }
+.actions button { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
+.actions button.good { border-color: var(--good); color: var(--good); }
+.actions button.bad { border-color: var(--bad); color: var(--bad); }
+.actions button:hover { background: var(--line); }
+kbd { font: 11px monospace; opacity: .6; margin-left: 4px; }
+
+footer { margin-top: 20px; font-size: 13px; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+footer button { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+@media (max-width: 480px) { kbd { display: none; } #word { font-size: 2rem; } .row .label { width: 84px; } }
