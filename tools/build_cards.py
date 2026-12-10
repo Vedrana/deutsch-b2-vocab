@@ -113,6 +113,9 @@ def build_card(e):
         card = {k: v for k, v in card.items() if v}
     else:
         card["pos"] = "other"
+    lemma = lookup_lemma(head)
+    if lemma:
+        card["lm"] = lemma  # dictionary lookup form, used for the DWDS link
     return card
 
 

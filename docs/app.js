@@ -25,6 +25,7 @@ function fieldsFor(c) {
     if (c.pt) f.push({ label: "Präteritum", value: c.pt });
     if (c.pf) f.push({ label: "Perfekt", value: c.pf });
   }
+  if (c.lm) f.push({ label: "DWDS-Definition", dwds: true });
   if (settings.hideEx) f.unshift({ label: "Beispiel", value: c.ex.join("\n"), example: true });
   return f;
 }
@@ -70,11 +71,31 @@ function reveal(i) {
   row.shown = true;
   row.valueEl.textContent = "";
   row.valueEl.classList.add("shown");
+  if (row.dwds) {
+    showDwds(row.valueEl);
+    return;
+  }
   row.value.split("\n").forEach((line) => {
     const d = document.createElement("div");
     d.textContent = line;
     row.valueEl.appendChild(d);
   });
+}
+
+const dwdsUrl = (c) => `https://www.dwds.de/wb/${encodeURIComponent(c.lm)}`;
+
+// The page is loaded by the visitor's browser straight from dwds.de; nothing is copied or stored.
+function showDwds(box) {
+  const link = document.createElement("a");
+  link.href = dwdsUrl(current);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = "Auf DWDS öffnen ↗";
+  const f = document.createElement("iframe");
+  f.src = dwdsUrl(current);
+  f.title = `DWDS: ${current.lm}`;
+  f.referrerPolicy = "no-referrer";
+  box.append(link, f);
 }
 
 function render() {
@@ -98,7 +119,7 @@ function render() {
   }
   fields = fieldsFor(c).map((f, i) => {
     const row = document.createElement("div");
-    row.className = "row";
+    row.className = f.dwds ? "row wide" : "row";
     const label = document.createElement("div");
     label.className = "label";
     label.textContent = f.label;
@@ -128,7 +149,8 @@ function next(missed) {
 }
 
 function revealAll() {
-  fields.forEach((_, i) => reveal(i));
+  // the DWDS page is heavy, so it only opens on its own button
+  fields.forEach((f, i) => { if (!f.dwds) reveal(i); });
 }
 
 function say(text) {
@@ -181,6 +203,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === " ") { e.preventDefault(); revealAll(); }
   else if (e.key === "ArrowRight" || e.key === "Enter") next(false);
   else if (e.key === "m" || e.key === "M") next(true);
+  else if (e.key === "d" || e.key === "D") reveal(fields.findIndex((r) => r.dwds));
   else if (/^[1-9]$/.test(e.key)) reveal(Number(e.key) - 1);
 });
 
