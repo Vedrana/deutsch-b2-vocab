@@ -1,0 +1,6581 @@
+# Deutsch B2 – Vereinigte Wortliste (unified B2 vocabulary)
+
+Union of the word lists of five B2 textbooks. Each entry shows the word, any grammatical information found in the lists, and every example sentence or usage phrase found for it. No translations (none of the sources contain any).
+
+**4813 entries · 1391 with examples (1658 examples in total) · 730 appear in more than one source.**
+
+## Sources
+
+| Code | Source | Content | Entries |
+|---|---|---|---|
+| `AD` | Hueber, *Akademie Deutsch B2+* (Band 4, ch. 28–33+) Wortliste | headwords + example sentences | 1088 |
+| `V1` | Hueber, *Vielfalt B2.1* Glossar blanko | headwords with grammar | 585 |
+| `V2` | Hueber, *Vielfalt B2.2* Glossar blanko | headwords with grammar | 615 |
+| `SI` | Hueber, *Sicher! B2* Lernwortschatz | headwords with grammar, some set phrases | 1023 |
+| `AS` | Klett, *Aspekte neu B2* Alphabetische Wortliste | headwords with grammar, usage phrases in brackets | 2392 |
+
+`[AD, SI]` after an entry means it occurs in those sources; the same code after an example says where that example comes from. Examples starting with a lowercase letter or without a final period are usage phrases (collocations), not full sentences.
+
+## How to read an entry
+
+- `der Apfel — Nomen; Pl.: die Äpfel`: article, then plural. The plural is spelled out from the source notation (`-¨e`, `..e`, `-n` …). If a source only gave a notation that cannot be applied mechanically (e.g. `-/-nen`), it is shown as written. `kein Plural` / `nur Singular` / `nur Plural` mean what they say.
+- `an|melden — Verb; trennbar`: `|` marks a separable verb (trennbares Verb). Separability is only known where a source marks it with `|` or where the preterite shows the particle (e.g. `brach ab`). Regular verbs that appear only in Sicher! or Aspekte without a `|` are not marked, even if they are separable.
+- `Vokalwechsel e→i`: stem-vowel change in the 3rd person singular (`essen`: er isst). Taken from the Akademie Deutsch notation `[egi]`.
+- `Präsens` / `Präteritum` / `Perfekt`: principal parts as given by the sources (irregular verbs only).
+- `reflexiv`: used with *sich*. `+ Akk.` / `+ Dat.` / `+ Gen.`: case governed by the word; prepositions are part of the headword (`ablenken von + Akk.`).
+- `ugs.` = umgangssprachlich, `österreichisch` / `schweizerisch` = Austrian / Swiss usage. `↔` marks an opposite.
+
+## Caveats
+
+- Merging is by exact headword (nouns by lemma, others by lemma plus preposition). A word whose spelling or form differs between sources (e.g. `sich verlassen auf` vs. `verlassen auf`, or a noun without article in one list) can appear as two entries.
+- The source PDFs are laid out in columns and were extracted automatically. A few entries may have wrapped lines or mis-split notes; the raw wording is preserved wherever the notation could not be interpreted.
+- Compound words such as `der/die Lehrer/in` are listed under the masculine form with the feminine ending as written in the source.
+
+---
+
+
+## #
+
+- **die 68er** — Nomen `[SI]`
+
+## A
+
+- **der Abbau** — Nomen; nur Singular `[AS]`
+- **abbauen** `[AS]`
+  - Scheu abbauen `[AS]`
+- **die Abbildung** — Nomen; Pl.: die Abbildungen `[SI]`
+- **ab|brechen** — Verb; trennbar; Präsens: bricht ab; Präteritum: brach ab; Perfekt: hat abgebrochen `[V1, SI, AS]`
+  - die Schule abbrechen `[AS]`
+- **abenteuerlich** `[AS]`
+- **die Abenteuerlust** — Nomen; nur Singular `[AS]`
+- **abenteuerlustig** `[SI]`
+- **die Abfahrt** — Nomen; Pl.: die Abfahrten `[AS]`
+- **die Abfalltonne** — Nomen; Pl.: die Abfalltonnen `[SI]`
+- **die Abgabe** — Nomen; Pl.: die Abgaben `[AD]`
+  - Nach der Abgabe der Examensarbeit feierte sie eine große Party. `[AD]`
+  - Alle Festanangestellten müssen Sozialabgaben zahlen. `[AD]`
+- **ab|geben** — Verb; trennbar; Präsens: gibt ab; Präteritum: gab ab; Perfekt: hat abgegeben `[V1, AS]`
+  - etw. gegen eine niedrige Gebühr abgeben `[AS]`
+- **abgeschlagen** `[AD]`
+  - In der Grafik folgt die Kartenzahlung abgeschlagen an zweiter Stelle. `[AD]`
+  - Nach dem langen Arbeitstag fühlte sie sich abgeschlagen und erschöpft. `[AD]`
+- **abgeschlossen** `[AS]`
+  - ein abgeschlossenes Studium `[AS]`
+- **abgesehen von + Dat.** `[AS]`
+- **abgesehen** `[AS]`
+  - es auf jmd./etw. abgesehen haben `[AS]`
+- **ab|grenzen von** — Verb; trennbar `[AD, AS]`
+  - Es ist sehr wichtig, Privates von Beruflichem abzugrenzen. `[AD]`
+- **abhängig machen von** `[AD]`
+  - Die Menschheit hat sich von der Technik abhängig gemacht. `[AD]`
+- **die Abhängigkeit** — Nomen; Pl.: die Abhängigkeiten `[V1, AS]`
+- **sich ab|heben von + Dat.** — Verb; trennbar; reflexiv; Präsens: hebt ab; Präteritum: hob ab; Perfekt: hat abgehoben `[V2, SI]`
+- **die Ablage** — Nomen; Pl.: die Ablageen `[SI]`
+- **der Ablauf** — Nomen; Pl.: die Abläufe `[AD, SI]`
+  - Er hat sich Notizen zum Ablauf des Meetings gemacht. `[AD]`
+  - Der Vertrag wird automatisch verlängert, wenn er nicht rechtzeitig vor Ablauf gekündigt wird. `[AD]`
+- **ab|laufen** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: lief ab; Perfekt: ist abgelaufen `[AD, AS]`
+  - Die Frist für die Einreichung der Bewerbungsunterlagen ist heute um Mitternacht abgelaufen. `[AD]`
+  - Trotz des Regens lief die Veranstaltung erfolgreich ab. `[AD]`
+  - Die Milch ist gestern abgelaufen, aber sie ist noch gut und wir können sie problemlos trinken. `[AD]`
+  - In unserem Gehirn laufen viele Prozesse ab. `[AS]`
+- **ab|legen** — Verb; trennbar `[V1, AS]`
+  - eine Gewohnheit ablegen `[AS]`
+  - jmd. Rechenschaft ablegen `[AS]`
+  - das Abitur ablegen `[AS]`
+- **die Ablehnung** — Nomen; Pl.: die Ablehnungen `[V1]`
+- **ableiten von + Dat.** `[AS]`
+- **ab|leiten** — Verb; trennbar `[AD]`
+  - Die Bedeutung von Wörtern lässt sich oft auch aus grammatischen Informationen ableiten. `[AD]`
+- **ab|lenken von** — Verb; trennbar `[AD]`
+  - Er lenkte sich mit Sport und Ausflügen von seinem Kummer ab. `[AD]`
+  - Lenk deine Mitstudierenden nicht vom Arbeiten ab! `[AD]`
+- **ab|lösen** — Verb; trennbar `[AD]`
+  - Gegenstände wie Muscheln wurden als Zahlungsmittel schließlich durch das Münzgeld abgelöst. `[AD]`
+  - Ich werde heute Abend meinen Kollegen ablösen und die Nachtschicht übernehmen. `[AD]`
+- **ab|nehmen** — Verb; trennbar; Präteritum: nahm ab; Perfekt: hat abgenommen `[SI]`
+- **der/die Abnehmer/in** — Nomen; Pl.: -/-nen `[AD]`
+  - Die Kunden und Kundinnen, die eine Ware kaufen, nennt man auch Abnehmer und Abnehmerinnen. `[AD]`
+- **das Abo** — Nomen; Pl.: die Abos `[SI]`
+- **der Abonnent** — Nomen; Pl.: die Abonnenten; weibl. Form: die Abonnentin, -nen `[V1]`
+- **ab|raten von** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: riet ab; Perfekt: hat abgeraten `[AD, SI]`
+  - Ich würde Ihnen davon abraten, eine eigene Firma zu gründen. `[AD]`
+- **abriegeln** `[AS]`
+- **abrunden** `[SI]`
+- **die Absage** — Nomen; Pl.: die Absagen `[AS]`
+- **der Absatz** — Nomen; Pl.: die Absätze `[AD, V1]`
+  - Die Bauern in Ghana haben neue Absatzmöglichkeiten für ihre Produkte. `[AD]`
+  - Dieser Text ist klar gegliedert, er besteht aus vier Absätzen. `[AD]`
+- **ab|schaffen** — Verb; trennbar `[AD, SI]`
+  - Schweden ist das erste europäische Land, welches die Banknoten auch wieder offiziell abschaffen möchte. `[AD]`
+- **ab|schalten** — Verb; trennbar `[V2]`
+- **ab|schätzen** — Verb; trennbar `[AD]`
+  - Studierende können ihre Chancen bei der Prüfung meist gut abschätzen. `[AD]`
+- **die Abschiedsszene** — Nomen; Pl.: die Abschiedsszenen `[AS]`
+- **ab|schließen** — Verb; trennbar; Präsens: schließt ab; Präteritum: schloss ab; Perfekt: hat abgeschlossen `[V1]`
+- **die Abschlussarbeit** — Nomen; Pl.: die Abschlussarbeiten `[V2]`
+- **ab|schneiden mit** — Verb; trennbar `[AD]`
+  - Sie schnitt mit einer 1,0 ab und beendete die Prüfung als Beste. `[AD]`
+- **ab|schrecken** — Verb; trennbar `[AD]`
+  - Die Sozialen Medien schrecken viele Senioren und Seniorinnen ab. `[AD]`
+- **ab|schreiben** — Verb; trennbar; Präteritum: schreib ab; Perfekt: hat abgeschrieben `[AS]`
+  - Darf ich deine Hausaufgaben abschreiben? `[AS]`
+- **ab|schwächen** — Verb; trennbar `[AD, AS]`
+  - Ich hoffe, dass sich die Auswirkungen der Globalisierung abschwächen. `[AD]`
+- **ab|schweifen** — Verb; trennbar `[AD]`
+  - Die Vorlesung war langweilig und seine Gedanken schweiften immer wieder ab. `[AD]`
+- **absolvieren** — Verb `[V1, SI, AS]`
+- **die Absperrung** — Nomen; Pl.: die Absperrungen `[AS]`
+- **die Absprache** — Nomen; Pl.: die Absprachen `[AS]`
+- **die Abstammung** — Nomen; Pl.: die Abstammungen `[AS]`
+- **der Abstand zu + Dat.** — Nomen; Pl.: die Abstände `[V1, V2, AS]`
+- **ab|stellen** — Verb; trennbar `[V1]`
+- **abstrakt** `[AS]`
+- **das Abteil** — Nomen; Pl.: die Abteile `[AS]`
+- **ab|wägen** — Verb; trennbar; Präsens: wiegt ab; Präteritum: wog ab; Perfekt: hat abgewogen `[AD, V1, AS]`
+  - Wir müssen Vor- und Nachteile abwägen. `[AD]`
+  - Argumente abwägen `[AS]`
+- **abwechslungsreich** `[SI]`
+- **ab|weichen von + Dat.** — Verb; trennbar; Präteritum: wich ab; Perfekt: ist abgewichen `[AD, V1, SI, AS]`
+  - Der Plan musste geändert werden, da die Realität stark von den Erwartungen abwich. `[AD]`
+- **ab|wenden** — Verb; trennbar `[AD]`
+  - Die Autofahrerin konnte den Unfall gerade noch abwenden. `[AD]`
+- **der Account** — Nomen; Pl.: die Accounts `[V2]`
+- **die Acht** — Nomen; nur Singular `[AS]`
+  - sich in Acht nehmen `[AS]`
+- **die Achterbahn** — Nomen; Pl.: die Achterbahnen `[V1]`
+- **das Achterbahnfahren** — Nomen; nur Singular `[V1]`
+- **achtsam ↔ unachtsam** `[AD]`
+  - Sei achtsam bei der Ausführung deiner Aufgaben, um Fehler zu vermeiden. `[AD]`
+- **der Ackerbau** — Nomen; kein Plural `[AD]`
+  - Korn und Gemüse anzubauen, nennt man auch Ackerbau. `[AD]`
+- **die Agentur** — Nomen; Pl.: die Agenturen `[V2]`
+- **die Aggression** — Nomen; Pl.: die Aggressionen `[V2]`
+- **aggressiv** `[AS]`
+- **agil** `[V1]`
+- **ähneln** `[AD, AS]`
+  - Die Symptome ähnelten denen einer Coronainfektion. `[AD]`
+- **die Ahnung** — Nomen; Pl.: die Ahnungen `[SI]`
+- **die Akademie** — Nomen; Pl.: die Akademien `[AS]`
+- **akademisch** `[V2]`
+- **der Akkumulator** — Nomen; Pl.: die Akkumulatoren `[AD]`
+- **die Aktion** — Nomen; Pl.: die Aktionen `[SI]`
+- **der/die Aktivist/in** — Nomen; Pl.: die Aktivisten/nen `[AD]`
+  - Die Klimaaktivisten und -aktivistinnen protestieren vor Parlamenten und Regierungsgebäuden. `[AD]`
+- **die Akupunktur** — Nomen; Pl.: die Akupunkturen `[SI]`
+- **akustisch** `[AS]`
+- **akut** `[SI, AS]`
+- **der Akzent** — Nomen; Pl.: die Akzente `[V1]`
+- **akzeptabel** `[AD]`
+- **akzeptieren** — Verb `[SI]`
+- **der Alarm** — Nomen; Pl.: die Alarme `[AD]`
+  - Elektronische Türschlösser sind imstande, bei der Polizei Alarm zu schlagen. `[AD]`
+  - Der Sensor löste einen Alarm bei der Feuerwehr aus. `[AD]`
+- **alarmieren** — Verb `[AD]`
+  - Er alarmierte sofort Polizei und Feuerwehr. `[AD]`
+  - Der Chemiker äußerte sich alarmiert über die Verbreitung von Plastikmüll. `[AD]`
+- **das Album** — Nomen; Pl.: die Alben `[V2]`
+- **der Algorithmus** — Nomen; Pl.: die Algorithmen `[AD]`
+  - Viele Webseiten erstellen durch Algorithmen Profile von ihren Nutzern und Nutzerinnen. `[AD]`
+- **der/das Alien** — Nomen; Pl.: die Aliens `[V2]`
+- **alkoholfrei** `[AS]`
+- **der/die Alleinernährer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **alleinerziehend** `[AD]`
+  - Viele alleinerziehende Eltern müssen Familie und Beruf miteinander vereinbaren. `[AD]`
+- **die/der Alleinerziehende** — Nomen `[SI]`
+- **die/der Alleinstehende** — Nomen `[SI]`
+- **die Allergie** — Nomen; Pl.: die Allergien `[AD, SI]`
+  - Er leidet an einer Allergie gegen Pollen. `[AD]`
+- **allergisch** `[SI]`
+- **der/die Allesfresser/in** — Nomen; Pl.: -/-nen `[AS]`
+- **allmählich** `[AD]`
+  - Allmählich verbesserte sich das Arbeitsklima. `[AD]`
+- **das Alltagsprodukt** — Nomen; Pl.: die Alltagsprodukte `[AS]`
+- **die Alltagssprache** — Nomen; nur Singular `[AS]`
+- **die Alltagsszene** — Nomen; Pl.: die Alltagsszenen `[AS]`
+- **allzu** `[AS]`
+- **als** — Nebensatz- Konnektor, irrealer Vergleich `[V2]`
+- **als wenn** — Nebensatz- Konnektor, irrealer Vergleich `[V2]`
+- **die Alternative** — Nomen; Pl.: die Alternativen `[SI]`
+- **der Altersunterschied** — Nomen; Pl.: die Altersunterschiede `[SI]`
+- **altmodisch** `[AD]`
+  - Meiner Meinung nach sind solche Tabus altmodisch. `[AD]`
+- **die Altstadt** — Nomen; Pl.: die Altstädte `[V1]`
+- **der Alzheimer** — Nomen; nur Singular `[AS]`
+- **am ehesten** `[AD]`
+  - Ich weiß nicht, welche Erfindung sich am ehesten verkaufen lässt. `[AD]`
+- **am Herzen liegen** — Verb; Präsens: liegt; Präteritum: lag; Perfekt: hat gelegen `[V2]`
+- **am Laufen halten** — Verb; Präteritum: hielt; Perfekt: hat gehalten `[SI]`
+- **der/die Amateur-Boxer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Ampelprinzip** — Nomen; nur Singular `[AS]`
+  - Essen Sie nach dem Ampelprinzip täglich eine Mischung aus rotem, gelbem, grünem Gemüse und Obst. `[AS]`
+- **das Amt** — Nomen; Pl.: die Amter `[AS]`
+  - aus einem Amt entlassen werden `[AS]`
+- **amtlich** `[AS]`
+- **der/die Amtsinhaber/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Amtssprache** — Nomen; Pl.: die Amtssprachen `[SI, AS]`
+- **die Amtsübergabe** — Nomen; nur Singular `[SI]`
+- **amüsant** `[SI]`
+- **sich an** — Verb; reflexiv `[AS]`
+  - Die Handlung an sich ist übertrieben. `[AS]`
+- **an Bedeutung gewinnen** `[AD]`
+- **analog** `[V1]`
+- **analog ↔ digital** `[AD]`
+  - Briefe und Postkarten sind analoge Wege der Kommunikation. `[AD]`
+- **die Analogie** — Nomen; Pl.: die Analogien `[AS]`
+- **der/die Analphabet/in** — Nomen; Pl.: die Analphabeten/nen / die Analphabeten; weibl. Form: die Analphabetin, -nen `[AD, V2]`
+  - Analphabeten und Analphabetinnen können normalerweise weder lesen noch schreiben. `[AD]`
+- **der Analphabetismus** — Nomen; nur Singular `[V2]`
+- **die Analyse** — Nomen; Pl.: die Analysen `[AD]`
+  - Die Analyse der Blutproben geschieht im Labor. `[AD]`
+- **analysieren** — Verb `[AD]`
+  - Er analysierte seine Fehler und verbesserte sich dadurch sehr. `[AD]`
+- **analytisch** `[AS]`
+  - eine analytische Fähigkeit `[AS]`
+- **der Anbau** — Nomen; nur Singular `[AD, V2, AS]`
+  - Der Anbau von Ananas ist in Nordeuropa nicht möglich. `[AD]`
+  - der Anbau von Baumwolle `[AS]`
+- **an|bauen** — Verb; trennbar `[AD, SI]`
+  - Auf diesem Feld kann man Gemüse anbauen. `[AD]`
+- **an|brechen** — Verb; trennbar; Vokalwechsel e→i `[AD]`
+  - Wir haben noch ein angebrochenes Paket Nudeln. `[AD]`
+- **an|bringen** — Verb; trennbar; Präteritum: brachte an; Perfekt: hat angebracht `[AS]`
+  - Der Kasten ist neben der Tür angebracht. `[AS]`
+- **andernfalls** `[AS]`
+- **andeuten** `[AS]`
+- **anerkannt** `[AS]`
+  - bei + D. / in + D. `[AS]`
+- **an|erkennen** — Verb; trennbar; Präteritum: erkannte an; Perfekt: hat anerkannt `[AS]`
+- **anerkennend** `[AS]`
+- **die Anerkennung** — Nomen; Pl.: die Anerkennungen `[SI]`
+- **an|fallen** — Verb; trennbar; Vokalwechsel a→ä `[AD]`
+  - Der Hund hat die Spaziergängerin angefallen. `[AD]`
+  - In unserem Restaurant fiel ein Berg von Lebensmittelabfällen an. `[AD]`
+- **der Anfang** — Nomen; Pl.: die Anfänge `[AS]`
+  - den Anfang machen `[AS]`
+- **die Anforderung** — Nomen; Pl.: die Anforderungen `[V1, SI, AS]`
+- **anfügen** `[AS]`
+- **sich anfühlen** — Verb; reflexiv `[AS]`
+- **sich an|fühlen wie** — Verb; trennbar; reflexiv `[V2]`
+- **an|führen** — Verb; trennbar `[V2]`
+- **an|geben mit + Dat.** — Verb; trennbar; Präsens: gibt an; Präteritum: gab an; Perfekt: hat angegeben `[V1]`
+- **angeblich** `[V1]`
+- **angeboren** `[AD, V2]`
+  - Atmung und Herzschlag sind angeborene Fähigkeiten des Menschen. `[AD]`
+- **das Angebot an + Dat.** — Nomen; Pl.: die Angebote `[V1]`
+- **die Angebotserstellung** — Nomen; Pl.: die Angebotserstellungen `[AS]`
+- **angebracht** `[V2]`
+- **an|gehen** — Verb; trennbar; Präteritum: ging an; Perfekt: ist angegangen `[AS]`
+  - Was Erfindungen angeht, findet sich mache Irrtümer in den Geschichtsbüchern. `[AS]`
+- **die Angel** — Nomen; Pl.: die Angeln `[AS]`
+  - Die Tür quietscht in den Angeln. `[AS]`
+- **die Angelegenheit** — Nomen; Pl.: die Angelegenheiten `[V2]`
+- **angelehnt an + Akk.** `[AS]`
+- **angemessen** `[AS]`
+  - Deine Reaktion ist der Situation nicht angemessen. `[AS]`
+- **angenommen werden** `[SI]`
+- **angeschlagen sein** `[AD]`
+  - Falls man gesundheitlich angeschlagen ist, sollte man sich nicht impfen lassen, sondern warten bis man wieder fit ist. `[AD]`
+- **angesehen** `[SI]`
+- **angesichts + Gen.** `[AS]`
+- **angespannt** `[V2]`
+- **angestellt** `[V1, AS]`
+  - bei + D. / in + D. `[AS]`
+  - Ich bin seit drei Monaten bei der Firma fest angestellt. `[AS]`
+- **angewiesen sein auf + Akk.** `[AD, AS]`
+  - Die Firma war bei sicherheitstechnischen Fragen auf Experten und Expertinnen angewiesen. `[AD]`
+- **die Angewohnheit** — Nomen; Pl.: die Angewohnheiten `[AS]`
+- **an|greifen** — Verb; trennbar; Präteritum: griff an; Perfekt: hat angegriffen; österreichisch `[SI]`
+- **der Angriff** — Nomen; Pl.: die Angriffe `[AD, AS]`
+  - Auch Privatpersonen melden Angriffe auf ihre Rechner durch Hacker. `[AD]`
+- **die Angst vor + Dat.** — Nomen; Pl.: die Angste `[V1]`
+- **die Angst nehmen** — Nomen `[AD]`
+  - Er nahm ihr die Angst vor dem Umzug in ein fremdes Land. `[AD]`
+- **sich ängstigen vor + Dat.** — Verb; reflexiv `[AS]`
+- **die Angstreaktion** — Nomen; Pl.: die Angstreaktionen `[AS]`
+- **an|halten** — Verb; trennbar; Vokalwechsel a→ä; Präsens: hält an; Präteritum: hielt an; Perfekt: hat angehalten `[AD, V2]`
+  - Er streckt seinen Arm aus und hält das Auto an. `[AD]`
+  - Die Krise hielt lange an und endete erst nach vielen Jahren. `[AD]`
+- **die Anhängerschaft** — Nomen; Pl.: die Anhängerschaften `[AD]`
+  - Das Restaurantkonzept hat in der Gastroszene eine kleine Anhängerschaft gewonnen. `[AD]`
+- **sich an|hören** — Verb; trennbar; reflexiv `[V1, AS]`
+  - sich gut/schlecht anhören `[AS]`
+- **animieren zu** `[SI]`
+- **ankaufen** `[AS]`
+  - Das Museum hat einige neue Kunstwerke angekauft. `[AS]`
+- **an|klicken** — Verb; trennbar `[AD]`
+  - Unbekannte Links sollte man auf keinen Fall anklicken. `[AD]`
+- **an|knüpfen an + Akk.** — Verb; trennbar `[AD, AS]`
+  - Das Unternehmen möchte an alte Traditionen anknüpfen und wieder handgefertigte Produkte herstellen. `[AD]`
+- **an|kommen** — Verb; trennbar; Präsens: kommt an; Präteritum: kam an; Perfekt: ist angekommen `[V1]`
+- **ankündigen** `[AS]`
+- **die Ankündigung** — Nomen; Pl.: die Ankündigungen `[SI]`
+- **der Ankündigungstext** — Nomen; Pl.: die Ankündigungstexte `[SI]`
+- **der Ankunftsabend** — Nomen; Pl.: die Ankunftsabende `[AS]`
+- **die Anlage** — Nomen; Pl.: die Anlagen `[AS]`
+  - die gesamte Anlage von Schloss Schönbrunn `[AS]`
+- **der Anlass** — Nomen; Pl.: die Anlässe `[SI, AS]`
+- **anlässlich** `[AS]`
+- **an|legen** — Verb; trennbar `[AD, AS]`
+  - Sie legten in ihrem Garten einen Teich mit Fischen an. `[AD]`
+  - Nach einer Beratung bei der Bank entschied sie sich, ihr Geld in Aktien anzulegen. `[AD]`
+  - Unser Gehirn ist dafür angelegt, mehrere Sprachen zu lernen. `[AS]`
+- **an|lehnen an + Akk.** — Verb; trennbar `[AD]`
+  - Er lehnte sich beim Warten an die Wand an. `[AD]`
+  - Der Filmtitel ist an einen Song angelehnt. `[AD]`
+- **das Anliegen** — Nomen; Pl.: die Anliegen `[SI]`
+- **anmelden** `[AS]`
+  - zum Patent anmelden `[AS]`
+- **an|merken** — Verb; trennbar `[V2]`
+- **sich an|nähern** — Verb; trennbar; reflexiv `[AD]`
+  - Die unterschiedlichen Löhne nähern sich langsam an. `[AD]`
+- **die Annahme** — Nomen; Pl.: die Annahmen `[V2]`
+- **an|nehmen** — Verb; trennbar; Präteritum: nahm an; Perfekt: hat angenommen `[AS]`
+  - einen Vorschlag annehmen `[AS]`
+  - eine Herausforderung annehmen `[AS]`
+  - Man nimmt an, dass alle zwei Wochen eine Sprache stirbt. `[AS]`
+- **anonym** `[AD]`
+  - Bei den meisten Browsern lassen sich die Fenster im anonymen Modus öffnen. `[AD]`
+- **anonymisiert** `[V2]`
+- **die Anonymität** — Nomen; nur Singular `[AD, V1, AS]`
+  - Die Anonymität bei der Kommunikation im Internet hat mehr Vor- als Nachteile. `[AD]`
+- **an|ordnen** — Verb; trennbar `[AD]`
+  - Der Arbeitgeber darf betrieblich notwendige Mehrarbeit anordnen. `[AD]`
+  - Ich werde die Bücher neu anordnen, um mehr Platz im Regal zu haben. `[AD]`
+- **anormal** `[AS]`
+- **sich an|passen + Akk.** — Verb; trennbar; reflexiv `[AD, V1, AS]`
+  - Idealerweise müsste man die Temperatur in jedem Büro individuell anpassen. `[AD]`
+- **die Anprobe** — Nomen; Pl.: die Anproben `[AS]`
+- **anrechnen** `[SI]`
+- **an|regen** — Verb; trennbar `[AD]`
+  - Eine gesunde Ernährung kann den Stoffwechsel anregen. `[AD]`
+  - Bilder und Zitate regten zur Diskussion an. `[AD]`
+- **die Anregung** — Nomen; Pl.: die Anregungen `[V1, SI]`
+- **an|reichern** — Verb; trennbar `[AD]`
+  - Die Plastikteilchen reichern sich in Fischen an und werden von den Menschen gegessen. `[AD]`
+- **der/die Anrufer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **anrühren** `[SI]`
+- **an|sammeln** — Verb; trennbar `[V1]`
+- **an|schaffen** — Verb; trennbar `[AD, SI]`
+  - Die Schulen müssten für alle Schüler und Schülerinnen Computer oder Tablets anschaffen. `[AD]`
+- **anscheinend** `[AD]`
+  - Anscheinend gab es Probleme, von denen wir nichts wussten. `[AD]`
+- **der Anschlag** — Nomen; Pl.: die Anschläge `[V2]`
+- **sich an|schließen** — Verb; trennbar; reflexiv; Präteritum: schloss sich an; Perfekt: hat sich angeschlossen `[AD, AS]`
+  - Man kann mehrere Geräte an einen Computer anschließen. `[AD]`
+- **anschließend** `[V2]`
+- **der Anschluss** — Nomen; Pl.: die Anschlüsse `[AS]`
+  - im Anschluss `[AS]`
+- **das Anschreiben** — Nomen; Pl.: die Anschreiben `[AS]`
+- **die Anschrift** — Nomen; Pl.: die Anschriften `[AS]`
+- **das Ansehen** — Nomen; nur Singular `[V2, AS]`
+- **an|sehen als + Akk.** — Verb; trennbar; Vokalwechsel e→ie `[AD]`
+  - Stress wird manchmal als Zeichen persönlicher Schwäche angesehen. `[AD]`
+- **ansehnlich** `[SI]`
+- **die Ansicht** — Nomen; Pl.: die Ansichten `[V1]`
+- **ansiedeln in + Dat.** `[AS]`
+- **ansonsten** `[SI]`
+- **an|spannen** — Verb; trennbar `[AD]`
+  - Beim Yoga ist es wichtig, die Muskeln bewusst anzuspannen und dann wieder zu entspannen. `[AD]`
+- **an|sprechen auf + Akk.** — Verb; trennbar; Präsens: spricht an; Präteritum: sprach an; Perfekt: hat angesprochen `[V2, AS]`
+  - Der Artikel spricht ein interessantes Thema an. `[AS]`
+- **ansprechend** `[SI]`
+- **der Anspruch** — Nomen; Pl.: die Ansprüche `[SI]`
+- **anspruchslos** `[SI]`
+- **anspruchsvoll** `[V1, SI, AS]`
+- **anstatt … zu** — Nebensatz- Konnektor, modal `[V1]`
+- **anstatt dass** — Nebensatz- Konnektor, modal `[V1]`
+- **sich an|stecken mit** — Verb; trennbar; reflexiv `[AD, SI]`
+  - Er hat mich leider mit seiner Grippe angesteckt. `[AD]`
+  - Ein Freund hat mich mit seiner Begeisterung für technische Neuheiten angesteckt. `[AD]`
+- **an|stehen** — Verb; trennbar; Präteritum: stand an; Perfekt: hat angestanden `[AS]`
+  - Morgen steht bei uns eine wichtige Prüfung an. `[AS]`
+- **an|steigen** — Verb; trennbar `[AD]`
+  - Der Berg stieg an, weshalb wir langsamer gehen mussten. `[AD]`
+  - Die Zahl der Kunden und Kundinnen stieg langsam, aber stetig an. `[AD]`
+- **anstellen** `[AS]`
+  - Untersuchungen anstellen `[AS]`
+- **die Anstellung** — Nomen; Pl.: die Anstellungen `[V1]`
+- **der Anstieg** — Nomen; Pl.: die Anstiege `[AD]`
+  - Der Anstieg der Durchschnittstemperatur führt zu einem Rückgang der Gletscher in den Bergen. `[AD]`
+- **die Anstrengung** — Nomen; Pl.: die Anstrengungen `[V1]`
+- **der Anteil** — Nomen; Pl.: die Anteile `[V2]`
+- **die Antike** — Nomen; nur Singular `[AD, V2, AS]`
+  - Die Antike ist eine Epoche im Mittelmeerraum von ca. 800 v. Chr. `[AD]`
+- **antizipieren** — Verb `[AD]`
+  - Manchmal kann man die Lösung einer Aufgabe antizipieren. `[AD]`
+- **an|treiben** — Verb; trennbar `[AD]`
+  - Die Angst vor den Folgen des Klimawandels treibt die Klimaaktivisten und -aktivistinnen an. `[AD]`
+  - Eine Turbine wird durch Dampf angetrieben. `[AD]`
+- **an|treten** — Verb; trennbar; Präteritum: trat an; Perfekt: hat angetreten `[AS]`
+  - ein Amt antreten / zur Wahl antreten `[AS]`
+- **der Antrieb** — Nomen; Pl.: die Antriebe `[AD]`
+  - Die Autofirmen müssen neue Antriebsmethoden für ihre Motoren entwickeln. `[AD]`
+  - Der Wunsch nach Veränderung ist ihr Antrieb, einen neuen Job zu suchen. `[AD]`
+- **die Antwort auf + Akk.** — Nomen; Pl.: die Antworten `[V1]`
+- **anvertrauen** `[SI]`
+- **die Anwendung** — Nomen; Pl.: die Anwendungen `[SI]`
+- **die Anwesenheit** — Nomen; kein Plural `[AD]`
+  - Die Anwesenheit im Kurs wurde streng kontrolliert. `[AD]`
+- **der Anwohner** — Nomen; Pl.: die Anwohner; weibl. Form: die Anwohnerin, - nen `[V2]`
+- **der Anziehungspunkt** — Nomen; Pl.: die Anziehungspunkte `[SI]`
+- **die App** — Nomen; Pl.: die Apps `[V1, SI, AS]`
+- **applaudieren** — Verb `[SI]`
+- **der Applaus** — Nomen; nur Singular `[SI]`
+- **arbeiten an + Dat.** `[V1]`
+- **der/die Arbeitgeber/in** — Nomen; Pl.: -/-nen `[AD]`
+  - Ein Arbeitgeber oder eine Arbeitgeberin schafft Stellen für Bewerbende und stellt Menschen ein. `[AD]`
+- **der/die Arbeitnehmer/in** — Nomen; Pl.: die Arbeitnehmer; weibl. Form: die Arbeitnehmerin, -nen `[AD, V1]`
+  - Arbeitnehmer und Arbeitnehmerinnen haben das Recht auf eine angemessene Bezahlung und bezahlten Urlaub. `[AD]`
+- **die Arbeitsatmosphäre** — Nomen; Pl.: die Arbeitsatmosphären `[AS]`
+- **der Arbeitsaufwand** — Nomen; nur Singular `[SI]`
+- **die Arbeitsbedingungen** — Nomen; nur Plural `[AS]`
+- **die Arbeitschance** — Nomen; Pl.: die Arbeitschancen `[AS]`
+- **die Arbeitserlaubnis** — Nomen; Pl.: die Arbeitserlaubnisse `[AS]`
+- **arbeitsfrei** `[AS]`
+- **das Arbeitsgebiet** — Nomen; Pl.: die Arbeitsgebiete `[AS]`
+- **das Arbeitsgericht** — Nomen; Pl.: die Arbeitsgerichte `[SI]`
+- **das Arbeitsklima** — Nomen; nur Singular `[AS]`
+- **die Arbeitskraft** — Nomen; Pl.: die Arbeitskräfte `[AD, V2, SI]`
+  - Eine Arbeitskraft ist eine Person, die ihre Fähigkeiten und Energie in den Arbeitsprozess einbringt. `[AD]`
+- **der Arbeitslohn** — Nomen; Pl.: die Arbeitslöhne `[AS]`
+- **der/die Arbeitslose** — Nomen; Pl.: die Arbeitslosen `[AS]`
+- **der Arbeitsmarkt** — Nomen; Pl.: die Arbeitsmärkte `[V2, AS]`
+- **der Arbeitsrechtler** — Nomen; Pl.: die Arbeitsrechtler `[SI]`
+- **die Arbeitssituation** — Nomen; Pl.: die Arbeitssituationen `[AS]`
+- **das Arbeitsumfeld** — Nomen; Pl.: die Arbeitsumfelder `[AS]`
+- **der Arbeitsvertag** — Nomen; Pl.: die Arbeitsvertäge `[AS]`
+- **die Arbeitsweise** — Nomen; Pl.: die Arbeitsweisen `[AS]`
+- **die Architektur** — Nomen; nur Singular `[V1]`
+- **arg** `[AS]`
+- **der Ärger** — Nomen; nur Singular `[AS]`
+  - Ärger machen `[AS]`
+- **sich ärgern über + Akk.** — Verb; reflexiv `[AS]`
+  - sich schwarz ärgern `[AS]`
+- **das Argument** — Nomen; Pl.: die Argumente `[V1]`
+- **die Arie** — Nomen; Pl.: die Arien `[V2]`
+- **die Armut** — Nomen; nur Singular `[AD, V2]`
+  - Wenn Menschen in Armut leben, dann können sie die Lebenshaltungskosten nicht oder fast nicht aufbringen. `[AD]`
+- **das Aroma** — Nomen; Pl.: die Aromen `[SI]`
+- **aromatisch** `[SI]`
+- **arrogant** `[AS]`
+- **die Art** — Nomen; Pl.: die Arten `[AS]`
+  - Fragen jeglicher Art `[AS]`
+- **das Artensterben** — Nomen; kein Plural `[AD]`
+  - Beim Artensterben verschwinden Tierarten für immer von der Erde. `[AD]`
+- **der/die Artgenosse/Artgenossin** — Nomen; Pl.: die Artgenossen/nen `[AS]`
+- **der Ärztemangel** — Nomen; Pl.: die Ärztemangel `[AS]`
+- **die Arztpraxis** — Nomen; Pl.: die Arztpraxispraxen `[AS]`
+- **der Aspekt** — Nomen; Pl.: die Aspekte `[V1, SI]`
+- **der Assistent** — Nomen; Pl.: die Assistenten; weibl. Form: die Assistentin, -nen `[V2, SI]`
+- **die Assoziation** — Nomen; Pl.: die Assoziationen `[SI]`
+- **die Ästhetik** — Nomen; kein Plural `[AD]`
+  - Lebensmittel in Supermärkten sollen perfekt aussehen, denn die Ästhetik zählt. `[AD]`
+- **der/die Astronom/in** — Nomen; Pl.: die Astronomen/nen `[AS]`
+- **das Asyl** — Nomen `[V1]`
+- **der/die Asylberechtigte** — Nomen; Pl.: die Asylberechtigten `[AS]`
+- **die Atmosphäre** — Nomen; Pl.: die Atmosphären `[AD, V2, AS]`
+  - Die Konzentration an Kohlendioxid in der Atmosphäre steigt weiter an. `[AD]`
+  - Die Musik sorgte für eine entspannte Atmosphäre. `[AD]`
+- **die Atmung** — Nomen; nur Singular `[AD, AS]`
+  - Wenn die Atmung schneller wird, kommt mehr Sauerstoff ins Blut. `[AD]`
+- **die Atombombe** — Nomen; Pl.: die Atombomben `[AS]`
+- **die Atomenergie** — Nomen; Pl.: die Atomenergien `[AS]`
+- **das Atomkraftwerk** — Nomen; Pl.: die Atomkraftwerke `[AS]`
+- **der Atommeiler** — Nomen; Pl.: die Atommeiler `[AS]`
+- **attackieren** — Verb `[AS]`
+- **attraktiv** `[V2, SI]`
+- **die Attraktivität** — Nomen; kein Plural `[AD]`
+  - Flexiblere Arbeitszeiten erhöhen die Attraktivität einer Firma. `[AD]`
+- **atypisch für + Akk.** `[AS]`
+- **atypisch** `[SI]`
+- **auch bei + Dat.** — Ausdruck mit Präposition, konzessiv `[V2]`
+- **auch wenn** — Nebensatz- Konnektor, konzessiv `[V2]`
+- **der Audioguide** — Nomen; Pl.: die Audioguides `[AS]`
+- **auf + Akk.** `[AD]`
+  - Am Ende des Gesprächs kam er noch auf die Probleme in der Personalabteilung zu sprechen. `[AD]`
+  - Die Ökobilanz zeigt die Auswirkungen, die ein Produkt auf die Umwelt hat. `[AD]`
+- **auf dem Vormarsch sein** `[AD]`
+  - Elektroautos sind auf dem Vormarsch, in wenigen Jahrzehnten wird es keine benzinbetriebenen Autos mehr geben. `[AD]`
+- **auf dem Weg sein** `[SI]`
+- **auf die Idee kommen** `[AD]`
+  - Er kam nie auf die Idee, um Hilfe zu bitten. `[AD]`
+- **auf die Suche gehen** `[AD]`
+  - Er ging auf die Suche nach den seltenen Blumen. `[AD]`
+- **auf eigenen Füßen stehen** — Verb; Präteritum: stand; Perfekt: hat gestanden `[SI]`
+- **auf ein Problem stoßen** `[AD]`
+  - Während ihrer Reise stieß sie immer auf neue Probleme. `[AD]`
+- **auf etwas aus sein** `[SI]`
+- **auf großem Fuß leben** `[SI]`
+- **auf keinen Fall ↔ auf jeden Fall** `[AD]`
+  - Als Student oder als Studentin kann man es sich auf keinen Fall leisten, ein Haus zu kaufen. `[AD]`
+- **auf Konkurrenz stoßen** `[AD]`
+  - Die Firma stieß im Ausland auf harte Konkurrenz. `[AD]`
+- **der Aufbau** — Nomen; nur Singular `[AD, AS]`
+  - Eine Anleitung hilft beim Aufbau von Möbeln. `[AD]`
+  - Sie hat sich den Aufbau ihres Textes gut überlegt. `[AD]`
+- **auf|bauen auf + Dat.** — Verb; trennbar `[V1]`
+- **aufbereiten** `[AS]`
+  - Die Kleidungsstücke werden gereinigt und wieder aufbereitet. `[AS]`
+- **auf|bewahren** — Verb; trennbar `[AD]`
+  - Kartoffeln sollten kühl und dunkel aufbewahrt werden. `[AD]`
+- **auf|brechen** — Verb; trennbar; Präsens: bricht auf; Präteritum: brach auf; Perfekt: ist aufgebrochen `[V1]`
+- **der Aufbruch** — Nomen; Pl.: die Aufbruche `[V2]`
+- **aufdrücken** `[AS]`
+  - Er drückt die Tür auf. `[AS]`
+- **aufeinander** `[AS]`
+  - Welche Textabschnitte beziehen sich aufeinander? `[AS]`
+- **die Aufenthaltserlaubnis** — Nomen; Pl.: die Aufenthaltserlaubnisse `[SI]`
+- **auf|fallen** — Verb; trennbar; Präteritum: fiel auf; Perfekt: ist aufgefallen `[SI]`
+- **auffällig** — österreichisch/schweizerisch `[AD, V2, SI]`
+  - Auffällige Werte in Grafiken sollten benannt und beschrieben werden. `[AD]`
+- **auffällig in + Dat.** `[AS]`
+- **die Auffassung** — Nomen; Pl.: die Auffassungen `[AS]`
+- **die Auffassungsgabe** — Nomen; Pl.: die Auffassungsgaben `[V2]`
+- **auffordern zu + Dat.** `[AS]`
+- **auf|fordern** — Verb; trennbar `[AD]`
+  - Er wurde von seiner Chefin schriftlich zur Teilnahme am Meeting aufgefordert. `[AD]`
+- **auffrischen** `[SI]`
+- **aufführen** `[SI]`
+- **das Aufgabengebiet** — Nomen; Pl.: die Aufgabengebiete `[AS]`
+- **die Aufgabenteilung** — Nomen; Pl.: die Aufgabenteilungen `[AS]`
+- **auf|geben** — Verb; trennbar; Präteritum: gab auf; Perfekt: hat aufgegeben `[AS]`
+  - Er gibt seine deutsche Nationalität auf und wird Bürger der Schweiz. `[AS]`
+- **auf|gehen** — Verb; trennbar; Präteritum: ging auf; Perfekt: ist aufgegangen `[AS]`
+  - Im Frühling gehen die Knospen der Pflanzen auf. `[AS]`
+- **aufgeregt** `[AS]`
+- **aufgeschlossen** `[AD]`
+  - Die Tür war aufgeschlossen, als ich kam. `[AD]`
+  - Er ist fremden Kulturen gegenüber sehr aufgeschlossen. `[AD]`
+- **die Aufgeschlossenheit** — Nomen; nur Singular `[SI]`
+- **auf|greifen** — Verb; trennbar; Präteritum: griff auf; Perfekt: hat aufgegriffen `[AD, SI]`
+  - Diesen Punkt können wir später in der Diskussion noch einmal aufgreifen. `[AD]`
+- **aufgrund + Gen.** — Präp., kausal `[V1, SI]`
+- **auf|halten** — Verb; trennbar; Präteritum: hielt auf; Perfekt: hat aufgehalten `[AS]`
+- **auf|heben** — Verb; trennbar; Präteritum: hob auf; Perfekt: hat aufgehoben `[AS]`
+  - einen Kaufvertrag aufheben `[AS]`
+- **auf|heizen** — Verb; trennbar `[AD]`
+  - Millionenmetropolen mit engen Straßen und hohen Häusern heizen sich stark auf. `[AD]`
+- **auf|klären über + Akk.** — Verb; trennbar `[AD]`
+  - Sie klärte mich direkt über die Regeln im Unternehmen auf. `[AD]`
+- **die Aufklärung** — Nomen; nur Singular `[AS]`
+- **das Aufkommen** — Nomen `[AD]`
+  - Wir müssen das Müllaufkommen verringern. `[AD]`
+- **auf|kommen** — Verb; trennbar; Präteritum: kam auf; Perfekt: ist aufgekommen `[AS]`
+  - für Kosten aufkommen `[AS]`
+- **auf|laden** — Verb; trennbar; Präteritum: lud auf; Perfekt: hat aufgeladen `[SI]`
+- **die Auflage** — Nomen; Pl.: die Auflagen `[SI]`
+- **auf|liegen auf + Dat.** — Verb; trennbar; Präteritum: lag auf; Perfekt: hat aufgelegen `[AS]`
+  - Seine Tränensäcke liegen auf den Wangen auf. `[AS]`
+- **auflisten** `[SI, AS]`
+- **auf|lösen** — Verb; trennbar `[AD, AS]`
+  - Zucker löst sich schnell in Wasser auf. `[AD]`
+  - Die Beziehung zwischen den beiden Partnern löste sich nach vielen Jahren langsam auf. `[AD]`
+  - eine Wohnung auflösen `[AS]`
+- **aufmerksam machen auf + Akk.** `[SI]`
+- **Aufmerksamkeit** `[AD]`
+- **die Aufmerksamkeit** — Nomen `[V1]`
+- **die Aufnahme** — Nomen; Pl.: die Aufnahmen `[SI]`
+- **die Aufnahmeprüfung** — Nomen; Pl.: die Aufnahmeprüfungen `[SI]`
+- **auf|nehmen** — Verb; trennbar; Präsens: nimmt auf; Präteritum: nahm auf; Perfekt: hat aufgenommen `[AD, V1]`
+  - Immer weniger Lehrlinge nehmen eine Ausbildung auf. `[AD]`
+- **auf|poppen** — Verb; trennbar; umgangssprachlich `[V2]`
+- **das Aufputschmittel** — Nomen; Pl.: die Aufputschmittel `[V1]`
+- **sich aufregen über + Akk.** — Verb; reflexiv `[AS]`
+- **die Aufregung** — Nomen; nur Singular `[V1, SI, AS]`
+  - jmd. in Aufregung versetzen `[AS]`
+- **sich auf|reiben** — Verb; trennbar; reflexiv; Präteritum: rieb auf; Perfekt: hat aufgerieben `[AS]`
+  - sich an etw. aufreiben `[AS]`
+- **auf|reißen** — Verb; trennbar; Präteritum: riss auf; Perfekt: hat aufgerissen `[AS]`
+  - Er reißt die Tür zur Wohnung auf. `[AS]`
+- **der Aufruf** — Nomen; Pl.: die Aufrufe `[AS]`
+- **auf|rufen zu + Dat.** — Verb; trennbar; Präsens: ruft auf; Präteritum: rief auf; Perfekt: hat aufgerufen `[V2, AS]`
+- **der Aufsatz** — Nomen; Pl.: die Aufsätze `[SI]`
+- **auf|schieben** — Verb; trennbar `[AD]`
+  - Er hat die Arbeit am Projekt immer weiter aufgeschoben, bis es fast zu spät war. `[AD]`
+- **auf|schwingen** — Verb; trennbar; Präteritum: schwang auf; Perfekt: ist aufgeschwungen `[AS]`
+  - Die Tür schwingt auf. `[AS]`
+- **der Aufschwung** — Nomen; Pl.: die Aufschwünge `[V2]`
+- **das Aufsehen** — Nomen; nur Singular `[V2, SI, AS]`
+  - Aufsehen erregen `[SI]`
+  - Aufsehen erregen `[AS]`
+- **aufsehenerregend** `[AS]`
+- **der Aufstieg** — Nomen; Pl.: die Aufstiege `[AD]`
+  - Aufstiegschancen können Arbeitnehmer und Arbeitehmerinnen motivieren. `[AD]`
+- **der Auftakt** — Nomen; Pl.: die Auftakte `[AS]`
+- **auftanken** `[AS]`
+- **die Aufteilung** — Nomen; Pl.: die Aufteilungen `[AS]`
+- **der Auftrag** — Nomen; Pl.: die Aufträge `[V1, SI]`
+  - in Auftrag geben, gab, hat gegeben `[SI]`
+- **das Auftreten** — Nomen; nur Singular `[AS]`
+- **auf|treten** — Verb; trennbar; Vokalwechsel e→i `[AD]`
+  - Als körperliche Folge von Stress können Kopfschmerzen auftreten. `[AD]`
+  - Die Theatergruppe tritt morgen auf der großen Bühne auf. `[AD]`
+- **auf|wachsen** — Verb; trennbar; Präsens: wächst auf; Präteritum: wuchs auf; Perfekt: ist aufgewachsen `[V1, SI]`
+- **der Aufwand** — Nomen; Pl.: die Aufwände `[V1]`
+- **aufwärmen** `[AS]`
+- **auf|wenden** — Verb; trennbar `[AD]`
+  - Um ein Fahrrad zu bewegen, muss man Energie aufwenden. `[AD]`
+- **aufwendig** `[AD]`
+  - Videokonferenzen sind manchmal aufwendiger als ein altmodisches Meeting. `[AD]`
+- **die Aufzählung** — Nomen; Pl.: die Aufzählungen `[SI, AS]`
+- **die Augenbraue** — Nomen; Pl.: die Augenbrauen `[SI]`
+- **aus + Dat.** — Präp., kausal `[V1]`
+- **sich aus den Augen verlieren** — Verb; reflexiv; Präteritum: verlor; Perfekt: hat verloren `[SI]`
+- **aus der Not heraus** `[AD]`
+  - Sie stahl das Brot aus der Not heraus, denn ihre Kinder hatten Hunger. `[AD]`
+- **die Ausarbeitung** — Nomen; Pl.: die Ausarbeitungen `[AS]`
+- **der Ausbau** — Nomen; Pl.: die Ausbauten `[AS]`
+- **ausbauen** `[AS]`
+- **ausbaufähig** `[V1]`
+- **aus|beuten** — Verb; trennbar `[AD]`
+  - Die Gewerkschaft fordert, dass die Angestellten nicht länger ausgebeutet werden. `[AD]`
+- **die Ausbeutung** — Nomen; Pl.: die Ausbeutungen `[AD]`
+  - Die Ausbeutung der Arbeitskräfte führte zu dem sehr schlechten Ruf der Firma. `[AD]`
+- **die Ausbildung zu + Dat.** — Nomen; Pl.: die Ausbildungen `[V1]`
+- **das Ausbildungsangebot** — Nomen; Pl.: die Ausbildungsangebote `[AS]`
+- **die Ausbildungsmöglichkeit** — Nomen; Pl.: die Ausbildungsmöglichkeiten `[AS]`
+- **aus|blenden** — Verb; trennbar `[V2]`
+- **aus|brechen** — Verb; trennbar; Vokalwechsel e→i `[AD]`
+  - Der Erste Weltkrieg brach im August 1914 aus. `[AD]`
+- **ausbremsen** `[AS]`
+- **die Ausdauer** — Nomen; nur Singular `[V1, AS]`
+- **der Ausdauersport** — Nomen `[V1]`
+- **aus|drücken** — Verb; trennbar `[AD]`
+  - Gefühle lassen sich oft nur schwer mit Worten ausdrücken. `[AD]`
+  - Wenn man eine Orange ausdrückt, bekommt man selbstgemachten Orangensaft. `[AD]`
+- **ausdrücklich** `[V2, SI]`
+- **auseinander|halten** — Verb; trennbar; Präsens: hält auseinander; Präteritum: hielt auseinander; Perfekt: hat auseinandergehalten `[V2]`
+- **auseinanderreißen** — Verb; Präteritum: riss auseinander; Perfekt: hat auseinandergerissen `[AS]`
+  - Viele Familien wurden durch den Bau der Mauer auseinandergerissen. `[AS]`
+- **sich auseinander|setzen mit + Dat.** — Verb; trennbar; reflexiv `[V2]`
+- **aus|fallen** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: fiel aus; Perfekt: ist ausgefallen `[AD, AS]`
+  - Der Einsatz von Pestiziden kann dazu führen, dass die Ernte ausfällt. `[AD]`
+  - Der Unterricht fällt heute aus, da die Lehrerin krank ist. `[AD]`
+  - Der Strom ist heute für eine Stunde ausgefallen. `[AS]`
+  - Seine Entscheidung fällt positiv aus. `[AS]`
+- **der Ausflügler** — Nomen; Pl.: die Ausflügler `[SI]`
+- **ausführen** `[AS]`
+  - eine Tätigkeit ausführen `[AS]`
+- **ausführlich** `[AD, V1, SI]`
+  - Der Text ist sehr lang und ausführlich. `[AD]`
+- **ausfüllen** `[AS]`
+  - ein Formular ausfüllen `[AS]`
+- **die Ausgabe** — Nomen; Pl.: die Ausgaben `[SI]`
+- **der Ausgang** — Nomen; nur Singular `[AS]`
+  - Welchen Ausgang hat die Geschichte? `[AS]`
+  - Der Ausgang befindet sich neben der Rezeption rechts. `[AS]`
+- **der Ausgangspunkt** — Nomen; Pl.: die Ausgangspunkte `[AS]`
+- **ausgebucht** `[AD]`
+  - Das berühmte Restaurant ist ein halbes Jahr im Voraus ausgebucht. `[AD]`
+- **ausgeglichen sein** `[SI]`
+- **aus|gehen von von + Dat.** — Verb; trennbar; Präteritum: ging aus; Perfekt: ist ausgegangen `[AD, AS]`
+  - Wir gehen von einem technischen Problem aus. `[AD]`
+  - Man geht davon aus, dass der richtige Job glücklich machen kann. `[AS]`
+- **ausgelassen** `[V2]`
+- **ausgeliefert sein** `[AS]`
+- **ausgerechnet** `[AS]`
+  - Ausgerechnet heute komme ich zu spät. `[AS]`
+- **ausgesprochen** `[V2, AS]`
+- **ausgewechselt** `[AS]`
+  - sich wie ausgewechselt verhalten `[AS]`
+- **ausgewogen** `[AD, AS]`
+  - Eine ausgewogene Ernährung ist wichtig für die Gesundheit. `[AD]`
+- **ausgezeichnet für + Akk.** `[AS]`
+- **ausgiebig** `[AD]`
+  - Das Paar genoss ein ausgiebiges und langes Frühstück am Sonntagmorgen. `[AD]`
+- **aus|gleichen** — Verb; trennbar `[AD]`
+  - Den großen Schaden kann man nicht mehr ausgleichen. `[AD]`
+- **ausgleichend** `[V1]`
+- **ausgrenzen** `[SI]`
+- **die Ausgrenzung** — Nomen; Pl.: die Ausgrenzungen `[AS]`
+  - soziale Ausgrenzung `[AS]`
+- **aus|halten** — Verb; trennbar; Präsens: hält aus; Präteritum: hielt aus; Perfekt: hat ausgehalten `[V2, AS]`
+- **aus|handeln** — Verb; trennbar `[AD]`
+  - Er hat mit seiner Chefin ein höheres Gehalt ausgehandelt. `[AD]`
+- **der Aushang** — Nomen; Pl.: die Aushänge `[V1]`
+- **sich aus|kennen mit + Dat.** — Verb; trennbar; reflexiv; Präsens: kennt sich aus; Präteritum: kannte sich aus; Perfekt: hat sich ausgekannt `[V1, SI]`
+- **aus|kommen** — Verb; trennbar; Präsens: kommt aus; Präteritum: kam aus; Perfekt: ist ausgekommen `[V1, AS]`
+  - mit/ohne jmd. gut/schlecht auskommen `[AS]`
+- **die Auskunft über + Akk.** — Nomen; Pl.: die Auskünfte `[V1, AS]`
+  - Auskunft geben `[AS]`
+- **die Ausländerquote** — Nomen; Pl.: die Ausländerquoten `[AS]`
+- **der Auslandsaufenthalt** — Nomen; Pl.: die Auslandsaufenthalte `[V1, AS]`
+- **die Auslandserfahrung** — Nomen; Pl.: die Auslandserfahrungen `[AS]`
+- **das Auslandssemester** — Nomen; Pl.: die Auslandssemester `[AS]`
+- **der Auslauf** — Nomen; nur Singular `[SI]`
+- **sich ausleben** — Verb; reflexiv `[SI]`
+- **aus|leihen** — Verb; trennbar; Präteritum: lieh aus; Perfekt: hat ausgeliehen `[AS]`
+- **aus|liefern** — Verb; trennbar `[AD]`
+  - Die Waren werden morgen an den Supermarkt ausgeliefert. `[AD]`
+- **auslöschen** `[AS]`
+- **aus|lösen** — Verb; trennbar `[AD, AS]`
+  - Stress kann physische und psychische Veränderungen auslösen. `[AD]`
+  - einen Streit auslösen `[AS]`
+- **der Auslöser** — Nomen; Pl.: die Auslöser `[SI]`
+- **ausmachen** `[AS]`
+  - Reichen Leuten machen hohe Kosten wenig aus. `[AS]`
+  - Ein persönliches Gespräch kann viel ausmachen. `[AS]`
+  - den Reiz ausmachen `[AS]`
+- **aus|malen** — Verb; trennbar `[V2, AS]`
+  - sich die schlimmsten Dinge ausmalen `[AS]`
+- **aus|misten** — Verb; trennbar; umgangssprachlich `[V1]`
+- **ausnahmsweise** `[SI]`
+- **ausnutzen** `[V2]`
+- **aus|probieren** — Verb; trennbar `[V1, SI, AS]`
+- **ausrauben** `[AS]`
+- **ausräumen** `[AS]`
+  - die Spülmaschine einund ausräumen `[AS]`
+- **die Ausrede** — Nomen; Pl.: die Ausreden `[V1]`
+- **aus|reden** — Verb; trennbar `[V1]`
+- **ausreichen** `[AS]`
+- **ausreichend** `[AS]`
+- **die Ausreise** — Nomen; Pl.: die Ausreisen `[AS]`
+- **die Ausreisekontrolle** — Nomen; Pl.: die Ausreisekontrollen `[AS]`
+- **ausreisen** `[AS]`
+- **ausrichten** `[AS]`
+  - Könnten Sie bitte Frau Weber etwas ausrichten? `[AS]`
+- **die Ausrüstung** — Nomen; Pl.: die Ausrüstungen `[SI]`
+- **die Ausrüstung wird gestellt** — Nomen `[SI]`
+- **aussagekräftig** `[AS]`
+- **aus|schlafen** — Verb; trennbar; Präsens: schläft aus; Präteritum: schlief aus; Perfekt: hat ausgeschlafen `[V1, AS]`
+- **der Ausschlag** — Nomen; Pl.: die Ausschläge `[SI]`
+- **ausschlaggebend** `[V2]`
+- **sich aus|schließen** — Verb; trennbar; reflexiv; Präteritum: schloss sich aus; Perfekt: hat sich ausgeschlossen `[SI]`
+- **aus|schreiben** — Verb; trennbar `[AD]`
+  - Die Stelle wird zeitnah auf der Webseite ausgeschrieben. `[AD]`
+- **die Ausschreibung** — Nomen; Pl.: die Ausschreibungen `[SI]`
+- **aus|schütten** — Verb; trennbar `[AD]`
+  - Er schüttete die saure Milch aus und öffnete eine neue Tüte. `[AD]`
+  - Diese Hormone werden vom Gehirn ausgeschüttet. `[AD]`
+- **der/die Außenseiter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Außenseiterin** — Nomen; Pl.: die Außenseiterinnen; auch: der Außenseiter `[V2]`
+- **äußere** `[AS]`
+- **außergewöhnlich** `[SI, AS]`
+- **das Außergewöhnliche an + Dat.** — Nomen `[V2]`
+- **außerhalb + Gen.** — Präp. lokal `[V2]`
+- **außerirdisch** `[V2]`
+- **der/die Außerirdische** — Nomen; Pl.: die Außerirdischen `[V2]`
+- **die Äußerlichkeit** — Nomen; Pl.: die Äußerlichkeiten `[SI]`
+- **sich äußern** — Verb; reflexiv `[AD, V2]`
+  - Die Politikerin äußerte sich zu den aktuellen Ereignissen in einer Pressekonferenz. `[AD]`
+  - Sie äußerte deutlich ihre Meinung. `[AD]`
+- **äußerst** `[AD, V1, AS]`
+  - Er betrachtet die Mietpreisbremse äußerst skeptisch. `[AD]`
+- **die Aussicht** — Nomen; Pl.: die Aussichten `[AS]`
+  - die Aussicht auf Erfolg `[AS]`
+- **das Aussortieren** — Nomen; nur Singular `[V1]`
+- **aus|sortieren** — Verb; trennbar `[AD]`
+  - Auch in Supermärkten werden täglich Lebensmittel aussortiert. `[AD]`
+- **sich aus|sprechen** — Verb; trennbar; reflexiv; Vokalwechsel e→i `[AD]`
+- **aus|statten** — Verb; trennbar `[AD]`
+  - Sie statteten den Raum mit einem Beamer aus. `[AD]`
+- **der/die Aussteller/in** — Nomen; Pl.: -/-nen `[AS]`
+- **aus|sterben** — Verb; trennbar; Vokalwechsel e→i; Präteritum: starb aus; Perfekt: ist ausgestorben `[AD, AS]`
+  - Eine Million Tiere könnten laut Experten und Expertinnen bald aussterben. `[AD]`
+- **der Ausstoß** — Nomen; kein Plural `[AD]`
+  - Der hohe Ausstoß an Abgasen führt zu schlechter Luftqualität in der Stadt. `[AD]`
+- **aus|stoßen** — Verb; trennbar; Vokalwechsel o→ö `[AD]`
+  - Noch immer wird zu viel Kohlenstoffdioxid ausgestoßen. `[AD]`
+- **ausstrecken** `[AS]`
+- **der Austausch** — Nomen; nur Singular `[V1, AS]`
+- **sich aus|tauschen** — Verb; trennbar; reflexiv `[AD, SI]`
+  - Wir haben uns auf der Konferenz mit den Experten und Expertinnen intensiv ausgetauscht. `[AD]`
+  - Wir mussten Reifen austauschen. Sie waren kaputt. `[AD]`
+- **austeilen** `[AS]`
+  - Kritik austeilen `[AS]`
+- **aus|üben** — Verb; trennbar `[V1, AS]`
+  - Druck ausüben `[AS]`
+- **ausverkauft** `[AS]`
+- **ausverkauft sein** `[SI]`
+- **die Auswahl** — Nomen; nur Singular `[SI]`
+- **auswandern nach + Dat.** `[AS]`
+- **aus|wandern** — Verb; trennbar `[V1]`
+- **der Ausweg** — Nomen; Pl.: die Auswege `[V2, AS]`
+  - keinen Ausweg sehen `[AS]`
+- **aus|weichen** — Verb; trennbar; Präsens: weicht aus; Präteritum: wich aus; Perfekt: ist ausgewichen `[V2]`
+- **der Ausweis** — Nomen; Pl.: die Ausweise `[AS]`
+  - Eine Nacht durchzuarbeiten gilt als Ausweis besonderer Leistungsfähigkeit. `[AS]`
+- **auswendig lernen** `[V2, SI, AS]`
+- **auswerten** `[AS]`
+- **die Auswertung** — Nomen; Pl.: die Auswertungen `[SI]`
+- **sich auswirken auf + Akk.** — Verb; reflexiv `[V1]`
+- **die Auswirkung** — Nomen; Pl.: die Auswirkungen `[V2, SI, AS]`
+- **sich auszahlen** — Verb; reflexiv `[AS]`
+- **sich aus|zeichnen durch + Akk.** — Verb; trennbar; reflexiv `[V1, AS]`
+  - Fatih Akın wurde mit vielen Preisen ausgezeichnet. `[AS]`
+- **die Auszeit** — Nomen; Pl.: die Auszeiten `[AD, SI, AS]`
+  - Er nahm nach der Geburt seines Sohnes eine sechsmonatige Auszeit. `[AD]`
+- **authentisch** `[SI]`
+- **der/die Autofahrer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Automatisierung** — Nomen; Pl.: die Automatisierungen `[AD]`
+  - Die Automatisierung von Produktionsprozessen geschah unter anderem durch den Einsatz von Fließbändern. `[AD]`
+- **der Automobilhersteller** — Nomen; Pl.: die Automobilhersteller `[AS]`
+- **autonom** `[AD]`
+  - Smarte Technologie wird zum Beispiel beim autonomen Fahren eingesetzt. `[AD]`
+- **die Autonomie** — Nomen; Pl.: die Autonomien `[AD]`
+  - Flexible Arbeitszeiten bieten Arbeitnehmern und Arbeitnehmerinnen deutlich mehr Autonomie. `[AD]`
+- **der/die Autor/in** — Nomen; Pl.: die Autoren/nen `[AS]`
+- **autoritär** `[V1]`
+- **avancieren zu + Dat.** — Verb `[AS]`
+
+## B
+
+- **der Bachelor** — Nomen; nur Singular `[AS]`
+- **die Bachelorarbeit** — Nomen; Pl.: die Bachelorarbeiten `[V2, AS]`
+- **der Backpacker** — Nomen; Pl.: die Backpacker; weibl. Form: die Backpackerin, -nen `[V2]`
+- **der Badesee** — Nomen; Pl.: die Badeseen `[AS]`
+- **die Bahn** — Nomen; Pl.: die Bahnen `[AS]`
+  - freie Bahn haben `[AS]`
+- **bahnbrechend** `[V2]`
+- **die Bakterie** — Nomen; Pl.: die Bakterien `[AS]`
+- **das Bakterium** — Nomen; Pl.: die Bakterien `[AD]`
+  - Eine Studentin der Mikrobiologie arbeitet mit verschiedenen Bakterien. `[AD]`
+- **die Balance** — Nomen; Pl.: die Balancen `[AS]`
+- **balancieren** — Verb `[V1]`
+- **der Bambus** — Nomen; Pl.: die Bambusse `[V2]`
+- **der Bammel** — Nomen; nur Singular `[AS]`
+  - Bammel vor etw./jmd. haben `[AS]`
+- **die Bande** — Nomen; Pl.: die Banden `[AS]`
+- **bang** `[AS]`
+- **die Bank** — Nomen; Pl.: die Bänke `[AS]`
+  - auf die lange Bank schieben `[AS]`
+- **die Banklehre** — Nomen; Pl.: die Banklehren `[AS]`
+- **die Banknote** — Nomen; Pl.: die Banknoten `[AD]`
+  - Die ersten offiziellen Banknoten Europas brachte die Bank von Stockholm in Umlauf. `[AD]`
+- **bankrott** `[AS]`
+- **der Banktresor** — Nomen; Pl.: die Banktresore `[AS]`
+- **die Barrierefreiheit** — Nomen; Pl.: die Barrierefreiheiten `[V2]`
+- **basieren auf + Dat.** — Verb `[AS]`
+- **die Basis** — Nomen; Pl.: die Basen `[AS]`
+- **die Basis für + Akk.** — Nomen `[V1]`
+- **der/die Bauarbeiter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Bauch** — Nomen; Pl.: die Bäuche `[AS]`
+  - Schmetterlinge im Bauch haben `[AS]`
+- **das Bauchgefühl** — Nomen; Pl.: die Bauchgefühle `[V1]`
+- **bauen** `[AS]`
+  - Mist bauen `[AS]`
+- **baumbeschattet** `[AS]`
+- **die Baumwolle** — Nomen; nur Singular `[AS]`
+- **der Bauwagen** — Nomen; Pl.: die Bauwagen `[AS]`
+- **das Bauwerk** — Nomen; Pl.: die Bauwerke `[V2, AS]`
+- **der/die Bauzeichner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **(be-)merken** `[SI]`
+- **beabsichtigen** `[AD]`
+  - Wenn Sie beabsichtigen, ein Produkt zu verkaufen, müssen sie sich über die Steuerarten informieren. `[AD]`
+- **die Beachtung** — Nomen; Pl.: die Beachtungen `[AS]`
+  - Beachtung finden `[AS]`
+- **beängstigend** `[V2]`
+- **beantragen** `[AS]`
+- **beauftragen** `[AD, V1]`
+  - Er wurde mit der Lieferung der Lebensmittel beauftragt. `[AD]`
+- **bebildert** `[SI]`
+- **der Becher** — Nomen; Pl.: die Becher `[AS]`
+- **sich bedanken bei + Dat.** — Verb; reflexiv `[V1]`
+- **Bedarf an + Dat.** `[AS]`
+- **der Bedarf** — Nomen; nur Singular `[SI]`
+- **bedauernswert** `[SI]`
+- **bedecken** `[AS]`
+- **bedeckt sein mit** `[SI]`
+- **das/die Bedenken** — Nomen; nur Plural; meist im Pl. `[V2, SI]`
+- **bedenken** — Verb; Präsens: bedenkt; Präteritum: bedachte; Perfekt: hat bedacht `[AD, V1, AS]`
+  - Es ist auch wichtig, die Risiken des Projekts zu bedenken. `[AD]`
+- **Bedenken äußern** `[SI]`
+- **bedenkenlos** `[AD]`
+  - Er lief bedenkenlos über die Straße, ohne Angst vor kommenden Autos zu haben. `[AD]`
+- **bedenklich** `[V1, SI]`
+- **bedeutend** `[AS]`
+- **bedeutsam** `[V1]`
+- **die Bedeutungsnuance** — Nomen; Pl.: die Bedeutungsnuancen `[AS]`
+- **der Bedeutungsverlust** — Nomen; Pl.: die Bedeutungsverluste `[AS]`
+- **bedienen** `[AD]`
+  - Dieses Programm ist leicht zu bedienen. `[AD]`
+  - Die Kellnerin bediente alle Gäste im Restaurant höflich. `[AD]`
+- **bedrohen** `[AD, V2]`
+  - Die Pestizide in der Landwirtschaft bedrohen die Insekten. `[AD]`
+- **bedrohlich** `[AD, V2]`
+  - Bedrohliche Situationen führen bei vielen Menschen zu Ängsten. `[AD]`
+- **bedroht** `[AS]`
+- **bedrückend** `[V2]`
+- **das Bedürfnis nach + Dat.** — Nomen; Pl.: die Bedürfnisse `[V2, SI, AS]`
+- **bedürftig nach + Dat.** `[AS]`
+- **bedürftig** `[SI]`
+- **der/die Bedürftige** — Nomen; Pl.: die Bedürftigen `[AS]`
+- **beeindruckend** `[V2]`
+- **beeindruckt** `[V2]`
+- **beeindruckt sein von** `[SI]`
+- **die Beeinträchtigung** — Nomen; Pl.: die Beeinträchtigungen `[AD]`
+  - Die Baustelle führt zu der Beeinträchtigung des Straßenverkehrs. `[AD]`
+- **beerdigen** `[AS]`
+- **das Beet** — Nomen; Pl.: die Beete `[V2]`
+- **sich befassen mit + Dat.** — Verb; reflexiv `[AD, V2, SI, AS]`
+  - Wir müssen uns bald mit diesem Thema befassen. `[AD]`
+- **der Befehl** — Nomen; Pl.: die Befehle `[AS]`
+- **befehlen** — Verb; Präteritum: befahl; Perfekt: hat befohlen `[AS]`
+- **befestigen** `[AD]`
+  - Das Whiteboard ist an der Wand befestigt. `[AD]`
+- **das Befinden** — Nomen; nur Singular `[AS]`
+- **sich befinden** — Verb; reflexiv; Präteritum: befand sich; Perfekt: hat sich befunden `[SI]`
+- **befragen** `[AD]`
+  - Die Gründer wurden von der Reporterin zu ihrem ungewöhnlichen Konzept befragt. `[AD]`
+- **der/die Befragte** — Nomen; Pl.: die Befragten `[AS]`
+- **befreundet sein mit** `[SI]`
+- **befristen** `[SI]`
+- **befürchten** `[V2]`
+- **die Befürchtung** — Nomen; Pl.: die Befürchtungen `[SI]`
+- **befürworten** `[AD, V2, AS]`
+  - Als Lehrer befürworte ich den Einsatz moderner Technologien im Unterricht, weil ich diese hilfreich und sinnvoll finde. `[AD]`
+- **der Befürworter** — Nomen; Pl.: die Befürworter; weibl. Form: die Befürworterin, -nen `[V2, SI]`
+- **die Begabung für + Akk.** — Nomen; Pl.: die Begabungen `[V2, AS]`
+- **sich begeben auf + Akk.** — Verb; reflexiv; Präteritum: begab sich; Perfekt: hat sich begeben `[AS]`
+  - sich auf eine Expedition begeben `[AS]`
+- **begegnen** `[AS]`
+  - einem Konflikt begegnen `[AS]`
+- **die Begegnung** — Nomen; Pl.: die Begegnungen `[V2]`
+- **begehen** — Verb; Präsens: begeht; Präteritum: beging; Perfekt: hat begangen `[AD, V2]`
+  - Ein offenes Gespräch ist wichtig, wenn jemand einen Tabubruch begeht. `[AD]`
+- **begehrt bei + Dat.** `[AS]`
+- **begeistern für + Akk.** `[V2]`
+- **begeistert** `[AD, SI]`
+  - Ich war von den beruflichen Möglichkeiten begeistert. `[AD]`
+- **begeistert sein von** `[SI]`
+- **begeistert von + Dat.** `[V1]`
+- **die Begeisterung** — Nomen; kein Plural `[AD]`
+  - Die Begeisterung über die technischen Neuheiten war groß. `[AD]`
+- **die Begeisterung für + Akk.** — Nomen; nur Singular `[V1]`
+- **der/die Begleiter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Begleitung** — Nomen; Pl.: die Begleitungen `[SI]`
+- **begreifen** — Verb; Präteritum: begriff; Perfekt: hat begriffen `[AS]`
+- **begrenzen** `[AD, SI]`
+  - Vermutlich gibt es eine begrenzte Anzahl angeborener Basisemotionen. `[AD]`
+  - Die schöne Wiese wird von einem Wald begrenzt. `[AD]`
+- **begrenzt sein** `[SI]`
+- **der Begriff** — Nomen; Pl.: die Begriffe `[AD, V2]`
+  - Der Begriff „Globalisierung“ wird seit den 1960er-Jahren gebraucht. `[AD]`
+- **begründen** `[AS]`
+- **die Begrüßung** — Nomen; Pl.: die Begrüßungen `[V2]`
+- **behandeln** `[V2]`
+- **die Behandlung** — Nomen; Pl.: die Behandlungen `[SI]`
+- **die Behandlungsmöglichkeit** — Nomen; Pl.: die Behandlungsmöglichkeiten `[AS]`
+- **behaupten** `[AD, AS]`
+  - Der Vermieter hat behauptet, er würde das ganze Haus renovieren. `[AD]`
+- **beherrschen** `[AD, V1, SI, AS]`
+  - Er beherrscht die Sprache auf muttersprachlichem Niveau. `[AD]`
+  - Er musste sich beherrschen, um in der Situation nicht zu lachen. `[AD]`
+  - Der Schauspieler beherrscht die Bühne und zieht das Publikum in seinen Bann. `[AD]`
+  - eine Sprache fließend beherrschen `[AS]`
+- **behindern** `[AD]`
+  - Die Rückstrahlung der Energie in die Atmosphäre wird behindert. `[AD]`
+- **die Behindertenwerkstatt** — Nomen; Pl.: die Behindertenwerkstätten `[SI]`
+- **die Behinderung** — Nomen; Pl.: die Behinderungen `[V2, AS]`
+- **bei + Dat.** — Präp., konditional `[V1]`
+- **bei|bringen** — Verb; trennbar; Präsens: bringt bei; Präteritum: brachte bei; Perfekt: hat beigebracht `[V1, AS]`
+- **beide Augen zudrücken** `[SI]`
+- **bei|fügen** — Verb; trennbar `[AD, SI]`
+  - Dem Text ist eine Grafik beigefügt. `[AD]`
+- **beigefügt sein** `[V2]`
+- **die Beihilfe zu + Dat.** — Nomen; Pl.: die Beihilfen `[V2]`
+- **die Beilage** — Nomen; Pl.: die Beilagen `[AD]`
+  - Die Kohlrabiknolle wird zu einer Beilage verarbeitet. `[AD]`
+- **beiläufig** `[SI]`
+- **das Bein** — Nomen; Pl.: die Beine `[AS]`
+  - auf eigenen Beinen stehen `[AS]`
+- **beiseite|schieben** — Verb; trennbar `[AD]`
+  - Er schob ihn beiseite und ging durch die Tür an ihm vorbei. `[AD]`
+  - Er schob seine Zweifel beiseite und sagte Ja. `[AD]`
+- **beispielsweise** `[AD, V2]`
+  - Gegen Kälte hilft beispielsweise eine Jacke oder eine Heizung. `[AD]`
+- **der Beitrag** — Nomen; Pl.: die Beiträge `[AD, V1, AS]`
+  - Der Beitrag pro Person beträgt 5 €. `[AD]`
+  - einen Beitrag leisten `[AS]`
+- **bei|tragen zu + Dat.** — Verb; trennbar; Vokalwechsel a→ä; Präsens: trägt bei; Präteritum: trug bei; Perfekt: hat beigetragen `[AD, V1, AS]`
+  - Zum Buffet soll jeder etwas beitragen. `[AD]`
+  - Mit seiner Arbeit hat er maßgeblich zum Erfolg beigetragen. `[AD]`
+- **bei|treten** — Verb; trennbar; Präteritum: trat bei; Perfekt: ist beigetreten `[AS]`
+  - einer Organisation beitreten `[AS]`
+- **bekannt für + Akk.** `[V2]`
+- **bekannt machen** `[AD]`
+  - Die Firma möchte ihre neue Marke auch im Ausland bekannt machen. `[AD]`
+- **bekannt sein für** `[SI]`
+- **die Bekanntmachung** — Nomen; Pl.: die Bekanntmachungen `[AS]`
+- **die Bekanntschaft** — Nomen; Pl.: die Bekanntschaften `[AS]`
+- **die Bekleidung** — Nomen; Pl.: die Bekleidungen `[AS]`
+- **beladen** — Verb; Präteritum: belud; Perfekt: hat beladen `[AS]`
+- **belastbar** `[V2, SI]`
+- **belasten** `[AD, V1]`
+  - Ressourcenverschwendung belastet die Umwelt extrem. `[AD]`
+- **die Belastung** — Nomen; Pl.: die Belastungen `[AS]`
+- **sich belaufen auf + Akk.** — Verb; reflexiv; Vokalwechsel a→ä `[AD]`
+  - Die Zahl der Auszubildenden belief sich im Jahr 2015 auf 364 000. `[AD]`
+- **der Beleg** — Nomen; Pl.: die Belege `[AS]`
+- **belegen** `[V2]`
+- **die Beleidigung** — Nomen; Pl.: die Beleidigungen `[V2]`
+- **beleuchten** `[AS]`
+  - eine Frage von allen Seiten beleuchten `[AS]`
+- **beleuchtet** `[V1]`
+- **beliebt sein bei** `[SI]`
+- **die Beliebtheitsskala** — Nomen; Pl.: die Beliebtheitsskalaen `[SI]`
+- **belüften** `[AD]`
+  - Beim Renovieren sollte man regelmäßig die Räume belüften, um frische Luft hereinzulassen. `[AD]`
+- **bemerkenswert** `[V2, SI, AS]`
+- **bemessen** `[AD]`
+  - Die Portion Nudeln war für ein Kind zu groß bemessen. `[AD]`
+- **sich bemühen um + Akk.** — Verb; reflexiv `[AS]`
+- **benachrichtigen** `[AS]`
+- **benachteiligt gegenüber + Dat.** `[AS]`
+- **benachteiligt** `[V2]`
+- **das Benehmen** — Nomen; nur Singular `[AS]`
+- **sich benehmen** — Verb; reflexiv; Präteritum: benahm sich; Perfekt: hat sich benommen `[AS]`
+- **beneiden** `[V2]`
+- **benennen** — Verb; Präteritum: benannte; Perfekt: hat benannt `[AD, AS]`
+  - Die Röntgenstrahlen wurden nach dem bekannten Physiker Wilhelm Conrad Röntgen benannt. `[AD]`
+- **benutzbar** `[V1]`
+- **benutzen** `[SI]`
+- **das Benutzerkonto** — Nomen; Pl.: die Benutzerkontokonten `[AS]`
+- **der Benzinmotor** — Nomen; Pl.: die Benzinmotoren `[AS]`
+- **die Bequemlichkeit** — Nomen; Pl.: die Bequemlichkeiten `[AS]`
+- **der/der/die Berater** — Nomen; Pl.: die Berater `[V1, AS]`
+- **die Beratungsagentur** — Nomen; Pl.: die Beratungsagenturen `[AS]`
+- **berechnen** `[AD]`
+  - Die Preise für Waren aus dem Ausland werden neu berechnet. `[AD]`
+- **berechtigt sein** `[AD, SI]`
+  - Zur Nutzung von Bildern aus dem Internet ist man oft nur mit Genehmigung berechtigt. `[AD]`
+- **der Bereich** — Nomen; Pl.: die Bereiche `[SI]`
+- **bereichern** `[AD]`
+  - Die lokalen Supermärkte werden durch Produkte aus dem Ausland bereichert. `[AD]`
+- **die Bereicherung** — Nomen; Pl.: die Bereicherungen `[SI]`
+- **der Bereichsleiter** — Nomen; Pl.: die Bereichsleiter `[SI]`
+- **bereisen** `[AD]`
+  - Wir haben 15 Länder und drei Kontinente bereist. `[AD]`
+- **bereit für + Akk.** `[V1]`
+- **bereiten** `[AS]`
+  - Das Buch hat mir viel Freude bereitet. `[AS]`
+- **die Bereitschaft zu + Dat.** — Nomen; kein Plural `[AD, AS]`
+  - Die Firma erwartet von ihren Mitarbeitern und Mitarbeiterinnen die Bereitschaft zur Wochenendarbeit. `[AD]`
+- **bereuen** `[AD, V1, AS]`
+  - Er bereut, ihr nicht die Wahrheit gesagt zu haben. `[AD]`
+- **bergauf gehen** — Verb; Präsens: geht bergauf; Präteritum: ging bergauf; Perfekt: ist bergauf gegangen `[V2]`
+- **berücksichtigen** `[AD, V2, AS]`
+  - Bei der Entscheidung sind viele Argumente zu berücksichtigen. `[AD]`
+- **der/die Berufsanfänger/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Berufsausbildung** — Nomen; Pl.: die Berufsausbildungen `[AS]`
+- **der Berufsbereich** — Nomen; Pl.: die Berufsbereiche `[AS]`
+- **der Berufseinstieg** — Nomen; Pl.: die Berufseinstiege `[V1]`
+- **die Berufsentscheidung** — Nomen; Pl.: die Berufsentscheidungen `[AS]`
+- **die Berufserfahrung** — Nomen; Pl.: die Berufserfahrungen `[AS]`
+- **das Berufsfeld** — Nomen; Pl.: die Berufsfelder `[V2]`
+- **die Berufsorientierung** — Nomen `[SI]`
+- **die Berufsorientierungsmesse** — Nomen; Pl.: die Berufsorientierungsmessen `[SI]`
+- **die Berufsschule** — Nomen; Pl.: die Berufsschulen `[AS]`
+- **berufstätig** `[AD]`
+  - Er ist jetzt Rentner und nicht länger berufstätig. `[AD]`
+- **die Berufswahl** — Nomen; kein Plural `[AD]`
+  - Freiheit bei der Berufswahl bedeutet, dass man seinen Beruf frei wählen darf. `[AD]`
+- **die Berufswelt** — Nomen; nur Singular `[AS]`
+- **der Berufswunsch** — Nomen; Pl.: die Berufswünsche `[AS]`
+- **beruhigend** `[V2, AS]`
+- **berühmt sein für** `[SI]`
+- **berühren** `[SI, AS]`
+- **besagen** `[AS]`
+  - Eine Studie besagt, dass … `[AS]`
+- **die Besatzungszone** — Nomen; Pl.: die Besatzungszonen `[AS]`
+- **beschädigen** `[AS]`
+- **sich beschäftigen mit + Dat.** — Verb; reflexiv `[AS]`
+  - Die meisten Menschen beschäftigen sich gern mit anspruchsvollen Aufgaben. `[AS]`
+  - Sie beschäftigt 100 Angestellte. `[AS]`
+  - Der Prozess beschäftigt die ganze Nation. `[AS]`
+- **der/die/die/der/der/die Beschäftigte** — Nomen; Pl.: die Beschäftigten `[V2, SI, AS]`
+- **der Bescheid** — Nomen; Pl.: die Bescheide `[AS]`
+  - Bescheid sagen `[AS]`
+- **Bescheid wissen** — Verb; Präsens: weiß; Präteritum: wusste; Perfekt: hat gewusst `[V2]`
+- **beschleunigen** `[AD]`
+  - Das Internet hat den Austausch von Daten erheblich beschleunigt. `[AD]`
+- **sich beschränken auf + Akk.** — Verb; reflexiv `[SI, AS]`
+  - zeitlich beschränkt `[AS]`
+- **beschreiten** `[V2]`
+- **beschriften** `[AS]`
+- **die Beschwerde** — Nomen; Pl.: die Beschwerden `[SI]`
+- **der Beschwerdebrief** — Nomen; Pl.: die Beschwerdebriefe `[AS]`
+- **beschweren** `[AS]`
+  - Wenn du den Tisch zu sehr beschwerst, bricht er zusammen. `[AS]`
+- **beseelt von + Dat.** `[AS]`
+- **sich besehen** — Verb; reflexiv; Präteritum: besah sich; Perfekt: hat sich besehen `[AS]`
+- **der Besen** — Nomen; Pl.: die Besen `[SI]`
+- **besetzen** `[AS]`
+  - ein Haus besetzen `[AS]`
+- **besetzt ↔ unbesetzt** `[AD]`
+  - Trotz zahlreicher Bewerbungen konnte die Stelle nicht besetzt werden. `[AD]`
+- **besiegen** `[V1]`
+- **der Besitz** — Nomen; Pl.: die Besitze `[V1]`
+- **besitzen** `[AD]`
+  - Früher habe ich eine Wohnung gemietet, aber heute besitze ich selbst ein Haus. `[AD]`
+- **der/die Besitzer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **besorgt um + Akk.** `[AS]`
+- **die Besprechung** — Nomen; Pl.: die Besprechungen `[SI, AS]`
+  - die Besprechung mit dem Chef `[AS]`
+  - die Besprechung eines Buchs `[AS]`
+- **der Besprechungstermin** — Nomen; Pl.: die Besprechungstermine `[AS]`
+- **Bestand haben** `[AD]`
+  - Der Rekord hatte drei Jahre Bestand, dann lief jemand die 100 Meter noch schneller. `[AD]`
+- **beständig** `[V1]`
+- **der Bestandteil** — Nomen; Pl.: die Bestandteile `[AD, SI, AS]`
+  - E-Mail-Adresse, Betreff, Anrede und Gruß sind wichtige Bestandteile einer E-Mail. `[AD]`
+- **bestätigen** `[AD]`
+  - Das Experiment bestätigte seine Vermutung. `[AD]`
+  - Der Vorgesetzte muss die Urlaubsanfrage der Mitarbeiterin bestätigen. `[AD]`
+- **bestäuben** `[AD]`
+  - Bienen sind wichtig, weil sie viele Nutzpflanzen bestäuben. `[AD]`
+- **bestechend** `[AS]`
+  - Die Idee ist bestechend einfach. `[AS]`
+- **bestehen** — Verb; Präteritum: bestand; Perfekt: hat bestanden `[AS]`
+  - eine Prüfung bestehen `[AS]`
+- **bestehen aus + Dat.** — Verb; Präteritum: bestand aus; Perfekt: hat aus bestanden `[SI]`
+- **bestehen bleiben** — Verb; Präteritum: blieb; Perfekt: ist geblieben `[SI]`
+- **bestehen in + Dat.** `[V1]`
+- **bestehend** `[V2]`
+- **besteigen** — Verb; Präteritum: bestieg; Perfekt: hat bestiegen `[AS]`
+  - den Thron besteigen `[AS]`
+- **das Bestellformular** — Nomen; Pl.: die Bestellformulare `[AS]`
+- **die Bestellung** — Nomen; Pl.: die Bestellungen `[AS]`
+- **der Bestellvorgang** — Nomen; Pl.: die Bestellvorgänge `[AS]`
+- **bestimmen** `[V1, AS]`
+- **bestmöglich** `[AS]`
+- **bestreiten** — Verb; Präsens: bestreitet; Präteritum: bestritt; Perfekt: hat bestritten `[V2]`
+- **die Bestseller-Liste** — Nomen; Pl.: die Bestseller-Listen `[AS]`
+- **die Besucherzelle** — Nomen; Pl.: die Besucherzellen `[AS]`
+- **betätigen** `[AD]`
+  - Ein Smartphone ermöglicht es den Nutzern und Nutzerinnen, sich im weltweiten Netz interaktiv zu betätigen. `[AD]`
+- **die/der Beteiligte** — Nomen; Pl.: die Beteiligteen `[SI]`
+- **die Beteiligung an + Dat.** — Nomen; Pl.: die Beteiligungen `[AS]`
+- **betonen** `[V2, AS]`
+- **die Betonung** — Nomen; Pl.: die Betonungen `[AS]`
+- **Betracht** — nur Singular `[AS]`
+  - ohne Artikel `[AS]`
+  - in Betracht kommen `[AS]`
+- **betrachten** `[AD]`
+  - Dieses Thema kann man von vielen Seiten betrachten. `[AD]`
+  - Die Kunstwerke im Museum sind wirklich sehenswert und sollten genauer betrachtet werden. `[AD]`
+  - Sie betrachtete die Prüfung als Herausforderung. `[AD]`
+- **der/die Betrachter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **betragen** — Verb; Vokalwechsel a→ä `[AD]`
+  - Der Anteil der Frauen beträgt 50 Prozent in unserer Firma. `[AD]`
+- **betreffen** — Verb; Vokalwechsel e→i; Präteritum: betraf; Perfekt: hat betroffen `[AD, AS]`
+  - Die neue Vorschrift betrifft alle Mitarbeitenden im Homeoffice. `[AD]`
+- **die Betreffzeile** — Nomen; Pl.: die Betreffzeilen `[AS]`
+- **betreiben** — Verb; Präsens: betreibt; Präteritum: betrieb; Perfekt: hat betrieben `[AD, V1, AS]`
+  - Er betreibt ein kleines Café in Neustadt. `[AD]`
+  - einen Blog betreiben `[AS]`
+- **der/die Betreiber/in** — Nomen; Pl.: die Betreiber `[AD, SI, AS]`
+  - Der Netzbetreiber stellt das Mobilfunknetz und den Internet zugang bereit. `[AD]`
+  - Die Betreiberin des Pflegeheims sorgt für eine angemessene Betreuung der Bewohner und Bewohnerinnen. `[AD]`
+- **betreten** — Verb; Präteritum: betrat; Perfekt: hat betreten `[AS]`
+- **betreuen** `[AS]`
+- **die Betreuung** — Nomen; nur Singular `[SI, AS]`
+- **der Betrieb** — Nomen; Pl.: die Betriebe `[AD, V2, SI]`
+  - Viele Betriebe leiden unter der Wirtschaftskrise und verzeichnen Umsatzrückgänge. `[AD]`
+  - in Betrieb sein `[SI]`
+- **die Betriebswirtschaft** — Nomen; Pl.: die Betriebswirtschaften `[AS]`
+- **betriebswirtschaftlich** `[AD]`
+  - Das Projekt ergab betriebswirtschaftlich keinen Sinn, denn man konnte damit kein Geld verdienen. `[AD]`
+- **betroffen** `[V2, AS]`
+- **der/der/die Betroffene** — Nomen; Pl.: die Betroffenen `[V2, AS]`
+- **der Betrug** — Nomen; CH Pl.: Betrüge `[V2]`
+- **der Bettflüchter** — Nomen; Pl.: die Bettflüchter `[AS]`
+- **das Bettzeug** — Nomen; Pl.: die Bettzeuge `[AS]`
+- **beurteilen** `[AD, SI]`
+  - Jeder muss selbst beurteilen, ob ein Smarthome für ihn sinnvoll ist. `[AD]`
+- **das Bevölkerungswachstum** — Nomen; nur Singular `[AS]`
+- **bevorzugen** `[AD]`
+  - Die digitale Kommunikation wird in der Arbeitswelt heute bevorzugt, weil ein Brief oft zu lange dauert. `[AD]`
+- **bewachen** `[AS]`
+- **die Bewachung** — Nomen; Pl.: die Bewachungen `[AS]`
+  - unter strenger Bewachung stehen `[AS]`
+- **bewahren** `[V2]`
+- **sich bewähren** — Verb; reflexiv `[SI]`
+- **bewältigen** `[AS]`
+- **bewässern** `[SI]`
+- **der Beweggrund** — Nomen; Pl.: die Beweggründe `[SI]`
+- **die Beweglichkeit** — Nomen; nur Singular `[SI]`
+- **die Bewegungsstörung** — Nomen; Pl.: die Bewegungsstörungen `[AS]`
+- **der/die Bewerber/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Bewerbungsbrief** — Nomen; Pl.: die Bewerbungsbriefe `[AS]`
+- **das Bewerbungsschreiben** — Nomen; Pl.: die Bewerbungsschreiben `[AS]`
+- **der/die Bewerbungstrainer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Bewerbungsunterlagen** — Nomen; nur Plural `[V2]`
+- **bewerten** `[AD, V1, SI]`
+  - Sein Projekt wurde gut bewertet und die Lehrerin war zufrieden mit ihm. `[AD]`
+- **die Bewertung** — Nomen; Pl.: die Bewertungen `[V1, AS]`
+- **bewirken** `[AS]`
+- **der/die Bewunderer/Bewunderin** — Nomen; Pl.: -/-nen `[AS]`
+- **bewundern** `[AD]`
+  - Die Professorin wurde wegen ihres großen Fachwissens von vielen Studierenden bewundert. `[AD]`
+- **bewundernswert** `[V2]`
+- **bewusst** `[V1, SI, AS]`
+  - sich einer Sache bewusst sein `[AS]`
+  - der bewusste Umgang mit etw. `[AS]`
+  - sich etw. bewusst machen `[AS]`
+- **bewusst machen** `[V2]`
+- **bewusst ↔ unbewusst** `[AD]`
+  - Der Politiker traf seine Entscheidungen stets bewusst und bedacht. `[AD]`
+  - Die Firma legt großen Wert darauf, umweltbewusst zu handeln. `[AD]`
+  - Bezug nehmen auf + A Die Chefin nahm in ihrer E-Mail Bezug auf meine Anmerkungen von letzter Woche. `[AD]`
+- **das Bewusstsein für + Akk.** — Nomen `[V1]`
+- **bezeichnen** `[AD, SI]`
+  - Der Begriff Handelsweg bezeichnet den Weg eines Produktes vom Hersteller bis zu den Kunden oder Kundinnen. `[AD]`
+- **bezeichnen als** `[SI]`
+- **sich beziehen auf + Akk.** — Verb; reflexiv `[AD]`
+  - Der Kommentar bezog sich auf einen Artikel in einer Tageszeitung. `[AD]`
+- **die Beziehung** — Nomen; Pl.: die Beziehungen `[SI]`
+  - eine Beziehung haben `[SI]`
+- **der Bezug** — Nomen; Pl.: die Bezüge `[SI, AS]`
+  - Bezug nehmen auf (+ Akk.) `[SI]`
+  - einen Bezug haben zu `[AS]`
+- **Bezug nehmen auf** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]`
+- **bezweifeln** `[AD, V2]`
+  - Sie bezweifelt, dass das Bargeld in Deutschland in den nächsten Jahren abgeschafft wird. `[AD]`
+- **der/die Bibliothekar/in** — Nomen; Pl.: die Bibliothekare/nen `[AS]`
+- **bieder** `[V1]`
+- **bikulturell** `[SI]`
+- **der Bildband** — Nomen; Pl.: die Bildbände `[V2, SI]`
+- **bilderreich** `[SI]`
+- **der Bildungsabschluss** — Nomen; Pl.: die Bildungsabschlüsse `[AS]`
+- **die Bildungschance** — Nomen; Pl.: die Bildungschancen `[AS]`
+- **der Bildungserfolg** — Nomen; Pl.: die Bildungserfolge `[AS]`
+- **die Bildungserwartung** — Nomen; Pl.: die Bildungserwartungen `[AS]`
+- **das Bildungswerk** — Nomen; Pl.: die Bildungswerke `[SI]`
+- **bilingual** `[AS]`
+- **das Billiglohnland** — Nomen; Pl.: die Billiglohnländer `[AS]`
+- **binnen** — temporal `[V1]`
+- **die Biobaumwolltasche** — Nomen; Pl.: die Biobaumwolltasche `[AS]`
+- **die Biografie** — Nomen; Pl.: die Biografien `[V2]`
+- **bis 500 n. Chr.** `[AD]`
+- **bis dahin** `[V2]`
+- **bisherig** `[AS]`
+- **bislang** `[V2]`
+- **bitter** `[V2]`
+- **sich blamieren vor + Dat.** — Verb; reflexiv `[AS]`
+- **der Blaumann** — Nomen; Pl.: die Blaumänner `[AS]`
+- **das Blei** — Nomen; Pl.: die Bleie `[AS]`
+- **bleiben** — Verb; Präteritum: blieb; Perfekt: ist geblieben `[AS]`
+  - auf der Strecke bleiben `[AS]`
+- **der Blick** — Nomen; Pl.: die Blicke `[V1]`
+- **sich blicken lassen** — Verb; reflexiv; Präteritum: ließ; Perfekt: hat gelassen `[SI]`
+- **blinken** `[AD]`
+  - Die LED-Lampe blinkte rot und signalisierte, dass die Batterien leer waren. `[AD]`
+- **blitzen** `[AS]`
+- **blockieren** — Verb `[SI]`
+- **der Blog** — Nomen; Pl.: die Blogs `[AS]`
+- **der/die Blogger/in** — Nomen; Pl.: -/-nen `[AS]`
+- **bloß|stellen** — Verb; trennbar `[AD]`
+  - Niemand wollte ihn bloßstellen, also sprach ihn niemand auf die offene Hose an. `[AD]`
+- **der Blumenstrauß** — Nomen; Pl.: die Blumensträuße `[SI]`
+- **der Blutdruck** — Nomen; nur Singular `[AS]`
+- **der Bluthochdruck** — Nomen; nur Singular `[SI, AS]`
+- **der Blutwert** — Nomen; Pl.: die Blutwerte `[AS]`
+- **der Blutzucker** — Nomen; nur Singular `[V1, AS]`
+- **der Blutzuckerspiegel** — Nomen; Pl.: die Blutzuckerspiegel `[AS]`
+- **die Bohrmaschine** — Nomen; Pl.: die Bohrmaschinen `[V1]`
+- **die Bombe** — Nomen; Pl.: die Bomben `[AS]`
+- **boomen** `[V2]`
+- **die Börse** — Nomen; Pl.: die Börsen `[V2]`
+- **die Botschaft** — Nomen; Pl.: die Botschaften `[V2]`
+- **boykottieren** — Verb `[AD]`
+  - Die Schüler und Schülerinnen boykottierten die Schule, um auf den Klimawandel aufmerksam zu machen. `[AD]`
+- **die Branche** — Nomen; Pl.: die Branchen `[AD, V2, SI, AS]`
+  - Die Textilbranche verzeichnete steigende Umsatzzahlen. `[AD]`
+- **der Branchenverband** — Nomen; Pl.: die Branchenverbände `[AS]`
+- **breit** `[AS]`
+  - ein breites Lächeln `[AS]`
+- **die Bremse** — Nomen; Pl.: die Bremsen `[AD]`
+  - Er hatte einen Unfall, weil die Bremsen seines Autos kaputt waren. `[AD]`
+- **bremsen** `[AD]`
+  - Ich konnte (den Wagen) gerade noch vor der roten Ampel bremsen. `[AD]`
+- **das Brettspiel** — Nomen; Pl.: die Brettspiele `[V2]`
+- **brillieren mit + Dat.** — Verb `[AS]`
+- **bringen** — Verb; Präteritum: brachte; Perfekt: hat gebracht `[AS]`
+  - jmd. auf den richtigen Weg bringen `[AS]`
+  - jmd. aus dem Konzept bringen `[AS]`
+- **der Browser** — Nomen; Pl.: die Browser `[AD, AS]`
+  - In den meisten Browsern kann man die Fenster auch im anonymen Modus öffnen. `[AD]`
+- **das Brückenjahr** — Nomen; Pl.: die Brückenjahre `[SI]`
+- **der Brustkorb** — Nomen; Pl.: die Brustkörbe `[AS]`
+- **brutal** `[V2]`
+- **die Brutalität** — Nomen; Pl.: die Brutalitäten `[V2]`
+- **der Bub** — Nomen; Pl.: die Buben; österreichisch `[SI]`
+- **die Buchbesprechung** — Nomen; Pl.: die Buchbesprechungen `[AS]`
+- **der Buchdruck** — Nomen; Pl.: die Buchdrucke `[AS]`
+- **die Buchhändlerin** — Nomen; Pl.: die Buchhändlerinnen `[SI]`
+- **die Büchse** — Nomen; Pl.: die Büchseen `[SI]`
+- **die Buchseite** — Nomen; Pl.: die Buchseiten `[AS]`
+- **das Budget** — Nomen; Pl.: die Budgets `[AS]`
+- **budgetverantwortlich** `[AS]`
+- **das Bügeleisen** — Nomen; Pl.: die Bügeleisen `[V1]`
+- **bügeln** `[V2]`
+- **das Bühnenbild** — Nomen; Pl.: die Bühnenbilder `[SI]`
+- **bummeln** `[V1]`
+- **der Bund** — Nomen; Pl.: die Bünde `[SI]`
+- **bündeln** `[AS]`
+- **der Bundesfreiwilligendienst** — Nomen; Pl.: die Bundesfreiwilligendienste `[SI]`
+  - (Bundes)Freiwilligendienst leisten `[SI]`
+- **das Bundesgebiet** — Nomen; Pl.: die Bundesgebiete `[SI]`
+- **der/die Bundeskanzler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Bundesliga** — Nomen `[V2]`
+- **der/die Bundesminister/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Bundespolizei** — Nomen; nur Singular `[AS]`
+- **der Bundestag** — Nomen; nur Singular `[AS]`
+- **die Bundestagsfraktion** — Nomen; Pl.: die Bundestagsfraktionen `[AS]`
+- **die Bundestagswahl** — Nomen; Pl.: die Bundestagswahlen `[AS]`
+- **der Bundesverband** — Nomen; Pl.: die Bundesverbände `[AS]`
+- **bundesweit** `[AS]`
+- **die Burgdame** — Nomen; Pl.: die Burgdamen `[AS]`
+- **die Bürgerinitiative** — Nomen; Pl.: die Bürgerinitiativen `[V2]`
+- **bürgerlich** `[AS]`
+- **die Bürgerversammlung** — Nomen; Pl.: die Bürgerversammlungen `[V2]`
+- **der Burn-out** — Nomen; Pl.: die Burn-outs `[AD]`
+  - Wer nicht zwischen Privat- und Berufsleben trennt, kann schneller einen Burn-out bekommen. `[AD]`
+- **die Bürokauffrau** — Nomen; Pl.: die Bürokauffrauen `[AS]`
+- **die Bürokratie** — Nomen; kein Plural `[AD]`
+  - In vielen Behörden gibt es zu viel Bürokratie, die einfache Prozesse unnötig kompliziert macht. `[AD]`
+- **bürokratisch** `[AD]`
+  - Wer in Deutschland arbeiten will, muss viele bürokratische Hürden überwinden. `[AD]`
+- **die Busanbindung** — Nomen; Pl.: die Busanbindungen `[V1]`
+- **der Busch** — Nomen; Pl.: die Büsche `[SI]`
+- **das Business-Outfit** — Nomen; Pl.: die Business-Outfits `[AS]`
+
+## C
+
+- **das Calcium** — Nomen; nur Singular `[V1]`
+- **das Camp** — Nomen; Pl.: die Camps `[AS]`
+- **der Campus** — Nomen; nur Singular `[SI]`
+- **der Cartoon** — Nomen; Pl.: die Cartoons `[AS]`
+- **das Catering** — Nomen; Pl.: die Caterings `[AS]`
+- **das Cello** — Nomen; Pl.: die Celli `[AS]`
+- **die Chance verschenken** — Nomen `[V2]`
+- **die Chancengleichheit** — Nomen; nur Singular `[V2, AS]`
+- **der Charakter** — Nomen; nur Singular `[V2, AS]`
+  - Diese Aussage hat einen sehr allgemeinen Charakter. `[AS]`
+  - Die Charaktere im Buch sind gut geschildert. `[AS]`
+- **charakteristisch** `[SI, AS]`
+- **checken** `[AS]`
+- **die Checkliste** — Nomen; Pl.: die Checklisten `[AS]`
+- **der Chip** — Nomen; Pl.: die Chips `[AS]`
+- **die Choreographie** — Nomen; Pl.: die Choreographien `[SI]`
+- **christlich** `[V2]`
+- **die Chronik** — Nomen; Pl.: die Chroniken `[AS]`
+- **chronisch** `[AD, SI, AS]`
+  - Eine chronische Krankheit ist eine Einschränkung, die das gesamte Leben betrifft. `[AD]`
+  - chronische Schmerzen `[AS]`
+- **der Coach** — Nomen; Pl.: die Coach / die Coachs; (e)s `[V1, AS]`
+- **das Cockpit** — Nomen; Pl.: die Cockpits `[V2]`
+- **der Comic** — Nomen; Pl.: die Comics `[AS]`
+- **die Computerspielsucht** — Nomen; nur Singular `[AS]`
+- **der Container** — Nomen; Pl.: die Container `[AD]`
+  - Der Müll wurde in großen Containern entsorgt. `[AD]`
+- **der Cyberangriff** — Nomen; Pl.: die Cyberangriffe `[AD]`
+  - Ein Cyberangriff kann zu Systemausfällen und schweren Schäden führen. `[AD]`
+
+## D
+
+- **das Dach** — Nomen; Pl.: die Dächer `[AS]`
+  - ein Dach über dem Kopf haben `[AS]`
+- **dadurch** — Hauptsatz- Konnektor, modal `[V1]`
+- **dadurch, dass** — Nebensatz- Konnektor, modal `[V1]`
+- **dafür** — Hauptsatz- Konnektor, final `[V1, SI]`
+- **dagegen** — Hauptsatz- Konnektor, adversativ `[V1, SI]`
+- **daheim** `[AD]`
+  - Nach einem langen Arbeitstag freut sie sich darauf, endlich wieder daheim zu sein. `[AD]`
+- **daher|kommen** — Verb; trennbar; Präteritum: kam daher; Perfekt: ist dahergekommen `[AS]`
+- **dahinterstecken** `[SI]`
+- **damalig** `[V2]`
+- **der Damm** — Nomen; Pl.: die Dämme `[AS]`
+- **daneben|gehen** — Verb; trennbar; Präsens: geht daneben; Präteritum: ging daneben; Perfekt: ist danebengegangen `[V2]`
+- **dank + Dat. oder Gen.** — Präp., kausal `[V1, SI]`
+- **die Dankbarkeit** — Nomen; nur Singular `[V2, SI]`
+- **die Danksagung** — Nomen; Pl.: die Danksagungen `[AD]`
+  - Die Danksagungen für die Hochzeitsgeschenke verschickten sie bald nach der Trauung. `[AD]`
+- **daraufhin** `[V2, AS]`
+- **dar|legen** — Verb; trennbar `[AD]`
+  - Wir möchten Ihnen unsere Argumente gern darlegen, bevor Sie eine Entscheidung treffen. `[AD]`
+- **sich dar|stellen** — Verb; trennbar; reflexiv `[V1]`
+- **darüber hinaus** `[V2, AS]`
+- **dasselbe in Grün** `[V2]`
+- **das Date** — Nomen; Pl.: die Dates / die Daten `[V2, AS]`
+  - Ich habe heute ein Date mit dem Typ von Marinas Party. `[AS]`
+- **die Daten** — Nomen; nur Plural `[SI]`
+- **Daten auswerten** `[SI]`
+- **Daten erfassen** `[SI]`
+- **Daten erheben** `[AD]`
+  - Er musste eine große Anzahl Daten erheben, bevor er seine Analyse beginnen konnte. `[AD]`
+- **der Datenschutz** — Nomen; nur Singular `[AS]`
+- **die Datensicherheit** — Nomen; nur Singular `[AS]`
+- **die Datenverarbeitung** — Nomen `[AD]`
+  - Datenverarbeitung geschieht heute fast ausschließlich digital. `[AD]`
+- **die Datumsangabe** — Nomen; Pl.: die Datumsangaben `[AS]`
+- **die Dauer** — Nomen; nur Singular `[AS]`
+  - Auf Dauer sind die Angestellten nicht mehr motiviert. `[AS]`
+- **der Dauerbrenner** — Nomen; Pl.: die Dauerbrenner `[SI]`
+- **dauerhaft** `[AD, AS]`
+  - Der Staat darf die persönlichen Daten seiner Bürger und Bürgerinnen nicht dauerhaft speichern. `[AD]`
+- **der Daumen** — Nomen; Pl.: die Daumen `[AS]`
+- **dazu** — Hauptsatz- Konnektor, final `[V1]`
+- **dazu|gehören** — Verb; trennbar `[V2]`
+- **die Debatte** — Nomen; Pl.: die Debatten `[SI]`
+- **der Defekt** — Nomen; Pl.: die Defekte `[AS]`
+- **definieren** — Verb `[AS]`
+- **definitiv** `[AD, V2]`
+  - Das Ergebnis der Mathematikaufgabe ist definitiv falsch. `[AD]`
+- **das Defizit** — Nomen; Pl.: die Defizite `[AS]`
+- **deklarieren** — Verb `[SI]`
+- **dekorieren** — Verb `[AS]`
+- **die Demenz** — Nomen; Pl.: die Demenzen `[AS]`
+- **die Demontage** — Nomen; Pl.: die Demontagen `[AD]`
+  - Eine Demontage bedeutet, dass man etwas auseinanderbaut und in Einzelteile zerlegt. `[AD]`
+- **demotivieren** — Verb `[AS]`
+- **den Beitrag leisten** `[AD]`
+  - Damit die Hausgemeinschaft funktioniert, muss jeder seinen Beitrag leisten und zum Beispiel die Treppe putzen. `[AD]`
+- **den Blick werfen auf + Akk.** `[AD]`
+  - Lassen Sie uns jetzt einen Blick auf die Grafik werfen. `[AD]`
+- **den Job kosten** `[SI]`
+- **den Kopf verlieren** — Verb; Präteritum: verlor; Perfekt: hat verloren `[SI]`
+- **den Überblick verlieren** `[AD]`
+- **der Denkanstoß** — Nomen; Pl.: die Denkanstöße `[AD]`
+  - Ein Denkanstoß kann Menschen dazu bringen, über Probleme nachzudenken oder ihre Meinung zu ändern. `[AD]`
+- **die Denkpause** — Nomen; Pl.: die Denkpausen `[V1, AS]`
+- **die Denksportaufgabe** — Nomen; Pl.: die Denksportaufgaben `[AS]`
+- **dennoch** — Hauptsatz- Konnektor, konzessiv `[V2]`
+- **die Depression** — Nomen; Pl.: die Depressionen `[V2]`
+- **depressiv** `[AS]`
+- **deprimierend** `[AS]`
+- **derjenig-** — dasjenig-; diejenig- `[AD]`
+  - Mein Mann ist derjenige, der am meisten putzt. `[AD]`
+- **dermaßen** `[AS]`
+  - Er hat dermaßen übertrieben, dass niemand ihm glaubt. `[AS]`
+- **derzeit** `[AS]`
+- **das Design** — Nomen; Pl.: die Designs `[AD, V1, AS]`
+  - Der Roboter erhielt ein komplett neues Design und sieht jetzt wie ein Mensch aus. `[AD]`
+- **das Design-Objekt** — Nomen; Pl.: die Design-Objekte `[V2]`
+- **designen** `[AD]`
+  - Es kostet viel Geld, eine Webseite zu designen. `[AD]`
+- **desillusioniert** `[SI]`
+- **das Desinteresse** — Nomen; nur Singular `[AS]`
+- **destruktiv** `[AS]`
+- **das Detail** — Nomen; Pl.: die Details `[AD, SI]`
+  - Ich erinnere mich an den Tag, aber die Details der Konferenz habe ich vergessen. `[AD]`
+- **detailliert** `[SI]`
+- **der/die Detektiv/in** — Nomen; Pl.: die Detektive/nen `[AS]`
+- **deuten** `[AS]`
+- **deutlich machen** `[AD]`
+  - Die Chefin machte sehr deutlich, dass sie mehr Einsatz von ihren Mitarbeitenden erwartete. `[AD]`
+- **deutschsprachig** `[V1]`
+- **die Devise** — Nomen; Pl.: die Devisen `[SI]`
+- **dezimieren** — Verb `[AD]`
+  - Die Zahl der Tiger ist durch Großwildjagd stark dezimiert worden. `[AD]`
+- **die Diagnose** — Nomen; Pl.: die Diagnosen `[V2, AS]`
+- **diagnostizieren** — Verb `[SI, AS]`
+- **das Diagramm** — Nomen; Pl.: die Diagramme `[AS]`
+- **der Dialekt** — Nomen; Pl.: die Dialekte `[SI, AS]`
+- **der Diamant** — Nomen; Pl.: die Diamanten `[AS]`
+- **dicht** — umgangssprachlich `[V2, SI]`
+- **der/der/die Dichter** — Nomen; Pl.: die Dichter `[SI, AS]`
+- **sich die Zeit vertreiben** — Verb; reflexiv; Präteritum: vertrieb; Perfekt: hat vertrieben `[SI]`
+- **der Diebstahl** — Nomen; Pl.: die Diebstähle `[SI, AS]`
+- **die Dienstleistung** — Nomen; Pl.: die Dienstleistungen `[AD, V2, SI, AS]`
+  - Auch ein Haarschnitt ist eine Dienstleistung, für die man bezahlen muss. `[AD]`
+- **das Dienstrad** — Nomen; Pl.: die Diensträder `[V2]`
+- **der Dienstwagen** — Nomen; Pl.: die Dienstwagen `[V2]`
+- **die Digitalisierung** — Nomen; nur Singular `[AD, AS]`
+  - Die Digitalisierung der Daten dauerte lange, aber jetzt sind alle Informationen online verfügbar. `[AD]`
+- **die Diktatur** — Nomen; Pl.: die Diktaturen `[V2]`
+- **das Dilemma** — Nomen; Pl.: die Dilemmas `[AS]`
+- **das Diplom** — Nomen; Pl.: die Diplome `[AS]`
+- **diskret** `[V1]`
+- **diskriminierend** `[V2]`
+- **die Diskriminierung** — Nomen; Pl.: die Diskriminierungen `[V2, AS]`
+- **der Diskussionsbedarf** — Nomen; Pl.: die Diskussionsbedarfe `[AS]`
+- **disqualifizieren** — Verb `[AS]`
+- **die Dissertation** — Nomen; Pl.: die Dissertationen `[AD]`
+  - Er hat in Heidelberg promoviert und seine Dissertation zum Thema Digitalisierung geschrieben. `[AD]`
+- **die Distanz** — Nomen; Pl.: die Distanzen `[AD, SI]`
+  - Die Distanz zwischen seinem Zuhause und seinem Büro beträgt 4 km. `[AD]`
+  - Beim Wandern in den Bergen genoss sie die Möglichkeit, Distanz zur Hektik des Alltags zu erhalten. `[AD]`
+- **sich distanzieren von + Dat.** — Verb; reflexiv `[AS]`
+- **die Disziplin** — Nomen; Pl.: die Disziplinen `[SI, AS]`
+- **die Diversität** — Nomen; nur Singular `[V2]`
+- **das Diversitätsmanagement** — Nomen; Pl.: die Diversitätsmanagements `[V2]`
+- **der Diversitätsmanager** — Nomen; Pl.: die Diversitätsmanager; weibl. Form: die Diversitätsmanagerin, -nen `[V2]`
+- **die Doktorarbeit** — Nomen; Pl.: die Doktorarbeiten `[V2]`
+- **das Dokument** — Nomen; Pl.: die Dokumente `[AS]`
+- **der Dokumentarfilm** — Nomen; Pl.: die Dokumentarfilme `[SI]`
+- **der Dom** — Nomen; Pl.: die Dome `[V1]`
+- **dominant** `[SI]`
+- **donnern** `[AS]`
+- **doof** `[AS]`
+- **der Doppelklick** — Nomen; Pl.: die Doppelklicks `[AS]`
+- **dösen** `[AS]`
+- **der Dozent** — Nomen; Pl.: die Dozenten `[SI]`
+- **drahtlos** `[AD]`
+  - Drahtloses Internet nennt man in Deutschland WLAN. `[AD]`
+- **dramatisch** `[AD, AS]`
+  - Die Situation der Firma hat sich dramatisch verschlechtert. `[AD]`
+- **dran** `[AS]`
+  - spät dran sein `[AS]`
+- **drauf** `[AS]`
+  - Abk. v. darauf `[AS]`
+- **drauf|gehen** — Verb; trennbar; Präsens: geht drauf; Präteritum: ging drauf; Perfekt: ist draufgegangen; umgangssprachlich `[V1]`
+- **draufhauen** `[AS]`
+- **drauflos** `[AS]`
+- **dreckig** `[AS]`
+- **das Drehbuch** — Nomen; Pl.: die Drehbücher `[V2, SI]`
+- **der/der/die Drehbuchautor** — Nomen; Pl.: die Drehbuchautoren / die Drehbuchautoren/nen; weibl. Form: die Drehbuchautorin, -nen `[V2, AS]`
+- **der Drehbuchpreis** — Nomen; Pl.: die Drehbuchpreise `[AS]`
+- **drehen** `[AS]`
+- **der Drehort** — Nomen; Pl.: die Drehorte `[SI]`
+- **die Dringlichkeit** — Nomen; Pl.: die Dringlichkeiten `[AS]`
+- **das Drittel** — Nomen; Pl.: die Drittel `[SI]`
+- **drohen** `[AD]`
+  - Ihm drohen Konsequenzen, falls er seine Arbeit nicht ordentlich macht. `[AD]`
+- **dröhnen** `[V2]`
+- **die Drohung** — Nomen; Pl.: die Drohungen `[V2, SI]`
+- **der Druck** — Nomen; nur Singular `[V1, AS]`
+  - unter Druck stehen `[AS]`
+  - Druck ausüben `[AS]`
+  - der Druck eines Buches `[AS]`
+- **Druck ausüben auf + Akk.** `[SI]`
+- **Druck machen** `[AD]`
+  - Die Kollegen und Kolleginnen machten ihm Druck, weil der Abgabetermin für das Projekt näher kam. `[AD]`
+- **sich drücken vor + Dat.** — Verb; reflexiv; umgangssprachlich `[V1]`
+- **die Drucktafel** — Nomen; Pl.: die Drucktafeln `[AS]`
+- **dummerweise** `[SI]`
+- **dumpf** `[SI]`
+- **durch den Kopf gehen** `[AD]`
+  - Er ließ sich den Gedanken schon mehrere Wochen durch den Kopf gehen. `[AD]`
+- **durch und durch** `[V1]`
+- **durcharbeiten** `[AS]`
+- **durchatmen** `[SI]`
+- **durchaus** `[V1, AS]`
+- **durchblättern** `[SI]`
+- **durchbrechen** — Verb; Vokalwechsel e→i `[AD]`
+  - Bei dem Unfall durchbrach das Auto die Absperrung. `[AD]`
+  - 1899 durchbrach das erste Auto die 100-Stundenkilometer-Grenze. `[AD]`
+- **der Durchbruch** — Nomen; Pl.: die Durchbrüche `[AS]`
+- **der Durchfall** — Nomen; Pl.: die Durchfälle `[SI]`
+- **durchführbar** `[AS]`
+- **durch|führen** — Verb; trennbar `[AD, V1]`
+  - Die Ärztin führte die Operation am nächsten Morgen durch. `[AD]`
+- **die Durchführung** — Nomen; Pl.: die Durchführungen `[AS]`
+- **durch|halten** — Verb; trennbar; Präsens: hält durch; Präteritum: hielt durch; Perfekt: hat durchgehalten `[V1, AS]`
+- **der Durchmesser** — Nomen; Pl.: die Durchmesser `[AS]`
+- **der Durchschnitt** — Nomen; nur Singular `[SI, AS]`
+- **sich durch|setzen gegen** — Verb; trennbar; reflexiv `[AD, SI, AS]`
+  - Die frühen E-Autos konnten sich gegen Benzinautos nicht durchsetzen. `[AD]`
+- **durchsetzungsstark** `[SI]`
+- **durchsichtig** `[AS]`
+- **die Durchwahl** — Nomen; Pl.: die Durchwahlen `[AS]`
+- **die Dürre** — Nomen; Pl.: die Dürren `[AD]`
+  - Die extreme Dürre führte zu weltweiten Ernteausfällen. `[AD]`
+- **die Dürreperiode** — Nomen; Pl.: die Dürreperioden `[AS]`
+- **düster** `[V2]`
+- **dynamisch** `[AD, V1]`
+  - Wenn Sie den Job bekommen, werden Sie in einem jungen und dynamischen Team arbeiten. `[AD]`
+
+## E
+
+- **die E-Gitarre** — Nomen; Pl.: die E-Gitarren `[AS]`
+- **die EDV** — Nomen; nur Singular `[AS]`
+- **die EDV-Kenntnisse** — Nomen; nur Singular `[AS]`
+- **der Effekt** — Nomen; Pl.: die Effekte `[SI, AS]`
+- **effektiv** `[SI]`
+- **effektiv ↔ ineffektiv** `[AD]`
+  - Mit Aussicht auf mehr Freizeit arbeiten viele Arbeitnehmende effektiver und motivierter. `[AD]`
+- **effizient ↔ ineffizient** `[AD]`
+  - Die effiziente Nutzung von Ressourcen trägt dazu bei, Kosten zu senken und die Umwelt zu schonen. `[AD]`
+- **ehe** — Nebensatz- Konnektor, temporal `[V1, SI]`
+- **ehemalig** `[AD, V1]`
+  - Ich besuche meine ehemalige Nachbarin noch immer oft. `[AD]`
+- **das Ehrenamt** — Nomen; Pl.: die Ehrenämter `[SI]`
+- **ehrenamtlich** `[V2, SI]`
+- **der Ehrentag** — Nomen; Pl.: die Ehrentage `[AS]`
+- **ehrgeizig** `[AD, SI]`
+  - Wer ehrgeizig ist, will Erfolg um fast jeden Preis. `[AD]`
+- **ehrlich** `[V1]`
+- **die Eidechse** — Nomen; Pl.: die Eidechsen `[AS]`
+- **die Eierspeis** — Nomen; Pl.: die Eierspeisn; österreichisch `[SI]`
+- **der Eifer** — Nomen; nur Singular `[AS]`
+- **die Eifersucht** — Nomen; Pl.: die Eifersüchte `[AS]`
+- **eifersüchtig auf + Akk.** `[AS]`
+- **die Eigeninitiative** — Nomen; nur Singular `[V1, AS]`
+- **eigensinnig** `[AS]`
+- **eigenständig** `[AS]`
+- **eilen** `[SI]`
+- **eilig** `[AS]`
+  - es eilig haben `[AS]`
+- **ein Gespräch führen** `[SI]`
+- **ein Problem lösen** `[AD]`
+  - Sie konnten das Problem innerhalb kürzester Zeit lösen. `[AD]`
+- **ein Tabu brechen** `[AD]`
+  - Er brach viele Tabus, als er sich nach dem Verdienst seiner Kollegin erkundigte. `[AD]`
+- **ein|arbeiten in + Akk.** — Verb; trennbar `[AD]`
+  - Er musste sich in die neue Aufgabe einarbeiten, denn er kannte die Strukturen noch nicht. `[AD]`
+- **einatmen** `[AS]`
+- **ein|bauen** — Verb; trennbar `[AD]`
+  - Nicht jeder möchte smarte Technologie in sein Haus einbauen lassen. `[AD]`
+- **der Einblick** — Nomen; Pl.: die Einblicke `[SI]`
+- **ein|brechen** — Verb; trennbar; Vokalwechsel e→i `[AD]`
+  - Ein Dieb bricht oft im Dunkeln in ein Haus ein. `[AD]`
+- **ein|bringen** — Verb; trennbar; Präsens: bringt ein; Präteritum: brachte ein; Perfekt: hat eingebracht `[V1, AS]`
+  - Erfahrungen einbringen `[AS]`
+- **der Einbruch** — Nomen; Pl.: die Einbrüche `[AS]`
+- **ein|dämmen** — Verb; trennbar `[AD]`
+  - Die Menge an Plastikmüll in den Meeren muss eingedämmt werden. `[AD]`
+- **eindeutig** `[AD, AS]`
+  - Er beantwortete die Frage mit einem eindeutigen Ja. `[AD]`
+- **ein|dringen in + Akk.** — Verb; trennbar `[AD]`
+  - Hacker dringen in Computersysteme ein und stehlen Daten. `[AD]`
+- **der Eindringling** — Nomen; Pl.: die Eindringlinge `[AD]`
+  - Ein Eindringling ist jemand, der sich ohne Erlaubnis in einem Haus oder einer Wohnung aufhält. `[AD]`
+- **der Eindruck** — Nomen; Pl.: die Eindrücke `[SI, AS]`
+  - den Eindruck haben `[SI]`
+  - den Eindruck wecken `[AS]`
+- **eindrucksvoll** `[SI]`
+- **eine Ausbildung** `[AD]`
+- **eine Auswirkung haben** `[AD]`
+- **eine Buchvorlage umschreiben** `[SI]`
+- **eine Entscheidung treffen** `[AD]`
+  - Eine Entscheidung zwischen den Wohnungen zu treffen, fiel ihm schwer, weil ihm beide gefielen. `[AD]`
+- **eine Erfahrung nicht missen wollen** `[SI]`
+- **eine Karriere einschlagen** — Verb; Präteritum: schlug ein; Perfekt: hat eingeschlagen `[SI]`
+- **eine Meinung vertreten** — Verb; Präteritum: vertrat; Perfekt: hat vertreten `[AD, SI]`
+  - Der Verfasser des Textes vertritt die Meinung, dass Schokolade gesund ist. `[AD]`
+- **eine Prüfung ablegen** `[SI]`
+- **eine Reihe von** `[SI]`
+- **eine Renaissance erleben** `[AD]`
+  - Nach 50 Jahren erlebte das Buch eine Renaissance und wurde wieder von vielen gelesen. `[AD]`
+- **eine Rolle spielen** `[AD]`
+  - Das schöne Büro spielte eine große Rolle bei seiner Entscheidung für die neue Stelle. `[AD]`
+  - Er spielt die Rolle des Hamlet in der Theateraufführung. `[AD]`
+- **eine starke Schulter zum Anlehnen brauchen** `[SI]`
+- **eine Tätigkeit / einen Beruf ausüben** `[SI]`
+- **einen Effekt erzielen** `[AD]`
+  - Mit gezielten Maßnahmen konnte die Regierung einen nachhaltigen Effekt erzielen. `[AD]`
+- **einen Eindruck bekommen von** — Verb; Präteritum: bekam; Perfekt: hat bekommen `[SI]`
+- **einen Eindruck gewinnen von** — Verb; Präteritum: gewann; Perfekt: hat gewonnen `[SI]`
+- **einen Eindruck haben von** — Verb; Präteritum: hatte; Perfekt: hat gehabt `[SI]`
+- **einen Eindruck hinterlassen bei** — Verb; Präteritum: hinterließ; Perfekt: hat hinterlassen `[SI]`
+- **einen Film drehen** `[SI]`
+- **einen Kredit auf|nehmen** — Verb; trennbar `[AD]`
+  - Er ist reich und brauchte für sein Haus keinen Kredit aufzunehmen. `[AD]`
+- **einen Vergleich ziehen** `[AD]`
+  - Sie zog einen Vergleich zwischen ihrem alten und ihrem neuen Auto und war froh über den Kauf. `[AD]`
+- **einer Bitte nachkommen** — Verb; Präteritum: kam nach; Perfekt: ist nachgekommen `[SI]`
+- **einerseits – andererseits** `[SI]`
+- **die Einfachheit** — Nomen; nur Singular `[SI]`
+  - der Einfachheit halber `[SI]`
+- **der Einfluss** — Nomen; Pl.: die Einflüsse `[AS]`
+  - an Einfluss gewinnen `[AS]`
+- **Einfluss haben** `[AD]`
+  - Sport hat einen positiven Einfluss auf das persönliche Wohlbefinden. `[AD]`
+- **einflussreich** `[V2]`
+- **ein|frieren** — Verb; trennbar; Präteritum: fror ein; Perfekt: hat eingefroren `[AD, AS]`
+  - Eingefrorenes Gemüse hält sich oft viele Monate. `[AD]`
+- **die Einfuhr** — Nomen; Pl.: die Einfuhren `[AS]`
+- **einführen** `[AS]`
+  - Regeln einführen `[AS]`
+- **die Eingabe** — Nomen; Pl.: die Eingaben `[SI]`
+- **die Eingangstür** — Nomen; Pl.: die Eingangstüren `[AS]`
+- **ein|geben** — Verb; trennbar; Vokalwechsel e→i; Präteritum: gab ein; Perfekt: hat eingegeben `[AD, AS]`
+  - Um in das Haus zu kommen, muss man an der Tür einen Code eingeben. `[AD]`
+  - das Passwort falsch eingeben `[AS]`
+- **ein|gehen auf + Akk.** — Verb; trennbar; Präsens: geht ein; Präteritum: ging ein / ging auf ein; Perfekt: ist eingegangen / ist auf eingegangen `[AD, V1, SI, AS]`
+  - In einer guten Diskussion muss man auf seine Gesprächspartnerin oder seinen Gesprächspartner eingehen. `[AD]`
+  - in die Geschichte eingehen `[AS]`
+- **eingerechnet** `[AS]`
+- **eingesperrt** `[V1]`
+- **sich ein|gestehen** — Verb; trennbar; reflexiv; Präteritum: gestand sich ein; Perfekt: hat sich eingestanden `[AS]`
+  - sich einen Fehler eingestehen `[AS]`
+- **eingrenzen** `[AS]`
+- **ein|haken** — Verb; trennbar `[V1]`
+- **ein|halten** — Verb; trennbar; Vokalwechsel a→ä; Präsens: hält ein; Präteritum: hielt ein; Perfekt: hat eingehalten `[AD, V1]`
+  - Im Klassenraum müssen die Schülerinnen und Schüler bestimmte Regeln einhalten. `[AD]`
+- **einheimisch** `[AD, SI]`
+  - Die einheimischen Tiere kommen gut mit dem Winter in Deutschland zurecht. `[AD]`
+- **der/die/die/der Einheimische** — Nomen; Pl.: die Einheimischen / die Einheimischeen `[V1, SI]`
+- **einheitlich** `[AS]`
+- **einholen** `[AS]`
+- **einig in + Dat.** `[AS]`
+  - sich in etw. einig sein `[AS]`
+- **sich einigen auf + Akk.** — Verb; reflexiv `[AD, V1, SI]`
+  - Auch wenn alle unterschiedliche Meinungen hatten, einigte man sich am Ende auf einen guten Kompromiss. `[AD]`
+- **einigermaßen** `[V2]`
+- **die Einigung** — Nomen; nur Singular `[SI]`
+- **die Einkaufspassage** — Nomen; Pl.: die Einkaufspassagen `[SI]`
+- **das Einkaufsviertel** — Nomen; Pl.: die Einkaufsviertel `[V1]`
+- **sich ein|lassen auf + Akk.** — Verb; trennbar; reflexiv; Präteritum: ließ sich ein; Perfekt: hat sich eingelassen `[AS]`
+- **sich einleben** — Verb; reflexiv `[AS]`
+- **einlenken** `[AS]`
+- **ein|leuchten** — Verb; trennbar `[V2]`
+- **einleuchtend** `[AS]`
+- **einmalig** `[V1]`
+- **die Einnahme** — Nomen; nur Singular `[AS]`
+  - die Einnahme von Medikamenten `[AS]`
+- **die Einnahmequelle** — Nomen; Pl.: die Einnahmequellen `[SI]`
+- **einpflanzen** `[AS]`
+- **einplanen** `[AS]`
+- **sich ein|prägen** — Verb; trennbar; reflexiv `[AD, AS]`
+  - Er prägte sich für den Mathematiktest alle Formeln gut ein. `[AD]`
+- **einräumen** `[AS]`
+  - die Spülmaschine einräumen `[AS]`
+- **ein|reden auf + Akk.** — Verb; trennbar `[AD]`
+  - Sie war überfordert, weil zu viele Leute gleichzeitig auf sie einredeten. `[AD]`
+- **ein|reiben** — Verb; trennbar; Präteritum: rieb ein; Perfekt: hat eingerieben `[SI]`
+- **die Einreise** — Nomen; nur Singular `[AS]`
+- **einrichten** `[AS]`
+  - die Wohnung einrichten `[AS]`
+- **die Einrichtung** — Nomen; Pl.: die Einrichtungen `[SI, AS]`
+- **der Einsatz** — Nomen; Pl.: die Einsätze `[AD, V2, AS]`
+  - Der Einsatz von Robotern in der Gastronomie ist umstritten. `[AD]`
+- **die Einsatzmöglichkeit** — Nomen; Pl.: die Einsatzmöglichkeiten `[AS]`
+- **ein|schätzen** — Verb; trennbar `[AD, V2]`
+  - Wir konnten nicht einschätzen, wie viel Geld wir für die Reise benötigen würden. `[AD]`
+- **die Einschätzung** — Nomen; Pl.: die Einschätzungen `[V2, SI]`
+- **ein|schlafen** — Verb; trennbar; Präsens: schläft ein; Präteritum: schlief ein; Perfekt: ist eingeschlafen `[V1]`
+- **der Einschlag** — Nomen; Pl.: die Einschläge `[AD]`
+  - Der Einschlag des Meteoriten beendete das Leben der Dinosaurier auf der Erde. `[AD]`
+- **ein|schlagen** — Verb; trennbar; Präsens: schlägt ein; Präteritum: schlug ein; Perfekt: hat eingeschlagen `[V1]`
+- **der Einschnitt** — Nomen; Pl.: die Einschnitte `[AD]`
+  - Die Geburt ihres Kindes war ein großer Einschnitt in ihrem Leben. `[AD]`
+- **ein|schränken** — Verb; trennbar `[AD, V2]`
+  - Der gebrochene Fuß schränkte ihn in seiner Bewegungsfreiheit ein. `[AD]`
+  - Die begrenzte finanzielle Unterstützung könnte die Möglichkeiten des Unternehmens einschränken. `[AD]`
+- **die Einschränkung** — Nomen; Pl.: die Einschränkungen `[AD, SI, AS]`
+  - Die Straßenreparaturen führen zu Einschränkungen im Straßenverkehr. `[AD]`
+- **sich ein|schreiben** — Verb; trennbar; reflexiv; Präteritum: schrieb sich ein; Perfekt: hat sich eingeschrieben `[SI]`
+- **ein|sehen** — Verb; trennbar; Präteritum: sah ein; Perfekt: hat eingesehen `[AS]`
+  - Ich habe eingesehen, dass mein Talent nicht reicht. `[AS]`
+- **einseitig** `[AD]`
+  - Viele beurteilten die Meinung des Politikers als zu einseitig. `[AD]`
+  - Druck deine Hausarbeit nicht doppelseitig, sondern einseitig aus. `[AD]`
+- **ein|sparen** — Verb; trennbar `[AD]`
+  - Wir müssen Geld einsparen, sonst können wir die Miete bald nicht mehr bezahlen. `[AD]`
+- **ein|speisen** — Verb; trennbar `[AD]`
+  - Die Energie, die das Windrad erzeugt hatte, wurde in das öffentliche Stromnetz eingespeist. `[AD]`
+  - Die Daten wurden nach und nach in das System eingespeist. `[AD]`
+- **einsprachig** `[AS]`
+- **einspurig** `[SI]`
+- **ein|stecken** — Verb; trennbar `[AD, V1, AS]`
+  - Er steckte das Geld ein und ging zum Supermarkt. `[AD]`
+  - Er konnte viel einstecken, besonders empfindlich war er nicht. `[AD]`
+  - Kritik einstecken `[AS]`
+- **sich einstellen auf + Akk.** — Verb; reflexiv `[AS]`
+  - Als Koch muss man sich auf Arbeitszeiten am Wochenende einstellen. `[AS]`
+  - Erfolg stellt sich nicht über Nacht ein. `[AS]`
+  - jmd. auf Medikamente einstellen `[AS]`
+- **die Einstellung zu + Dat.** — Nomen; Pl.: die Einstellungen `[V1, SI]`
+- **der Einstieg in + Akk.** — Nomen; Pl.: die Einstiege `[V1, V2]`
+- **einstig** `[SI]`
+- **einstürzen** `[AS]`
+- **eintauchen in + Akk.** `[AS]`
+- **ein|tauchen** — Verb; trennbar `[V2]`
+- **einteilen in + Akk.** `[AS]`
+- **der Eintopf** — Nomen; Pl.: die Eintöpfe `[AD]`
+  - Aus Gemüse und Fleisch kann man einen leckeren Eintopf kochen. `[AD]`
+- **der Eintrag** — Nomen; Pl.: die Einträge `[SI]`
+- **die Eintragung** — Nomen; Pl.: die Eintragungen `[AS]`
+- **ein|treten** — Verb; trennbar; Präteritum: trat ein; Perfekt: ist eingetreten `[AS]`
+  - in eine Partei eintreten `[AS]`
+- **die Eintrittskarte in + Akk.** — Nomen; Pl.: die Eintrittskarten `[V2]`
+- **einvernehmlich** `[AD]`
+  - Gewerkschaften und Arbeitgeber einigten sich dieses Jahr einvernehmlich auf höhere Löhne. `[AD]`
+- **einverstanden sein mit + Dat.** `[AS]`
+- **das Einverständnis** — Nomen; Pl.: die Einverständnisse `[SI]`
+- **der/die Einwanderer/Einwanderin** — Nomen; Pl.: -/-nen `[AS]`
+- **ein|wandern** — Verb; trennbar `[V1]`
+- **einwandfrei** `[AS]`
+- **die Einwegverpackung** — Nomen; Pl.: die Einwegverpackungen `[AD]`
+  - Eine Einwegverpackung muss man nach dem Gebrauch wegwerfen. `[AD]`
+- **ein|wenden gegen + Akk.** — Verb; trennbar `[V2]`
+- **ein|werfen** — Verb; trennbar; Präteritum: warf ein; Perfekt: hat eingeworfen `[AS]`
+  - Wirf die Post im Briefkasten ein. `[AS]`
+- **der Einzelfall** — Nomen; Pl.: die Einzelfälle `[AS]`
+- **der Einzelgänger** — Nomen; Pl.: die Einzelgänger; weibl. Form: die Einzelgängerin, -nen `[V2]`
+- **der Einzelhandel** — Nomen; kein Plural `[AD]`
+  - Der Einzelhandel leidet unter der Konkurrenz großer Einkaufszentren. `[AD]`
+- **der Einzelkämpfer** — Nomen; Pl.: die Einzelkämpfer; weibl. Form: die Einzelkämpferin, -nen `[V1]`
+- **einzigartig** `[SI]`
+- **das Eisbaden** — Nomen; nur Singular `[V1]`
+- **eitel** `[AD]`
+  - Er ist so eitel, dass er jeden Tag eine Stunde vor dem Spiegel verbringt. `[AD]`
+- **der Ekel** — Nomen; kein Plural `[AD]`
+  - Sie verspüren großen Ekel vor dem Essen von Innereien. `[AD]`
+- **sich ekeln vor + Dat.** — Verb; reflexiv `[AD]`
+  - Er ekelte sich vor dem Geruch. `[AD]`
+- **die Elektrizität** — Nomen; nur Singular `[AS]`
+- **das Elektrogerät** — Nomen; Pl.: die Elektrogeräte `[V1]`
+- **die Elektromobilität** — Nomen; kein Plural `[AD]`
+  - Viele Automobilhersteller investieren in die Entwicklung von Elektrofahrzeugen, um die Elektromobilität voranzutreiben. `[AD]`
+- **elektronisch** `[AD]`
+  - Elektronische Türschlösser können Einbruchsversuche registrieren. `[AD]`
+- **das Element** — Nomen; Pl.: die Elemente `[AD, SI]`
+  - Wasserstoff, Kohlenstoff, Stickstoff, Sauerstoff und Fluor sind alle chemische Elemente. `[AD]`
+  - Cyberattacken sind ein neues Element der Kriegsführung. `[AD]`
+- **die Elite** — Nomen; Pl.: die Eliten `[AS]`
+- **das Elternhaus** — Nomen; Pl.: die Elternhäuser `[V2]`
+- **der Elternurlaub** — Nomen; Pl.: die Elternurlaube `[V2]`
+- **die Elternzeit** — Nomen; Pl.: die Elternzeiten `[AD]`
+  - Nach der Geburt eines Babys dürfen beide Eltern Elternzeit nehmen. `[AD]`
+- **die Emanzipation** — Nomen; Pl.: die Emanzipationen `[V2]`
+- **emigrieren** — Verb `[V1]`
+- **die Emission** — Nomen; Pl.: die Emissionen `[AD]`
+  - Die CO2-Emissionen sind hauptverantwortlich für den Klimawandel. `[AD]`
+- **die Emotion** — Nomen; Pl.: die Emotionen `[AD, V2, SI, AS]`
+  - Angst und Freude sind Emotionen. `[AD]`
+- **die Empathie** — Nomen; Pl.: die Empathien `[V2, AS]`
+- **empfehlenswert** `[V1]`
+- **empfinden** — Verb; Präsens: empfindet; Präteritum: empfand; Perfekt: hat empfunden `[AD, V2, AS]`
+  - Er empfand Freude und Glück am Tag seiner Hochzeit. `[AD]`
+  - Sie empfindet die Klausurenphase als belastende Stresssituation. `[AD]`
+- **empfindlich** `[AD]`
+  - Sie hat einen sehr empfindlichen Magen. `[AD]`
+  - Er reagiert sehr empfindlich auf Kritik. `[AD]`
+- **die Empfindung** — Nomen; Pl.: die Empfindungen `[AS]`
+- **die Empörung** — Nomen; nur Singular `[AD, AS]`
+  - Nach den vielen Überstunden war die Empörung bei den Mitarbeitenden groß. `[AD]`
+- **das Ende** — Nomen; Pl.: die Enden `[V1]`
+- **endgültig** `[AS]`
+- **endlos** `[AD]`
+  - Das Warten auf die Ergebnisse erschien ihnen endlos. `[AD]`
+- **das Endorphin** — Nomen; Pl.: die Endorphine `[AS]`
+- **energiegeladen** `[V1]`
+- **energiesparend** `[V1, AS]`
+- **das Engagement** — Nomen; nur Singular `[SI]`
+- **das Engagement für + Akk.** — Nomen `[V2]`
+- **sich engagieren für + Akk.** — Verb; reflexiv `[V2, SI]`
+- **enorm** `[AD, AS]`
+  - Viele Arbeitnehmer und Arbeitnehmerinnen leiden unter enormem Leistungsdruck. `[AD]`
+- **der/die Entdecker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **entdeckt werden** `[SI]`
+- **die Entdeckung** — Nomen; Pl.: die Entdeckungen `[SI]`
+- **sich entfalten** — Verb; reflexiv `[AS]`
+- **die Entfernung** — Nomen; Pl.: die Entfernungen `[AS]`
+- **entfliehen** — Verb; Präteritum: entfloh; Perfekt: ist entflohen `[AS]`
+  - Sie ist vor der Anonymität der Großstadt geflohen. `[AS]`
+- **sich entfremden** — Verb; reflexiv `[SI]`
+- **entführen** `[AS]`
+- **entgegen|bringen** — Verb; trennbar; Präsens: bringt entgegen; Präteritum: brachte entgegen; Perfekt: hat entgegengebracht `[AD, V1, AS]`
+  - Die Schüler und Schülerinnen bringen der Lehrerin viel Vertrauen entgegen. `[AD]`
+  - jmd. Respekt entgegenbringen `[AS]`
+- **entgegen|fiebern** — Verb; trennbar `[AD]`
+  - Er fieberte seinem Geburtstag entgegen und konnte ihn kaum erwarten. `[AD]`
+- **entgegensehen** — Verb; Präteritum: sah entgegen; Perfekt: hat entgegengesehen `[AS]`
+  - einer Sache positiv entgegensehen `[AS]`
+- **entgegen|wirken** — Verb; trennbar `[AD]`
+  - Wie können wir den Problemen entgegenwirken? `[AD]`
+- **entgegnen** `[V2]`
+- **entgehen** `[AD]`
+  - Der Bankräuber konnte der Verhaftung nicht entgehen. `[AD]`
+- **enthalten** — Verb; Vokalwechsel a→ä `[AD]`
+  - Die Liste enthielt die Namen aller Kunden und Kundinnen. `[AD]`
+- **entkräften** `[SI]`
+- **entlang + Gen.** — Präp., lokal `[V2]`
+- **entlassen** — Verb; Präteritum: entließ; Perfekt: hat entlassen `[AS]`
+- **entlaufen** — Verb; Präteritum: entlief; Perfekt: ist entlaufen `[AS]`
+- **entmutigen + Akk.** `[V1]`
+- **entrichten** `[AD]`
+  - Bitte entrichten Sie die Gebühr an der Kasse, bevor Sie das Museum betreten. `[AD]`
+- **entrümpeln** `[V1]`
+- **die Entrümpelung** — Nomen; Pl.: die Entrümpelungen `[V1]`
+- **die Entschädigung** — Nomen; Pl.: die Entschädigungen `[SI]`
+- **entscheiden über + Akk.** — Verb; Präsens: entscheidet; Präteritum: entschied; Perfekt: hat entschieden `[V1]`
+- **sich entscheiden zwischen + Dat.** — Verb; reflexiv; Präsens: entscheidet; Präteritum: entschied; Perfekt: hat entschieden `[V2]`
+- **entscheidend** `[V1, AS]`
+- **die Entscheidung** — Nomen; Pl.: die Entscheidungen `[V1, AS]`
+  - eine Entscheidung treffen `[AS]`
+  - zu einer Entscheidung kommen `[AS]`
+- **der Entschluss** — Nomen; Pl.: die Entschlüsse `[V1]`
+- **entschlüsseln** `[V2]`
+- **entsorgen** `[AD]`
+  - Verdorbenes Gemüse sollte man im Müll entsorgen. `[AD]`
+- **sich entspannen** — Verb; reflexiv `[V1]`
+- **entspannt** `[AD, V2, AS]`
+  - Man sollte entspannt bleiben, weil nichts im Leben wirklich planbar ist. `[AD]`
+- **entsprechen** — Verb; Vokalwechsel e→i `[AD]`
+  - Diese Aussage entspricht nicht dem Text. `[AD]`
+  - Die Mitarbeitenden möchten mehr Freiheiten und haben entsprechende Anfragen an den Betriebsrat geschickt. `[AD]`
+- **entsprechend** `[SI, AS]`
+- **entspringen** — Verb; Präteritum: entsprang; Perfekt: ist entsprungen `[SI]`
+- **entstammen** `[AS]`
+- **entstehen** — Verb; Präteritum: entstand; Perfekt: ist enstanden / ist entstanden `[SI, AS]`
+- **die Entstehung** — Nomen; Pl.: die Entstehungen `[AS]`
+- **die Enttäuschung** — Nomen; Pl.: die Enttäuschungen `[SI]`
+- **entweder – oder** `[SI]`
+- **entweichen** `[AD]`
+  - Das Gas entwich mit einem lauten Quietschen aus dem Ballon. `[AD]`
+- **entwerfen** — Verb; Vokalwechsel e→i; Präsens: entwirft; Präteritum: entwarf; Perfekt: hat entworfen `[AD, V2, SI]`
+  - Bevor wir mit dem Projekt beginnen, müssen wir einen guten Plan entwerfen. `[AD]`
+- **entwickeln** `[AS]`
+- **das Entwicklungsland** — Nomen; Pl.: die Entwicklungsländer `[AD, SI]`
+  - Entwicklungsland ist ein gebräuchlicher, aber problematischer Begriff für arme Länder mit wenig Industrie. `[AD]`
+- **die Entwicklungsperspektive** — Nomen; Pl.: die Entwicklungsperspektiven `[AS]`
+- **der Entwurf** — Nomen; Pl.: die Entwürfe `[AD, V2]`
+  - Es gibt einen ersten Entwurf für den Arbeitsvertrag, aber wir müssen ihn noch überarbeiten. `[AD]`
+- **entziehen** `[AD]`
+  - Salz und Kaffee entziehen dem Körper Wasser. `[AD]`
+  - Die Regierung kündigte an, der Organisation die finanzielle Unterstützung zu entziehen. `[AD]`
+- **die Entzündung** — Nomen; Pl.: die Entzündungen `[SI]`
+- **die Epidemie** — Nomen; Pl.: die Epidemien `[AS]`
+- **das Erachten** — Nomen; nur Singular `[V1, AS]`
+  - Meines Erachtens … `[AS]`
+- **erachten** `[AS]`
+  - als `[AS]`
+- **erarbeiten** `[V2]`
+- **erben** `[AS]`
+- **das Erbrechen** — Nomen; nur Singular `[SI]`
+- **die Erdbeere** — Nomen; Pl.: die Erdbeeren `[SI]`
+- **die Erdbevölkerung** — Nomen; nur Singular `[SI]`
+- **sich ereignen** — Verb; reflexiv `[AS]`
+- **erfahren sein + Dat.** `[SI]`
+- **die Erfahrung** — Nomen; Pl.: die Erfahrungen `[V1, AS]`
+  - die Erfahrung machen `[AS]`
+  - Erfahrungen sammeln `[AS]`
+  - Erfahrungen einbringen `[AS]`
+- **erfassen** `[AD, V1, AS]`
+  - Die Papiere aus diesen Ordnern sind noch nicht vollständig digital erfasst. `[AD]`
+  - Die Lehrerin überprüfte, ob die Schüler und Schülerinnen den Lernstoff richtig erfasst hatten. `[AD]`
+- **der/die Erfinder/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Erfindungsreichtum** — Nomen; nur Singular `[AS]`
+- **erfolgen** `[AS]`
+- **erfolglos** `[AS]`
+- **erfolglos ↔ erfolgreich** `[AD]`
+  - Das Meeting war erfolglos, weil keinerlei Beschlüsse gefasst wurden. `[AD]`
+- **erforderlich** `[AD]`
+  - Für viele ausländische Studierende ist ein Visum erforderlich. `[AD]`
+- **erforschen** `[V1]`
+- **erfreulicherweise** `[SI]`
+- **erfüllen** `[V1, SI, AS]`
+  - Erwartungen erfüllen `[AS]`
+- **sich ergeben** — Verb; reflexiv; Präteritum: ergab sich; Perfekt: hat sich ergeben `[AS]`
+  - Die Zahlen ergeben sich aus diversen Untersuchungen. `[AS]`
+- **ergehen** — Verb; Präteritum: erging; Perfekt: ist ergangen `[AS]`
+  - etw. über sich ergehen lassen `[AS]`
+- **ergiebig** `[AD]`
+  - Ein ergiebiges Frühstück mit Vollkornprodukten, Proteinen und gesunden Fetten ist ideal für einen guten Start in den Tag. `[AD]`
+  - Die Zusammenarbeit zwischen den Parteien ist nicht sehr ergiebig, denn es gibt zu viele Konflikte. `[AD]`
+- **ergreifen** — Verb; Präteritum: ergriff; Perfekt: hat ergriffen `[AS]`
+  - die Flucht ergreifen `[AS]`
+- **erhalten** — Verb; Präsens: erhält; Präteritum: erhielt; Perfekt: hat erhalten `[V2, AS]`
+  - gut erhaltene Kleidungsstücke `[AS]`
+  - einen Ruf an die Universität erhalten `[AS]`
+- **erhältlich** `[SI]`
+- **erheben** `[AD]`
+  - Beim Import von Waren werden Zölle erhoben. `[AD]`
+- **erheblich** `[AD]`
+  - Navigationssysteme machen unseren Alltag und unsere Urlaubsreisen erheblich leichter. `[AD]`
+- **die Erhebung** — Nomen; Pl.: die Erhebungen `[AD]`
+  - Eine Erhebung in der Straße ließ die Autos langsamer fahren. `[AD]`
+  - Die Erhebung der Daten nahm viel Zeit in Anspruch. `[AD]`
+- **erhitzen** `[AD]`
+  - Wenn man Tee kochen möchte, muss man zuerst Wasser erhitzen. `[AD]`
+- **sich erhoffen von + Dat.** — Verb; reflexiv `[AS]`
+- **sich erhöhen** — Verb; reflexiv `[AD, SI, AS]`
+  - Die Temperatur erhöhte sich um 5 Grad Celsius. `[AD]`
+  - Sie erhöhten die Gehälter. `[AD]`
+- **die Erhöhung** — Nomen; Pl.: die Erhöhungen `[AD]`
+  - Die Gehaltserhöhung war schon lange überfällig. `[AD]`
+- **erholsam** `[V1]`
+- **erholungsbedürftig** `[SI]`
+- **erkennbar** `[AS]`
+- **die Erkenntnis** — Nomen; Pl.: die Erkenntnisse `[AS]`
+- **sich erkundigen nach / über + Akk.** — Verb; reflexiv `[AD]`
+  - Er erkundigte sich nach einem Deutschkurs in Aachen. `[AD]`
+  - Man sollte sich nicht im Internet über Krankheiten erkundigen. `[AD]`
+- **erläutern** `[SI]`
+- **die Erledigung** — Nomen; Pl.: die Erledigungen `[AS]`
+- **erleichtert** `[V2]`
+- **erlernen** `[AD]`
+  - Er erlernte die neue Sprache schnell. `[AD]`
+- **ermitteln** `[AD]`
+  - Die Daten wurden anhand von Umfragen ermittelt. `[AD]`
+- **ermöglichen** `[AD, SI, AS]`
+  - Smartphones ermöglichen den Nutzern, eine Verbindung zum Internet herzustellen. `[AD]`
+- **die Ermunterung** — Nomen; Pl.: die Ermunterungen `[AS]`
+- **ernennen zu + Dat.** — Verb; Präteritum: ernannte; Perfekt: hat ernannt `[AS]`
+- **erneut** `[AS]`
+- **ernst meinen** `[AS]`
+- **ernst nehmen** `[AD]`
+  - Der Chef nahm die Kritik seines Teams ernst und setzte sich mit den Problemen auseinander. `[AD]`
+- **die Ernte** — Nomen; Pl.: die Ernten `[AS]`
+- **ernten** `[V2]`
+- **erobern** `[AD]`
+  - Die feindlichen Truppen eroberten die Brücke nach harten Kämpfen. `[AD]`
+  - Das Internet hat die Welt im Sturm erobert. `[AD]`
+- **eröffnen** `[AD, AS]`
+  - Die Handelskette wird eine Filiale in einem neuen Stadtviertel eröffnen. `[AD]`
+  - Sie möchte ein Konto bei der Bank eröffnen. `[AD]`
+  - ein Konto eröffnen `[AS]`
+- **erpressen** `[AD, AS]`
+  - Die Hacker legten die Systeme lahm und versuchten, das Unternehmen zu erpressen. `[AD]`
+- **die Erpressung** — Nomen; Pl.: die Erpressungen `[AS]`
+- **erregen** `[AS]`
+  - Aufsehen erregen `[AS]`
+- **erreichbar für + Akk.** `[AS]`
+- **errichten** `[AS]`
+  - ein Gebäude errichten `[AS]`
+- **der Ersatz** — Nomen; nur Singular `[AS]`
+- **erschaffen** `[AD]`
+  - Ein Erfinder oder eine Erfinderin erschafft etwas völlig Neues. `[AD]`
+- **erscheinen** — Verb; Präsens: erscheint; Präteritum: erschien; Perfekt: ist erschienen `[AD, V2]`
+  - Der Bewerber erschien 10 Minuten zu spät zum Bewerbungsgespräch. `[AD]`
+  - Die Zeitschrift erscheint monatlich. `[AD]`
+  - Der Film erschien uns zuerst interessant, war dann aber langweilig. `[AD]`
+- **erschließen** — Verb; Präsens: erschließt; Präteritum: erschloss; Perfekt: hat erschlossen `[AD, V2, SI]`
+  - Manchmal kann man eine Wortbedeutung ohne Wörterbuch erschließen. `[AD]`
+- **erschreckend** `[AS]`
+- **erschweren** `[AD]`
+  - Wasserknappheit erschwert sowohl Viehzucht als auch Landwirtschaft. `[AD]`
+- **ersetzen** `[AS]`
+  - einen Schaden ersetzen `[AS]`
+- **erstarren zu + Dat.** `[AS]`
+- **erstatten** `[AS]`
+  - jmd. Geld erstatten `[AS]`
+- **erstaunlich** `[V1, AS]`
+- **erstaunlicherweise** `[SI]`
+- **erstaunt sein über + Akk.** `[V2]`
+- **die Erstellung** — Nomen; Pl.: die Erstellungen `[V2]`
+- **ersticken** `[AD]`
+  - Fische ersticken oft an im Wasser treibenden Plastiktüten. `[AD]`
+- **erstrebenswert** `[AD, AS]`
+  - Eine 70-Stunden-Woche ist für die meisten Leute nicht erstrebenswert. `[AD]`
+- **ertragen** — Verb; Vokalwechsel a→ä; Präteritum: ertrug; Perfekt: hat ertragen `[AD, V2, AS]`
+  - Er konnte die Schmerzen kaum ertragen und bekam daher Medikamente. `[AD]`
+- **erträglich** `[AD, AS]`
+- **ertragreich** `[SI]`
+- **erwähnen** `[V2, SI, AS]`
+- **erwärmen** `[AD]`
+  - Man kann Speisen auf dem Herd oder in der Mikrowelle erwärmen. `[AD]`
+- **die Erwartung an + Akk.** — Nomen; Pl.: die Erwartungen `[V1, AS]`
+- **erwecken** `[AS]`
+- **sich erweisen als + Akk.** — Verb; reflexiv `[AD]`
+  - Nicht alle Quellen im Internet erweisen sich als vertrauenswürdig. `[AD]`
+  - Er erwies sich als Krimineller. `[AD]`
+- **erweitern** `[AS]`
+  - den Horizont erweitern `[AS]`
+- **der Erwerb** — Nomen; kein Plural `[AD]`
+  - Der Erwerb eines Hauses ist immer mit finanziellen Risiken verbunden. `[AD]`
+  - Der Erwerb der deutschen Sprache ist wichtig für sein Studium. `[AD]`
+- **erwerben** — Verb; Vokalwechsel e→i; Präsens: erwirbt; Präteritum: erwarb; Perfekt: hat erworben `[AD, V2, AS]`
+  - Er erwarb im Modegeschäft nicht nur eine Krawatte, sondern auch passende Socken. `[AD]`
+  - Durch dieses Seminar können Sie ein umfangreiches Allgemein wissen über aktuelle politische Fragen erwerben. `[AD]`
+- **die Erwerbsarbeit** — Nomen; Pl.: die Erwerbsarbeiten `[AS]`
+- **erwerbstätig** `[AD]`
+  - Sie ist jetzt Pensionärin und nicht länger erwerbstätig. `[AD]`
+- **die Erwerbstätigkeit** — Nomen; Pl.: die Erwerbstätigkeiten `[AS]`
+- **erwischen** `[V2, AS]`
+- **erzeugen** `[AD, SI, AS]`
+  - Windkraftanlagen erzeugen saubere Energie. `[AD]`
+- **der Erzeuger** — Nomen; Pl.: die Erzeuger `[AD]`
+  - Vom Erzeuger bis hin zum Supermarkt legt das Produkt einen langen Weg zurück. `[AD]`
+- **das Erzeugnis** — Nomen; Pl.: die Erzeugnisse `[AD]`
+  - Getreide ist ein landwirtschaftliches Erzeugnis. `[AD]`
+- **die Erzeugung** — Nomen; nur Singular `[AS]`
+- **die Erziehungsfragen** — Nomen; nur Plural `[AS]`
+- **erzielen** `[AD, V1]`
+  - Er erzielte mit seinen Bildern gute Preise. `[AD]`
+- **erzwingen** — Verb; Präteritum: erzwang; Perfekt: hat erzwungen `[AS]`
+- **es besser haben** `[V1]`
+- **der/die Essayist/in** — Nomen; Pl.: die Essayisten/nen `[AS]`
+- **das Essverhalten** — Nomen; nur Singular `[V1]`
+- **etablieren** — Verb `[AD]`
+  - Er etablierte das Geschäft in der Fußgängerzone. `[AD]`
+  - Namhafte, etablierte Verlage können mehr Umsatz machen als kleinere. `[AD]`
+- **die Etappe** — Nomen; Pl.: die Etappen `[SI]`
+- **ethisch** `[SI]`
+- **das Etikett** — Nomen; Pl.: die Etiketten `[SI]`
+- **sich etw. aus|denken** — Verb; trennbar; reflexiv; Präsens: denkt sich aus; Präteritum: dachte sich aus; Perfekt: hat sich ausgedacht `[V2]`
+- **sich etw. ein|gestehen** — Verb; trennbar; reflexiv; Präsens: gesteht ein; Präteritum: gestand ein; Perfekt: hat eingestanden `[V2]`
+- **etw. in Frage stellen** `[V2]`
+- **etw. in Kauf nehmen** `[V2]`
+- **etw. vermarkten** `[V2]`
+- **etw. zu|geben** — Verb; trennbar; Präsens: gibt zu; Präteritum: gab zu; Perfekt: hat zugegeben `[V1]`
+- **etwas abbrechen** — Verb; Präteritum: brach ab; Perfekt: hat abgebrochen `[SI]`
+- **sich etwas aneignen** — Verb; reflexiv `[SI]`
+- **etwas auf die leichte Schulter nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]`
+- **sich etwas auf zukommen lassen** — Verb; reflexiv; Präteritum: ließ; Perfekt: hat gelassen `[SI]`
+- **etwas Ausgefallenes** `[SI]`
+- **etwas aussagen** `[SI]`
+- **etwas äußern** `[SI]`
+- **etwas bereuen** `[SI]`
+- **sich etwas durch den Kopf gehen lassen** — Verb; reflexiv; Präteritum: ließ; Perfekt: hat gelassen `[SI]`
+- **etwas einnehmen** — Verb; Präteritum: nahm ein; Perfekt: hat eingenommen `[SI]`
+- **sich etwas erarbeiten** — Verb; reflexiv `[SI]`
+- **etwas erfordern** `[SI]`
+- **sich etwas erfüllen** — Verb; reflexiv `[SI]`
+- **etwas hängt einem zum Hals heraus** — Verb; Präteritum: hing; Perfekt: hat gehangen `[SI]`
+- **etwas in Anspruch nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]`
+- **etwas in die Hand nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]`
+- **sich etwas leisten** — Verb; reflexiv `[SI]`
+- **etwas spricht einen an** — Verb; Präteritum: sprach an; Perfekt: hat angesprochen `[SI]`
+- **etwas übertreiben** — Verb; Präteritum: übertrieb; Perfekt: hat übertrieben `[SI]`
+- **etwas vortragen** — Verb; Präteritum: trug vor; Perfekt: hat vorgetragen `[SI]`
+- **etwas wiedergeben** — Verb; Präteritum: gab wieder; Perfekt: hat wiedergegeben `[SI]`
+- **sich etwas zur Gewohnheit machen** — Verb; reflexiv `[SI]`
+- **die Euphorie** — Nomen; kein Plural `[AD]`
+  - Die guten Geschäftszahlen führten zu einer großen Euphorie bei den Mitarbeitenden. `[AD]`
+- **der/das Event** — Nomen; Pl.: die Events `[V1, AS]`
+- **das Eventmanagement** — Nomen; nur Singular `[AS]`
+- **der/die Eventmanager/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Eventmarketing** — Nomen; nur Singular `[AS]`
+- **eventuell** — = evtl. `[AD]`
+  - Ich komme eventuell später vorbei, aber ich bin noch nicht sicher. `[AD]`
+- **die Evolution** — Nomen; nur Singular `[AS]`
+- **ewig** `[AD, V1]`
+  - Niemand kann ewig leben. `[AD]`
+  - Sie wartete schon ewig auf den Bus, der einfach nicht kam. `[AD]`
+- **die/der Ex** — Nomen `[SI]`
+- **das Examen** — Nomen; Pl.: die Examen `[AS]`
+- **das Exemplar** — Nomen; Pl.: die Exemplare `[AD]`
+  - Ein Exemplar des neuen Deutschbuchs können Sie in der Buchhandlung nebenan kaufen. `[AD]`
+- **die Exfrau / der -mann** — Nomen `[SI]`
+- **die Existenz** — Nomen `[V2]`
+- **existieren** — Verb `[AS]`
+- **die Exotik** — Nomen; Pl.: die Exotik `[SI]`
+- **exotisch** `[SI]`
+- **die Expedition** — Nomen; Pl.: die Expeditionen `[AS]`
+  - sich auf eine Expedition begeben `[AS]`
+- **das Experiment** — Nomen; Pl.: die Experimente `[AS]`
+- **experimentieren** — Verb `[SI, AS]`
+- **experimentieren mit** `[AD]`
+  - Im Labor experimentiert man mit verschiedenen Stoffen. `[AD]`
+- **explodieren** — Verb `[AD]`
+  - Die Preise stiegen rapide an, weil die Produktionskosten explodierten. `[AD]`
+  - Als er die Nachricht erhielt, dass er die Prüfung nicht bestanden hatte, schien er vor Wut zu explodieren. `[AD]`
+- **der Export** — Nomen; Pl.: die Exporte `[AD]`
+  - Viele Länder verdienen viel Geld mit dem Export von Handelsgütern. `[AD]`
+- **exportieren** — Verb `[AD]`
+  - Deutschland exportiert viele Kraftwagen und chemische Produkte ins Ausland. `[AD]`
+  - Nach dem Speichern kannst du die Datei exportieren. `[AD]`
+- **expressionistisch** `[AS]`
+- **extrovertiert** `[SI]`
+
+## F
+
+- **der Fachanwalt** — Nomen; Pl.: die Fachanwälte `[SI]`
+- **die Facharbeit** — Nomen; Pl.: die Facharbeiten `[SI]`
+- **der Fachbereich** — Nomen; Pl.: die Fachbereiche `[SI]`
+- **der Fächer** — Nomen; Pl.: die Fächer `[AD]`
+  - Sie wedelte sich mit einem Fächer Luft zu. `[AD]`
+- **der Fachkräftemangel** — Nomen; kein Plural `[AD]`
+  - Der Fachkräftemangel ist ein großes Problem für Krankenhäuser und das Handwerk. `[AD]`
+- **fachlich** `[AS]`
+- **die Fachliteratur** — Nomen; nur Singular `[SI]`
+- **der Fachmann** — Nomen; Pl.: die Fachmänner `[SI]`
+- **die Fachwelt** — Nomen; nur Singular `[AS]`
+- **das Fachwort** — Nomen; Pl.: die Fachwörter `[AD]`
+  - Das Fachwort für chronisches Aufschieben ist Prokrastination. `[AD]`
+- **fähig** `[AD]`
+  - Taube Menschen sind nicht fähig zu hören. `[AD]`
+- **fahrlässig** `[V2]`
+- **die Fairness** — Nomen; nur Singular `[AS]`
+- **der Fakt** — Nomen; Pl.: die Fakten `[AD, SI, AS]`
+  - Im Internet werden manchmal unbewiesene Behauptungen als Fakten präsentiert. `[AD]`
+- **der Faktor** — Nomen; Pl.: die Faktoren `[AD]`
+  - Viele Faktoren sind dafür verantwortlich, ob ein Mensch glücklich ist oder nicht. `[AD]`
+- **die Fakultät** — Nomen; Pl.: die Fakultäten `[SI]`
+- **fällen** `[AS]`
+  - eine Entscheidung fällen `[AS]`
+- **fallen unter + Akk.** — Verb; Vokalwechsel a→ä; Präteritum: fiel; Perfekt: ist gefallen `[AD, AS]`
+  - Der Wasserpegel fiel unter 10 Meter. `[AD]`
+  - Tomaten fallen unter die Kategorie Gemüse. `[AD]`
+  - durch die Prüfung fallen `[AS]`
+  - Als die Mauer fiel, war ich noch gar nicht auf der Welt. `[AS]`
+- **das Fallschirmspringen** — Nomen; nur Singular `[V1]`
+- **fälschlicherweise** `[AS]`
+- **der Familienbesuch** — Nomen; Pl.: die Familienbesuche `[AS]`
+- **die Familiengründung** — Nomen; nur Singular `[AS]`
+- **das Fangen** — Nomen `[V2]`
+- **die Fantasiewelt** — Nomen; Pl.: die Fantasiewelten `[AS]`
+- **färben** `[SI]`
+- **farbenfroh** `[AS]`
+- **farblos** `[V2]`
+- **die Fassade** — Nomen; Pl.: die Fassaden `[AD, V2, SI]`
+  - Sie strichen die Fassade ihres Hauses gelb und fielen damit in der Straße auf. `[AD]`
+- **fassen** `[V1, AS]`
+  - Die Polizei fasst den Täter. `[AS]`
+- **die Faszination** — Nomen; nur Singular `[AS]`
+- **faszinieren** — Verb `[V2]`
+- **faszinierend** `[V2]`
+- **das Faulenzertum** — Nomen; nur Singular `[AS]`
+- **die Faust** — Nomen; Pl.: die Fäuste `[SI, AS]`
+  - etwas auf eigene Faust unternehmen, unternahm, hat unternommen `[SI]`
+- **die Faustregel** — Nomen; Pl.: die Faustregeln `[AS]`
+- **das Fazit** — Nomen; Pl.: die Fazite / die Fazits; auch: -s; meist Sg. `[V1, SI, AS]`
+- **das Feedback** — Nomen; Pl.: die Feedbacks `[SI, AS]`
+- **das Feedback zu + Dat.** — Nomen `[V2]`
+- **fehlen** `[AS]`
+  - Weit gefehlt! `[AS]`
+- **die Fehlentscheidung** — Nomen; Pl.: die Fehlentscheidungen `[AS]`
+- **fehlerfrei** `[V1]`
+- **fehlerlos** `[AS]`
+- **fein** `[V1, AS]`
+- **der/die Feind/in** — Nomen; Pl.: die Feinde/nen `[AS]`
+- **die Feldtheorie** — Nomen; Pl.: die Feldtheorien `[AS]`
+- **die Felsenwand** — Nomen; Pl.: die Felsenwände `[V2]`
+- **die Fernbeziehung** — Nomen; Pl.: die Fernbeziehungen `[SI]`
+- **fern|bleiben** — Verb; trennbar `[AD]`
+  - Es ist verboten, dem Unterricht unentschuldigt fernzubleiben. `[AD]`
+- **fern|liegen** — Verb; trennbar; Präteritum: lag fern; Perfekt: hat ferngelegen `[AS]`
+- **Fernost** — ohne Artikel `[V1]`
+- **das Fernweh** — Nomen; nur Singular `[V1, AS]`
+- **fertigen** `[AD]`
+  - In der Fabrik fertigt man Knöpfe. `[AD]`
+- **die Fertigstellung** — Nomen; nur Singular `[AS]`
+- **die Fertigung** — Nomen `[AD]`
+  - Die Fertigung von individuellen Möbeln ist sehr teuer. `[AD]`
+- **die Festanstellung** — Nomen; Pl.: die Festanstellungen `[AD]`
+  - Er konnte sich nicht zwischen einer Festanstellung und der Selbstständigkeit entscheiden. `[AD]`
+- **fest|halten** — Verb; trennbar; Präsens: hält fest; Präteritum: hielt fest; Perfekt: hat festgehalten `[V2, AS]`
+- **festlegen** `[SI, AS]`
+- **das Festspiel** — Nomen; Pl.: die Festspiele `[AS]`
+- **feststellen** `[SI, AS]`
+- **die Feststellung** — Nomen; Pl.: die Feststellungen `[AS]`
+- **das Fett** — Nomen; Pl.: die Fette `[AD]`
+  - Butter und Öl sind Fette. `[AD]`
+- **der Fettabbau** — Nomen; nur Singular `[V1]`
+- **fettarm** `[V1]`
+- **fettreich** `[V1]`
+- **das Feuerholz** — Nomen; nur Singular `[AS]`
+- **das Feuerwerk** — Nomen; Pl.: die Feuerwerke `[AS]`
+- **der Feuilleton** — Nomen; Pl.: die Feuilletons `[AS]`
+- **der/die Feuilletonist/in** — Nomen; Pl.: die Feuilletonisten/nen `[AS]`
+- **das Fieberthermometer** — Nomen; Pl.: die Fieberthermometer `[AS]`
+- **die Fiktion** — Nomen; Pl.: die Fiktionen `[AD]`
+  - Die Realität ist das Gegenteil von Fiktion. `[AD]`
+- **die Filiale** — Nomen; Pl.: die Filialen `[AD]`
+  - Die Supermarktkette eröffnete eine neue Filiale in der Stadt. `[AD]`
+- **der Filmemacher** — Nomen; Pl.: die Filmemacher; weibl. Form: die Filmemacherin, -nen `[V2]`
+- **die Filmindustrie** — Nomen; Pl.: die Filmindustrien `[V2]`
+- **der/die Filmregisseur/in** — Nomen; Pl.: die Filmregisseure/nen `[AS]`
+- **filmreif** `[AS]`
+- **filtern** `[AD]`
+  - Um Trinkwasser zu erhalten, muss man schmutziges Wasser filtern. `[AD]`
+  - Wir müssen alle Informationen filtern, um die Wahrheit zu erfahren. `[AD]`
+- **final** `[AS]`
+- **das Finanzamt** — Nomen; Pl.: die Finanzämter `[AD]`
+  - Das Finanzamt sorgt dafür, dass alle ihre Steuern korrekt bezahlen. `[AD]`
+- **die Finanzkrise** — Nomen; Pl.: die Finanzkrisen `[AS]`
+- **der Finanzplan** — Nomen; Pl.: die Finanzpläne `[V2]`
+- **das Fingerspitzengefühl** — Nomen; nur Singular `[AS]`
+- **die Firewall** — Nomen; Pl.: die Firewalls `[AS]`
+- **die Firmenkultur** — Nomen; nur Singular `[AS]`
+- **der/die Fischer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Fitness** — Nomen; nur Singular `[SI]`
+- **fix und fertig** `[V1]`
+- **fixieren** — Verb `[AD, SI]`
+  - Er fixierte das Plakat an der Wand. `[AD]`
+  - Tabus sind selten schriftlich fixiert. `[AD]`
+- **ﬂach** `[V1]`
+- **flächendeckend** `[AD]`
+  - Deutschland ist flächendeckend mit fließendem Wasser versorgt. `[AD]`
+- **flanieren** — Verb `[SI]`
+- **ﬂanieren** — Verb `[V1]`
+- **flechten** — Verb; Präteritum: flocht; Perfekt: hat geflochten `[AS]`
+  - ein geflochtener Zopf `[AS]`
+- **die Flexibilität** — Nomen; nur Singular `[AD, V1, SI]`
+  - Arbeitnehmer und Arbeitnehmerinnen müssen heute mehr Flexibilität als früher zeigen und manchmal für ihren Job umziehen. `[AD]`
+- **ﬂiehen** — Verb; Präsens: flieht; Präteritum: floh; Perfekt: ist geflohen `[V1]`
+- **das Fließband** — Nomen; Pl.: die Fließbänder `[AD]`
+  - Die Arbeit am Fließband ermöglichte eine deutlich schnellere Produktion. `[AD]`
+- **flitzen** `[SI]`
+- **fluchen** `[AS]`
+- **die Flucht** — Nomen; Pl.: die Fluchten `[AS]`
+  - die Flucht ergreifen `[AS]`
+- **der Flüchtling** — Nomen; Pl.: die Flüchtlinge `[AD, V1, AS]`
+  - Menschen, die vor Krieg oder Umweltkatastrophen fliehen, nennt man Flüchtlinge. `[AD]`
+- **das Flugblatt** — Nomen; Pl.: die Flugblätter `[V2]`
+- **der Flügel** — Nomen; Pl.: die Flügel `[AS]`
+  - die Flügel eines Vogels `[AS]`
+  - die Flügel einer Tür `[AS]`
+- **das Flugpersonal** — Nomen; nur Singular `[V1]`
+- **flüssig** `[SI]`
+- **die Flüssigkeit** — Nomen; Pl.: die Flüssigkeiten `[AD]`
+  - Wasser, Öl und Benzin sind Flüssigkeiten. `[AD]`
+- **die Flut** — Nomen; Pl.: die Fluten `[AD, V2]`
+  - Bei einer Flut steigt das Wasser über die Ufer. `[AD]`
+  - In der heutigen digitalen Welt sind wir einer ständigen Informationsflut ausgesetzt. `[AD]`
+- **der Flyer** — Nomen; Pl.: die Flyer `[SI, AS]`
+- **der Fokus** — Nomen; Pl.: die Fokusse `[AD, V2]`
+  - Als Architekt lag der Fokus seiner Arbeit auf nachhaltigen Bauprojekten. `[AD]`
+- **fokussieren** — Verb `[AD]`
+  - Der Begriff Arbeit 4.0 fokussiert die Arbeitsformen und -verhältnisse. `[AD]`
+- **die Folge** — Nomen; Pl.: die Folgen `[V1]`
+- **folglich** `[AS]`
+- **die Folie** — Nomen; Pl.: die Folien `[SI]`
+- **die Fördermaßnahme** — Nomen; Pl.: die Fördermaßnahmen `[AS]`
+- **die Förderung** — Nomen; Pl.: die Förderungen `[SI]`
+- **die Forelle** — Nomen; Pl.: die Forellen `[AS]`
+- **die Formalität** — Nomen; Pl.: die Formalitäten `[AD]`
+  - Die Unterschrift unter dem Vertrag war nur noch eine Formalität, denn sie hatte die Stelle bereits sicher. `[AD]`
+- **formulieren** — Verb `[AD]`
+  - Er formulierte die E-Mail sorgfältig, damit sie niemand falsch verstehen konnte. `[AD]`
+- **forschen** `[V2, SI]`
+- **der/der/die Forscher** — Nomen; Pl.: die Forscher; weibl. Form: die Forscherin,- nen `[V1, AS]`
+- **die Forschungseinrichtung** — Nomen; Pl.: die Forschungseinrichtungen `[AS]`
+- **das Forschungsteam** — Nomen; Pl.: die Forschungsteams `[AS]`
+- **der Fortschritt** — Nomen; Pl.: die Fortschritte `[AD]`
+  - Ich spreche mit meinem Professor über den Fortschritt meiner Dissertation. `[AD]`
+  - Innovationen beschleunigen den technischen Fortschritt. `[AD]`
+- **fortschrittlich** `[AD]`
+  - Während ihr Mann eher konservativ ist, denkt sie sehr fortschrittlich. `[AD]`
+- **der Forumsbeitrag** — Nomen; Pl.: die Forumsbeiträge `[AS]`
+- **die Fotomontage** — Nomen; Pl.: die Fotomontagen `[SI]`
+- **fraglich** `[AS]`
+- **die Frauensache** — Nomen; nur Singular `[AS]`
+- **die Frauenzeitschrift** — Nomen; Pl.: die Frauenzeitschriften `[AS]`
+- **freiberuflich** `[V1]`
+- **frei|halten** — Verb; trennbar; Präteritum: hielt frei; Perfekt: hat freigehalten `[AS]`
+- **das Freiklettern** — Nomen; nur Singular `[V1]`
+- **frei|schalten** — Verb; trennbar `[AD]`
+  - Die Hacker wollen die Computer nur gegen Zahlung eines Lösegeldes wieder freischalten. `[AD]`
+- **frei|setzen** — Verb; trennbar `[AD]`
+  - Bei einer Verbrennung wird Kohlendioxid freigesetzt. `[AD]`
+- **die Freisprechanlage** — Nomen; Pl.: die Freisprechanlagen `[SI]`
+- **die Freizeitkleidung** — Nomen; nur Singular `[AS]`
+- **die Fremdenfeindlichkeit** — Nomen; Pl.: die Fremdenfeindlichkeiten `[V2]`
+- **die Freude** — Nomen; nur Singular `[V1]`
+- **die Freundlichkeit** — Nomen; Pl.: die Freundlichkeiten `[AS]`
+- **Freundschaft schließen mit** `[SI]`
+- **freundschaftlich** `[AS]`
+- **die Freundschaftsanfrage** — Nomen; Pl.: die Freundschaftsanfragen `[SI]`
+- **der Freundschaftspreis** — Nomen; Pl.: die Freundschaftspreise `[SI]`
+- **der Friedhof** — Nomen; Pl.: die Friedhöfe `[AS]`
+- **friedlich** `[V2, AS]`
+- **fristlos** `[SI]`
+- **der Frühaufsteher** — Nomen; Pl.: die Frühaufsteher; weibl. Form: die Frühaufsteherin, -nen `[V1]`
+- **der Frühbucherrabatt** — Nomen; Pl.: die Frühbucherrabatte `[AS]`
+- **der Frust** — Nomen; kein Plural `[AD]`
+  - Frust ist das Gefühl einer starken Unzufriedenheit. `[AD]`
+- **frustriert** `[AD, AS]`
+  - Er war sehr frustriert über die Absage. `[AD]`
+- **führen** `[SI, AS]`
+  - ein Interview / Regie führen `[SI]`
+  - ein Geschäft führen `[AS]`
+  - eine Verhandlung führen `[AS]`
+- **die Führung** — Nomen; Pl.: die Führungen `[AS]`
+  - die politische Führung eines Landes `[AS]`
+- **die Führungskraft** — Nomen; Pl.: die Führungskräfte `[AD, V2]`
+  - Eine Führungskraft ist für ein Team von Mitarbeitern und Mitarbeiterinnen verantwortlich. `[AD]`
+- **die Führungsposition** — Nomen; Pl.: die Führungspositionen `[V1]`
+- **der Führungsstil** — Nomen; Pl.: die Führungsstile `[V1]`
+- **das Führungszeugnis** — Nomen; Pl.: die Führungszeugnisse `[AS]`
+- **die Fülle** — Nomen; nur Singular `[SI]`
+- **füllig** `[AS]`
+- **fulminant** `[SI]`
+- **die Funktion** — Nomen; Pl.: die Funktionen `[AD, V2]`
+  - Meine Kaffeemaschine hat viele verschiedene Funktionen. `[AD]`
+  - Diese Politikerin hat eine leitende Funktion in der Partei inne. `[AD]`
+- **die Funktionsweise** — Nomen; Pl.: die Funktionsweisen `[SI]`
+- **für Kritik sorgen** `[AD]`
+  - Die Schulstreiks sorgten bei Politikern und Politikerinnen teilweise für scharfe Kritik. `[AD]`
+- **die Fürsorge** — Nomen; nur Singular `[V1]`
+- **fürsorglich** `[AS]`
+- **fusionieren** — Verb `[AS]`
+- **die Fußstapfe** — Nomen; Pl.: die Fußstapfen `[V1]`
+
+## G
+
+- **die Galerie** — Nomen; Pl.: die Galerien `[SI]`
+- **der/die Galerist/in** — Nomen; Pl.: die Galeristen/nen `[AS]`
+- **gängig** `[AD]`
+  - Die meisten gängigen Smartphones sind nicht nachhaltig. `[AD]`
+- **das Gangsterkino** — Nomen; nur Singular `[AS]`
+- **die Gänsehaut** — Nomen; nur Singular `[AS]`
+- **die Garderobe** — Nomen; Pl.: die Garderoben `[SI]`
+- **das Garn** — Nomen; Pl.: die Garne `[AS]`
+- **der Gärtner** — Nomen; Pl.: die Gärtner `[SI]`
+- **die Gasse** — Nomen; Pl.: die Gassen `[V1]`
+- **der Gastarbeiter** — Nomen; Pl.: die Gastarbeiter; weibl. Form: die Gastarbeiterin, -nen `[V1]`
+- **die Gastfreundschaft** — Nomen; Pl.: die Gastfreundschaften `[V2]`
+- **der/die Gastronom/in** — Nomen; Pl.: die Gastronomen/nen `[AD]`
+  - Ein Gastronom oder eine Gastronomin führt ein Restaurant oder Café. `[AD]`
+- **die Gastronomie** — Nomen; Pl.: die Gastronomien `[AD]`
+  - Köchinnen und Kellner arbeiten in der Gastronomie. `[AD]`
+- **der Gatte** — Nomen; Pl.: die Gatten `[SI]`
+- **der/die Gealterte** — Nomen; Pl.: die Gealterten `[AS]`
+- **die Gebärdensprache** — Nomen; nur Singular `[AS]`
+- **geben** — Verb; Präteritum: gab; Perfekt: hat gegeben `[AS]`
+  - eine Antwort geben `[AS]`
+  - eine Erklärung geben `[AS]`
+  - den Vorzug geben `[AS]`
+  - sich Mühe geben `[AS]`
+  - Auskunft geben `[AS]`
+- **der/die Gebildete** — Nomen; Pl.: die Gebildeten `[AS]`
+- **das Gebirge** — Nomen; Pl.: die Gebirge `[AS]`
+- **die Geborgenheit** — Nomen; nur Singular `[V1, SI]`
+- **gebraucht** `[AS]`
+- **die Gebühr** — Nomen; Pl.: die Gebühren `[AS]`
+- **gebürtig in + Dat.** `[AS]`
+- **gebürtig** `[SI]`
+- **gedacht für + Akk.** `[AS]`
+  - Das Projekt ist für Menschen ohne festen Wohnsitz gedacht. `[AS]`
+- **das Gedächtnis** — Nomen; Pl.: die Gedächtnisse `[V2, AS]`
+- **der Gedächtnisinhalt** — Nomen; Pl.: die Gedächtnisinhalte `[AS]`
+- **der Gedanke** — Nomen; Pl.: die Gedanken `[V1]`
+- **der Gedankenschritt** — Nomen; Pl.: die Gedankenschritte `[AS]`
+- **geduldig bei + Dat.** `[AS]`
+- **geeignet sein für** `[SI]`
+- **die Gefahr** — Nomen; Pl.: die Gefahren `[AS]`
+  - Gefahr laufen `[AS]`
+- **gefährden** `[AD]`
+  - Ein Hackerangriff auf das Krankenhaus gefährdete die Gesundheit der Patientinnen und Patienten. `[AD]`
+- **gefährdet** `[AS]`
+- **das Gefährt** — Nomen; Pl.: die Gefährte `[AD]`
+  - Sein neues Gefährt war ein schicker Sportwagen. `[AD]`
+- **der Gefallen** — Nomen `[V2]`
+- **der/die Geflüchtete** — Nomen; Pl.: die Geflüchteten `[AD]`
+  - Die Geflüchtete fand in Deutschland eine neue Heimat. `[AD]`
+- **gefragt sein** `[AS]`
+- **gegen + Akk.** `[AD, V2]`
+  - Er hat sich gegen eine Obergrenze bei der Erhöhung der Mieten ausgesprochen. `[AD]`
+- **der Gegensatz** — Nomen; Pl.: die Gegensätze `[AD, V1, SI]`
+  - „Kalt“ und „warm“ sind Gegensätze. `[AD]`
+  - im Gegensatz dazu `[SI]`
+- **gegenseitig** `[V1]`
+- **die Gegenseitigkeit** — Nomen; nur Singular `[SI]`
+  - auf Gegenseitigkeit beruhen `[SI]`
+- **gegenständlich** `[AS]`
+- **das Gegenüber** — Nomen; Pl.: die Gegenüber `[AS]`
+  - Sprechen Sie mit Ihrem Gegenüber. `[AS]`
+- **gegenüberliegend** `[SI]`
+- **der/die Gegner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **gehen** — Verb; Präteritum: ging; Perfekt: ist gegangen `[AS]`
+  - auf Nummer sicher gehen `[AS]`
+  - jmd. aus dem Weg gehen `[AS]`
+- **der/die Gehilfe/Gehilfin** — Nomen; Pl.: die Gehilfen/nen `[AS]`
+- **das Gehirn** — Nomen; Pl.: die Gehirne `[V1, AS]`
+- **die Gehirnaktivität** — Nomen; Pl.: die Gehirnaktivitäten `[AS]`
+- **die Gehirnregion** — Nomen; Pl.: die Gehirnregionen `[AS]`
+- **gehoben** `[AS]`
+  - Bis nach Mitternacht auszugehen gilt als Teil gehobener Lebenskunst. `[AS]`
+- **das Gehör** — Nomen; nur Singular `[V2]`
+- **gehören zu** `[SI]`
+- **der Gehweg** — Nomen; Pl.: die Gehwege `[V2, AS]`
+- **geil** — umgangssprachlich `[V2]`
+- **der Geist** — Nomen; Pl.: die Geister `[AS]`
+- **geisteswissenschaftlich** `[V2]`
+- **geistig** `[V1, AS]`
+- **gekleidet** `[V2]`
+- **das Gel** — Nomen; Pl.: die Gele/s `[AD]`
+  - Ein Gel ist eine eingedickte Flüssigkeit, die man z. B. als Medizin einsetzt. `[AD]`
+- **das Gelände** — Nomen; Pl.: die Gelände `[SI, AS]`
+- **gelangen** `[AD, SI]`
+  - Sie gelangte schnell zu ihrem Ziel. `[AD]`
+  - Über das Internet gelangen Informationen schnell in die ganze Welt. `[AD]`
+- **gelangen in + Akk.** `[V2]`
+- **die Geldbörse** — Nomen; Pl.: die Geldbörsen `[AS]`
+- **die Geldnot** — Nomen; Pl.: die Geldnöte `[V1]`
+- **der Geldverkehr** — Nomen; kein Plural `[AD]`
+  - Der Geldverkehr beschreibt den Weg des Geldes vom Sender zum Empfänger. `[AD]`
+- **der Gelegenheitsjob** — Nomen; Pl.: die Gelegenheitsjobs `[SI]`
+- **gelegentlich** `[AS]`
+- **das Gelenk** — Nomen; Pl.: die Gelenke `[SI]`
+- **gelenkig** `[SI]`
+- **die Gelenkschmerzen** — Nomen; nur Plural `[AS]`
+- **geltend** `[V2]`
+- **gelungen** `[AS]`
+- **das Gemälde** — Nomen; Pl.: die Gemälde `[AS]`
+- **der Gemälderaub** — Nomen; Pl.: die Gemälderaube `[AS]`
+- **gemein** `[AD, AS]`
+  - Die Frau beschimpfte ihren Mann und war sehr gemein zu ihm. `[AD]`
+- **gemeinnützig** `[SI]`
+- **die Gemeinschaft** — Nomen; Pl.: die Gemeinschaften `[AS]`
+- **das Gemüse** — Nomen; nur Singular `[SI]`
+- **das Gemüsebeet** — Nomen; Pl.: die Gemüsebeete `[AS]`
+- **das Gemüsegeschäft** — Nomen; Pl.: die Gemüsegeschäfte `[AS]`
+- **die Gemüsesorte** — Nomen; Pl.: die Gemüsesorten `[SI]`
+- **das Gen** — Nomen; Pl.: die Gene `[V1]`
+- **die Genauigkeit** — Nomen; nur Singular `[AS]`
+- **die Genehmigung** — Nomen; Pl.: die Genehmigungen `[SI, AS]`
+- **die Genehmigung -en** — Nomen `[AD]`
+  - Man darf den Präsidentenpalast nur mit Genehmigung betreten. `[AD]`
+- **die Generation** — Nomen; Pl.: die Generationen `[SI, AS]`
+- **das Generationenwohnprojekt** — Nomen; Pl.: die Generationenwohnprojekte `[AS]`
+- **genervt** `[V2]`
+- **genetisch** `[V1]`
+- **genial** `[V2]`
+- **das Genie** — Nomen; Pl.: die Genies `[AS]`
+- **genießbar** `[SI]`
+- **genügend** `[AS]`
+- **der Genuss** — Nomen; Pl.: die Genüsse `[AS]`
+- **genussorientiert** `[SI]`
+- **genussvoll** `[SI]`
+- **der/die Gepäckermittler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **gepflegt** `[AS]`
+- **geprägt von + Dat.** `[AS]`
+- **geradezu** `[AD]`
+  - Er wurde vor Freude geradezu verrückt. `[AD]`
+- **geraten in + Akk.** — Verb; Vokalwechsel a→ä; Präteritum: geriet; Perfekt: ist geraten `[AD, V1, AS]`
+  - Auf dem Heimweg geriet er unerwartet in einen Schneesturm. `[AD]`
+  - außer Kontrolle geraten `[AS]`
+- **das Geräusch** — Nomen; Pl.: die Geräusche `[AD, V1, SI]`
+  - Das Geräusch des Regens auf dem Fenster beruhigte ihn. `[AD]`
+- **der Gerechtigkeitssinn** — Nomen; nur Singular `[AS]`
+- **das Gericht** — Nomen; Pl.: die Gerichte `[AS]`
+  - Der Verbrecher landet vor Gericht. `[AS]`
+- **der/die Geringverdiener/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Germanistik** — Nomen; nur Singular `[V2]`
+- **der Geruch** — Nomen; Pl.: die Gerüche `[AS]`
+- **der Geruchssinn** — Nomen; nur Singular `[AS]`
+- **gesamt** `[AS]`
+- **die Gesamtwiederholung** — Nomen; Pl.: die Gesamtwiederholungen `[AS]`
+- **die Geschäftsbedingungen** — Nomen; nur Plural `[AS]`
+- **der Geschäftsbericht** — Nomen; Pl.: die Geschäftsberichte `[SI]`
+- **die Geschäftsbeziehung** — Nomen; Pl.: die Geschäftsbeziehungen `[AS]`
+- **der/die Geschäftsführer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Geschäftsidee** — Nomen; Pl.: die Geschäftsideen `[V2]`
+- **die Geschäftsleitung** — Nomen; Pl.: die Geschäftsleitungen `[AS]`
+- **das Geschäftsmodell** — Nomen; Pl.: die Geschäftsmodelle `[V2, AS]`
+- **die Geschäftsverhandlung** — Nomen; Pl.: die Geschäftsverhandlungen `[AS]`
+- **das Geschehen** — Nomen; nur Singular `[SI]`
+- **das Geschick** — Nomen; Pl.: die Geschicke `[AS]`
+  - handwerkliches Geschick `[AS]`
+- **der Geschmack** — Nomen; Pl.: die Geschmäcker `[SI]`
+  - denselben Geschmack haben `[SI]`
+- **das Geschrei** — Nomen; nur Singular `[V2]`
+- **geschützt** `[AS]`
+- **gesellig** `[AD, V1]`
+  - Ein geselliger Abend ist ein fröhlicher Abend mit netten Menschen. `[AD]`
+- **die Gesellschaftskritik** — Nomen; nur Singular `[AS]`
+- **die Gesetzesreform** — Nomen; Pl.: die Gesetzesreformen `[AS]`
+- **gesetzlich** `[AD, AS]`
+  - Es gibt gesetzliche Regelungen für den Mindestlohn in Deutschland. `[AD]`
+- **gesetzt sein** `[AD]`
+  - „Die Maßnahme ist gesetzt“ bedeutet, dass die Maßnahme beschlossen ist und nicht mehr verändert wird. `[AD]`
+- **das Gesicht** — Nomen; Pl.: die Gesichter `[V1]`
+- **der Gesichtsausdruck** — Nomen; Pl.: die Gesichtsausdrücke `[AD]`
+  - An der Körperhaltung und dem Gesichtsausdruck kann man die Gefühle eines Menschen erkennen. `[AD]`
+- **das Gespräch mit + Dat.** — Nomen; Pl.: die Gespräche `[V1]`
+- **die Gesprächsrunde** — Nomen; Pl.: die Gesprächsrunden `[V2, SI]`
+- **gestalten** `[AD, V1, SI, AS]`
+  - Sie gestaltete ihr Wohnzimmer mit hellen Farben und dunklen Möbeln. `[AD]`
+- **die Gestaltung** — Nomen; Pl.: die Gestaltungen `[SI]`
+- **gestatten** `[AD]`
+  - Der Gebrauch von Handys ist in Prüfungen nicht gestattet. `[AD]`
+- **die Geste** — Nomen; Pl.: die Gesten `[SI, AS]`
+- **gestehen** — Verb; Präteritum: gestand; Perfekt: hat gestanden `[AS]`
+  - eine Tat gestehen `[AS]`
+- **das Gestein** — Nomen; Pl.: die Gesteine `[AD]`
+  - Unter dem Haus befindet sich festes Gestein. `[AD]`
+- **gestellt werden** `[SI]`
+- **die Gestik** — Nomen; nur Singular `[AD, V2]`
+  - Bewegungen der Hände beim Sprechen bezeichnet man als Gestik. `[AD]`
+- **gestresst von + Dat.** `[AS]`
+- **gesundheitlich** `[AS]`
+- **gesundheitsfördernd** `[AS]`
+- **das Gesundheitsgerät** — Nomen; Pl.: die Gesundheitsgeräte `[AS]`
+  - mobile Gesundheitsgeräte `[AS]`
+- **geteilt in + Dat.** `[AS]`
+  - geteilter Meinung sein `[AS]`
+- **das Getreide** — Nomen; Pl.: die Getreide `[AS]`
+- **das Gewächshaus** — Nomen; Pl.: die Gewächshäuser `[AD, V2]`
+  - In einem Gewächshaus kann man Obst und Gemüse anbauen, das viel Wärme braucht. `[AD]`
+- **gewährleisten** `[AD]`
+  - Die Gesetze sollen die Rechte der Bürgerinnen und Bürger gewährleisten. `[AD]`
+- **die Gewalt** — Nomen; Pl.: die Gewalten `[AS]`
+- **der Gewaltübergriff** — Nomen; Pl.: die Gewaltübergriffe `[AS]`
+- **das Gewässer** — Nomen; Pl.: die Gewässer `[AD]`
+  - Meere, Seen, Flüsse und Bäche sind Gewässer. `[AD]`
+- **das Gewerbe** — Nomen; Pl.: die Gewerbe `[AD]`
+  - Wenn jemand ein Gewerbe betreibt, dann arbeitet er selbstständig und kann seine eigenen Visionen umsetzen. `[AD]`
+- **die Gewerkschaft** — Nomen; Pl.: die Gewerkschaften `[AD, AS]`
+  - Die Gewerkschaft kümmert sich um soziale und wirtschaftliche Interessen von Arbeitnehmern und Arbeitnehmerinnen. `[AD]`
+- **gewillt sein** `[AD]`
+  - Ich bin nicht gewillt, die Arbeit des Kollegen auch noch zu übernehmen. `[AD]`
+- **der/die Gewinner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **gewiss** `[V1]`
+- **das Gewissen** — Nomen; nur Singular `[SI, AS]`
+  - nach bestem Wissen und Gewissen `[AS]`
+- **gewittern** `[AS]`
+- **die Gewohnheit** — Nomen; Pl.: die Gewohnheiten `[AS]`
+- **gewohnt sein** `[AS]`
+- **gezeichnet sein** `[AS]`
+- **gezielt** `[V1]`
+- **das Gezwitscher** — Nomen; nur Singular `[V2]`
+- **gierig** `[AD]`
+  - Der Hund schnappte gierig nach dem Futter. `[AD]`
+  - Sie ist geldgierig und denkt nur an ihren Vorteil. `[AD]`
+- **die Gießkanne** — Nomen; Pl.: die Gießkannen `[AS]`
+- **die Giraffe** — Nomen; Pl.: die Giraffen `[AS]`
+- **das Gitter** — Nomen; Pl.: die Gitter `[AS]`
+- **glänzen** `[V2, AS]`
+- **der Glaseinsatz** — Nomen; Pl.: die Glaseinsätze `[AS]`
+- **die Glaserlehre** — Nomen; Pl.: die Glaserlehren `[AS]`
+- **das Glashaus** — Nomen; Pl.: die Glashäuser `[V1, AS]`
+- **glaubhaft** `[AS]`
+- **gläubig** `[AS]`
+- **glaubwürdig für + Akk.** `[AS]`
+- **die/der Gleichaltrige** — Nomen; Pl.: die Gleichaltrigen `[SI]`
+- **gleichberechtigt** `[AS]`
+- **gleichermaßen** `[AD, AS]`
+  - Wenn man als Team zusammenarbeitet, kann man gleichermaßen vom Erfolg profitieren. `[AD]`
+- **gleichgesinnt** `[AD]`
+  - Sie lernten Leute kennen, die ihr gleichgesinnt waren und die gleichen Ziele verfolgten. `[AD]`
+- **das Gleichgewicht** — Nomen; Pl.: die Gleichgewichte `[AD, SI]`
+  - Sie verlor das Gleichgewicht und fiel hin. `[AD]`
+  - Empfindliche Ökosysteme geraten schnell aus dem Gleichgewicht. `[AD]`
+- **gleichnamig** `[SI]`
+- **gliedern in + Dat.** `[AS]`
+- **die Gliederung** — Nomen; Pl.: die Gliederungen `[AD, SI]`
+  - Die Gliederung des Textes ist sehr gut gelungen, denn man kann der Argumentation gut folgen. `[AD]`
+- **global** `[AS]`
+- **global ↔ lokal** `[AD]`
+  - Globaler Handel erstreckt sich über die ganze Welt. `[AD]`
+- **die Globalisierung** — Nomen `[AD]`
+  - Mit dem Begriff der Globalisierung ist die weltweite Verflechtung zwischen Privatpersonen, Unternehmen und Regierungen gemeint. `[AD]`
+- **die Glocke** — Nomen; Pl.: die Glocke `[V2]`
+- **glücklicherweise** `[AD]`
+  - Glücklicherweise fand jemand ihre Schlüssel und brachte sie ihr zurück. `[AD]`
+- **der Goldbarren** — Nomen; Pl.: die Goldbarren `[AS]`
+- **golden** `[AS]`
+- **gönnen** `[AS]`
+- **das Grab** — Nomen; Pl.: die Gräber `[AS]`
+- **das Graffiti** — Nomen; Pl.: die Graffitis `[AS]`
+- **die Grafik** — Nomen; Pl.: die Grafiken `[SI]`
+- **der Grafikdesigner** — Nomen; Pl.: die Grafikdesigner; weibl. Form: die Grafikdesignerin, -nen `[V2]`
+- **der/die Grafiker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **grafisch** `[AS]`
+- **die Grauzone** — Nomen; Pl.: die Grauzonen `[V2]`
+- **die Gravitation** — Nomen; nur Singular `[AS]`
+- **greifbar** `[AD]`
+  - Elektronische Zahlungsmittel sind nicht greifbar. `[AD]`
+  - Die Mitarbeiterin hatte deutlich erkennbare, also greifbare Vorteile in ihrer Rolle. `[AD]`
+- **greifen zu** — Verb; Präteritum: griff zu / griff; Perfekt: hat zugegriffen / hat gegriffen `[SI, AS]`
+  - nach einer Lüge greifen `[AS]`
+- **die Grenze** — Nomen; Pl.: die Grenzen `[V1, AS]`
+  - eine Grenze ziehen `[AS]`
+  - jmd. Grenzen setzen `[AS]`
+- **das Grenzgebiet** — Nomen; Pl.: die Grenzgebiete `[AS]`
+- **die Grenzkontrolle** — Nomen; Pl.: die Grenzkontrollen `[AS]`
+- **die Grenzöffnung** — Nomen; nur Singular `[AS]`
+- **der/die Grenzsoldat/in** — Nomen; Pl.: die Grenzsoldaten/nen `[AS]`
+- **der Griff** — Nomen; Pl.: die Griffe `[V1, AS]`
+  - etw./jmd. fest im Griff haben `[AS]`
+- **grillieren** — Verb; schweizerisch `[SI]`
+- **der/die Grillmeister/in** — Nomen; Pl.: -/-nen `[AS]`
+- **grinsen** `[V1]`
+- **grob** `[AD]`
+  - Er fasste ihn so grob an, dass er blaue Flecken bekam. `[AD]`
+  - Man sollte den Text zuerst einmal grob lesen, also nur überfliegen. `[AD]`
+- **der Groll** — Nomen; Pl.: die Grolle `[AS]`
+- **gross werden CH** — Verb; Präsens: wird gross; Präteritum: wurde gross; Perfekt: ist gross geworden `[V2]`
+- **großartig** `[V1, SI]`
+- **großformatig** `[AS]`
+- **der Großkonzern** — Nomen; Pl.: die Großkonzerne `[AD]`
+  - Ein Großkonzern hat mindestens 500 Mitarbeiter und Mitarbeiter innen oder einen Umsatz von über 50 Millionen Euro jährlich. `[AD]`
+- **die Großleinwand** — Nomen; Pl.: die Großleinwände `[SI]`
+- **das Großraumbüro** — Nomen; Pl.: die Großraumbüros `[AS]`
+- **die Großstadt** — Nomen; Pl.: die Großstädte `[V1]`
+- **großteils** `[AS]`
+- **grübeln über + Dat.** `[AS]`
+- **das Grün** — Nomen; Pl.: die Grüns `[V2]`
+- **der Grund für + Akk.** — Nomen; Pl.: die Gründe `[V1]`
+- **der/die Gründer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Grundlage** — Nomen; Pl.: die Grundlagen `[AD, SI, AS]`
+  - Eine gute Ernährung ist die Grundlage eines gesunden Lebens. `[AD]`
+- **gründlich** `[AS]`
+- **das Grundrecht** — Nomen; Pl.: die Grundrechte `[AD]`
+  - Der Schutz der Menschenwürde ist ein Grundrecht. `[AD]`
+- **grundsätzlich** `[AD, V1, SI, AS]`
+  - Sie ist grundsätzlich gut vorbereitet, wenn sie eine Rede hält. `[AD]`
+- **das Grundstück** — Nomen; Pl.: die Grundstücke `[AD, SI]`
+  - Er kaufte ein Grundstück und baute ein Haus darauf. `[AD]`
+- **die Gründung** — Nomen; Pl.: die Gründungen `[AS]`
+- **die Grundvoraussetzung** — Nomen; Pl.: die Grundvoraussetzungen `[AS]`
+- **das Grundwasser** — Nomen; nur Singular `[AS]`
+- **grünes Licht geben** `[V2]`
+- **die Grünfläche** — Nomen; Pl.: die Grünflächen `[V2]`
+- **gruselig** `[SI]`
+- **die Gunst** — Nomen; Pl.: die Günste `[AS]`
+- **das Gut** — Nomen; Pl.: die Güter `[AD]`
+  - Bildung ist in jedem Land ein hohes Gut. `[AD]`
+  - Auf dem Gut werden verschiedene Getreidesorten mit traditionellen Landwirtschaftsmethoden angebaut. `[AD]`
+- **gut/schlecht ankommen** — Verb; Präteritum: kam an; Perfekt: ist angekommen `[SI]`
+- **gut/schlecht ausgehen** — Verb; Präteritum: ging aus; Perfekt: ist ausgegangen `[SI]`
+- **gutbürgerlich** `[SI]`
+- **gütig** `[AS]`
+- **der Gutschein** — Nomen; Pl.: die Gutscheine `[SI]`
+- **guttun** `[V2]`
+- **die Gymnastik** — Nomen; nur Singular `[AS]`
+
+## H
+
+- **haben** — Verb; Präteritum: hatte; Perfekt: hat gehabt `[AS]`
+  - zur Verfügung haben `[AS]`
+- **der Hacker** — Nomen; Pl.: die Hacker `[AD]`
+  - Ein Hacker dringt illegal in ein Computersystem ein. `[AD]`
+- **die Haftung** — Nomen `[AD]`
+  - Die Firma übernimmt keine Haftung für Schäden, wenn man das Gerät falsch benutzt. `[AD]`
+- **hageln** `[AS]`
+- **der Hai** — Nomen; Pl.: die Haie `[AS]`
+- **halbieren** — Verb `[AD]`
+  - Der Umsatz halbierte sich von 100.000 auf 50.000 Euro. `[AD]`
+- **die Hälfte** — Nomen; Pl.: die Hälften `[SI]`
+- **Hals über Kopf** `[SI]`
+- **halten** — Verb; Präteritum: hielt; Perfekt: hat gehalten `[AS]`
+  - Mittagsschlaf halten `[AS]`
+- **halten für** `[V1]`
+- **halten für/von** — Verb; Vokalwechsel a→ä `[AD]`
+  - Wer sich nicht an Gesetze hält, muss ins Gefängnis. `[AD]`
+  - Ich halte sie für eine gute Politikerin, ich halte viel von ihr. `[AD]`
+- **halten von / für** — Verb; Vokalwechsel a→ä `[AD]`
+  - Er hält nichts von seinem neuen Kollegen, denn er hält ihn für unqualifiziert. `[AD]`
+- **die Haltung** — Nomen; Pl.: die Haltungen `[SI, AS]`
+- **die Handbewegung** — Nomen; Pl.: die Handbewegungen `[AS]`
+- **die Handelsbeziehung** — Nomen; Pl.: die Handelsbeziehungen `[AS]`
+- **die Handelskette** — Nomen; Pl.: die Handelsketten `[AD]`
+  - Eine Handelskette beschreibt den Weg eines Produktes vom Erzeuger bis zum Verbraucher. `[AD]`
+- **die Handelsschule** — Nomen; Pl.: die Handelsschulen `[AS]`
+- **das Handelsunternehmen** — Nomen; Pl.: die Handelsunternehmen `[AS]`
+- **die Handfläche** — Nomen; Pl.: die Handflächen `[AS]`
+- **handlich** `[AD]`
+  - Der Laptop ist so handlich, dass er in jeden Rucksack passt. `[AD]`
+- **die Handlung** — Nomen; Pl.: die Handlungen `[AD, V2]`
+  - Seine Handlungen waren so irrational, dass niemand verstand, was er wollte. `[AD]`
+  - Die Handlung des Films dreht sich um einen Detektiv, der einen mysteriösen Mordfall lösen muss. `[AD]`
+- **handlungsarm** `[SI]`
+- **die Handlungsempfehlung** — Nomen; Pl.: die Handlungsempfehlungen `[V2]`
+- **das Handwerk** — Nomen; nur Singular `[AD, AS]`
+  - Zum Handwerk gehören z. B. Tischlereien und Bäckereien. `[AD]`
+- **handwerklich** `[AS]`
+- **der Handyvertrag** — Nomen; Pl.: die Handyverträge `[AS]`
+- **der Hang** — Nomen; Pl.: die Hänge `[V2]`
+- **hängen** — Verb; Präteritum: hing; Perfekt: hat gehangen `[AS]`
+  - den Job an den Nagel hängen `[AS]`
+  - an den Lippen hängen `[AS]`
+- **harmlos** `[AD, SI]`
+  - Sie sagte, ihr Hund sei harmlos, aber er sah sehr gefährlich aus. `[AD]`
+- **die Harmonie** — Nomen; Pl.: die Harmonien; in dieser Bedeutung nur Sg. `[V2, SI]`
+- **harmonisch** `[V1]`
+- **die Härte** — Nomen; nur Singular `[SI, AS]`
+- **hartnäckig** `[V2]`
+- **der Hass** — Nomen; nur Singular `[V2]`
+- **die Hauptattraktion** — Nomen; Pl.: die Hauptattraktionen `[AS]`
+- **hauptberuflich** `[AS]`
+- **die Hauptfigur** — Nomen; Pl.: die Hauptfiguren `[AS]`
+- **die Haupthandlung** — Nomen; nur Singular `[AS]`
+- **das Hauptmotiv** — Nomen; Pl.: die Hauptmotive `[SI]`
+- **die Hauptrolle** — Nomen; Pl.: die Hauptrollen `[AS]`
+- **die Hauptsache** — Nomen; Pl.: die Hauptsachen `[V1]`
+- **hauptsächlich** `[AS]`
+- **das Hauptthema** — Nomen; Pl.: die Hauptthemathemen `[AS]`
+- **die Hauptverkehrsader** — Nomen; Pl.: die Hauptverkehrsadern `[SI]`
+- **das Hauptwerk** — Nomen; Pl.: die Hauptwerke `[AS]`
+- **die Hausarbeit** — Nomen; Pl.: die Hausarbeiten `[V2, SI]`
+- **der Hausarzt** — Nomen; Pl.: die Hausärzte `[AS]`
+- **das Haushaltsgerät** — Nomen; Pl.: die Haushaltsgeräte `[V1]`
+- **der Hausrat** — Nomen; nur Singular `[AS]`
+- **das Hausverbot** — Nomen; Pl.: die Hausverbote `[AS]`
+- **die Hausverwaltung** — Nomen; Pl.: die Hausverwaltungen `[AS]`
+- **die Hautcreme** — Nomen; Pl.: die Hautcremes `[AS]`
+- **die Hautfarbe** — Nomen; Pl.: die Hautfarben `[V2]`
+- **heben** — Verb; Präteritum: hob; Perfekt: hat gehoben `[AS]`
+  - Der Brustkorb hebt sich beim Atmen. `[AS]`
+- **heftig** `[AD]`
+  - Die Diskussion war laut und heftig, alle schrien sich gegenseitig an. `[AD]`
+- **heikel** `[V2]`
+- **heilen** `[AD, SI]`
+  - Die Ärztin heilte die Krankheit mit Salben und Tabletten. `[AD]`
+  - Die Wunde ist durch die Salben schnell geheilt. `[AD]`
+- **die Heilkunde** — Nomen; nur Singular `[SI]`
+- **das Heilmittel** — Nomen; Pl.: die Heilmittel `[SI]`
+- **der Heilpraktiker** — Nomen; Pl.: die Heilpraktiker `[SI]`
+- **die Heilung** — Nomen; Pl.: die Heilungen `[V2]`
+- **die Heimat** — Nomen; nur Singular `[V1]`
+- **heimisch** `[AD, AS]`
+  - Heimische Früchte haben sich dem Klima angepasst. `[AD]`
+  - Er fühlte sich schnell heimisch in dem neuen Land. `[AD]`
+- **sich heimisch fühlen** — Verb; reflexiv `[V1]`
+- **der Heiratsantrag** — Nomen; Pl.: die Heiratsanträge `[V1]`
+- **heiter** `[V2, AS]`
+  - aus heiterem Himmel `[AS]`
+- **hektisch** `[AS]`
+- **der/die Helfer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **hellauf** `[V1]`
+- **der Helm** — Nomen; Pl.: die Helme `[V2]`
+- **hemmen** `[AS]`
+- **heranführen an + Akk.** `[AS]`
+- **die/der Heranwachsende** — Nomen; Pl.: die Heranwachsenden `[SI]`
+- **heraus|arbeiten** — Verb; trennbar `[V1]`
+- **heraus|filtern** — Verb; trennbar `[V1, SI]`
+- **die Herausforderung** — Nomen; Pl.: die Herausforderungen `[AD, SI, AS]`
+  - Die DSH-Prüfung ist eine große Herausforderung. `[AD]`
+- **heraus|ziehen** — Verb; trennbar `[AD]`
+  - Er zog ein Taschentuch aus seiner Tasche heraus. `[AD]`
+- **die Herkunft** — Nomen; nur Singular `[SI]`
+- **herrschen** `[AD, V2]`
+  - Die Königin herrschte 30 Jahre über ihr Land. `[AD]`
+  - Während des Essens herrschte Schweigen. `[AD]`
+- **her|stellen** — Verb; trennbar `[V1, AS]`
+- **(herum)hüpfen** `[SI]`
+- **herum|probieren** — Verb; trennbar `[V2]`
+- **sich herum|schlagen mit + Dat.** — Verb; trennbar; reflexiv; Präteritum: schlug sich herum; Perfekt: hat sich herumgeschlagen `[AS]`
+- **sich herum|sprechen** — Verb; trennbar; reflexiv; Vokalwechsel e→i `[AD]`
+  - Dass sie einen Unfall gehabt hatte, sprach sich schnell in der Familie herum. `[AD]`
+- **heruntergekommen** `[SI]`
+- **hervorragend** `[V1, SI, AS]`
+- **das Herz** — Nomen; Pl.: die Herzen `[V2, AS]`
+  - jmd. ins Herz schließen `[AS]`
+- **das Herz ausschütten** — Nomen `[SI]`
+- **der Herzenswunsch** — Nomen; Pl.: die Herzenswünsche `[AS]`
+- **die Herzfrequenz** — Nomen; Pl.: die Herzfrequenzen `[AS]`
+- **der Herzinfarkt** — Nomen; Pl.: die Herzinfarkte `[AS]`
+- **das Herzproblem** — Nomen; Pl.: die Herzprobleme `[AS]`
+- **hetzen** `[V1]`
+- **heulen** — umgangssprachlich `[AD]`
+  - Kleine Kinder heulen oft, wenn sie keine Süßigkeiten bekommen. `[AD]`
+- **heutzutage** `[V1]`
+- **die Hierarchie** — Nomen; Pl.: die Hierarchien `[AD, V1]`
+  - In der Firma gibt es eine strenge Hierarchie und niemand diskutiert mit dem Chef. `[AD]`
+- **die Hieroglyphe** — Nomen; Pl.: die Hieroglyphen `[AS]`
+- **hierzulande** `[SI, AS]`
+- **das Highlight** — Nomen; Pl.: die Highlights `[V2, AS]`
+- **hilflos** `[V2]`
+- **hilfreich bei + Dat.** `[AS]`
+- **das Hilfsangebot** — Nomen; Pl.: die Hilfsangebote `[V2]`
+- **hilfsbereit** `[SI]`
+- **die Hilfsbereitschaft** — Nomen; nur Singular `[AS]`
+- **das Hilfsmittel** — Nomen; Pl.: die Hilfsmittel `[SI]`
+- **die Hilfsorganisation** — Nomen; Pl.: die Hilfsorganisationen `[AS]`
+- **der Himmel** — Nomen; Pl.: die Himmel `[AS]`
+  - aus heiterem Himmel `[AS]`
+  - das Blaue vom Himmel versprechen `[AS]`
+- **hin und wieder** `[V1]`
+- **hin- und hergerissen sein** `[SI]`
+- **hinauf|gehen** — Verb; trennbar; Präsens: geht hinauf; Präteritum: ging hinauf; Perfekt: ist hinaufgegangen `[V1]`
+- **hinauf|laufen** — Verb; trennbar; Präsens: läuft hinauf; Präteritum: lief hinauf; Perfekt: ist hinaufgelaufen `[V1]`
+- **hinaus|tragen** — Verb; trennbar; Präteritum: trug hinaus; Perfekt: hat hinausgetragen `[AS]`
+  - einen Namen in die Welt hinaustragen `[AS]`
+- **hinauszögern** `[AS]`
+- **sich hinein|versetzen** — Verb; trennbar; reflexiv `[V2]`
+- **hingegen** — Hauptsatz- Konnektor, adversativ `[V1]`
+- **hin|gehören** — Verb; trennbar `[V1]`
+- **hingezogen zu** `[AD]`
+  - Er fühlte sich stark zu ihr hingezogen und verliebte sich bald in sie. `[AD]`
+- **hinhören** `[AS]`
+- **hin|kriegen** — Verb; trennbar; umgangssprachlich `[V1]`
+- **hin|nehmen** — Verb; trennbar; Präteritum: nahm hin; Perfekt: hat hingenommen `[AS]`
+- **hin|richten** — Verb; trennbar `[V2]`
+- **hin|sehen** — Verb; trennbar; Präteritum: sah hin; Perfekt: hat hingesehen `[AS]`
+- **die Hinsicht** — Nomen; Pl.: die Hinsichten `[SI]`
+  - in Hinsicht auf (+ Akk.) `[SI]`
+- **hinsichtlich + Gen.** `[AD]`
+  - Hinsichtlich der technischen Störungen haben wir noch keine neuen Informationen. `[AD]`
+- **hinterfragen** `[V1, V2]`
+- **der Hintergrund** — Nomen; Pl.: die Hintergründe `[V1, SI]`
+- **hinterherhinken** `[AS]`
+  - Viele Unternehmen hinken der Digitalisierung hinterher. `[AS]`
+- **der Hinterhof** — Nomen; Pl.: die Hinterhöfe `[AS]`
+- **hinterlassen** — Verb; Präteritum: hinterließ; Perfekt: hat hinterlassen `[SI, AS]`
+- **hinund hergerissen sein** `[V1]`
+- **hinunter|gehen** — Verb; trennbar; Präsens: geht hinunter; Präteritum: ging hinunter; Perfekt: ist hinuntergegangen `[V1]`
+- **hinunter|laufen** — Verb; trennbar; Präsens: läuft hinunter; Präteritum: lief hinunter; Perfekt: ist hinuntergelaufen `[V1]`
+- **der Hinweis** — Nomen; Pl.: die Hinweise `[V2, AS]`
+- **hin|weisen auf + Akk.** — Verb; trennbar; Präteritum: wies hin; Perfekt: hat hingewiesen `[SI]`
+- **hinzu|fügen** — Verb; trennbar `[V1]`
+- **hinzu|kommen** — Verb; trennbar; Präsens: kommt hinzu; Präteritum: kam hinzu; Perfekt: ist hinzugekommen `[V1]`
+- **das Hirn** — Nomen; Pl.: die Hirne `[AS]`
+- **der Hirnschaden** — Nomen; Pl.: die Hirnschäden `[AS]`
+- **hitzig** `[AS]`
+- **das Hoch** — Nomen; Pl.: die Hochs `[V1, AS]`
+  - Ein Hoch auf uns! `[AS]`
+- **das Hochhaus** — Nomen; Pl.: die Hochhäuser `[V2]`
+- **hoch|laden** — Verb; trennbar; Vokalwechsel a→ä `[AD]`
+  - Er lud alle seine Bilder auf den Server hoch. `[AD]`
+- **die Hochschulreife** — Nomen; nur Singular `[AS]`
+- **die Hochtechnologie** — Nomen; Pl.: die Hochtechnologien `[AS]`
+- **hochwertig** `[AD]`
+  - Ein hochwertiges Produkt hält viele Jahre und geht nicht so schnell kaputt. `[AD]`
+- **hofieren** — Verb `[AS]`
+- **die Höflichkeit** — Nomen; Pl.: die Höflichkeiten `[AS]`
+- **das Hofzeremoniell** — Nomen; Pl.: die Hofzeremonielle `[AS]`
+- **der Höhepunkt** — Nomen; Pl.: die Höhepunkte `[AS]`
+- **holen** `[AS]`
+  - sich Rat holen `[AS]`
+- **die Holzplatte** — Nomen; Pl.: die Holzplatten `[AS]`
+- **die Holztür** — Nomen; Pl.: die Holztüren `[AS]`
+- **das Homeoffice** — Nomen; Pl.: die Homeoffices `[AD, V2]`
+  - Homeoffice bedeutet, dass man von zu Hause aus arbeitet. `[AD]`
+- **die Hommage an + Akk.** — Nomen `[AS]`
+- **die Homöopathie** — Nomen; nur Singular `[SI]`
+- **die Honorarprofessur** — Nomen; Pl.: die Honorarprofessuren `[AS]`
+- **das Hörbuch** — Nomen; Pl.: die Hörbücher `[V1]`
+- **hören von + Dat.** `[V2]`
+- **der Horizont** — Nomen; Pl.: die Horizonte `[AS]`
+  - den Horizont erweitern `[AS]`
+- **das Hormon** — Nomen; Pl.: die Hormone `[AD]`
+  - Unser Gehirn steuert den Körper mithilfe von Hormonen. `[AD]`
+- **der Horrorfilm** — Nomen; Pl.: die Horrorfilme `[SI]`
+- **der Hörsaal** — Nomen; Pl.: die Hörsaäle `[SI]`
+- **das Hörspiel** — Nomen; Pl.: die Hörspiele `[AD, AS]`
+  - Ein Hörspiel ist eine Geschichte, die von mehreren Leuten vorgelesen wird. `[AD]`
+- **die Hosentasche** — Nomen; Pl.: die Hosentaschen `[AS]`
+- **die Hospitation** — Nomen; Pl.: die Hospitationen `[SI]`
+- **humorvoll** `[SI]`
+- **die Hundehütte** — Nomen; Pl.: die Hundehütten `[AS]`
+- **die Hürde** — Nomen; Pl.: die Hürden `[AD, SI]`
+  - Das Pferd sprang problemlos über die Hürden. `[AD]`
+  - Auf dem Weg zu seinem Traumjob musste er viele Hürden überwinden. `[AD]`
+
+## I
+
+- **die Ich-Botschaft** — Nomen; Pl.: die Ich-Botschaften `[AS]`
+- **der/die Ich-Erzähler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Idee** — Nomen; Pl.: die Ideen `[V1]`
+- **die Identifikation** — Nomen; kein Plural `[AD]`
+  - Die Identifikation des Mannes war schwierig, er hatte keinen Pass. `[AD]`
+- **sich identifizieren** — Verb; reflexiv `[AD, SI]`
+  - Sie identifizierte sich mit den Protesten und unterstützte sie sehr. `[AD]`
+- **die Identität** — Nomen; Pl.: die Identitäten `[V2, AS]`
+- **der/die Idiot/in** — Nomen; Pl.: die Idioten/nen `[AS]`
+- **ignorieren** — Verb `[AS]`
+- **im Gegensatz zu + Dat.** — Präp., adversativ `[V1]`
+- **im Grunde genommen** `[AD]`
+  - Die Partei spielte im Grunde genommen bei den letzten Wahlen überhaupt keine Rolle. `[AD]`
+- **im Nachhinein** `[AD]`
+- **im Prinzip** `[AD]`
+  - Im Prinzip wollen alle Menschen nur glücklich sein. `[AD]`
+- **im Rahmen** `[AD]`
+  - Im Rahmen der gesetzlichen Vorgaben ist man zur Mehrarbeit verpflichtet. `[AD]`
+  - Die Diskussionen fanden im Rahmen von Workshops statt. `[AD]`
+- **im Rennen liegen** `[AD]`
+  - Das Pferd lag gut im Rennen und kam als zweites ins Ziel. `[AD]`
+- **im Trend liegen** — Verb; Präteritum: lag; Perfekt: hat gelegen `[SI]`
+- **im Übrigen** `[AD]`
+  - Im Übrigen bin ich auch der Meinung, dass diese Reform sinnvoll ist. `[AD]`
+- **im Voraus** `[AD]`
+  - Sag mir bitte zwei Tage im Voraus Bescheid, wann du kommst, damit ich mich darauf einstellen kann. `[AD]`
+- **im Vordergrund stehen** `[AD]`
+  - Bei der Diskussion sollte das Wohl der Kinder im Vordergrund stehen. `[AD]`
+- **das Image** — Nomen; Pl.: die Images `[V1]`
+- **der Imbissstand** — Nomen; Pl.: die Imbissstände `[SI]`
+- **imitieren** — Verb `[AD, SI]`
+  - Das Kind imitierte seine Mutter und saß genauso wie sie. `[AD]`
+- **immerwährend** `[AS]`
+- **die Immobilie** — Nomen; Pl.: die Immobilien `[AS]`
+- **das Immunsystem** — Nomen; Pl.: die Immunsysteme `[V2, AS]`
+- **das Implantat** — Nomen; Pl.: die Implantate `[AD]`
+  - Nachdem sein Zahn gezogen war, setzte ihm die Zahnärztin ein Implantat ein. `[AD]`
+- **implantieren** — Verb `[AD]`
+  - Ihm wurde eine neue Niere implantiert. `[AD]`
+- **importieren** — Verb `[AD, AS]`
+  - Mangos werden nach Deutschland importiert, denn hier ist es für Mangobäume zu kalt. `[AD]`
+  - Wenn du auf „Importieren“ klickst, kannst du die Datei in diesem Programm öffnen. `[AD]`
+- **imposant** `[AS]`
+- **der Impuls** — Nomen; Pl.: die Impulse `[AD]`
+  - Durch das Gespräch mit ihrer Professorin bekam sie neue Impulse für ihre Doktorarbeit. `[AD]`
+- **imstande sein** `[AD]`
+  - Er ist nicht imstande, selbst zu programmieren, aber zum Glück gibt es eine App für sein Problem. `[AD]`
+- **in Auftrag geben** `[AD]`
+  - Die Studie wurde vom Ministerium in Auftrag gegeben. `[AD]`
+- **in Betrieb nehmen** `[AD]`
+  - Das Gerät darf nur in Betrieb genommen werden, wenn es unbeschädigt ist. `[AD]`
+- **in den Fokus stellen** `[AD]`
+  - Wir müssen Kinderrechte noch mehr in den politischen Fokus stellen. `[AD]`
+- **in der Hand sein** `[AD]`
+  - Das Geld ist noch in der Hand der Bankräuber. `[AD]`
+- **in der Lage sein** `[AD]`
+  - Er war nicht in der Lage zu arbeiten, so krank war er. `[AD]`
+- **in der Regel** `[SI]`
+- **in der Tat** `[V1]`
+- **in die Irre führen** `[SI]`
+- **in die Länge ziehen** `[AD]`
+  - Die vielen Nachfragen und Kommentare zogen das Meeting in die Länge. `[AD]`
+- **in festen Händen sein** `[SI]`
+- **in Haft sitzen** `[AD]`
+  - Wer in Haft sitzt, muss eine Gefängnisstrafe absitzen. `[AD]`
+- **in Klammern** `[AD]`
+  - Man kann zusätzliche Informationen (zum Beispiel Jahreszahlen) in Klammern ergänzen. `[AD]`
+- **in Kontakt bleiben** — Verb; Präsens: bleibt; Präteritum: blieb; Perfekt: ist geblieben `[V1]`
+- **in Umlauf bringen** `[AD]`
+  - Die Regierung brachte neues Geld in Umlauf. `[AD]`
+- **in vollem Gange sein** `[SI]`
+- **inakzeptabel** `[AD]`
+- **der Inbegriff** — Nomen; Pl.: die Inbegriffe `[AS]`
+  - als Inbegriff von etw. gelten `[AS]`
+- **inbegriffen sein** `[SI]`
+- **die Inbetriebnahme** — Nomen; Pl.: die Inbetriebnahmen `[AD]`
+  - Vor der Inbetriebnahme eines neuen Produktes sollte man die Bedienungsanleitung gründlich lesen. `[AD]`
+- **der Indie-Pop** — Nomen; nur Singular `[AS]`
+- **individuell** `[AD]`
+  - Wie viel jeder arbeiten möchte, ist sehr individuell. `[AD]`
+- **das Individuum** — Nomen; Pl.: die Individuen `[AD]`
+  - Ich bin ein Individuum und habe eigene Wünsche und Vorstellungen. `[AD]`
+- **die Industrialisierung** — Nomen; Pl.: die Industrialisierungen `[AD]`
+  - Die Industrialisierung führte zu Revolutionen in der Arbeitswelt. `[AD]`
+- **industriell** `[AD]`
+  - Die Herstellung von Tomatenmark erfolgt heute industriell und nicht mehr per Hand. `[AD]`
+- **der Industriestaat** — Nomen; Pl.: die Industriestaaten `[AD]`
+  - Ein Industriestaat verfügt über eine weit entwickelte Industrie und Wirtschaft. `[AD]`
+- **die Infektion** — Nomen; Pl.: die Infektionen `[SI]`
+- **die Inflation** — Nomen; Pl.: die Inflationen `[V2]`
+- **infolge** `[AS]`
+- **der/die Informant/in** — Nomen; Pl.: die Informanten/nen `[AS]`
+- **die Informatik** — Nomen; nur Singular `[AS]`
+- **der/die Informatiker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Informationsbeschaffung** — Nomen; nur Singular `[AS]`
+- **das Informationsmaterial** — Nomen; Pl.: die Informationsmaterialien `[V2, AS]`
+- **informativ** `[AS]`
+- **infrage kommen** — Verb; Präteritum: kam infrage; Perfekt: ist infrage gekommen `[AS]`
+- **infrage kommen für** — Verb; Präteritum: kam; Perfekt: ist gekommen `[SI]`
+- **infrage stellen** `[AD]`
+  - Er stellte den Sinn des Projekts infrage und wollte es lieber beenden. `[AD]`
+- **die Infrastruktur** — Nomen; Pl.: die Infrastrukturen `[AD, SI, AS]`
+  - Eine gute Infrastruktur sichert Verkehrswege und die Versorgung einer Region. `[AD]`
+- **die Ingenieurwissenschaft** — Nomen; Pl.: die Ingenieurwissenschaften `[V2, AS]`
+- **inhaltlich** `[AS]`
+- **inhaltsleer** `[AS]`
+- **der Inhaltspunkt** — Nomen; Pl.: die Inhaltspunkte `[AS]`
+- **das Inhaltsverzeichnis** — Nomen; Pl.: die Inhaltsverzeichnisse `[SI]`
+- **die Initiative** — Nomen; Pl.: die Initiativen `[AS]`
+- **initiieren** — Verb `[AS]`
+- **die Injektion** — Nomen; Pl.: die Injektionen `[AD]`
+  - Bei einer Injektion verabreicht man Medikamente mit einer Spritze. `[AD]`
+- **inkognito** `[AD]`
+  - Die Königin mischte sich inkognito unter das Volk und niemand erkannte sie. `[AD]`
+- **inmitten** `[AS]`
+- **die Innenarchitektur** — Nomen; Pl.: die Innenarchitekturen `[AS]`
+- **innerlich ↔ äußerlich** `[AD]`
+  - Er wirkte ruhig, aber innerlich war er nervös und unsicher. `[AD]`
+- **die Innovation** — Nomen; Pl.: die Innovationen `[AD, AS]`
+  - Eine Innovation ist eine bedeutende Neuerung. `[AD]`
+- **der Innovationsmotor** — Nomen; Pl.: die Innovationsmotoren `[V2]`
+- **innovativ** `[AD, V2]`
+  - Die Firma war sehr innovativ und brachte viele neue Produkte auf den Markt. `[AD]`
+- **ins Abseits drängen** `[AD]`
+  - Die steigende Beliebtheit von Elektromobilität drängt Benzinautos zunehmend ins Abseits. `[AD]`
+- **ins Netz stellen** `[AD]`
+  - Die Künstlerin stellt ihre neuesten Gemälde ins Netz, damit sie online erhältlich sind. `[AD]`
+- **ins Stocken geraten** — Verb; Präteritum: geriet; Perfekt: ist geraten `[SI]`
+- **insbesondere** `[AD, AS]`
+  - Innovationen sind wichtig, insbesondere für die Wirtschaft. `[AD]`
+- **das Insekt** — Nomen; Pl.: die Insekten `[SI]`
+- **der Inserent** — Nomen; Pl.: die Inserenten `[SI]`
+- **insofern** `[V2]`
+- **die Inspiration** — Nomen; Pl.: die Inspirationen `[AS]`
+- **inspirieren** — Verb `[AD, SI]`
+  - Der Gastronom wurde von einer Rezeptidee aus Asien inspiriert. `[AD]`
+- **sich inspirieren lassen** — Verb; reflexiv `[V2]`
+- **installieren** — Verb `[AD]`
+  - Sie installierte die Apps auf ihrem Handy. `[AD]`
+- **instinktiv** `[AS]`
+- **der Instrumentenbauer** — Nomen; Pl.: die Instrumentenbauer; weibl. Form: die Instrumentenbauerin, -nen `[V1]`
+- **intakt** `[AS]`
+- **integrieren** — Verb `[AD, SI]`
+  - Zuwanderer und Zuwanderinnen sollten möglichst gut integriert werden. `[AD]`
+  - Wenn man Sport in sein Leben integriert, fühlt man sich schnell fitter und gesünder. `[AD]`
+- **intellektuell** `[AS]`
+- **der/die Intellektuelle** — Nomen; Pl.: die Intellektuellen `[AS]`
+- **die Intelligenz** — Nomen; Pl.: die Intelligenzen `[V2]`
+- **intensiv** `[SI]`
+- **interagieren mit + Dat.** — Verb `[AS]`
+- **interaktiv** `[AD]`
+  - Das interaktive Spiel fordert die Spielenden auf, Entscheidungen zu treffen und Rätsel zu lösen. `[AD]`
+- **das Interesse an + Dat.** — Nomen `[V1]`
+- **interessiert an + Dat.** `[V2]`
+- **intern ↔ extern** `[AD]`
+  - Die Firma hat eine interne Zeitung, die nur Mitarbeitende lesen können. `[AD]`
+- **das (Internet)Portal** — Nomen; Pl.: -e `[SI]`
+- **der Interneteinkauf** — Nomen; Pl.: die Interneteinkäufe `[AS]`
+- **das Internetmanagement** — Nomen; nur Singular `[AS]`
+- **das Internetportal** — Nomen; Pl.: die Internetportale `[AS]`
+- **die Internetredaktion** — Nomen; Pl.: die Internetredaktionen `[AS]`
+- **interpretieren** — Verb `[SI]`
+- **intim** `[AD]`
+  - Über intime Dinge spricht man nicht mit Fremden. `[AD]`
+- **intolerant** `[AS]`
+- **das Intro** — Nomen; Pl.: die Intros `[V1]`
+- **introvertiert** `[SI]`
+- **investieren in + Akk.** — Verb `[AD, AS]`
+  - Er hat große Summen in das Start-up investiert. `[AD]`
+- **die Investition** — Nomen; Pl.: die Investitionen `[AD, SI, AS]`
+  - Die Investition in das neue Produkt lohnte sich und sie verdiente viel Geld. `[AD]`
+- **inwiefern** `[V2]`
+- **irgendwas** `[V2]`
+- **irgendwie** `[V2]`
+- **ironisch** `[AD]`
+  - Seine Kommentare sind meistens ironisch und sollten nicht ernst genommen werden. `[AD]`
+- **irrational ↔ rational** `[AD]`
+  - Irrationale Entscheidungen kann man nicht verstehen. `[AD]`
+- **irreal** `[AS]`
+- **irrelevant** `[SI]`
+- **irren** `[AS]`
+- **irreparabel** `[AD]`
+- **irritieren** — Verb `[V2, SI]`
+- **irritierend** `[V2]`
+- **irritiert** `[V2]`
+- **der Irrtum** — Nomen; Pl.: die Irrtümer `[V1]`
+- **der Islam** — Nomen; nur Singular `[V2]`
+- **die Isolation** — Nomen; Pl.: die Isolationen `[AS]`
+- **isolieren** — Verb `[AD]`
+  - Elektrische Kabel muss man isolieren, sonst bekommt man einen Stromschlag. `[AD]`
+  - Sie isolierte sich sozial und traf niemanden mehr. `[AD]`
+- **isoliert** `[V2]`
+- **der IT-Bereich** — Nomen; Pl.: die IT-Bereich `[AS]`
+
+## J
+
+- **die Jagd** — Nomen; Pl.: die Jagden `[SI]`
+- **das Jahrhundert** — Nomen; Pl.: die Jahrhunderte `[AD]`
+  - Das 20. Jahrhundert war eine Zeit der technologischen Innovationen. `[AD]`
+- **das Jahrtausend** — Nomen; Pl.: die Jahrtausende `[AD]`
+  - Ein Jahrtausend besteht aus 1 000 Jahren. `[AD]`
+- **sich jdn. / an|lügen** — Verb; trennbar; reflexiv; Präsens: lügt an; Präteritum: log an; Perfekt: hat angelogen `[V1]`
+- **sich jdn. / trösten mit + Dat.** — Verb; reflexiv `[V1]`
+- **jdn. in eine Schublade stecken** `[V2]`
+- **jdn. unter Druck setzen** `[V1]`
+- **je nachdem** `[V2]`
+- **jedem selbst überlassen sein** `[SI]`
+- **jedenfalls** `[V2]`
+- **jedermanns Sache sein** `[SI]`
+- **jedoch** `[AS]`
+- **jeglich** `[AS]`
+- **jemandem absagen** `[SI]`
+- **jemandem die Augen öffnen** `[SI]`
+- **jemandem etwas ausmachen** `[SI]`
+- **jemandem etwas überlassen** — Verb; Präteritum: überließ; Perfekt: hat überlassen `[SI]`
+- **jemandem etwas zufügen** `[SI]`
+- **jemandem liegt etwas nicht** — Verb; Präteritum: lag; Perfekt: hat gelegen `[SI]`
+- **jemandem um den Hals fallen** — Verb; Präteritum: fiel; Perfekt: ist gefallen `[SI]`
+- **jemandem zusagen** `[SI]`
+- **sich jemanden / verkleiden als** — Verb; reflexiv `[SI]`
+- **jemanden abhalten von + Akk.** — Verb; Präteritum: hielt ab; Perfekt: hat abgehalten `[SI]`
+- **jemanden nerven** `[SI]`
+- **jemanden zufriedenstellen** `[SI]`
+- **jetzig** `[AS]`
+- **jeweilig** `[AS]`
+- **der Jobwechsel** — Nomen; Pl.: die Jobwechsel `[AS]`
+- **der Jugendbereich** — Nomen; Pl.: die Jugendbereiche `[AS]`
+- **die Jugendzeit** — Nomen; Pl.: die Jugendzeiten `[AS]`
+- **Jura** `[AS]`
+  - Sg., ohne Artikel `[AS]`
+- **der/die Jurist/in** — Nomen; Pl.: die Juristen/nen `[AS]`
+- **juristisch** `[V2]`
+- **der Juryvorsitz** — Nomen; nur Singular `[AS]`
+- **das Juweliergeschäft** — Nomen; Pl.: die Juweliergeschäfte `[AS]`
+
+## K
+
+- **das Kabarett** — Nomen; Pl.: die Kabaretts `[AS]`
+- **der/der/die Kabarettist** — Nomen; Pl.: die Kabarettisten / die Kabarettisten/nen; weibl. Form: die Kabarettistin, -nen `[V1, AS]`
+- **der Kader** — Nomen; Pl.: die Kader `[AS]`
+- **das Kaffeehaus** — Nomen; Pl.: die Kaffeehäuser `[AS]`
+- **der Käfig** — Nomen; Pl.: die Käfige `[AS]`
+  - der goldene Käfig `[AS]`
+- **kahl** `[AS]`
+- **der/die Kaiser/in** — Nomen; Pl.: -/-nen `[AS]`
+- **kaiserlich** `[AS]`
+- **die Kakerlake** — Nomen; Pl.: die Kakerlaken `[AS]`
+- **die Kalkulation** — Nomen; Pl.: die Kalkulationen `[AS]`
+- **kalkulieren** — Verb `[AD]`
+  - Die Entwicklungen in den nächsten Jahren kann man nicht kalkulieren. `[AD]`
+- **die Kalorie** — Nomen; Pl.: die Kalorien `[V1, AS]`
+- **kalorienarm** `[V1]`
+- **kalte Füße bekommen** — Verb; Präteritum: bekam; Perfekt: hat bekommen `[SI]`
+- **der Kamm** — Nomen; Pl.: die Kämme `[AS]`
+  - etw. über einen Kamm scheren `[AS]`
+- **die Kammer** — Nomen; Pl.: die Kammern `[SI]`
+- **die Kampagne** — Nomen; Pl.: die Kampagnen `[SI, AS]`
+- **der Kampf mit + Dat.** — Nomen; Pl.: die Kämpfe `[V2]`
+- **kämpfen gegen + Akk.** `[V1]`
+- **kämpfen mit + Dat.** `[V2]`
+- **der/die Kämpfer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Kampfkunst** — Nomen; Pl.: die Kampfkünste `[AS]`
+- **der Kampfsport** — Nomen; nur Singular `[AS]`
+- **der/die Kandidat/in** — Nomen; Pl.: die Kandidaten/nen `[AS]`
+- **das Kanu** — Nomen; Pl.: die Kanus `[SI]`
+- **der/die Kanzler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der/die Kanzlerkandidat/in** — Nomen; Pl.: die Kanzlerkandidaten/nen `[AS]`
+- **kapieren** — Verb; umgangssprachlich `[V2]`
+- **das Karo** — Nomen `[V2]`
+- **die Karriereplanung** — Nomen; Pl.: die Karriereplanungen `[AS]`
+- **die Kartoffelsuppe** — Nomen; Pl.: die Kartoffelsuppen `[AS]`
+- **der Karton** — Nomen; Pl.: die Kartons `[V1]`
+- **das Kartrennen** — Nomen; Pl.: die Kartrennen `[AS]`
+- **katapultieren** — Verb `[AS]`
+- **katholisch** `[AS]`
+- **der Kaufvertrag** — Nomen; Pl.: die Kaufverträge `[AS]`
+- **die Kaution** — Nomen; Pl.: die Kautionen `[AS]`
+- **die Keilschrift** — Nomen; Pl.: die Keilschriften `[AS]`
+- **kein Auge zutun** — Verb; Präteritum: tat zu; Perfekt: hat zugetan `[SI]`
+- **keinerlei** `[V2]`
+- **keineswegs** `[V2]`
+- **der Keks** — Nomen; Pl.: die Kekse `[SI, AS]`
+- **die Kenntnis** — Nomen; Pl.: die Kenntnisse `[AS]`
+- **Kenntnisse anwenden** — Verb; Präteritum: wendete/wandte an; Perfekt: hat angewendet/angewandt `[SI]`
+- **Kenntnisse vertiefen** `[SI]`
+- **kennzeichnen** `[AS]`
+  - durch + A. / mit + D. `[AS]`
+- **kennzeichnend** `[V2]`
+- **kentern** `[AS]`
+- **der Kfz-Betrieb** — Nomen; Pl.: die Kfz-Betriebe `[AS]`
+- **das Kickboxen** — Nomen; nur Singular `[AS]`
+- **die Kids** — Nomen; nur Plural `[AS]`
+- **der Kiefer** — Nomen; Pl.: die Kiefer `[AS]`
+- **der Kiez** — Nomen; Pl.: die Kieze `[AS]`
+- **die Kindererziehung** — Nomen; nur Singular `[AS]`
+- **kinderfeindlich** `[AS]`
+- **das Kindergartenalter** — Nomen; nur Singular `[AS]`
+- **die Kindergartenpflicht** — Nomen; nur Singular `[AS]`
+- **kinderleicht** `[AS]`
+- **kinderreich** `[AS]`
+- **der Kinderwunsch** — Nomen; Pl.: die Kinderwünsche `[AS]`
+- **die Kinderzahl** — Nomen; Pl.: die Kinderzahlen `[AS]`
+- **das Kindesbein** — Nomen; Pl.: die Kindesbeine `[AS]`
+  - von Kindesbeinen an `[AS]`
+- **der Kinofilm** — Nomen; Pl.: die Kinofilme `[AS]`
+- **die Kinokasse** — Nomen; Pl.: die Kinokassen `[AS]`
+- **klagen über + Akk.** `[AD, AS]`
+  - Auf dem Land klagen viele über langsames Internet. `[AD]`
+- **die Klammer** — Nomen; Pl.: die Klammern `[AS]`
+  - Setz diesen Satz lieber in Klammern. `[AS]`
+- **klammern** `[AD]`
+  - Er klammerte sich an die Hoffnung, dass sie zu ihm zurückkommen würde. `[AD]`
+- **die Klamotten** — Nomen; nur Plural; ugs., nur Pl. `[V1, SI]`
+- **der Klang** — Nomen; Pl.: die Klänge `[V2, AS]`
+- **klar werden** `[V2]`
+- **klären** `[AS]`
+  - Probleme klären `[AS]`
+- **sich klarmachen** — Verb; reflexiv `[AS]`
+- **der/die Klassenbeste** — Nomen; Pl.: die Klassenbesten `[AS]`
+- **der Klassiker** — Nomen; Pl.: die Klassiker `[SI]`
+- **klatschen** `[SI, AS]`
+- **klauen** `[AS]`
+- **die Klausur** — Nomen; Pl.: die Klausuren `[SI]`
+- **der/die Klavierbauer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Kleiderausgabe** — Nomen; Pl.: die Kleiderausgaben `[AS]`
+- **die Kleiderklappe** — Nomen; Pl.: die Kleiderklappen `[AS]`
+- **der Kleiderladen** — Nomen; Pl.: die Kleiderläden `[AS]`
+- **der Kleiderschrank** — Nomen; Pl.: die Kleiderschränke `[AS]`
+- **das Kleidungsstück** — Nomen; Pl.: die Kleidungsstücke `[AS]`
+- **die Kleinfamilie** — Nomen; Pl.: die Kleinfamilien `[V1]`
+- **die Kleinigkeit** — Nomen; Pl.: die Kleinigkeiten `[AD]`
+  - Für ihn war es nur eine Kleinigkeit, aber für mich hatte es große Bedeutung. `[AD]`
+- **das Kleinkind** — Nomen; Pl.: die Kleinkinder `[AS]`
+- **die Kleinkriminellenstudie** — Nomen; Pl.: die Kleinkriminellenstudien `[AS]`
+- **der Klick** — Nomen; Pl.: die Klicks `[AS]`
+- **die Klimaanlage** — Nomen; Pl.: die Klimaanlagen `[AD]`
+  - Die Klimaanlage reguliert die Temperatur in meinem Büro. `[AD]`
+- **der Klimawandel** — Nomen; kein Plural `[AD]`
+  - Der Klimawandel sorgt dafür, dass die Temperaturen auf der Erde steigen. `[AD]`
+- **die Klimazone** — Nomen; Pl.: die Klimazonen `[AS]`
+- **die Klinik** — Nomen; Pl.: die Kliniken `[SI]`
+- **das Klischee** — Nomen; Pl.: die Klischees `[SI, AS]`
+- **klischeehaft** `[AS]`
+- **das Klopapier** — Nomen; Pl.: die Klopapiere; umgangssprachlich `[V2]`
+- **der Knecht** — Nomen; Pl.: die Knechte `[AS]`
+- **der/die Kneipenbesitzer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **knifflig** `[SI]`
+- **knirschen** `[AS]`
+  - mit den Zähnen knirschen `[AS]`
+- **der Knochenjob** — Nomen; Pl.: die Knochenjobs `[SI]`
+- **die Knospe** — Nomen; Pl.: die Knospen `[AS]`
+- **das Know-how** — Nomen; Pl.: die Know-hows `[AD, AS]`
+  - Nicht viele haben das Know-how, um eine App zu programmieren. `[AD]`
+- **knüpfen** `[V1, SI, AS]`
+  - Kontakte knüpfen `[AS]`
+- **knurren** `[AS]`
+- **die Koalition** — Nomen; Pl.: die Koalitionen `[V2, AS]`
+- **das Koffein** — Nomen; nur Singular `[V1]`
+- **koffeinfrei** `[V1]`
+- **das Kohlehydrat** — Nomen; Pl.: die Kohlehydrate `[AD]`
+  - Kohlehydrate stecken zum Beispiel in Nudeln, Brot und Reis. `[AD]`
+- **das Kohlendioxid** — Nomen; Pl.: die Kohlendioxide `[AD]`
+  - CO2 nennt man auch Kohlendioxid. `[AD]`
+- **das Kohlenhydrat** — Nomen; Pl.: die Kohlenhydrate `[SI]`
+- **die Kohlensäure** — Nomen; nur Singular `[SI]`
+- **die Kolonialisierung** — Nomen; Pl.: die Kolonialisierungen `[AD]`
+  - Die Kolonialisierung beinhaltete die Eroberung und Ausbeutung von Ländern durch westliche Staaten. `[AD]`
+- **die Kolumne** — Nomen; Pl.: die Kolumnen `[V1]`
+- **die Kombination** — Nomen; Pl.: die Kombinationen `[SI]`
+- **kombinieren** — Verb `[V1]`
+- **der Komfort** — Nomen; kein Plural `[AD]`
+  - Die neue Couch ist sehr bequem und bietet viel Komfort. `[AD]`
+- **komfortabel** `[AS]`
+- **der Komiker** — Nomen; Pl.: die Komiker `[SI]`
+- **das Komma** — Nomen; Pl.: die Kommas `[AS]`
+- **kommen** — Verb; Präteritum: kam; Perfekt: ist gekommen `[AS]`
+  - in Mode kommen `[AS]`
+  - in Betracht kommen `[AS]`
+  - zu einer Lösung kommen `[AS]`
+  - zur Welt kommen `[AS]`
+  - auf eine Idee kommen `[AS]`
+  - ums Leben kommen `[AS]`
+- **kommen zu** `[AD]`
+  - Wenn man nicht gut kommuniziert, kann es leicht zu Missverständnissen kommen. `[AD]`
+- **kommentieren** — Verb `[V1, SI, AS]`
+- **kommerziell** `[AD, V2, AS]`
+  - Ein kommerzieller Anbieter möchte mit seinen Produkten Geld verdienen. `[AD]`
+- **der/der/die Kommilitone** — Nomen; Pl.: die Kommilitonen / die Kommilitonen/nen; weibl. Form: die Kommilitonin, -nen `[V2, SI, AS]`
+- **die Kommilitonin** — Nomen; Pl.: die Kommilitoninnen `[SI]`
+- **der/die Kommissar/in** — Nomen; Pl.: die Kommissare/nen `[AS]`
+- **die Kommunikationsfähigkeit** — Nomen; Pl.: die Kommunikationsfähigkeiten `[V2, AS]`
+- **das Kommunikationsmittel** — Nomen; Pl.: die Kommunikationsmittel `[AS]`
+- **die Kommunikationsmöglichkeit** — Nomen; Pl.: die Kommunikationsmöglichkeiten `[AS]`
+- **die Kommunikationsstärke** — Nomen; Pl.: die Kommunikationsstärken `[AS]`
+- **kommunikativ** `[V2]`
+- **kommunistisch** `[AD]`
+  - China ist ein kommunistisches Land. `[AD]`
+- **kommunizieren + Dat.** — Verb `[AD, V1, AS]`
+  - Sie kommunizierten hauptsächlich auf Englisch, denn diese Sprache beherrschten alle. `[AD]`
+- **die Komödie** — Nomen; Pl.: die Komödien `[SI]`
+- **kompatibel** `[AD]`
+- **kompensieren** — Verb `[AD]`
+  - Die Chefin kompensierte seine finanziellen Einbußen großzügig. `[AD]`
+- **kompetent** `[V2]`
+- **die Kompetenz** — Nomen; Pl.: die Kompetenzen `[AD, V1, AS]`
+  - Interkulturelle Kompetenz ist wichtig für die internationale Zusammenarbeit. `[AD]`
+- **komplex** `[AD, V2, AS]`
+  - Über ein komplexes Thema kann man viel und lange diskutieren. `[AD]`
+- **die Komplexität** — Nomen; nur Singular `[SI]`
+- **das Kompliment** — Nomen; Pl.: die Komplimente `[AS]`
+- **der/die Komplize/Komplizin** — Nomen; Pl.: die Komplizen/nen `[AS]`
+- **der/die Komponist/in** — Nomen; Pl.: die Komponisten/nen `[AS]`
+- **komprimieren** — Verb `[AD]`
+  - Der komprimierte Text ist jetzt 200 Wörter kürzer. `[AD]`
+- **die Kondition** — Nomen; nur Singular `[V1, SI]`
+- **die Konferenz** — Nomen; Pl.: die Konferenzen `[SI, AS]`
+- **konfiszieren** — Verb `[AS]`
+- **die Konfliktlösung** — Nomen; Pl.: die Konfliktlösungen `[AS]`
+- **das Konfliktpotential** — Nomen; Pl.: die Konfliktpotentiale `[AS]`
+- **die Konfrontation** — Nomen; Pl.: die Konfrontationen `[AD]`
+  - Die Konfrontation zwischen den beiden Männern endete in einem langen Streit. `[AD]`
+- **konfrontieren mit + Dat.** — Verb `[AS]`
+- **der Kongress** — Nomen; Pl.: die Kongresse `[AS]`
+- **die Kongresskarte** — Nomen; Pl.: die Kongresskarten `[AS]`
+- **konkret** `[AD, V2, AS]`
+- **der Konkurrent** — Nomen; Pl.: die Konkurrenten `[SI]`
+- **die Konkurrenz** — Nomen; nur Singular `[V1, AS]`
+- **die Konkurrenzanalyse** — Nomen; Pl.: die Konkurrenzanalysen `[V2]`
+- **konkurrenzfähig** `[AS]`
+- **konkurrieren mit** `[AD]`
+  - Die beiden Geschwister konkurrieren oft miteinander um die Aufmerksamkeit ihrer Eltern. `[AD]`
+- **der Konsens** — Nomen; nur Singular `[AS]`
+- **die Konsequenz** — Nomen; Pl.: die Konsequenzen `[AD, SI]`
+  - Die Konsequenzen seines Handelns wurden ihm erst spät klar. `[AD]`
+- **konservativ** `[AD]`
+  - Die Politikerin war sehr konservativ und mochte die modernen Bewegungen nicht. `[AD]`
+- **konservieren** — Verb `[AD]`
+  - Man kann Lebensmittel mit Salz, Zucker, Hitze und Kälte konservieren. `[AD]`
+- **die Konsistenz** — Nomen; Pl.: die Konsistenzen `[SI]`
+- **konstant** `[AS]`
+  - etw. konstant halten `[AS]`
+- **die Konstellation** — Nomen; Pl.: die Konstellationen `[SI]`
+- **konstruieren** — Verb `[AD]`
+  - Sie konstruierte das erste deutsche Elektroauto. `[AD]`
+  - Dieses Beispiel klingt konstruiert, denn so etwas würde man in der Realität gar nicht sagen. `[AD]`
+- **konstruktiv** `[AD, AS]`
+  - Er konnte konstruktiv mit ihnen zusammenarbeiten und sie erzielten gute Ergebnisse. `[AD]`
+- **der/die Konsument/in** — Nomen; Pl.: die Konsumenten/nen `[AD, AS]`
+  - Die Konsumenten und Konsumentinnen mochten das neue Produkt. `[AD]`
+- **konsumieren** — Verb `[AD, SI]`
+  - Er konsumierte eine Menge Alkohol an diesem Abend. `[AD]`
+  - Der Wohlstand erlaubt es den Menschen, viel zu konsumieren und einzukaufen. `[AD]`
+- **das Konsumverhalten** — Nomen; nur Singular `[V1]`
+- **der Kontakt nach + Dat.** — Nomen; Pl.: die Kontakte `[V1, AS]`
+  - Kontakte knüpfen `[AS]`
+- **Kontakte knüpfen** `[SI]`
+- **Kontakte pflegen** `[SI]`
+- **die Kontaktlinse** — Nomen; Pl.: die Kontaktlinsen `[V2, AS]`
+- **der Kontext** — Nomen; Pl.: die Kontexte `[AD, AS]`
+  - Man kann diese Aussage nur im Kontext verstehen. `[AD]`
+- **kontinuierlich** `[AS]`
+- **die Kontodaten** — Nomen; nur Plural `[AS]`
+- **die Kontrolle** — Nomen; Pl.: die Kontrollen `[V1]`
+- **das Kontrollsystem** — Nomen; Pl.: die Kontrollsysteme `[AS]`
+- **kontrovers** `[V2]`
+- **die Konvention** — Nomen; Pl.: die Konventionen `[AD, SI]`
+  - Konventionen sind Regeln, nach denen Menschen zusammenleben. `[AD]`
+- **das Konzentrat** — Nomen; Pl.: die Konzentrate `[SI]`
+- **die Konzentration** — Nomen; nur Singular `[AD, AS]`
+  - Tomatenmark ist eine Konzentration aus Tomaten. `[AD]`
+  - Sie brauchte viel Konzentration, um die Erklärungen der Lehrerin zu verstehen. `[AD]`
+- **die Konzentrationsleistung** — Nomen; Pl.: die Konzentrationsleistungen `[AS]`
+- **konzentrieren** — Verb `[AD]`
+  - Sie konzentrierten den Tomatensaft so lange, bis sie Tomatenmark erhielten. `[AD]`
+- **konzentriert auf + Akk.** `[AS]`
+- **das Konzept** — Nomen; Pl.: die Konzepte `[AD, SI, AS]`
+  - Das Konzept des Restaurants zielt darauf ab, lokale Produkte zu verwenden. `[AD]`
+  - jmd. aus dem Konzept bringen `[AS]`
+- **die Konzeption** — Nomen; Pl.: die Konzeptionen `[AS]`
+- **der Konzern** — Nomen; Pl.: die Konzerne `[AD, SI]`
+  - Ein Konzern ist ein Zusammenschluss zweier oder mehrerer selbstständiger Firmen. `[AD]`
+- **der/die Konzertpianist** — Nomen; Pl.: die Konzertpianisten/nen `[AS]`
+- **konzipieren** — Verb `[AS]`
+- **die Kooperation** — Nomen; Pl.: die Kooperationen `[AD]`
+  - Die Kooperation zwischen Ländern und Unternehmen war sehr erfolgreich. `[AD]`
+- **kooperativ** `[AS]`
+- **die Koordination** — Nomen; nur Singular `[SI, AS]`
+- **der Korb** — Nomen; Pl.: die Körbe `[V1]`
+- **die Körperbehaarung** — Nomen; nur Singular `[SI]`
+- **die Körperdaten** — Nomen; nur Plural `[AS]`
+- **die Körpergröße** — Nomen; Pl.: die Körpergrößen `[AS]`
+- **die Körperhaltung** — Nomen; Pl.: die Körperhaltungen `[AD]`
+  - Die Körperhaltung des Mannes zeigte Arroganz und Wut. `[AD]`
+- **körperlich** `[V1]`
+- **das Körpersignal** — Nomen; Pl.: die Körpersignale `[AS]`
+- **die Körpersprache** — Nomen; nur Singular `[AS]`
+- **die Körpertemperatur** — Nomen; Pl.: die Körpertemperaturen `[AS]`
+- **die Korrektur** — Nomen; Pl.: die Korrekturen `[AS]`
+- **die Korruption** — Nomen; nur Singular `[AS]`
+- **die Kosmetikerin** — Nomen; Pl.: die Kosmetikerinnen `[SI]`
+- **kostengünstig** `[AS]`
+- **köstlich** `[AD]`
+  - Der Salat schmeckte köstlich. `[AD]`
+- **kostspielig** `[SI]`
+- **der Kraftstoff** — Nomen; Pl.: die Kraftstoffe `[AS]`
+- **das Kraftwerk** — Nomen; Pl.: die Kraftwerke `[AS]`
+- **die Krankenakte** — Nomen; Pl.: die Krankenakten `[AS]`
+- **der Krankenhausaufenthalt** — Nomen; Pl.: die Krankenhausaufenthalte `[AS]`
+- **die Krankenkasse** — Nomen; Pl.: die Krankenkassen `[AS]`
+- **der Krankenstand** — Nomen; Pl.: die Krankenstände `[AD]`
+  - Der Krankenstand in der Firma war während der Epidemie extrem hoch. `[AD]`
+- **die Krankmeldung** — Nomen; Pl.: die Krankmeldungen `[AD]`
+  - Er reichte seine Krankmeldung bei seinem Arbeitgeber ein. `[AD]`
+- **kratzen** `[SI]`
+- **das Kraut** — Nomen; Pl.: die Kräuter `[SI]`
+- **kreativ** `[SI]`
+- **der Krebs** — Nomen; als Krankheit nur Sg. `[V2]`
+- **krebserregend** `[AD]`
+  - Die Substanz ist krebserregend. Fass sie nicht ohne Handschuhe an. `[AD]`
+- **die Kreditkarte** — Nomen; Pl.: die Kreditkarten `[AS]`
+- **der Kreditkartenbetrug** — Nomen; nur Singular `[AS]`
+- **kreieren** — Verb `[AS]`
+- **der Kreis** — Nomen; Pl.: die Kreise `[SI]`
+  - in vielen Kreisen `[SI]`
+- **kreischen** `[V2]`
+- **kreisen** `[SI]`
+- **kreisen um** `[AD]`
+  - Der Hund kreiste im Park nur um sein Herrchen. `[AD]`
+  - Meine Gedanken kreisen nur um die Prüfung, ich kann an nichts anderes denken. `[AD]`
+- **der Kreislauf** — Nomen; Pl.: die Kreisläufe `[AD, V1]`
+  - Ein Kreislauf startet und endet immer am selben Punkt. `[AD]`
+- **der Krempel** — Nomen; ugs., nur Sg. `[V1]`
+- **das Kreuz** — Nomen `[V2]`
+- **der/die Krieger/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Kriminalität** — Nomen; nur Singular `[V2]`
+- **kriminell** `[AD, AS]`
+  - Seine Kreditkate wurde für kriminelle Zwecke missbraucht. `[AD]`
+- **der Krimskrams** — Nomen; ugs., nur Sg. `[V1]`
+- **das Kriterium** — Nomen; Pl.: die Kriterien; weibl. Form: die Kriterien `[V2, AS]`
+- **die Kritik** — Nomen; Pl.: die Kritiken `[AS]`
+  - Kritik austeilen/ einstecken `[AS]`
+- **Kritik üben an + Dat.** `[V2]`
+- **kritikfähig** `[AS]`
+- **die Kritikfähigkeit** — Nomen; Pl.: die Kritikfähigkeiten `[AS]`
+- **kritisch sehen** `[AD]`
+  - Als kritisch wird bei Smartphones die Datensicherheit gesehen. `[AD]`
+- **kritisieren** — Verb `[AD]`
+  - Frau Müller kritisiert, dass Parkplätze am Haus fehlen. `[AD]`
+- **der/die Kritisierte** — Nomen; Pl.: die Kritisierten `[AS]`
+- **krumm** `[AD]`
+  - Bananen sind krumm und nicht gerade. `[AD]`
+- **kühlen** `[AD]`
+  - Milchprodukte muss man kühlen, sonst werden sie schnell schlecht. `[AD]`
+- **das Kühlfahrzeug** — Nomen; Pl.: die Kühlfahrzeuge `[AS]`
+- **der Kühlraum** — Nomen; Pl.: die Kühlräume `[AS]`
+- **das Kühlsystem** — Nomen; Pl.: die Kühlsysteme `[AS]`
+- **kulinarisch** `[SI]`
+- **das Kulturdenkmal** — Nomen; Pl.: die Kulturdenkmäler `[AS]`
+- **kulturell** `[AD]`
+  - Über kulturelle Unterschiede sollte man offen sprechen. `[AD]`
+- **der Kulturkreis** — Nomen; Pl.: die Kulturkreise `[AD]`
+  - Jeder Kulturkreis hat seine eigenen Traditionen, Sitten und Tabus. `[AD]`
+- **der Kulturwandel** — Nomen; Pl.: die Kulturwandel `[AS]`
+- **das Kundengespräch** — Nomen; Pl.: die Kundengespräche `[AS]`
+- **der Kundenkontakt** — Nomen; Pl.: die Kundenkontakte `[AS]`
+- **das Kundenkonto** — Nomen; Pl.: die Kundenkontokonten `[AS]`
+- **künftig** `[SI]`
+- **die Kunstform** — Nomen; Pl.: die Kunstformen `[AS]`
+- **die Kunstikone** — Nomen; Pl.: die Kunstikonen `[AS]`
+- **der Kunstraub** — Nomen; Pl.: die Kunstraube `[AS]`
+- **der Kunststoff** — Nomen; Pl.: die Kunststoffe `[AD]`
+  - Ein 3-D-Drucker druckt Objekte aus Kunststoff. `[AD]`
+- **das Kunstturnen** — Nomen; nur Singular `[AS]`
+- **der/die Kunstturner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Kunstwerk** — Nomen; Pl.: die Kunstwerke `[AS]`
+- **die Kuppel** — Nomen; Pl.: die Kuppeln `[SI]`
+- **kurios** `[AS]`
+- **kursiv** `[AS]`
+- **kurz und gut** `[V1]`
+- **kurzfristig** `[AS]`
+- **der Kurzvortrag** — Nomen; Pl.: die Kurzvorträge `[AS]`
+
+## L
+
+- **das Label** — Nomen; Pl.: die Labels `[SI, AS]`
+- **das Labor** — Nomen; Pl.: die Labors/e `[SI]`
+- **der Laborkittel** — Nomen; Pl.: die Laborkittel `[AS]`
+- **das Lächeln** — Nomen; Pl.: die Lächeln `[AS]`
+- **der Lachs** — Nomen; Pl.: die Lachse `[V1]`
+- **lackieren** — Verb `[SI]`
+- **die Lage** — Nomen; Pl.: die Lagen `[V1, AS]`
+  - in der Lage sein `[AS]`
+- **das Lager** — Nomen; Pl.: die Lager `[AS]`
+  - etw. auf Lager haben `[AS]`
+- **die Lagerhaltung** — Nomen; Pl.: die Lagerhaltungen `[AS]`
+- **lagern** `[AD, V1]`
+  - Kartoffeln kann man in einem dunklen Keller lange lagern. `[AD]`
+- **lähmen** `[AD]`
+  - Die Krankheit lähmte ihn und er konnte nicht mehr laufen. `[AD]`
+  - Er fühlte sich von dem Stress überfordert und war wie gelähmt. `[AD]`
+- **lahm|legen** — Verb; trennbar `[AD]`
+  - Der Stromausfall legte die gesamte Produktion lahm. `[AD]`
+- **der Laie/Laiin** — Nomen; Pl.: die Laien/nen `[AD]`
+  - Das Thema ist so kompliziert, dass Laien es nicht verstehen können. `[AD]`
+- **das Landesgesetz** — Nomen; Pl.: die Landesgesetze `[AS]`
+- **die Landesgrenze** — Nomen; Pl.: die Landesgrenzen `[SI]`
+- **landeskundlich** `[SI]`
+- **die Landessprache** — Nomen; Pl.: die Landessprachen `[SI, AS]`
+- **die Landsleute** — Nomen; nur Plural `[SI]`
+- **der/die Landwirt/in** — Nomen; Pl.: die Landwirte/nen `[AD]`
+  - Der Landwirt und die Landwirtin bauten Hafer und Weizen auf den Feldern an. `[AD]`
+- **die Längeneinheit** — Nomen; Pl.: die Längeneinheiten `[AS]`
+- **längerfristig** `[AS]`
+- **die Langeweile** — Nomen; nur Singular `[AS]`
+  - sich die Langeweile vertreiben `[AS]`
+- **langfristig** `[V1, AS]`
+- **der Langlauf** — Nomen; nur Singular `[AS]`
+- **langlebig** `[AS]`
+- **der Langschläfer** — Nomen; Pl.: die Langschläfer; weibl. Form: die Langschläferin, -nen `[V1]`
+- **der Langspielfilm** — Nomen; Pl.: die Langspielfilme `[AS]`
+- **langwierig** `[AS]`
+- **der/die Langzeitarbeitslose** — Nomen; Pl.: die Langzeitarbeitslosen `[AS]`
+- **die Last** — Nomen; Pl.: die Lasten `[V2, AS]`
+- **das Lastenrad** — Nomen; Pl.: die Lastenräder `[V2]`
+- **lästig für + Akk.** `[AS]`
+- **der Lauf** — Nomen; nur Singular `[V2, AS]`
+  - im Lauf der Zeit `[AS]`
+- **die Laufbahn** — Nomen; Pl.: die Laufbahnen `[AS]`
+- **laufen** — Verb; Präteritum: lief; Perfekt: ist gelaufen `[AS]`
+  - Gefahr laufen `[AS]`
+- **der Laufschuh** — Nomen; Pl.: die Laufschuhe `[V1]`
+- **der Laufsteg** — Nomen; Pl.: die Laufstege `[SI]`
+- **die Laus** — Nomen; Pl.: die Läuse `[AS]`
+- **der Laut** — Nomen; Pl.: die Laute `[V2]`
+- **laut + Dat.** `[SI]`
+- **die Laute** — Nomen; Pl.: die Lauten `[AS]`
+  - Im Mittelalter machte man Musik mit der Laute. `[AS]`
+- **lauten** `[AD, V1]`
+  - Alle waren gespannt, wie ihr Vorschlag lauten würde. `[AD]`
+- **läuten** `[V2]`
+- **die Lautstärke** — Nomen; Pl.: die Lautstärken `[V2, AS]`
+- **das Leben** — Nomen; Pl.: die Leben `[AS]`
+  - etw. ins Leben rufen `[AS]`
+  - ums Leben kommen `[AS]`
+- **das Leben lassen** — Nomen `[AD]`
+  - Bei der Flut mussten viele Tiere ihr Leben lassen, sie starben. `[AD]`
+- **lebendig** `[V2, AS]`
+- **der Lebensabschnitt** — Nomen; Pl.: die Lebensabschnitte `[SI]`
+- **die Lebensbedingung** — Nomen; Pl.: die Lebensbedingungen `[V1, AS]`
+- **der Lebensentwurf** — Nomen; Pl.: die Lebensentwürfe `[AS]`
+- **die Lebenserwartung** — Nomen; Pl.: die Lebenserwartungen `[AS]`
+- **die Lebensform** — Nomen; Pl.: die Lebensformen `[SI]`
+- **die Lebensfreude** — Nomen; Pl.: die Lebensfreuden `[V2]`
+- **das Lebensglück** — Nomen; nur Singular `[AS]`
+- **die Lebenshaltungskosten** — Nomen `[AD, SI]`
+- **das Lebensjahr** — Nomen; Pl.: die Lebensjahre `[AS]`
+- **die Lebenskunst** — Nomen; Pl.: die Lebenskünste `[AS]`
+- **die Lebenslage** — Nomen; Pl.: die Lebenslagen `[AS]`
+- **das Lebensmotto** — Nomen; Pl.: die Lebensmottos `[SI]`
+- **die Lebensphase** — Nomen; Pl.: die Lebensphasen `[SI]`
+- **die Lebensqualität** — Nomen; Pl.: die Lebensqualitäten `[V1]`
+- **der Lebensraum** — Nomen; Pl.: die Lebensräume `[AD, AS]`
+  - Der Regenwald ist der Lebensraum vieler Tiere. `[AD]`
+- **der Lebensstil** — Nomen; Pl.: die Lebensstile `[V2]`
+- **der Lebensunterhalt** — Nomen; nur Singular `[V1]`
+- **der Lebensverlauf** — Nomen; Pl.: die Lebensverläufe `[AS]`
+- **der Lebensweg** — Nomen; Pl.: die Lebenswege `[AS]`
+- **lebenswert** `[V2]`
+- **die Leber** — Nomen; Pl.: die Lebern `[AD]`
+  - Die Leber ist ein Organ, das Giftstoffe aus dem Blut filtert. `[AD]`
+- **das Lebewesen** — Nomen; Pl.: die Lebewesen `[V2]`
+- **lecker** `[SI]`
+- **leeren** `[AS]`
+- **legal** `[V2]`
+- **legendär** `[SI]`
+- **die Lehrkraft** — Nomen; Pl.: die Lehrkräfte `[AS]`
+- **der Lehrling** — Nomen; Pl.: die Lehrlinge `[AD]`
+  - Ein Lehrling ist ein anderes Wort für Auszubildender. `[AD]`
+- **lehrreich** `[SI]`
+- **die Lehrveranstaltung** — Nomen; Pl.: die Lehrveranstaltungen `[SI]`
+- **leiblich** `[SI]`
+- **leicht|fallen** — Verb; trennbar; Präsens: fällt leicht; Präteritum: fiel leicht; Perfekt: ist leichtgefallen `[V1, AS]`
+- **leichtgläubig** `[AD]`
+  - Er war sehr leichtgläubig, als er ein Auto im Internet kaufte. `[AD]`
+- **das Leid** — Nomen; kein Plural `[AD]`
+  - Das Leid der Menschen im Kriegsgebiet ist sehr groß. `[AD]`
+- **leiden** — Verb; Präsens: leidet; Präteritum: litt; Perfekt: hat gelitten `[V1]`
+- **leiden unter / an + D + Dat.** `[AD]`
+  - Sie litten sehr unter der Hitze in der Wüste. `[AD]`
+  - Sie leiden an Hunger und an ansteckenden Krankenheiten wie Cholera. `[AD]`
+- **die Leidenschaft** — Nomen; Pl.: die Leidenschaften `[V1, SI]`
+- **der Leihopa** — Nomen; Pl.: die Leihopas `[V1]`
+- **der Leihwagen** — Nomen; Pl.: die Leihwägen `[SI]`
+- **die Leinwand** — Nomen; Pl.: die Leinwände `[AS]`
+- **sich leisten** — Verb; reflexiv `[V1, SI]`
+- **die Leistung** — Nomen; Pl.: die Leistungen `[V1]`
+- **die Leistungsbereitschaft** — Nomen; nur Singular `[AS]`
+- **der Leistungsdruck** — Nomen; nur Singular `[AD, SI]`
+  - In der Firma waren der Leistungsdruck und die Erwartungen an die Arbeitnehmenden enorm hoch. `[AD]`
+- **leistungsfähig** `[AD, V1]`
+  - Seitdem er so krank ist, ist er nicht mehr leistungsfähig und kann nicht mehr arbeiten. `[AD]`
+  - Es ist ein wirtschaftlich leistungsfähiges Land mit einer starken Exportindustrie. `[AD]`
+- **die Leistungsfähigkeit** — Nomen; nur Singular `[AS]`
+- **der/die Leiter/in** — Nomen; Pl.: -/-nen `[AS]`
+  - Maja Fischer ist Leiterin der allgemeinmedizinischen Abteilung. `[AS]`
+- **die Lektüre** — Nomen; Pl.: die Lektüren `[AS]`
+- **lenken** `[AD, AS]`
+  - Er lenkte das Auto an den Straßenrand. `[AD]`
+  - Die Lehrerin lenkte seine Aufmerksamkeit auf den Fehler. `[AD]`
+  - etw./jmd. in eine Richtung lenken `[AS]`
+- **der Lerneffekt** — Nomen; Pl.: die Lerneffekte `[AS]`
+- **der Lernerfolg** — Nomen; Pl.: die Lernerfolge `[AS]`
+- **der Lerninhalt** — Nomen; Pl.: die Lerninhalte `[AS]`
+- **das Lernmaterial** — Nomen; Pl.: die Lernmaterialien `[AS]`
+- **die Lernphase** — Nomen; Pl.: die Lernphasen `[AS]`
+- **der Lernstoff** — Nomen; Pl.: die Lernstoffe `[AS]`
+- **die Lesedauer** — Nomen; nur Singular `[V1]`
+- **lesefreundlich** `[AS]`
+- **die Leseratte** — Nomen; Pl.: die Leseratten `[SI]`
+- **der Leserbrief** — Nomen; Pl.: die Leserbriefe `[AS]`
+- **der Lesetext** — Nomen; Pl.: die Lesetexte `[AS]`
+- **die Lesung** — Nomen; Pl.: die Lesungen `[SI]`
+- **leuchten** `[AS]`
+- **lexikalisch** `[AS]`
+- **der Lexikonartikel** — Nomen; Pl.: die Lexikonartikel `[AS]`
+- **die Liberalität** — Nomen; nur Singular `[AS]`
+- **der Lichtsensor** — Nomen; Pl.: die Lichtsensoren `[AS]`
+- **das Lichtsignal** — Nomen; Pl.: die Lichtsignale; schweizerisch `[V2]`
+- **liebevoll** `[AS]`
+- **der Liebling** — Nomen; Pl.: die Lieblinge `[AS]`
+- **die Lieferzeit** — Nomen; Pl.: die Lieferzeiten `[AS]`
+- **liegen** — Verb; Präteritum: lag; Perfekt: hat gelegen `[V2, AS]`
+  - Die Leitung von anspruchsvollen Events liegt mir. `[AS]`
+- **liegen an + Dat.** — Verb; Präsens: liegt; Präteritum: lag; Perfekt: hat gelegen `[V1]`
+- **liegen in + Dat.** — Verb; Präsens: liegt; Präteritum: lag; Perfekt: hat gelegen `[V1]`
+- **der Liegestütz** — Nomen; Pl.: die Liegestütze `[AS]`
+- **der Lifestyle** — Nomen; Pl.: die Lifestyles `[AS]`
+- **liken** `[AD]`
+  - Influencer achten darauf, wie viele Leute ihre Posts liken. `[AD]`
+- **limitiert** `[SI, AS]`
+- **lindern** `[AD, AS]`
+  - Schmerzen lassen sich mit Salben, Medikamenten und Verbänden lindern. `[AD]`
+- **die Linie** — Nomen; Pl.: die Linien `[AS]`
+  - in erster Linie `[AS]`
+- **die Lippe** — Nomen; Pl.: die Lippen `[AS]`
+  - an den Lippen hängen `[AS]`
+- **die Liste** — Nomen; Pl.: die Listen `[AS]`
+  - auf eine Liste setzen `[AS]`
+- **die Literaturverfilmung** — Nomen; Pl.: die Literaturverfilmungen `[SI]`
+- **das Lob** — Nomen; nur Singular `[AS]`
+- **das Loch** — Nomen; Pl.: die Löcher `[V1]`
+- **locken** `[AS]`
+- **die Logik** — Nomen; nur Singular `[SI]`
+- **logisch** `[V2, AS]`
+- **das Logo** — Nomen; Pl.: die Logos `[SI]`
+- **der Lohn** — Nomen; Pl.: die Löhne `[AD]`
+  - Sie bekam für ihre Arbeit einen guten und fairen Lohn. `[AD]`
+- **sich lohnen** — Verb; reflexiv `[AD]`
+  - Investitionen müssen sich für die Investoren und Investorinnen lohnen. `[AD]`
+- **lohnend** `[SI]`
+- **lohnenswert** `[SI]`
+- **der/die Lokführer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **los sein** `[AD]`
+  - Was ist los, warum siehst du so traurig aus? `[AD]`
+  - In der Innenstadt ist nicht viel los, alle sind zu Hause. `[AD]`
+- **lose** `[SI]`
+- **das Lösegeld** — Nomen; Pl.: die Lösegelder `[AS]`
+- **lösen** `[AS]`
+  - Konflikte lösen `[AS]`
+- **los|legen** — Verb; trennbar; umgangssprachlich `[AD, V1]`
+  - Wir legten los und begannen zu arbeiten. `[AD]`
+- **die Lücke** — Nomen; Pl.: die Lücken `[AD, SI]`
+  - Eine kleine Maus kam aus der winzigen Lücke in der Mauer und verschwand im Haus. `[AD]`
+  - Bitte ergänzt die Lücken im Text. `[AD]`
+  - Der Verlust seines besten Freundes hinterließ eine schmerzhafte Lücke in seinem Herzen. `[AD]`
+- **lückenhaft** `[AD]`
+  - In Deutschland ist die Versorgung mit schnellem Internet noch lückenhaft. `[AD]`
+- **die Luftaufnahme** — Nomen; Pl.: die Luftaufnahmen `[SI]`
+- **die Luftverschmutzung** — Nomen; Pl.: die Luftverschmutzungen `[V2]`
+- **die Lüge** — Nomen; Pl.: die Lügen `[AD]`
+  - Erzähl keine Lügen, denn die Wahrheit kommt immer ans Licht. `[AD]`
+- **lügen** `[AD]`
+  - Sie logen alle und niemand sagte die Wahrheit. `[AD]`
+- **die Lügengeschichte** — Nomen; Pl.: die Lügengeschichten `[AS]`
+- **lukrativ** `[AS]`
+- **die Lungenkrankheit** — Nomen; Pl.: die Lungenkrankheiten `[AS]`
+- **Lust wecken auf + Akk.** `[SI]`
+- **lustlos** `[AD, V2]`
+  - Sie war lustlos und wollte das Haus gar nicht verlassen. `[AD]`
+- **luxuriös** `[AD]`
+  - Die Wohnung war sehr luxuriös und verfügte sogar über einen Whirlpool und eine Dachterasse. `[AD]`
+- **der Luxus** — Nomen; kein Plural `[AD]`
+  - Luxus war wichtig für ihn, weshalb er teure Kleidung, Schmuck und Möbel in New York kaufte. `[AD]`
+- **die Lyrik** — Nomen; nur Singular `[AS]`
+
+## M
+
+- **machen** `[AS]`
+  - die Erfahrung machen `[AS]`
+  - sich an die Arbeit machen `[AS]`
+- **die Macht** — Nomen; Pl.: die Mächte / die Machten `[V1, AS]`
+- **machtlos** `[AS]`
+- **der Machtwechsel** — Nomen; Pl.: die Machtwechsel `[AS]`
+- **die Macke** — Nomen; Pl.: die Macken `[AS]`
+- **die Magd** — Nomen; Pl.: die Mägde `[AS]`
+- **der Magen** — Nomen; Pl.: die Mägen `[AS]`
+  - einen Stein im Magen haben `[AS]`
+- **magisch** `[V2]`
+- **mahlen** `[AS]`
+- **der Makel** — Nomen; Pl.: die Makel `[SI]`
+- **der Makler** — Nomen; Pl.: die Makler; weibl. Form: die Maklerin, -nen `[V2]`
+- **die Malerei** — Nomen; Pl.: die Malereien `[AS]`
+- **das Management** — Nomen; Pl.: die Managements `[V1, AS]`
+- **der/die Manager/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der/die Mandant/in** — Nomen; Pl.: die Mandanten/nen `[AS]`
+- **die Mangelerscheinung** — Nomen; Pl.: die Mangelerscheinungen `[SI]`
+- **mangeln an + Dat.** `[AD]`
+  - Es mangelte an Feedback und er wusste nicht, was seine Chefin von seiner Arbeit hielt. `[AD]`
+- **mangelnd** `[AS]`
+- **manikürt** `[AS]`
+- **die Manipulation** — Nomen; Pl.: die Manipulationen `[AD]`
+  - Die Manipulation von Daten kann zu falschen Ergebnissen führen. `[AD]`
+- **manipulieren** — Verb `[AD, AS]`
+  - Er manipulierte seinen Freund so lange, bis er bereit war, alles für ihn zu bezahlen. `[AD]`
+- **die Manufaktur** — Nomen; Pl.: die Manufakturen `[AS]`
+- **die Mappe** — Nomen; Pl.: die Mappen `[SI]`
+- **der Marathon** — Nomen; Pl.: die Marathons `[V1]`
+- **die Marille** — Nomen; Pl.: die Marillen; österreichisch `[SI]`
+- **das Markenunternehmen** — Nomen; Pl.: die Markenunternehmen `[AS]`
+- **das Marketing** — Nomen; kein Plural `[AD]`
+  - Er möchte später im Marketing arbeiten und Werbung für eine Firma im Internet machen. `[AD]`
+- **der Markt** — Nomen; Pl.: die Märkte `[AS]`
+  - einen Markt haben `[AS]`
+  - auf den Markt kommen `[AS]`
+- **die Marktforschungsfirma** — Nomen; Pl.: die Marktforschungsfirmafirmen `[AS]`
+- **der Marktführer** — Nomen; Pl.: die Marktführer `[AD]`
+  - Sie verkauften die meisten Schokoriegel und wurden Marktführer in diesem Bereich. `[AD]`
+- **der/der/die Maskenbildner** — Nomen; Pl.: die Maskenbildner `[SI, AS]`
+- **das Maß** — Nomen; Pl.: die Maße `[AS]`
+- **die Masse** — Nomen; Pl.: die Massen `[V2]`
+- **die Massenflucht** — Nomen; Pl.: die Massenfluchten `[AS]`
+- **massenhaft** `[AD]`
+  - Es kam zu einem massenhaften Stellenabbau nach der Übernahme durch den Konkurrenten. `[AD]`
+- **das Massenmedium** — Nomen; Pl.: die Massenmedien `[V2]`
+- **das Massenprodukt** — Nomen; Pl.: die Massenprodukte `[AD]`
+  - Kühlschränke sind heute Massenprodukte, die jeder braucht und kaufen kann. `[AD]`
+- **der Massenprotest** — Nomen; Pl.: die Massenproteste `[AS]`
+- **die Massentierhaltung** — Nomen; Pl.: die Massentierhaltungen `[SI]`
+- **massenweise** `[AD]`
+  - Er sah massenweise Elefanten, aber leider keine Giraffen. `[AD]`
+- **maßgeblich** `[AD, AS]`
+  - Das Fließband hat die Produktion maßgeblich vereinfacht. `[AD]`
+- **maßlos** `[AD]`
+  - Die maßlose Verschwendung von Lebensmitteln nimmt kein Ende. `[AD]`
+- **die Maßnahme** — Nomen; Pl.: die Maßnahmen `[AD, V2]`
+  - Impfen ist eine Maßnahme gegen die Pandemie. `[AD]`
+- **die Maßnahme gegen + Akk.** — Nomen `[V2]`
+- **maßvoll** `[SI]`
+- **die Masterarbeit** — Nomen; Pl.: die Masterarbeiten `[V2]`
+- **die Materie** — Nomen; Pl.: die Materien `[V2]`
+- **mathematisch** `[AS]`
+- **die Matratze** — Nomen; Pl.: die Matratzen `[V1, AS]`
+- **der Mauerfall** — Nomen; nur Singular `[AS]`
+- **die Mauerritze** — Nomen; Pl.: die Mauerritzen `[AS]`
+- **mechanisch** `[AS]`
+- **der Mechanismus** — Nomen; Pl.: die Mechanismen `[AD]`
+  - Angst ist ein Schutzmechanismus, der den Menschen retten soll. `[AD]`
+- **meckern über + Akk.** `[AS]`
+- **die Medaille** — Nomen; Pl.: die Medaillen `[V1]`
+- **der Mediengestalter** — Nomen; Pl.: die Mediengestalter; weibl. Form: die Mediengestalterin, -nen `[V2]`
+- **die Medieninformatik** — Nomen; nur Singular `[V2]`
+- **der Medienwissenschaftler** — Nomen; Pl.: die Medienwissenschaftler; weibl. Form: die Medienwissenschaftlerin, -nen `[V2]`
+- **meditieren** — Verb `[V1]`
+- **das Medium** — Nomen; Pl.: die Mediumien `[SI]`
+- **der/die Mediziner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Meerestiefe** — Nomen; Pl.: die Meerestiefen `[AS]`
+- **das Meerestier** — Nomen; Pl.: die Meerestiere `[AS]`
+- **mehrheitlich** `[AS]`
+- **mehrmals** `[AD]`
+  - Er klopfte mehrmals, mindestens dreimal, bevor er eintrat. `[AD]`
+- **mehrsprachig** `[SI]`
+- **die Mehrsprachigkeit** — Nomen; nur Singular `[SI, AS]`
+- **mehrspurig** `[SI]`
+- **die Mehrwertsteuer** — Nomen; Pl.: die Mehrwertsteuern `[AD]`
+  - Alle Unternehmen müssen Mehrwertsteuer auf ihre Waren erheben. `[AD]`
+- **meiden** — Verb; Präsens: meidet; Präteritum: mied; Perfekt: hat gemieden `[V2, AS]`
+- **der Meilenstein** — Nomen; Pl.: die Meilensteine `[SI]`
+- **meines Erachtens** `[SI]`
+- **meinetwegen** `[AS]`
+- **die Meinungsfreiheit** — Nomen; nur Singular `[AS]`
+- **der/die Meisterschüler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Meisterwerk** — Nomen; Pl.: die Meisterwerke `[SI]`
+- **die Melancholie** — Nomen; nur Singular `[AS]`
+- **melancholisch** `[AS]`
+- **die Melange** — Nomen; Pl.: die Melangen; österreichisch `[V1]`
+- **die Meldung** — Nomen; Pl.: die Meldungen `[SI]`
+- **die Melodie** — Nomen; Pl.: die Melodien `[V2]`
+- **das Melodram** — Nomen; Pl.: die Melodramen `[AS]`
+- **die Mensa** — Nomen; Pl.: die Mensen `[SI]`
+- **das Menschenleben** — Nomen; Pl.: die Menschenleben `[AS]`
+- **die Menschheit** — Nomen; nur Singular `[AD, V2, AS]`
+  - Die Menschheit ist heute auf Technik angewiesen. `[AD]`
+- **mental** `[V2, SI]`
+- **die Mentalität** — Nomen; Pl.: die Mentalitäten `[SI]`
+- **die Merkformel** — Nomen; Pl.: die Merkformeln `[AS]`
+- **das Merkmal** — Nomen; Pl.: die Merkmale `[V1, AS]`
+- **die Messe** — Nomen; Pl.: die Messen `[SI]`
+- **das Messecatering** — Nomen; Pl.: die Messecaterings `[AS]`
+- **das Messegelände** — Nomen; Pl.: die Messegelände `[AS]`
+- **die Messehalle** — Nomen; Pl.: die Messehallen `[AS]`
+- **der Messengerdienst** — Nomen; Pl.: die Messengerdienste `[AD]`
+  - Mit Messengerdiensten kann man chatten, Fotos teilen und telefonieren. `[AD]`
+- **das Messgerät** — Nomen; Pl.: die Messgeräte `[AS]`
+- **die Metropolregion** — Nomen; Pl.: die Metropolregionen `[SI]`
+- **der Mietvertrag** — Nomen; Pl.: die Mietverträge `[AS]`
+- **die Migrantenfamilie** — Nomen; Pl.: die Migrantenfamilien `[AS]`
+- **das Migrantenkind** — Nomen; Pl.: die Migrantenkinder `[AS]`
+- **das Migrationsdrama** — Nomen; Pl.: die Migrationsdramadramen `[AS]`
+- **der Migrationshintergrund** — Nomen; nur Singular `[V1, AS]`
+- **die Mikrowelle** — Nomen; Pl.: die Mikrowellen `[SI]`
+- **das Milchprodukt** — Nomen; Pl.: die Milchprodukte `[AS]`
+- **das Milieu** — Nomen; Pl.: die Milieus `[AS]`
+- **die Militarisierung** — Nomen; Pl.: die Militarisierungen `[AS]`
+- **die Mimik** — Nomen; nur Singular `[AD, V2, AS]`
+  - Gesichtsbewegungen bezeichnet man allgemein als Mimik. `[AD]`
+- **minderwertig** `[AD]`
+- **der Mindestbestellwert** — Nomen; nur Singular `[AS]`
+- **die Mindesthaltbarkeit** — Nomen; nur Singular `[SI]`
+- **das Mindesthaltbarkeits-datum** — Nomen; Pl.: die Mindesthaltbarkeits-datumdaten `[AD]`
+  - Das Mindesthaltbarkeitsdatum zeigt an, wie lange das Produkt mindestens essbar ist. `[AD]`
+- **der Mindestlohn** — Nomen; Pl.: die Mindestlöhne `[AD]`
+  - Der Mindestlohn soll garantieren, dass niemand in Deutschland ausgebeutet wird. `[AD]`
+- **der Mineralstoff** — Nomen; Pl.: die Mineralstoffe `[SI]`
+- **die Miniaturansicht** — Nomen; Pl.: die Miniaturansichten `[V1]`
+- **minimieren** — Verb `[AD]`
+  - Um einen Burn-out zu vermeiden, sollte man versuchen, den Stress zu minimieren. `[AD]`
+- **der/die Ministerpräsident/in** — Nomen; Pl.: die Ministerpräsidenten/nen `[AS]`
+- **die Mischung** — Nomen; Pl.: die Mischungen `[AS]`
+- **missbrauchen** `[AD]`
+  - Meine Kreditkarte wurde missbraucht und jemand hat damit Sachen im Internet gekauft. `[AD]`
+- **der Misserfolg** — Nomen; Pl.: die Misserfolge `[V1, AS]`
+- **der Missstand** — Nomen; Pl.: die Missstände `[AD]`
+  - Ein Missstand ist ein schlechter Zustand, den man korrigieren sollte. `[AD]`
+- **missverständlich** `[SI, AS]`
+- **das Missverständnis** — Nomen; Pl.: die Missverständnisse `[AD, SI]`
+  - Mit direkten Nachfragen lassen sich Missverständnisse hoffentlich vermeiden. `[AD]`
+- **missverstehen** — Verb; Präteritum: missverstand; Perfekt: hat missverstanden `[AS]`
+- **der Mist** — Nomen; nur Singular `[AS]`
+  - Mist bauen `[AS]`
+- **sich mit bringen** — Verb; reflexiv `[AD]`
+  - Der Winter brachte Schnee mit sich. `[AD]`
+- **mit dem Herzen dabei sein** `[AD]`
+  - Er nahm am Familienausflug teil, aber er war nicht mit dem Herzen dabei. `[AD]`
+- **mit gutem Beispiel voran|gehen** — Verb; trennbar `[AD]`
+  - Eltern sollten ihren Kindern mit gutem Beispiel vorangehen, indem sie höflich und respektvoll mit anderen umgehen. `[AD]`
+- **mit jdm. / etw. nicht viel / nichts an|fangen können** — Verb; trennbar `[V2]`
+- **die Mitarbeit** — Nomen; nur Singular `[AS]`
+- **der Mitbegründer** — Nomen; Pl.: die Mitbegründer; weibl. Form: die Mitbegründerin, -nen `[V2]`
+- **mitbestimmen** `[AS]`
+- **der/die Mitbewohner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Mitbringsel** — Nomen; Pl.: die Mitbringsel `[SI]`
+- **mit|geben** — Verb; trennbar; Präsens: gibt mit; Präteritum: gab mit; Perfekt: hat mitgegeben `[V2]`
+- **mithilfe von + Dat.** `[V2]`
+- **der/die Mitinhaber/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Mitleid** — Nomen; nur Singular `[AS]`
+- **mitleidig** `[AD, V2]`
+  - Als ihr Freund sich verletzte, schaute sie ihn mitleidig an. `[AD]`
+- **die Mitschrift** — Nomen; Pl.: die Mitschriften `[AS]`
+- **der/die Mitschüler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Mittagspause** — Nomen; Pl.: die Mittagspausen `[AS]`
+- **der Mittagsschlaf** — Nomen; nur Singular `[AS]`
+- **das Mittagsschläfchen** — Nomen; Pl.: die Mittagsschläfchen `[AS]`
+- **das Mittelalter** — Nomen; nur Singular `[AS]`
+- **mittelalterlich** `[SI, AS]`
+- **das Mittelfeld** — Nomen; Pl.: die Mittelfelder `[AD]`
+  - Er war weder unter den Besten noch den Letzten, sondern im Mittelfeld. `[AD]`
+- **mittels + Gen.** `[AD]`
+  - Das Bild wurde mittels Nagel und Hammer angebracht. `[AD]`
+- **mittelständisch** `[V1]`
+- **die Mitternacht** — Nomen; nur Singular `[AS]`
+- **mittlerweile** `[SI, AS]`
+- **mitverantwortlich** `[AS]`
+- **mobil sein** `[SI]`
+- **der Mobilfunkanbieter** — Nomen; Pl.: die Mobilfunkanbieter `[AS]`
+- **die Mobilität** — Nomen; nur Singular `[AS]`
+- **die Mode** — Nomen; Pl.: die Moden `[AS]`
+  - in Mode kommen `[AS]`
+- **der Modedesigner** — Nomen; Pl.: die Modedesigner; weibl. Form: die Modedesignerin, -nen `[V2]`
+- **das Model** — Nomen; Pl.: die Models `[SI]`
+- **der/die Moderator/in** — Nomen; Pl.: die Moderatoren/nen `[AS]`
+- **modernisieren** — Verb `[AD]`
+  - Das Haus war sehr alt und musste komplett modernisiert werden. `[AD]`
+- **der Modus** — Nomen; Pl.: die Modi `[AD]`
+  - Man kann die meisten Browserfenster in einem Inkognito-Modus öffnen. `[AD]`
+- **die Mogelpackung** — Nomen; Pl.: die Mogelpackungen `[SI]`
+- **molekular** `[SI]`
+- **die Monarchie** — Nomen; Pl.: die Monarchien `[V2]`
+- **monolingual** `[AS]`
+- **der Monoski** — Nomen; Pl.: die Monoskis `[AS]`
+- **der/die Monoskibobfahrer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **monoton** `[V2]`
+- **die Monotonie** — Nomen; nur Singular `[AS]`
+- **moralisch** `[V2]`
+- **das Motiv** — Nomen; Pl.: die Motive `[SI, AS]`
+- **die Motivation** — Nomen; Pl.: die Motivationen `[SI]`
+- **motivieren** — Verb `[AD, V1]`
+  - Ein hohes Gehalt motiviert die meisten Mitarbeitenden. `[AD]`
+- **motiviert** `[AS]`
+- **das Motto** — Nomen; Pl.: die Mottos `[AS]`
+- **die Mücke** — Nomen; Pl.: die Mücken `[AS]`
+- **müdegearbeitet** `[AS]`
+- **die Müdigkeit** — Nomen; nur Singular `[V1]`
+- **die Mühe** — Nomen; Pl.: die Mühen `[AS]`
+  - sich Mühe geben `[AS]`
+- **mühelos** `[SI]`
+- **mühsam** `[AD]`
+  - Gartenarbeit ist oft mühsam und anstrengend. `[AD]`
+- **multikulturell** `[SI, AS]`
+- **multinational** `[AD]`
+  - Multinationale Firmen arbeiten nicht nur in einem, sondern in verschiedenen Ländern. `[AD]`
+- **die Mundart** — Nomen; Pl.: die Mundarten `[SI]`
+- **die Mündung** — Nomen; Pl.: die Mündungen `[SI]`
+- **das Murmeltier** — Nomen; Pl.: die Murmeltiere `[AS]`
+- **der/die Musikant/in** — Nomen; Pl.: die Musikanten/nen `[AS]`
+- **das Musikgenie** — Nomen; Pl.: die Musikgenies `[AS]`
+- **das Musikkonzert** — Nomen; Pl.: die Musikkonzerte `[AS]`
+- **die Musikrichtung** — Nomen; Pl.: die Musikrichtungen `[AS]`
+- **der Musikstil** — Nomen; Pl.: die Musikstile `[V2]`
+- **der/die Musiktherapeut/in** — Nomen; Pl.: die Musiktherapeuten/nen `[AS]`
+- **der Musikunterricht** — Nomen; nur Singular `[AS]`
+- **die Musikveranstaltung** — Nomen; Pl.: die Musikveranstaltungen `[AS]`
+- **der Muskel** — Nomen; Pl.: die Muskeln `[SI]`
+- **der/die Muslim/in** — Nomen; Pl.: die Muslime/nen `[AS]`
+- **das Muster** — Nomen; Pl.: die Muster `[AS]`
+- **die Musterklausur** — Nomen; Pl.: die Musterklausuren `[AS]`
+- **der Mut** — Nomen; nur Singular `[V1]`
+- **der/die Muttersprachler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **mythologisch** `[AS]`
+- **der Mythos** — Nomen; Pl.: die Mythen `[AS]`
+
+## N
+
+- **n abstrakt** `[AD]`
+  - Für diese Behauptung brauchen Sie ein konkretes Beispiel. `[AD]`
+- **n akzeptabel** `[AD]`
+  - Sein Verhalten war inakzeptabel und er wurde dafür bestraft. `[AD]`
+- **n behalten** `[AD]`
+  - Er verlor schnell den Überblick über das Projekt, weil es zu viele Länder und Menschen betraf. `[AD]`
+- **n hochwertig** `[AD]`
+  - Ein minderwertiges Produkt ist schlecht verarbeitet und geht schnell kaputt. `[AD]`
+- **n im Voraus** `[AD]`
+  - Im Nachhinein ist man immer schlauer als vor dem Fehler. `[AD]`
+- **n inakzeptabel** `[AD]`
+  - Das Schnäuzen ist in Südkorea nicht akzeptabel. `[AD]`
+- **n inkompatibel** `[AD]`
+  - Wenn Geräte kompatibel sind, kann man sie miteinander verbinden. `[AD]`
+- **n oberirdisch** `[AD]`
+  - Der unterirdische Bahnhof war nur mit Treppen und Aufzügen zu erreichen. `[AD]`
+- **n pessimistisch** `[AD]`
+  - Er blickt optimistisch in die Zukunft und glaubt, dass alles gut wird. `[AD]`
+- **n reparabel** `[AD]`
+  - Das Auto war irreparabel kaputt. Man konnte es nicht mehr reparieren. `[AD]`
+- **n überfordern** `[AD]`
+  - Er war unterfordert und seine Arbeit langweilte ihn nur noch. `[AD]`
+  - Die Menge an Aufgaben überforderte ihn, sodass er seine Arbeit sehr stressig fand. `[AD]`
+- **n unerträglich** `[AD]`
+  - Die Arbeitsbedingungen waren aufgrund der hohen Temperaturen nur schwer erträglich. `[AD]`
+- **n unsachgemäß** `[AD]`
+  - Elektroschrott sollte sachgemäß entsorgt werden. `[AD]`
+- **n unübersichtlich** `[AD]`
+  - Sie ordnete die Informationen übersichtlich in einer Tabelle an. `[AD]`
+- **n unvollständig** `[AD]`
+  - Die Liste der betroffenen Personen war vollständig, niemand fehlte. `[AD]`
+- **n unvorhersehbar** `[AD]`
+  - Sein Verhalten war vorhersehbar, da er schon öfter ähnlich reagiert hatte. `[AD]`
+- **n verlieren** `[AD]`
+  - Die Frage nach einer gesunden Work-Life-Balance gewinnt immer mehr an Bedeutung. `[AD]`
+- **n verzichtbar** `[AD]`
+  - Ein Auto ist auf dem Land, wo es wenig öffentlichen Verkehr gibt, unverzichtbar. `[AD]`
+- **nach dem Rechten sehen** — Verb; Präteritum: sah; Perfekt: hat gesehen `[SI]`
+- **nach wie vor** `[V2]`
+- **die Nachbarschaft** — Nomen; Pl.: die Nachbarschaften `[V1]`
+- **nach|denken über + Akk.** — Verb; trennbar; Präsens: denkt nach; Präteritum: dachte nach; Perfekt: hat nachgedacht `[V1]`
+- **nachdenklich** `[SI, AS]`
+- **nach|empfinden** — Verb; trennbar; Präsens: empfindet nach; Präteritum: empfand nach; Perfekt: hat nachempfunden `[V2]`
+- **der Nachfahre** — Nomen; Pl.: die Nachfahren; weibl. Form: die Nachfahrin, - nen `[V1]`
+- **die Nachfrage** — Nomen; nur Singular `[AS]`
+- **nach|gehen + Dat.** — Verb; trennbar; Präsens: geht nach; Präteritum: ging nach; Perfekt: ist nachgegangen `[V1, AS]`
+  - einem Wunsch nachgehen `[AS]`
+- **nachhaken** `[AS]`
+- **nachhaltig** `[AD, V2]`
+  - Das Internet hat unser Leben nachhaltig verändert. `[AD]`
+  - Viele wollen heute nachhaltig leben und den Planeten für die Zukunft bewahren. `[AD]`
+- **die Nachhaltigkeit** — Nomen; nur Singular `[AD, V1]`
+  - Im Tourismussektor wird zunehmend auf Nachhaltigkeit und Umweltschutz geachtet. `[AD]`
+- **die Nachhilfestunde** — Nomen; Pl.: die Nachhilfestunden `[AS]`
+- **der/die Nachmieter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Nachrichtenmagazin** — Nomen; Pl.: die Nachrichtenmagazine `[SI]`
+- **der Nachtdienst** — Nomen; Pl.: die Nachtdienste `[V1]`
+- **die Nachteule** — Nomen; Pl.: die Nachteulen `[AS]`
+- **nachvollziehbar** `[V1]`
+- **nach|vollziehen** — Verb; trennbar `[AD]`
+  - Wenn man mit Kreditkarte bezahlt, kann man später nachvollziehen, was man gekauft hat. `[AD]`
+  - Ich kann deine Entscheidung nachvollziehen und respektiere sie. `[AD]`
+- **nach|wachsen** — Verb; trennbar; Präsens: wächst nach; Präteritum: wuchs nach; Perfekt: ist nachgewachsen `[V2]`
+- **nach|weisen** — Verb; trennbar; Präsens: weist nach; Präteritum: wies nach; Perfekt: hat nachgewiesen `[AD, V1, AS]`
+  - Sie wies nach, dass das Medikament nutzlos und überteuert war. `[AD]`
+- **nachweislich** `[AD]`
+  - Es ist nachweislich korrekt, dass die Erde sich um die Sonne dreht. `[AD]`
+- **der Nachwuchs** — Nomen; nur Singular `[SI, AS]`
+- **die Nachwuchskraft** — Nomen; Pl.: die Nachwuchskräfte `[AS]`
+- **der Nagel** — Nomen; Pl.: die Nägel `[AS]`
+  - an den Nagel hängen `[AS]`
+- **nagen** `[AS]`
+  - Das Alter nagt an ihm. `[AS]`
+- **die Nähe zu + Dat.** — Nomen; nur Singular `[V1]`
+- **nahegelegen** `[AS]`
+- **der/die Näher/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Nährstoff** — Nomen; Pl.: die Nährstoffe `[V1]`
+- **der Nährstoffmangel** — Nomen; Pl.: die Nährstoffmängel `[SI]`
+- **die Nahrung** — Nomen; Pl.: die Nahrungen `[V1]`
+- **die Nahrungsaufnahme** — Nomen; Pl.: die Nahrungsaufnahmen `[V1]`
+- **der Nährwert** — Nomen; Pl.: die Nährwerte `[V1]`
+- **die Naht** — Nomen; Pl.: die Nähte `[AS]`
+- **das Nahverkehrssystem** — Nomen; Pl.: die Nahverkehrssysteme `[SI]`
+- **naiv** `[V1]`
+- **naschen** `[SI]`
+- **die Nation** — Nomen; Pl.: die Nationen `[AS]`
+- **der Nationalfeiertag** — Nomen; Pl.: die Nationalfeiertage `[AS]`
+- **die Nationalität** — Nomen; Pl.: die Nationalitäten `[AS]`
+- **die Nationalmannschaft** — Nomen; Pl.: die Nationalmannschaften `[AS]`
+- **der Nationalpark** — Nomen; Pl.: die Nationalparks `[V1]`
+- **der Nationalsozialismus** — Nomen; nur Singular `[V2, AS]`
+- **der/der/die Nationalsozialist** — Nomen; Pl.: die Nationalsozialisten / die Nationalsozialisten/nen; weibl. Form: die Nationalistin, -nen `[V2, AS]`
+- **nationalsozialistisch** `[V2]`
+- **die Naturerscheinung** — Nomen; Pl.: die Naturerscheinungen `[AS]`
+- **die Naturkatastrophe** — Nomen; Pl.: die Naturkatastrophen `[AS]`
+- **naturkundlich** `[AD]`
+  - Ein naturkundliches Museum zeigt in seinen Ausstellungen Tiere und Pflanzen. `[AD]`
+- **natürlich** `[V1]`
+- **die Naturwissenschaft** — Nomen; Pl.: die Naturwissenschaften `[AS]`
+- **naturwissenschaftlich** `[AS]`
+- **der Nazi** — Nomen; Pl.: die Nazis `[V2]`
+- **nebehrebü** `[SI]`
+- **nebeiebgrbüü** `[SI]`
+- **der Nebeneffekt** — Nomen; Pl.: die Nebeneffekte `[AD]`
+  - Der Klimawandel ist nachweislich ein Nebeneffekt menschlicher Aktivitäten. `[AD]`
+- **der Nebenjob** — Nomen; Pl.: die Nebenjobs `[AS]`
+- **die Nebenwirkung** — Nomen; Pl.: die Nebenwirkungen `[SI]`
+- **negativ sehen** `[AD]`
+  - Manche sahen das neue Gesetz positiv, andere eher negativ. `[AD]`
+- **nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[AS]`
+  - etw. persönlich nehmen `[AS]`
+  - Rücksicht nehmen `[AS]`
+  - sich in Acht nehmen `[AS]`
+- **der Neid** — Nomen; nur Singular `[AS]`
+- **der Neid auf + Akk.** — Nomen `[V2]`
+- **neidisch sein** `[SI]`
+- **neidisch sein auf + Akk.** `[V2]`
+- **der Nerv** — Nomen; Pl.: die Nerven `[SI, AS]`
+  - Meine Nerven machen das nicht mehr mit. `[AS]`
+- **nerven** — umgangssprachlich `[V1, AS]`
+- **nervenaufreibend** `[AD]`
+  - Die Suche nach einem neuen Job kann sehr anstrengend und nervenaufreibend sein. `[AD]`
+- **der Nervenkitzel** — Nomen; Pl.: die Nervenkitzel `[AS]`
+- **das Nervensystem** — Nomen; Pl.: die Nervensysteme `[AD]`
+  - Das Nervensystem steuert unter anderem die Reaktionen des Körpers. `[AD]`
+- **die Nervenzelle** — Nomen; Pl.: die Nervenzellen `[AS]`
+- **nervig** `[V1]`
+- **die Nervosität** — Nomen; nur Singular `[V2, AS]`
+- **netterweise** `[AS]`
+- **netto ↔ brutto** `[AD]`
+  - Nach Abzug der Steuern und Sozialversicherungsbeiträge aus meinem Bruttogehalt bleiben mir 2.400 Euro netto. `[AD]`
+- **Neue Medien** `[AD]`
+  - Die sogenannten Neuen Medien sind digitale Medien, die das Internet benötigen. `[AD]`
+- **die Neuerung** — Nomen; Pl.: die Neuerungen `[AD, AS]`
+  - Eine Neuerung ist eine Weiterentwicklung oder Veränderung von etwas Bestehendem. `[AD]`
+- **die Neugier** — Nomen; nur Singular `[SI, AS]`
+- **neugierig auf + Akk.** `[V1]`
+- **die Neuheit** — Nomen; Pl.: die Neuheiten `[AD, SI]`
+  - Technische Neuheiten begeistern viele. `[AD]`
+- **die Neuigkeit** — Nomen; Pl.: die Neuigkeiten `[SI]`
+  - Neuigkeiten austauschen `[SI]`
+- **der Neukunde** — Nomen; Pl.: die Neukunden; weibl. Form: die Neukundin, -nen `[V1]`
+- **die Neukundengewinnung** — Nomen; nur Singular `[AS]`
+- **neulich** `[AS]`
+- **die Neutralität** — Nomen; nur Singular `[AS]`
+- **nicht aus dem Kopf gehen** `[V2]`
+- **nicht nur – sondern auch** `[SI]`
+- **der/die Nichtschwimmer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **nichtssagend** `[AS]`
+- **das Nickerchen** — Nomen; Pl.: die Nickerchen `[AS]`
+- **die Niederlage** — Nomen; Pl.: die Niederlagen `[AD, V1, SI, AS]`
+  - Eine Niederlage ist das Gegenteil eines Sieges. `[AD]`
+- **sich nieder|lassen** — Verb; trennbar; reflexiv; Präsens: lässt nieder; Präteritum: ließ nieder; Perfekt: hat niedergelassen `[V1]`
+- **niedrig** `[SI]`
+- **nieseln** `[AS]`
+- **das Niveau** — Nomen; Pl.: die Niveaus `[AD, SI]`
+  - Der Unterricht hatte ein hohes Niveau, weshalb ich sehr viel und schnell gelernt habe. `[AD]`
+- **der Nobelpreis** — Nomen; Pl.: die Nobelpreise `[V1, AS]`
+- **der/die Nobelpreisträger/in** — Nomen; Pl.: -/-nen `[AS]`
+- **non-verbal** `[SI]`
+- **der Nonsens** — Nomen; nur Singular `[AS]`
+- **nonstop** `[AD]`
+  - Wenn man etwas nonstop macht, macht man es ohne Pause. `[AD]`
+- **nonverbal** `[AS]`
+- **nonverbal ↔ verbal** `[AD]`
+  - Er kommunizierte mit mir nonverbal, denn er konnte nicht sprechen. `[AD]`
+- **die Norm** — Nomen; Pl.: die Normen `[SI]`
+- **der Normaltyp** — Nomen; Pl.: die Normaltypen `[V1]`
+- **der Notarzt** — Nomen; Pl.: die Notärzte; weibl. Form: die Notärztin, -nen `[V2]`
+- **der Notendurchschnitt** — Nomen; Pl.: die Notendurchschnitte `[SI]`
+- **der Notizblock** — Nomen; Pl.: die Notizblöcke `[AS]`
+- **die Notlage** — Nomen; Pl.: die Notlagen `[AS]`
+- **die Notlüge** — Nomen; Pl.: die Notlügen `[AS]`
+- **der Notruf** — Nomen; Pl.: die Notrufe `[AS]`
+- **die Notsituation** — Nomen; Pl.: die Notsituationen `[V2]`
+- **die Notversorgung** — Nomen; Pl.: die Notversorgungen `[AS]`
+- **die Notwendigkeit** — Nomen; Pl.: die Notwendigkeiten `[AS]`
+- **die Nummer** — Nomen; Pl.: die Nummern `[AS]`
+  - auf Nummer sicher gehen `[AS]`
+- **nummerieren** — Verb `[AD]`
+  - Bitte nummerieren Sie die Reihenfolge der Bilder für die Präsentation. `[AD]`
+- **nutzbringend** `[AD]`
+  - Wenn man etwas nutzbringend verwendet, benutzt man es so, dass es einem selbst oder anderen hilft. `[AD]`
+- **nutzen** `[SI]`
+- **der Nutzer** — Nomen; Pl.: die Nutzer `[SI]`
+- **nützlich für + Akk.** `[AS]`
+- **die Nutzpflanze** — Nomen; Pl.: die Nutzpflanzen `[AD]`
+  - Der Kürbis ist nicht nur eine dekorative, sondern auch eine wichtige Nutzpflanze als Lebensmittel und für Medizin. `[AD]`
+- **das Nutztier** — Nomen; Pl.: die Nutztiere `[SI]`
+- **die Nutzung** — Nomen; Pl.: die Nutzungen `[SI]`
+
+## O
+
+- **der Oberarm** — Nomen; Pl.: die Oberarme `[AS]`
+- **der Oberbegriff** — Nomen; Pl.: die Oberbegriffe `[AS]`
+- **die Oberfläche** — Nomen; Pl.: die Oberflächen `[V2]`
+- **oberflächlich** `[SI]`
+- **die Obergrenze** — Nomen; Pl.: die Obergrenzen `[AD]`
+  - Die Obergrenze bei der Erhöhung der Mieten nennt man Mietpreisbremse. `[AD]`
+- **oberhalb + Gen.** — Präp., lokal `[V2]`
+- **obgleich** `[AS]`
+- **obligatorisch für + Akk.** `[AS]`
+- **obsessiv** `[AD]`
+  - Wer obsessiv ist, ist von einer Idee oder einem Gedanken so eingenommen, dass er an nichts anderes denken kann. `[AD]`
+- **die Odyssee** — Nomen; Pl.: die Odysseen `[AS]`
+- **offen für + Akk.** `[V1]`
+- **offenbaren** `[AD]`
+  - Sie offenbarte ihm ihre Pläne und erklärte ihm ihre Ziele. `[AD]`
+- **die Offenheit** — Nomen; nur Singular `[SI, AS]`
+- **die Öffentlichkeit** — Nomen; nur Singular `[AS]`
+- **der Offizier** — Nomen; Pl.: die Offiziere; weibl. Form: die Offizierin, -nen `[V2]`
+- **die Öffnung** — Nomen; Pl.: die Öffnungen `[AS]`
+- **oftmals** `[AS]`
+- **ohnehin** `[AD, AS]`
+  - Sie hatte ohnehin schon viele Probleme, aber jetzt kam auch noch die Kündigung dazu. `[AD]`
+- **das Ohr** — Nomen; Pl.: die Ohren `[AS]`
+  - viel um die Ohren haben `[AS]`
+- **der/die Ökologe/Ökologin** — Nomen; Pl.: die Ökologen/nen `[AS]`
+- **die Ökonomie** — Nomen `[AD]`
+  - Ökonomie ist ein anderes Wort für Wirtschaftswissenschaften. `[AD]`
+  - Die Regierung muss Maßnahmen ergreifen, um die Ökonomie des Landes zu stützen. `[AD]`
+- **ökonomisch** `[AD]`
+  - Die ökonomische Situation der Firma war besorgniserregend, sie war fast pleite. `[AD]`
+- **das Ökosystem** — Nomen; Pl.: die Ökosysteme `[AD]`
+  - Ein Ökosystem ist ein Lebensraum für Tiere und Pflanzen. `[AD]`
+- **der Oldtimer** — Nomen; Pl.: die Oldtimer `[AS]`
+- **das Olivenöl** — Nomen; Pl.: die Olivenöle `[AS]`
+- **das Onlinebanking** — Nomen; nur Singular `[AS]`
+- **der Onlineeinkauf** — Nomen; Pl.: die Onlineeinkäufe `[AS]`
+- **die Onlinesucht** — Nomen; nur Singular `[AS]`
+- **die Opposition** — Nomen `[V2]`
+- **der/die Optiker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **optimal** `[AD, V1]`
+  - Die optimalen Temperaturen für den Menschen liegen bei ca. 10 bis 20 Grad Celsius. `[AD]`
+- **optimieren** — Verb `[AD, AS]`
+  - Produktionsprozesse in der Industrie werden durch das Internet optimiert. `[AD]`
+- **optimistisch** `[AD]`
+- **die Option** — Nomen; Pl.: die Optionen `[V1, AS]`
+- **der Orden** — Nomen; Pl.: die Orden `[AS]`
+- **das Organ** — Nomen; Pl.: die Organe `[AS]`
+- **die Organisation** — Nomen; Pl.: die Organisationen `[AS]`
+  - Zu meinen Aufgaben gehört die Organisation von Veranstaltungen. `[AS]`
+  - „Die Tafeln“ sind eine soziale Organisation. `[AS]`
+- **der Organismus** — Nomen; Pl.: die Organismen `[SI, AS]`
+- **sich orientieren** — Verb; reflexiv `[V1]`
+- **orientiert** `[AS]`
+- **die Orientierung** — Nomen; Pl.: die Orientierungen `[V2, AS]`
+- **orientierungslos** `[AD]`
+  - Er irrte orientierungslos in Berlin herum und fand den Weg zurück zum Hotel nicht. `[AD]`
+- **originell** `[V2]`
+- **der Ozean** — Nomen; Pl.: die Ozeane `[AD]`
+  - Der Pazifik und der Atlantik sind Ozeane. `[AD]`
+
+## P
+
+- **der/der/die Pädagoge** — Nomen; Pl.: die Pädagogen / die Pädagogen/nen; weibl. Form: die Pädagogin, -nen `[V1, AS]`
+- **der Palast** — Nomen; Pl.: die Paläste `[AS]`
+- **das Palmenhaus** — Nomen; Pl.: die Palmenhäuser `[AS]`
+- **die Panik** — Nomen; Pl.: die Paniken `[AD, V2, AS]`
+  - Wenn Angst zu stark wächst, spricht man von Panik. `[AD]`
+- **der Papierkorb** — Nomen; Pl.: die Papierkörbe `[V1]`
+- **der Paradeiser** — Nomen; Pl.: die Paradeiser; österreichisch `[SI]`
+- **die Parallelwelt** — Nomen; Pl.: die Parallelwelten `[AS]`
+- **der/die Parfümeur/in** — Nomen; Pl.: die Parfümeure/nen `[AS]`
+- **parkieren** — Verb; schweizerisch `[SI]`
+- **das Parlament** — Nomen; Pl.: die Parlamente `[AS]`
+- **parodieren** — Verb `[AS]`
+- **die Partei** — Nomen; Pl.: die Parteien `[AS]`
+- **der Parteivorsitz** — Nomen; Pl.: die Parteivorsitze `[AS]`
+- **der/die Parteivorsitzende** — Nomen; Pl.: die Parteivorsitzenden `[AS]`
+- **die Partie** — Nomen; Pl.: die Partien `[AS]`
+- **die Partnerschaft** — Nomen; Pl.: die Partnerschaften `[V2]`
+- **der Partylöwe** — Nomen; Pl.: die Partylöwen `[AS]`
+- **passend** `[V2]`
+- **passgenau** `[AD]`
+  - Prothesen müssen passgenau sein, denn wenn sie nicht exakt passen, verursachen sie Schmerzen. `[AD]`
+- **passioniert** `[AS]`
+- **das Passwort** — Nomen; Pl.: die Passwörter `[AS]`
+- **die Patchwork-Familie** — Nomen; Pl.: die Patchwork-Familien `[SI]`
+- **der/die Pate/Patin** — Nomen; Pl.: die Paten/nen `[AS]`
+- **die Patenschaft** — Nomen; Pl.: die Patenschaften `[V2]`
+- **das Patent** — Nomen; Pl.: die Patente `[AS]`
+  - zum Patent anmelden `[AS]`
+- **pauschal** `[AD]`
+  - Die Entscheidung wurde pauschal getroffen, ohne die individuellen Umstände zu berücksichtigen. `[AD]`
+- **pauschalisieren** — Verb `[AS]`
+- **der Pazifismus** — Nomen; nur Singular `[AS]`
+- **peinlich** `[AS]`
+- **pendeln** `[SI]`
+- **perfektionieren** — Verb `[AS]`
+- **personalisieren** — Verb `[AD]`
+  - Wer private Informationen im Internet preisgibt, bekommt schnell personalisierte Werbung. `[AD]`
+- **die Persönlichkeit** — Nomen; Pl.: die Persönlichkeiten `[SI]`
+- **das Persönlichkeitstraining** — Nomen; nur Singular `[AS]`
+- **die Perspektive** — Nomen; Pl.: die Perspektiven `[V1, SI]`
+- **der Pessimismus** — Nomen; nur Singular `[AS]`
+- **pessimistisch gegenüber + Dat.** `[AS]`
+- **die Pest** — Nomen; nur Singular `[AS]`
+- **das Pestizid** — Nomen; Pl.: die Pestizide `[AD]`
+  - Der stark gestiegene Einsatz von Pestiziden gefährdet die Insekten. `[AD]`
+- **die Pfanne** — Nomen; Pl.: die Pfannen `[SI]`
+- **die Pfeife** — Nomen; Pl.: die Pfeifen `[AS]`
+- **der Pfeil** — Nomen; Pl.: die Pfeile `[AS]`
+- **die Pflanzensammlung** — Nomen; Pl.: die Pflanzensammlungen `[AS]`
+- **die Pflege** — Nomen; nur Singular `[AS]`
+- **pflegen** `[V1]`
+- **die Pflichtveranstaltung** — Nomen; Pl.: die Pflichtveranstaltungen `[AS]`
+- **pflücken** `[SI]`
+- **das Phänomen** — Nomen; Pl.: die Phänomene / die Phänomen `[AD, SI, AS]`
+  - Das Phänomen der Klimaerwärmung ist weltweit spürbar. `[AD]`
+- **pharmazeutisch** `[V1]`
+- **die Phase** — Nomen; Pl.: die Phasen `[AD, AS]`
+  - In den 1990er-Jahren setzte eine neue Phase der Globalisierung ein. `[AD]`
+- **der/die Philosoph/in** — Nomen; Pl.: die Philosophen/nen `[AS]`
+- **philosophisch** `[AS]`
+- **die Phobie** — Nomen; Pl.: die Phobien `[AD]`
+  - Eine extreme Angst vor Spinnen nennt man eine Spinnenphobie. `[AD]`
+- **phrasieren** — Verb `[AS]`
+- **physikalisch** `[AS]`
+- **der/die Physiker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **physisch** `[AD]`
+  - Physische Schmerzen sind körperliche Schmerzen. `[AD]`
+- **der Pianist** — Nomen; Pl.: die Pianisten; weibl. Form: die Pianistin, -nen `[V1]`
+- **das/die Pik** — Nomen `[V2]`
+- **das Piktogramm** — Nomen; Pl.: die Piktogramme `[AS]`
+- **der Pilot** — Nomen; Pl.: die Piloten; weibl. Form: die Pilotin, -nen `[V2]`
+- **die Pipette** — Nomen; Pl.: die Pipetten `[AS]`
+- **plädieren für + Akk.** `[V1, SI]`
+- **plagen** `[AD, AS]`
+  - Rückenschmerzen können einen im Alltag stark plagen. `[AD]`
+  - jmd. plagen Probleme `[AS]`
+- **der Planet** — Nomen; Pl.: die Planeten `[AD, V2, AS]`
+  - Erde, Mars und Jupiter sind Planeten. `[AD]`
+- **die Plantage** — Nomen; Pl.: die Plantagen `[AD, SI]`
+  - Eine Plantage ist ein größerer landwirtschaftlicher Betrieb, auf dem verschiedene Nutzpflanzen wie Baumwolle, Kaffee oder Tabak angebaut werden. `[AD]`
+- **die Plastiktüte** — Nomen; Pl.: die Plastiktüten `[AS]`
+- **platt** `[AS]`
+- **das Plattdeutsch** — Nomen; nur Singular `[SI]`
+- **die Platte** — Nomen; Pl.: die Platten `[AS]`
+- **die Plattenfirma** — Nomen; Pl.: die Plattenfirmafirmen `[AS]`
+- **die Plattform** — Nomen; Pl.: die Plattformen `[V1]`
+- **das Platzproblem** — Nomen; Pl.: die Platzprobleme `[AS]`
+- **plaudern** `[AD]`
+  - Sie plauderten gemütlich eine Stunde bei Kaffee und Kuchen. `[AD]`
+- **plündern** `[AD]`
+  - Die Diebe plünderten das Lager und nahmen alles mit, was sie finden konnten. `[AD]`
+- **das Plutonium** — Nomen; nur Singular `[AS]`
+- **pochend** `[SI]`
+- **der Podcast** — Nomen; Pl.: die Podcasts `[AD, V1]`
+  - Ein Podcast ist ein Audiobeitrag, den man herunterladen und jederzeit anhören kann. `[AD]`
+- **poetisch** `[AS]`
+- **der Pokal** — Nomen; Pl.: die Pokale `[AS]`
+- **die Politikwissenschaft** — Nomen; Pl.: die Politikwissenschaften `[AS]`
+- **der/die Polizeimeister/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Pollen** — Nomen; Pl.: die Pollen `[SI]`
+- **populär** `[AD]`
+  - Die Sängerin ist in ihrem Heimatland sehr populär. `[AD]`
+- **die Popularität** — Nomen; nur Singular `[SI]`
+- **das Portemonnaie** — Nomen; Pl.: die Portemonnaies `[AS]`
+- **die Position** — Nomen; Pl.: die Positionen `[SI, AS]`
+- **positiv sehen** `[AD]`
+  - Manche sahen das neue Gesetz positiv, andere eher negativ. `[AD]`
+- **der Post** — Nomen; Pl.: die Posts `[V2]`
+- **posten** `[AD, V1]`
+  - Er postete alle seine Erlebnisse in den Sozialen Netzwerken. `[AD]`
+- **das Posting** — Nomen; Pl.: die Postings `[AD]`
+  - Vielen Leute gefiel das Posting und sie likten es. `[AD]`
+- **das Potenzial** — Nomen; Pl.: die Potenziale `[AD, V2]`
+  - Er hat das Potenzial, ein guter Musiker zu werden, wenn er viel übt. `[AD]`
+- **prägen** `[V2, SI, AS]`
+- **die Prägung** — Nomen; Pl.: die Prägungen `[V2]`
+- **die Praktikumsbörse** — Nomen; Pl.: die Praktikumsbörsen `[AS]`
+- **die Praktikumszeit** — Nomen; Pl.: die Praktikumszeiten `[AS]`
+- **praktizieren** — Verb `[SI]`
+- **die Präsentation** — Nomen; Pl.: die Präsentationen `[AS]`
+- **die Präsentationssoftware** — Nomen; Pl.: die Präsentationssoftwares `[AS]`
+- **die Präsenz** — Nomen; Pl.: die Präsenzen `[V1]`
+- **der/die Präsident/in** — Nomen; Pl.: die Präsidenten/nen `[AS]`
+- **der Preis** — Nomen; Pl.: die Preise `[AS]`
+  - um jeden Preis `[AS]`
+  - jmd. einen Preis verleihen `[AS]`
+- **preisen** — Verb; Präteritum: pries; Perfekt: hat gepriesen `[AS]`
+  - Geschäfte preisen ihre Produkte. `[AS]`
+- **der Preisvergleich** — Nomen; Pl.: die Preisvergleiche `[AS]`
+- **die Pressekonferenz** — Nomen; Pl.: die Pressekonferenzen `[AS]`
+- **der/die Pressesprecher/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Prestige** — Nomen; nur Singular `[SI]`
+- **prickelnd** `[SI]`
+- **primär** `[AD]`
+  - Sein primäres Ziel war es, glücklich zu sein. `[AD]`
+- **das Printmedium** — Nomen; Pl.: die Printmediumien `[SI]`
+- **das Prinzip** — Nomen; Pl.: die Prinzipien `[AS]`
+- **prinzipiell** `[V1, AS]`
+- **das Privatauto** — Nomen; Pl.: die Privatautos `[AS]`
+- **der Privathaushalt** — Nomen; Pl.: die Privathaushalte `[V2]`
+- **das Privatleben** — Nomen; nur Singular `[AS]`
+- **die Privatsphäre** — Nomen; nur Singular `[AS]`
+- **die Privatwohnung** — Nomen; Pl.: die Privatwohnungen `[AS]`
+- **der/die Proband/in** — Nomen; Pl.: die Probanden/nen `[AS]`
+- **die Probe** — Nomen; Pl.: die Proben `[AS]`
+- **der Probenraum** — Nomen; Pl.: die Probenräume `[AS]`
+- **probeweise** `[SI]`
+- **problematisch** `[V1]`
+- **problemlos** `[V1, AS]`
+- **die Problemlösung** — Nomen; Pl.: die Problemlösungen `[AS]`
+- **die Produktbeschreibung** — Nomen; Pl.: die Produktbeschreibungen `[AS]`
+- **die Produktion** — Nomen; Pl.: die Produktionen `[AD]`
+  - Die Produktion von Autos ist ein wichtiger Wirtschaftszweig in Deutschland. `[AD]`
+  - Die Filmproduktion beschäftigte viele Schauspieler und Schauspielerinnen, Kameraleute, Tontechniker und -technikerinnen. `[AD]`
+- **die Produktionsstätte** — Nomen; Pl.: die Produktionsstätten `[AD]`
+  - Viele Produktionsstätten liegen heute im Ausland. `[AD]`
+- **produktiv** `[AD]`
+  - Manche Menschen sind nachts am produktivsten. `[AD]`
+- **die Produktivität** — Nomen; kein Plural `[AD]`
+  - Motivierte und zufriedene Mitarbeitende erhöhen die Produktivität. `[AD]`
+- **der/der/die Produzent** — Nomen; Pl.: die Produzenten / die Produzenten/nen; weibl. Form: die Produzentin, -nen `[AD, V2, AS]`
+  - Ausländische Produzenten müssen bei der Einfuhr nach Deutschland Zölle bezahlen. `[AD]`
+- **professionell** `[V1]`
+- **die Professur** — Nomen; Pl.: die Professuren `[AS]`
+- **das Profil** — Nomen; Pl.: die Profile `[SI, AS]`
+- **die Profimannschaft** — Nomen; Pl.: die Profimannschaften `[AS]`
+- **der Profit** — Nomen; Pl.: die Profite `[AD]`
+  - Er erzielte mit seinen Mietwohnungen einen hohen Profit. `[AD]`
+- **profitieren von** `[AD]`
+  - Sie profitierte von den hohen Umsatzzahlen und verdiente mit ihrer Firma viel Geld. `[AD]`
+- **proﬁtieren von + Dat.** `[V1]`
+- **die Prognose** — Nomen; Pl.: die Prognosen `[AD, AS]`
+  - Die Wetterprognose für morgen ist gut. `[AD]`
+- **prognostizieren** — Verb `[AD]`
+  - Wissenschaftler und Wissenschaftlerinnen prognostizieren, dass der Anteil von Elektroautos auf deutschen Straßen in den nächsten Jahren stark ansteigen wird. `[AD]`
+- **die Programmankündigung** — Nomen; Pl.: die Programmankündigungen `[AS]`
+- **programmieren** — Verb `[AD, V1]`
+  - Sie programmierte ihre Webseite selbst. `[AD]`
+- **der Programmierer** — Nomen; Pl.: die Programmierer; weibl. Form: die Programmiererin, - nen `[V1]`
+- **die Programmierung** — Nomen; Pl.: die Programmierungen `[SI]`
+- **der Projektleiter** — Nomen; Pl.: die Projektleiter `[SI]`
+- **die Projektleitung** — Nomen; Pl.: die Projektleitungen `[AS]`
+- **das Projektmanagement** — Nomen; Pl.: die Projektmanagements `[AS]`
+- **prominent** `[AS]`
+- **die/der Prominente** — Nomen; Pl.: die Prominenten `[SI]`
+- **die Prominenz** — Nomen; Pl.: die Prominenzen `[SI]`
+- **die Promotion** — Nomen; Pl.: die Promotionen `[AD]`
+  - Nach seinem Studium begann er eine Promotion. `[AD]`
+- **promovieren** — Verb `[SI, AS]`
+- **der Protest** — Nomen; Pl.: die Proteste `[SI]`
+- **die Protestaktion** — Nomen; Pl.: die Protestaktionen `[AS]`
+- **die Prothese** — Nomen; Pl.: die Prothesen `[AD]`
+  - Nachdem er sein Bein verloren hatte, lernte er schnell, mit der Prothese zu laufen. `[AD]`
+- **der Prototyp** — Nomen; Pl.: die Prototypen `[AD]`
+  - Ein Prototyp ist ein vereinfachtes Versuchsmodell eines geplanten Produkts. `[AD]`
+- **die Provokation** — Nomen; Pl.: die Provokationen `[SI]`
+- **der Prozess** — Nomen; Pl.: die Prozesse `[V2]`
+- **der/die Prüfer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Prüfungsangst** — Nomen; Pl.: die Prüfungsängste `[AS]`
+- **die Psyche** — Nomen; Pl.: die Psychen `[AD, AS]`
+  - Die Psyche eines Menschen umfasst seine Gedanken und Gefühle. `[AD]`
+- **psychisch** `[AD]`
+  - Er bekam eine Depression und wurde psychisch krank. `[AD]`
+- **der/der/die Psychologe** — Nomen; Pl.: die Psychologen / die Psychologen/nen; weibl. Form: die Psychologin, -nen `[V1, AS]`
+- **die Psychologie** — Nomen; kein Plural `[AD]`
+  - Er studiert Psychologie, um besser zu verstehen, wie Menschen denken und fühlen. `[AD]`
+- **psychologisch** `[AD]`
+  - Sie wurde vom Arzt psychologisch betreut. `[AD]`
+- **der/die Psychotherapeut/in** — Nomen; Pl.: die Psychotherapeuten/nen `[AD]`
+  - Ein Psychotherapeut oder eine Psychotherapeutin heilt und behandelt psychische Krankheiten. `[AD]`
+- **der/die Pubertierende** — Nomen; Pl.: die Pubertierenden `[AS]`
+- **publizieren** — Verb `[AS]`
+- **der Puderzucker** — Nomen; nur Singular `[SI]`
+- **der Puffertag** — Nomen; Pl.: die Puffertage `[AS]`
+- **der Puls** — Nomen; Pl.: die Pulse `[AS]`
+- **das Pulsieren** — Nomen; nur Singular `[V1]`
+- **der Pulsschlag** — Nomen; Pl.: die Pulsschläge `[AS]`
+- **die Pumpe** — Nomen; Pl.: die Pumpen `[AS]`
+- **die Putzgewohnheit** — Nomen; Pl.: die Putzgewohnheiten `[AS]`
+
+## Q
+
+- **quadratisch** `[V1]`
+- **die Qual** — Nomen; Pl.: die Qualen `[AD]`
+  - Er litt unter starken Qualen, weil die Schmerzen so groß waren. `[AD]`
+- **die Qualifikation** — Nomen; Pl.: die Qualifikationen `[SI]`
+- **qualifizieren** — Verb `[AD, AS]`
+  - Sie qualifizierte sich für die Olympischen Spiele. `[AD]`
+  - Ich möchte mich weiterqualifizieren, weshalb ich mich für eine Fortbildung angemeldet habe. `[AD]`
+- **qualitativ** `[AS]`
+- **die Qualle** — Nomen; Pl.: die Quallen `[AS]`
+- **qualvoll** `[AD]`
+  - Seine Schmerzen waren qualvoll und unerträglich. `[AD]`
+- **quatschen** `[SI]`
+- **die Quelle** — Nomen; Pl.: die Quellen `[AD, SI]`
+  - Informationsquellen im Internet sollte man genau prüfen. `[AD]`
+  - Die Quelle seiner Freude ist seine Frau, weil sie ihn so glücklich macht. `[AD]`
+- **der Quereinsteiger** — Nomen; Pl.: die Quereinsteiger; weibl. Form: die Quereinsteigerin, -nen `[V2]`
+- **der Quereinstieg** — Nomen; Pl.: die Quereinstiege `[V2]`
+- **die Querschnittslähmung** — Nomen; Pl.: die Querschnittslähmungen `[AS]`
+- **quietschen** `[V2, AS]`
+- **das Quiz** — Nomen; Pl.: die Quiz `[AS]`
+
+## R
+
+- **der Rabatt** — Nomen; Pl.: die Rabatte `[SI]`
+- **der/das Radar** — Nomen `[AD]`
+  - Man sah viele Flugzeuge auf dem Radar. `[AD]`
+- **radikal** `[V1, SI]`
+- **radioaktiv** `[AS]`
+- **das Radiofeature** — Nomen; Pl.: die Radiofeatures `[AS]`
+- **der Radschnellweg** — Nomen; Pl.: die Radschnellwege `[V2]`
+- **der Radweg** — Nomen; Pl.: die Radwege `[V2]`
+- **der Rahmen** — Nomen; Pl.: die Rahmen `[V2, AS]`
+  - Im Rahmen einer Untersuchung wurden viele Vermutungen bestätigt. `[AS]`
+- **der Rand** — Nomen; Pl.: die Ränder `[AS]`
+- **randalieren** — Verb `[AS]`
+- **rasant** `[AD, V2, AS]`
+  - Die Veränderungen geschahen so rasant, dass man ihnen kaum folgen konnte. `[AD]`
+- **rasend** `[V1]`
+- **der Rassismus** — Nomen; nur Singular `[V2]`
+- **rastlos** `[AS]`
+- **der Rat** — Nomen; nur Singular `[AS]`
+  - sich Rat holen bei `[AS]`
+- **der Ratgeber** — Nomen; Pl.: die Ratgeber `[SI]`
+- **die Ratgebersendung** — Nomen; Pl.: die Ratgebersendungen `[AS]`
+- **rätoromanisch** `[SI]`
+- **ratsam** `[AD, AS]`
+  - Es ist ratsam, sich gut zu informieren, bevor man Geld investiert. `[AD]`
+- **das Rätsel** — Nomen; Pl.: die Rätsel `[AS]`
+- **die Ratte** — Nomen; Pl.: die Ratten `[AS]`
+- **rau** `[V2]`
+- **das Rauchen** — Nomen; nur Singular `[AS]`
+- **der Rauchmelder** — Nomen; Pl.: die Rauchmelder `[V2]`
+- **die Raumtemperatur** — Nomen; Pl.: die Raumtemperaturen `[AS]`
+- **das Rauschen** — Nomen; nur Singular `[AS]`
+  - Ich höre das Rauschen von Wasser. `[AS]`
+- **rauschen** `[V2]`
+- **die Raute** — Nomen; Pl.: die Rauten `[SI]`
+- **reagieren auf + Akk.** `[V1]`
+- **die Reaktion** — Nomen; Pl.: die Reaktionen `[SI]`
+- **die Reaktionszeit** — Nomen; Pl.: die Reaktionszeiten `[AS]`
+- **reaktivieren** — Verb `[AS]`
+- **realisierbar** `[V1]`
+- **realisieren** — Verb `[AD, AS]`
+  - Er wollte dem Alltag entfliehen und seine Urlaubsträume realisieren. `[AD]`
+  - Er hat noch nicht realisiert, was passiert ist. `[AD]`
+- **die Rechenschaft** — Nomen; nur Singular `[AS]`
+  - jmd. Rechenschaft ablegen `[AS]`
+- **die Recherche** — Nomen; Pl.: die Recherchen `[SI, AS]`
+- **recherchieren** — Verb `[V2]`
+- **rechnen mit + Dat.** `[AS]`
+  - Damit hatte ich nicht im Traum gerechnet. `[AS]`
+- **rechnerisch** `[AD]`
+  - Rein rechnerisch gibt es genug für alle zu essen, aber die Verteilung stimmt nicht. `[AD]`
+- **der Rechnungsbetrag** — Nomen; Pl.: die Rechnungsbeträge `[AS]`
+- **recht** `[AS]`
+  - Ein Lob zur rechten Zeit kann Wunder wirken. `[AS]`
+- **die Rechtfertigung** — Nomen; Pl.: die Rechtfertigungen `[SI]`
+- **rechtlich** `[AD]`
+  - Bei einem Start-up muss man sich nicht nur um das Produkt, sondern auch um rechtliche Fragen kümmern. `[AD]`
+- **der Rechtschreibfehler** — Nomen; Pl.: die Rechtschreibfehler `[AS]`
+- **die Rechtswissenschaft** — Nomen; Pl.: die Rechtswissenschaften `[AS]`
+- **rechtzeitig** `[AS]`
+- **recyceln** `[AD]`
+  - Man kann auch Toilettenpapier aus recyceltem Papier kaufen. `[AD]`
+- **der Redakteur** — Nomen; Pl.: die Redakteure `[SI]`
+- **reden über + Akk.** `[AS]`
+  - schlecht über jmd. reden `[AS]`
+- **reden mit + Dat.** `[V2]`
+- **die Redensart** — Nomen; Pl.: die Redensarten `[SI]`
+- **das Referat** — Nomen; Pl.: die Referate `[V1]`
+- **reflektieren** — Verb `[AD]`
+  - Sie reflektierte ihr Verhalten und veränderte ihre Maßnahmen. `[AD]`
+  - Der Diamant reflektierte das Licht in alle Richtungen. `[AD]`
+- **reformieren** — Verb `[AS]`
+- **der Refrain** — Nomen; Pl.: die Refrains `[AS]`
+- **regelmäßig** `[AS]`
+- **die Regelung** — Nomen; Pl.: die Regelungen `[AD, AS]`
+  - In Deutschland gibt es strenge Regelungen zur Arbeitszeit. `[AD]`
+- **regierend** `[V2]`
+- **der/die Regierungssprecher/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Regierungszeit** — Nomen; Pl.: die Regierungszeiten `[AS]`
+- **das Regime** — Nomen; Pl.: die Regime `[V2]`
+- **der/der/die Regisseur** — Nomen; Pl.: die Regisseure / die Regisseure/nen; weibl. Form: die Regisseurin, -nen `[V2, SI, AS]`
+- **regulär ↔ irregulär** `[AD]`
+  - Aufgrund seines Fehlverhaltens wurde er regulär gekündigt. `[AD]`
+- **regulieren** — Verb `[AD, SI, AS]`
+  - Klimaanlagen regulieren die Temperatur im Raum. `[AD]`
+- **reichen** `[AS]`
+  - Ich habe eingesehen, dass mein Talent nicht reicht. `[AS]`
+- **die Reichweite** — Nomen; Pl.: die Reichweiten `[AD]`
+  - Der Router hat nur eine begrenzte Reichweite, sodass es nur in der Wohnung Internet gibt. `[AD]`
+- **reif ↔ unreif** `[AD]`
+  - Reife Früchte sind süßer als unreife. `[AD]`
+- **reifen** `[AS]`
+- **reihum** `[SI]`
+- **rein** `[AS]`
+  - eine reine Last sein `[AS]`
+- **die Reinheit** — Nomen; nur Singular `[AS]`
+- **rein|hören** — Verb; trennbar `[V1]`
+- **reißerisch** `[SI]`
+- **der Reiz** — Nomen; Pl.: die Reize `[AD, AS]`
+  - Ein Reiz stimuliert und provoziert eine Reaktion. `[AD]`
+  - den Reiz ausmachen `[AS]`
+- **reizen** `[V1, SI]`
+- **die Reklamation** — Nomen; Pl.: die Reklamationen `[AS]`
+- **relativ** `[SI]`
+- **relevant** `[SI, AS]`
+- **religiös** `[V2]`
+- **das Rennen** — Nomen; Pl.: die Rennen `[AS]`
+- **das Rennpferd** — Nomen; Pl.: die Rennpferde `[AS]`
+- **das Rennrad** — Nomen; Pl.: die Rennräder `[V2]`
+- **renommiert** `[AD, SI]`
+  - Er war Serviceleiter in einem renommierten und sehr bekannten Hotel. `[AD]`
+- **die Reportage** — Nomen; Pl.: die Reportagen `[SI]`
+- **der/die Reporter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **reproduzieren** — Verb `[AS]`
+- **die Republik** — Nomen; Pl.: die Republiken `[V2, AS]`
+- **die Resignation** — Nomen; nur Singular `[AS]`
+- **der Respekt** — Nomen; nur Singular `[V1, SI, AS]`
+- **respektieren** — Verb `[AS]`
+- **respektvoll** `[AS]`
+- **die Ressource** — Nomen; Pl.: die Ressourcen `[AD, V1, SI]`
+  - Die Verschwendung von Ressourcen ist eines der größten Umweltprobleme. `[AD]`
+  - Die finanziellen Mittel sind begrenzte Ressourcen, die sorgfältig verwaltet werden müssen. `[AD]`
+- **restaurieren** — Verb `[AS]`
+- **restlich** `[AS]`
+- **das Resultat** — Nomen; Pl.: die Resultate `[AS]`
+- **das Resümee** — Nomen; Pl.: die Resümees `[AS]`
+  - ein Resümee ziehen `[AS]`
+- **der Retter** — Nomen; Pl.: die Retter; weibl. Form: die Retterin –nen `[V2]`
+- **rettungslos** `[AS]`
+- **die Reue** — Nomen; nur Singular `[AS]`
+- **die Revolution** — Nomen; Pl.: die Revolutionen `[AD, AS]`
+  - Eine Revolution ist eine radikale Veränderung. `[AD]`
+- **revolutionär** `[AD, V2]`
+  - Der 3-D-Druck ist revolutionär und im Gegensatz zu traditionellen Methoden nachhaltig. `[AD]`
+- **revolutionieren** — Verb `[V2, AS]`
+- **das Revuetheater** — Nomen; Pl.: die Revuetheater `[V2]`
+- **die Rezeptur** — Nomen; Pl.: die Rezepturen `[AS]`
+- **der Rhythmus** — Nomen; Pl.: die Rhythmen `[V1]`
+- **sich richten nach + Dat.** — Verb; reflexiv `[AS]`
+  - Ich richte mich ganz nach den Wünschen meiner Kunden. `[AS]`
+- **richten an + Akk.** `[AS]`
+  - Richten Sie Ihre Bestellung bitte an die folgende Adresse: … `[AS]`
+- **die Richtigkeit** — Nomen; nur Singular `[AS]`
+- **das Rind** — Nomen; Pl.: die Rinder `[AD]`
+  - Familie Rind besteht aus Mutter Kuh, Vater Stier und Kind Kalb. `[AD]`
+- **rinnen** — Verb; Präteritum: rann; Perfekt: ist geronnen `[AS]`
+  - Das Wasser rinnt die Straße hinunter. `[AS]`
+- **das Risiko** — Nomen; Pl.: die Risiken `[V1]`
+- **risikofreudig** `[SI]`
+- **riskant** `[V1]`
+- **riskant sein** `[SI]`
+- **riskieren** — Verb `[AD, V1, AS]`
+  - Durch sein Investment riskierte er viel Geld. `[AD]`
+- **der Ritter** — Nomen; Pl.: die Ritter `[AS]`
+- **der Road Movie** — Nomen; Pl.: -s `[AS]`
+- **der Roboter** — Nomen; Pl.: die Roboter `[AD, AS]`
+  - Roboter sollen in der Zukunft auch im Pflegebereich eingesetzt werden, um die Menschen zu entlasten. `[AD]`
+- **der Robotertyp** — Nomen; Pl.: die Robotertypen `[AS]`
+- **roh** `[SI]`
+- **der Rohstoff** — Nomen; Pl.: die Rohstoffe `[AD]`
+  - Um Möbel herzustellen, braucht man den Rohstoff Holz. `[AD]`
+- **das Rohwarenlager** — Nomen; Pl.: die Rohwarenlager `[AS]`
+- **die Rolle** — Nomen; Pl.: die Rollen `[AS]`
+  - eine Rolle spielen `[AS]`
+- **der Rollentausch** — Nomen; Pl.: die Rollentausche `[AS]`
+- **der Rollstuhl** — Nomen; Pl.: die Rollstühle `[AS]`
+- **die Rolltreppe** — Nomen; Pl.: die Rolltreppen `[V1]`
+- **die Romantik** — Nomen; nur Singular `[AS]`
+- **der/die Romantiker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **romantisch** `[AS]`
+- **röntgen** `[AD]`
+  - Der Arzt musste sein Bein röntgen, um zu sehen, ob es gebrochen war. `[AD]`
+- **rosig** `[AS]`
+- **der Rost** — Nomen; nur Singular `[V2]`
+- **rösten** `[AD]`
+  - Die Kakaobohnen werden geröstet, bevor sie zu Schokolade verarbeitet werden. `[AD]`
+- **rötlich** `[V1]`
+- **sich rotschämen für + Akk.** — Verb; reflexiv `[AS]`
+- **rot|sehen** — Verb; trennbar `[V2]`
+- **der Router** — Nomen; Pl.: die Router `[AD]`
+  - Über einen Router kann man sich ins Internet einwählen. `[AD]`
+- **die Routine** — Nomen; Pl.: die Routinen `[AS]`
+- **rüber|kommen** — Verb; trennbar; Präsens: kommt rüber; Präteritum: kam rüber; Perfekt: ist rübergekommen; umgangssprachlich `[V1]`
+- **die Rubrik** — Nomen; Pl.: die Rubriken `[AS]`
+- **rückgängig** `[AD]`
+  - Mach keine Fehler mit der Datenbank, denn man kann sie nicht mehr rückgängig machen. `[AD]`
+- **die Rückmeldung** — Nomen; Pl.: die Rückmeldungen `[AD]`
+  - Seitdem es E-Mails gibt, bekommt man deutlich schneller Rückmeldungen auf seine Anliegen. `[AD]`
+- **die Rückseite** — Nomen; Pl.: die Rückseiten `[SI]`
+- **die Rücksicht** — Nomen; nur Singular `[AS]`
+  - auf etw./jmd. Rücksicht nehmen `[AS]`
+- **rücksichtslos** `[AS]`
+- **rücksichtslos/-voll** `[SI]`
+- **rücksichtsvoll** `[AS]`
+- **die Rückversicherung** — Nomen; Pl.: die Rückversicherungen `[AS]`
+- **der Rückzug** — Nomen; nur Singular `[AS]`
+- **rudern** `[AS]`
+- **der Ruf** — Nomen; Pl.: die Rufe `[V2, AS]`
+  - einen Ruf an eine Universität erhalten `[AS]`
+- **rufen** — Verb; Präteritum: rief; Perfekt: hat gerufen `[AS]`
+  - etw. ins Leben rufen `[AS]`
+- **ruhen** `[AS]`
+- **der Ruheraum** — Nomen; Pl.: die Ruheräume `[AS]`
+- **die Ruhezeit** — Nomen; Pl.: die Ruhezeiten `[AD, AS]`
+  - Es gibt gesetzlich vorgeschriebene Pausen- und Ruhezeiten. `[AD]`
+- **ruhig** `[AS]`
+  - Bleiben Sie ruhig und regen Sie sich nicht auf. `[AS]`
+- **rund** `[SI]`
+- **rund um + Akk.** `[V2]`
+- **der Rundfunk** — Nomen; nur Singular `[V2]`
+- **die Rundfunkanstalt** — Nomen; Pl.: die Rundfunkanstalten `[AS]`
+- **der Rundfunksender** — Nomen; Pl.: die Rundfunksender `[V2]`
+- **runter|fallen** — Verb; trennbar; Präteritum: fiel runter; Perfekt: ist runtergefallen `[AS]`
+- **rustikal** `[AS]`
+- **die Rüstung** — Nomen; Pl.: die Rüstungen `[AS]`
+- **rutschen** `[SI]`
+
+## S
+
+- **die S-Bahn-Linie** — Nomen; Pl.: die S-Bahn-Linien `[AS]`
+- **das S-Bahn-Netz** — Nomen; Pl.: die S-Bahn-Netze `[AS]`
+- **die Sachbeschädigung** — Nomen; Pl.: die Sachbeschädigungen `[AS]`
+- **das Sachbuch** — Nomen; Pl.: die Sachbücher `[V1, SI]`
+- **die Sache** — Nomen; Pl.: die Sachen `[AS]`
+  - bei der Sache bleiben `[AS]`
+  - bei der Sache sein `[AS]`
+- **sachgemäß** `[AD]`
+- **sachlich** `[V1]`
+- **der Sachverhalt** — Nomen; Pl.: die Sachverhalte `[AS]`
+- **die Säge** — Nomen; Pl.: die Sägen `[AS]`
+- **sagenhaft** `[AS]`
+- **der Salat** — Nomen; Pl.: die Salate `[AS]`
+  - Du hast dich nicht bemüht und jetzt hast du den Salat! `[AS]`
+- **samt** `[AS]`
+- **samt / + G + Dat.** `[AD]`
+  - Er aß den ganzen Apfel samt den Kernen und dem Stiel. `[AD]`
+- **sämtlich** `[AS]`
+- **sanft** `[SI, AS]`
+- **sanieren** — Verb `[SI]`
+- **der/die Satiriker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **satirisch** `[AS]`
+- **der Sauerstoff** — Nomen; nur Singular `[AD, V2, AS]`
+  - Wird die Atmung schneller, kommt mehr Sauerstoff ins Blut. `[AD]`
+- **der Sauerstoffanteil** — Nomen; Pl.: die Sauerstoffanteile `[AS]`
+- **der Sauerstoffverbrauch** — Nomen; nur Singular `[AS]`
+- **der Säugling** — Nomen; Pl.: die Säuglinge `[AD]`
+  - Säuglinge sind Babys, die sich ausschließlich von Milch ernähren. `[AD]`
+- **die Säuglingssterblichkeit** — Nomen; nur Singular `[AS]`
+- **die Säule** — Nomen; Pl.: die Säulen `[V1]`
+- **die Sauna** — Nomen; Pl.: die Saunas; weibl. Form: die Saunen `[V1]`
+- **der Schaden** — Nomen; Pl.: die Schäden `[AD]`
+  - Nach dem Unfall war der Schaden an dem Auto nicht so groß wie erwartet. `[AD]`
+- **schadhaft** `[SI]`
+- **schädigen** `[AD]`
+  - Stress kann die psychische und physische Gesundheit schädigen. `[AD]`
+- **schädlich** `[AD]`
+  - Der zunehmende Autoverkehr wurde immer schädlicher für die Umwelt. `[AD]`
+- **schaffen** `[AS]`
+  - Peer hat gestern die Führerscheinprüfung geschafft. `[AS]`
+  - Arbeitgeber sollten den Angestellten ein angenehmes Arbeitsumfeld schaffen. `[AS]`
+- **die Schaffensperiode** — Nomen; Pl.: die Schaffensperioden `[AS]`
+- **die Schale** — Nomen; Pl.: die Schalen `[AS]`
+  - sich in Schale schmeißen `[AS]`
+- **schälen** `[SI]`
+- **die Scham** — Nomen; kein Plural `[AD]`
+  - Scham empfindet man, wenn man etwas Peinliches oder Unangenehmes erlebt hat. `[AD]`
+- **sich schämen für + Akk.** — Verb; reflexiv `[V2]`
+- **scharf** `[V2]`
+- **schätzen** `[AS]`
+  - Herr Moser schätzt gebildete Leute sehr. `[AS]`
+- **die Schätzung** — Nomen; Pl.: die Schätzungen `[V2, AS]`
+- **das Schaubild** — Nomen; Pl.: die Schaubilder `[SI]`
+- **der Schauplatz** — Nomen; Pl.: die Schauplätze `[AS]`
+- **die Schauspielschule** — Nomen; Pl.: die Schauspielschulen `[AS]`
+- **die Scheidungsrate** — Nomen; Pl.: die Scheidungsraten `[SI]`
+- **scheinbar** `[V2]`
+- **die Scheinehe** — Nomen; Pl.: die Scheinehen `[AS]`
+- **das Scheitern** — Nomen; nur Singular `[V1]`
+- **scheitern** `[SI, AS]`
+- **scheitern an + Dat.** `[AD, V1]`
+  - Das Projekt scheiterte an den hohen Kosten. `[AD]`
+- **schenken** `[AD]`
+  - Erst jetzt wird der Elektromobilität wieder größere Aufmerksamkeit geschenkt. `[AD]`
+- **scheren** `[AS]`
+  - alles über einen Kamm scheren `[AS]`
+- **scherzhaft** `[AD]`
+  - Scherzhafte Kommentare sollen lustig sein, können aber auch verletzen. `[AD]`
+- **die Scheu** — Nomen; nur Singular `[AS]`
+- **scheuen** `[V1]`
+- **die Schicht** — Nomen; Pl.: die Schichten `[SI]`
+- **die Schichtarbeit** — Nomen; Pl.: die Schichtarbeiten `[V1]`
+- **der Schichtdienst** — Nomen; Pl.: die Schichtdienste `[SI]`
+- **das Schicksal** — Nomen; Pl.: die Schicksale `[AS]`
+- **der Schicksalsschlag** — Nomen; Pl.: die Schicksalsschläge `[AS]`
+- **der Schiedsrichter** — Nomen; Pl.: die Schiedsrichter; weibl. Form: die Schiedsrichterin, -nen `[V2]`
+- **schief|laufen** — Verb; trennbar; Präteritum: lief schief; Perfekt: ist schiefgelaufen `[SI]`
+- **schildern** `[AS]`
+- **schimmelig** `[AD]`
+  - Die vergessenen Lebensmittel im Kühlschrank waren bereits schimmelig. `[AD]`
+- **schlachten** `[AD]`
+  - Tiere werden geschlachtet, damit wir sie essen können. `[AD]`
+- **das Schläfchen** — Nomen; Pl.: die Schläfchen `[AS]`
+- **der/die Schlafexperte/Schlafexpertin** — Nomen; Pl.: die Schlafexperten/nen `[AS]`
+- **das Schlaflabor** — Nomen; Pl.: die Schlaflabore `[AS]`
+- **schlaflos** `[AS]`
+- **der Schlafmangel** — Nomen; nur Singular `[AS]`
+- **das Schlafmittel** — Nomen; Pl.: die Schlafmittel `[V1]`
+- **der Schlafraum** — Nomen; Pl.: die Schlafräume `[AS]`
+- **die Schlafstörung** — Nomen; Pl.: die Schlafstörungen `[V1, AS]`
+- **der Schlag** — Nomen; Pl.: die Schläge `[AS]`
+  - auf einen Schlag `[AS]`
+- **der Schlaganfall** — Nomen; Pl.: die Schlaganfälle `[AS]`
+- **schlagartig** `[AS]`
+- **schlagen** — Verb; Präteritum: schlug; Perfekt: hat geschlagen `[AS]`
+  - Die Fliege schlägt mit ihren Flügeln. `[AS]`
+  - Mein Herz schlägt ganz schnell `[AS]`
+- **die Schlagzeile** — Nomen; Pl.: die Schlagzeilen `[AD, V2]`
+  - Die Schlagzeilen der Tageszeitungen beschäftigen sich mit dem Skandal. `[AD]`
+- **schleichen** — Verb; Präteritum: schlich; Perfekt: ist geschlichen `[AS]`
+- **schlemmen** `[SI]`
+- **schlendern** `[V1]`
+- **schlicht und einfach** `[V1]`
+- **schließen auf + Akk.** `[AS]`
+- **schließen** — Verb; Präteritum: schloss; Perfekt: hat geschlossen `[AS]`
+  - etw./jmd. ins Herz schließen `[AS]`
+- **die Schließung** — Nomen; Pl.: die Schließungen `[AS]`
+- **der Schließzylinder** — Nomen; Pl.: die Schließzylinder `[AS]`
+- **schlimmstenfalls** `[AS]`
+- **die Schlossanlage** — Nomen; Pl.: die Schlossanlagen `[AS]`
+- **die Schlossbesichtigung** — Nomen; Pl.: die Schlossbesichtigungen `[AS]`
+- **der/die Schlossbesucher/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Schlossgarten** — Nomen; Pl.: die Schlossgärten `[AS]`
+- **schlummerlos** `[AS]`
+- **schlüpfen in + Akk.** `[AS]`
+  - in eine Rolle schlüpfen `[AS]`
+- **der Schluss** — Nomen; Pl.: die Schlüsse `[V1]`
+- **das Schlüsselerlebnis** — Nomen; Pl.: die Schlüsselerlebnisse `[V2]`
+- **das Schlüsselwort** — Nomen; Pl.: die Schlüsselwörter `[AD, AS]`
+  - Achten Sie beim Lesen von Texten auf die Schlüsselwörter. `[AD]`
+- **die Schlussformel** — Nomen; Pl.: die Schlussformeln `[AS]`
+- **schlüssig** `[SI]`
+- **sich schmeißen** — Verb; reflexiv; Präteritum: schmiss; Perfekt: hat geschmissen `[AS]`
+  - sich in Schale schmeißen `[AS]`
+- **schmelzen** — Verb; Vokalwechsel e→i `[AD]`
+  - Die Sonne schmolz das Eis in seiner Hand. `[AD]`
+  - Das Eis in seiner Hand schmolz in der Sonne. `[AD]`
+- **das Schmerzempfinden** — Nomen; nur Singular `[AS]`
+- **schmerzlindernd** `[AS]`
+- **schmerzlos** `[AS]`
+- **der Schmetterling** — Nomen; Pl.: die Schmetterlinge `[AS]`
+  - Schmetterlinge im Bauch haben `[AS]`
+- **der/die Schmied/in** — Nomen; Pl.: die Schmiede/nen `[AS]`
+- **das Schnäppchen** — Nomen; Pl.: die Schnäppchen `[SI, AS]`
+- **schnappen** `[AS]`
+- **sich schnäuzen** — Verb; reflexiv `[AD]`
+  - Sich die Nase zu schnäuzen, ist in Südkorea ein großes Tabu. `[AD]`
+- **der Schneeball** — Nomen; Pl.: die Schneebälle `[AS]`
+- **der/die Schneider/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Schnelligkeit** — Nomen; nur Singular `[AS]`
+- **der Schnitt** — Nomen; Pl.: die Schnitte `[AS]`
+  - Im Schnitt schlafen die Menschen sieben Stunden pro Nacht. `[AS]`
+- **die Schnittstelle** — Nomen; Pl.: die Schnittstellen `[AD, V2]`
+  - Eine Schnittstelle verbindet zwei verschiedene Teile. `[AD]`
+- **schnitzen** `[AS]`
+- **der Schock** — Nomen; nur Singular `[AD, V1]`
+  - Der Schock nach dem Autounfall war sehr groß. `[AD]`
+- **schockieren** — Verb `[V2]`
+- **schockiert** `[AD]`
+  - Sie sah schockiert, wie der Mann auf dem Eis ausrutschte. `[AD]`
+- **das Schönheitsideal** — Nomen; Pl.: die Schönheitsideale `[SI]`
+- **die Schranke** — Nomen; Pl.: die Schranken `[AS]`
+  - jmd. in die Schranken weisen `[AS]`
+- **der Schrebergarten** — Nomen; weibl. Form: die Schrebergärten `[V2]`
+- **schrecklich** `[AS]`
+  - sich schrecklich um etw. bemühen `[AS]`
+- **die Schreibtischplatte** — Nomen; Pl.: die Schreibtischplatten `[AS]`
+- **die Schriftart** — Nomen; Pl.: die Schriftarten `[V1]`
+- **der/die Schriftsteller/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Schriftzeichen** — Nomen; Pl.: die Schriftzeichen `[AS]`
+- **schrill** `[V2]`
+- **der Schritt zu + Dat.** — Nomen; Pl.: die Schritte `[V1]`
+- **schrumpfen** `[AS]`
+- **die Schublade** — Nomen; Pl.: die Schubladen `[V1]`
+- **der Schuhabdruck** — Nomen; Pl.: die Schuhabdrücke `[AS]`
+- **der Schulabgänger** — Nomen; Pl.: die Schulabgänger `[SI]`
+- **der Schulabschluss** — Nomen; Pl.: die Schulabschlüsse `[AS]`
+- **die Schulbildung** — Nomen; Pl.: die Schulbildungen `[V2]`
+- **die Schuld** — Nomen; nur Singular `[SI]`
+  - die Schuld an (+ Dat.) `[SI]`
+- **die Schulden** — Nomen; nur Plural `[AS]`
+- **schulden** `[V1]`
+- **die Schulmedizin** — Nomen; nur Singular `[SI]`
+- **die Schulpflicht** — Nomen; nur Singular `[AS]`
+- **die Schulung** — Nomen; Pl.: die Schulungen `[V2]`
+- **die Schuluniform** — Nomen; Pl.: die Schuluniformen `[AS]`
+- **die Schulzeit** — Nomen; nur Singular `[AS]`
+- **der Schuss** — Nomen; Pl.: die Schüsse `[V1]`
+- **schütteln** `[SI]`
+- **der Schutz** — Nomen; nur Singular `[V1]`
+- **schützenswert** `[AS]`
+- **schutzlos** `[AS]`
+- **die Schutzmaßnahme** — Nomen; Pl.: die Schutzmaßnahmen `[AS]`
+- **schwach** `[AS]`
+  - ein sozial schwacher Stadtteil `[AS]`
+- **die Schwäche** — Nomen; Pl.: die Schwächen `[AD, V1, SI, AS]`
+  - Die Krankheit führte zu Husten, Schnupfen und allgemeiner körperlicher Schwäche. `[AD]`
+- **der/die Schwager/Schwägerin** — Nomen; Pl.: die Schwäger/nen `[AS]`
+- **schwanken** `[AD]`
+  - Der Mann schwankte nach dem letzten Bier deutlich. `[AD]`
+  - Die Temperaturen schwankten zwischen 10 und 15 Grad Celsius. `[AD]`
+- **schwänzen** `[AD]`
+  - Er schwänzte die Schule zu oft, sodass er Probleme bekam. `[AD]`
+- **der Schwarm** — Nomen; Pl.: die Schwärme `[AS]`
+- **schwarz** `[AS]`
+  - sich schwarz ärgern `[AS]`
+- **schwarz|sehen** — Verb; trennbar `[V2]`
+- **der Schweinehund** — Nomen; Pl.: die Schweinehunde `[V1]`
+- **der Schweiß** — Nomen; kein Plural `[AD]`
+  - Schweiß dient dazu, den Körper abzukühlen. `[AD]`
+- **schwerelos** `[AS]`
+- **schwer|fallen** — Verb; trennbar; Präsens: fällt schwer; Präteritum: fiel schwer; Perfekt: ist schwergefallen `[V1, AS]`
+- **der Schwerpunkt** — Nomen; Pl.: die Schwerpunkte `[V2, SI]`
+- **schwerwiegend** `[AD]`
+  - Die Folgen der Krise waren schwerwiegend, sodass die Leute sehr litten. `[AD]`
+- **das Schwesterherz** — Nomen; Pl.: die Schwesterherzen `[V1]`
+- **die Schwiegermutter** — Nomen; Pl.: die Schwiegermütter `[AS]`
+- **die Schwierigkeit** — Nomen; Pl.: die Schwierigkeiten `[V1]`
+- **der/die Schwimmer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **schwindeln** `[AS]`
+- **schwitzen** `[AD, AS]`
+  - Er schwitzte sehr, weil er sich zu warm angezogen hatte. `[AD]`
+- **schwören** — Verb; Präteritum: schwor; Perfekt: hat geschworen `[AS]`
+- **schwungvoll** `[SI]`
+- **die Seele** — Nomen; Pl.: die Seelen `[AD, V2, SI, AS]`
+  - Liebeskummer tut der Seele und dem Körper weh. `[AD]`
+- **seelisch** `[AD]`
+  - Seelische Folge von chronischem Stress ist oft innere Unruhe. `[AD]`
+- **sich sehnen nach + Dat.** — Verb; reflexiv `[V1, AS]`
+- **die Sehnsucht** — Nomen; Pl.: die Sehnsüchte `[SI]`
+- **sehnsüchtig nach + Dat.** `[AS]`
+- **die Seide** — Nomen; Pl.: die Seiden `[V2]`
+- **sein lassen** — Verb; Präteritum: ließ sein; Perfekt: hat sein gelassen `[SI]`
+- **die Seite** — Nomen; Pl.: die Seiten `[AS]`
+  - Auf der einen Seite …, auf der anderen Seite … `[AS]`
+  - jmd. zur Seite stehen `[AS]`
+- **sekundär** `[AD]`
+  - Wenn etwas sekundär ist, dann ist es nur von zweitrangiger Bedeutung und etwas anderes ist wichtiger. `[AD]`
+- **selbst bei + Dat.** — Ausdruck mit Präposition, konzessiv `[V2]`
+- **selbst verfasst** `[SI]`
+- **selbst wenn** — Nebensatz- Konnektor, konzessiv `[V2]`
+- **die Selbstbedienung** — Nomen; nur Singular `[SI]`
+- **die Selbstbeherrschung** — Nomen; Pl.: die Selbstbeherrschungen `[AS]`
+- **selbstbewusst** `[V2, SI, AS]`
+- **das Selbstbewusstsein** — Nomen; nur Singular `[AS]`
+- **die Selbstdarstellung** — Nomen; Pl.: die Selbstdarstellungen `[AS]`
+- **die Selbsthilfegruppe** — Nomen; Pl.: die Selbsthilfegruppen `[AD]`
+  - Kranke Menschen schließen sich oft in Selbsthilfegruppen zusammen, um über ihre Probleme zu reden. `[AD]`
+- **die Selbstinszenierung** — Nomen; Pl.: die Selbstinszenierungen `[V1]`
+- **die Selbstoptimierung** — Nomen; Pl.: die Selbstoptimierungen `[V1]`
+- **selbstsicher** `[AS]`
+- **sich selbstständig machen als + Akk.** — Verb; reflexiv `[V1]`
+- **die Selbstverwirklichung** — Nomen; Pl.: die Selbstverwirklichungen `[V1]`
+- **das Selfie** — Nomen; Pl.: die Selfies `[AD]`
+  - Man sollte kein Selfie als Bewerbungsfoto verwenden. `[AD]`
+- **seltsam** `[AS]`
+- **das Seminar** — Nomen; Pl.: die Seminare `[SI, AS]`
+- **die Seminararbeit** — Nomen; Pl.: die Seminararbeiten `[SI]`
+- **der/die Senior/in** — Nomen; Pl.: die Senioren/nen `[AS]`
+- **senken** `[AD, V1, AS]`
+  - Sie versuchen den Stromverbrauch zu senken, um Geld zu sparen. `[AD]`
+- **die Sensation** — Nomen; Pl.: die Sensationen `[AD, V2, AS]`
+  - Die neue Operationsmethode war eine Sensation in der Medizin. `[AD]`
+- **sensationell** `[V2]`
+- **sensibel** `[AD]`
+  - Er ist sehr sensibel und wurde traurig über die Kritik. `[AD]`
+  - Sensible Daten wie Sozialversicherungsnummern oder Passwörter sollten nicht öffentlich weitergegeben werden. `[AD]`
+- **der Sensor** — Nomen; Pl.: die Sensoren `[V1]`
+- **seriös** `[V1, AS]`
+- **seriös ↔ unseriös** `[AD]`
+  - Flipflops wirken bei einem Bewerbungsgespräch nicht seriös. `[AD]`
+- **das Service-Unternehmen** — Nomen; Pl.: die Service-Unternehmen `[AS]`
+- **der Sessellift** — Nomen; Pl.: die Sessellifte `[V2]`
+- **sesshaft** `[AD]`
+  - Als die Menschen sesshaft wurden, bauten sie sich Häuser aus Stein. `[AD]`
+- **setzen** `[AS]`
+  - auf eine Liste setzen `[AS]`
+  - jmd. Grenzen setzen `[AS]`
+- **seufzen** `[AD]`
+  - Er seufzte, als er an die viele Arbeit dachte, die ihn im Büro erwartete. `[AD]`
+- **das Shampoo** — Nomen; Pl.: die Shampoos `[AS]`
+- **shoppen** `[AS]`
+- **das Shopping** — Nomen; nur Singular `[AS]`
+- **der/die Sicherheitsleiter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **sicherlich** `[AD, V2, AS]`
+  - Du hast das Gewitter gestern Nacht sicherlich auch gehört, oder? `[AD]`
+- **sicherstellen** `[AS]`
+- **die Sicht** — Nomen; nur Singular `[AD, V1, SI, AS]`
+  - Die Sicht war durch den Nebel eingeschränkt. `[AD]`
+  - Aus meiner Sicht war die Operation ein Fehler. `[AD]`
+  - aus meiner / Ihrer Sicht `[SI]`
+  - Aus meiner Sicht … `[AS]`
+- **die Sicht auf + Akk.** — Nomen; in dieser Bedeutung nur Sg. `[V1]`
+- **sichtbar für + Akk.** `[AS]`
+- **die Siedlung** — Nomen; Pl.: die Siedlungen `[V2]`
+- **siegessicher** `[AS]`
+- **das Signal** — Nomen; Pl.: die Signale `[V2, AS]`
+- **signalisieren** — Verb `[V1]`
+- **signifikant** `[SI]`
+- **das Silber** — Nomen; Pl.: die Silber `[AS]`
+- **das Silvester** — Nomen; Pl.: die Silvester `[AS]`
+- **simpel** `[AD, AS]`
+  - Der Test ist relativ simpel, den schaffst du bestimmt. `[AD]`
+- **der Single** — Nomen; Pl.: die Singles `[SI]`
+- **sinken** — Verb; Präteritum: sank; Perfekt: ist gesunken `[SI]`
+- **der Sinn** — Nomen; Pl.: die Sinne `[AS]`
+  - etw. einen Sinn verleihen `[AS]`
+- **sinnvoll** `[AS]`
+- **sinnvollerweise** `[SI]`
+- **die Sitte** — Nomen; Pl.: die Sitten `[SI]`
+- **die Sitzung** — Nomen; Pl.: die Sitzungen `[AS]`
+- **der Skandal** — Nomen; Pl.: die Skandale `[AD]`
+  - Die Veröffentlichung so vieler privater Daten war ein großer Skandal. `[AD]`
+- **skandalös** `[AD]`
+  - Die ersten Bikinis fanden die meisten Leute skandalös. `[AD]`
+- **die Skepsis** — Nomen; nur Singular `[AS]`
+- **skeptisch** `[AD, V2]`
+  - Als sie ihr Start-up gründete, waren viele Leute skeptisch und glaubten nicht an einen Erfolg. `[AD]`
+- **skeptisch gegenüber + Dat.** `[AS]`
+- **das Skript** — Nomen; Pl.: die Skripts/e `[SI]`
+- **smart** `[AS]`
+- **smarte Technologie** `[AD]`
+  - Smarte Technologie kann man über das Internet ansteuern und programmieren. `[AD]`
+- **der Snack** — Nomen; Pl.: die Snacks `[AS]`
+- **das Snowboard** — Nomen; Pl.: die Snowboards `[AS]`
+- **sobald** `[SI]`
+- **sofern** — Nebensatz- Konnektor, konditional `[V1]`
+- **die Soft Skills** — Nomen; nur Plural `[AD]`
+  - Soft Skills sind zum Beispiel Teamfähigkeit, Stressresistenz und Disziplin. `[AD]`
+- **sogenannt** `[AS]`
+- **solange** `[SI]`
+- **der Soldat** — Nomen; Pl.: die Soldaten; weibl. Form: die Soldatin, -nen `[V2]`
+- **solide** `[AD, AS]`
+  - Das Dach ist solide gebaut und wird nicht schnell kaputt gehen. `[AD]`
+  - Wir benötigen eine solide Statistik ohne Fehler. `[AD]`
+- **der Sonnenbrand** — Nomen; Pl.: die Sonnenbrände `[SI]`
+- **die Sonnencreme** — Nomen; Pl.: die Sonnencremes `[AS]`
+- **die Sonnenfinsternis** — Nomen; nur Singular `[AS]`
+- **das Sonnenlicht** — Nomen; Pl.: die Sonnenlichter `[AS]`
+- **das Sonnensystem** — Nomen; Pl.: die Sonnensysteme `[V2]`
+- **sorgen für** `[SI]`
+- **sorgenfrei** `[V1]`
+- **sortieren** — Verb `[V1]`
+- **das Sortiment** — Nomen; Pl.: die Sortimente `[SI]`
+- **souverän** `[SI]`
+- **soweit** `[V2]`
+- **sowieso** `[AS]`
+- **sowohl – als auch** `[SI]`
+- **sozial** `[AS]`
+- **die Soziale Arbeit** — Nomen `[V2]`
+- **die soziale Marktwirtschaft** — Nomen; kein Plural `[AD]`
+  - Deutschlands Wirtschaft ist eine soziale Marktwirtschaft. `[AD]`
+- **soziales Engagement** `[AD]`
+  - Durch ihr soziales Engagement setzt sie sich aktiv für die Rechte von benachteiligten Gruppen ein. `[AD]`
+- **die Sozialforschung** — Nomen; Pl.: die Sozialforschungen `[AS]`
+- **der/die Sozialhilfeempfänger/in** — Nomen; Pl.: -/-nen `[AS]`
+- **sozialistisch** `[AS]`
+- **die Sozialwissenschaft** — Nomen; Pl.: die Sozialwissenschaften `[AS]`
+- **die Sozialwohnung** — Nomen; Pl.: die Sozialwohnungen `[AD]`
+  - Sozialwohnungen werden von der Stadt angeboten und sind billiger als normale Wohnungen. `[AD]`
+- **der Soziologe** — Nomen; Pl.: die Soziologen; weibl. Form: die Soziologin, -nen `[V2]`
+- **sozusagen** `[V2, AS]`
+- **die Spalte** — Nomen; Pl.: die Spalten `[SI, AS]`
+  - Setzen Sie die Überschrift in die zweite Spalte der Tabelle. `[AS]`
+- **spärlich** `[V1]`
+- **der Spaß an + Dat.** — Nomen `[V2]`
+- **der Spätaussiedler** — Nomen; Pl.: die Spätaussiedler; weibl. Form: die Spätaussiedlerin, -nen `[V1]`
+- **der Speck** — Nomen; nur Singular `[AS]`
+- **das Spektakel** — Nomen; Pl.: die Spektakel `[SI]`
+- **spektakulär** `[SI]`
+- **die Spende** — Nomen; Pl.: die Spenden `[AS]`
+- **spenden** `[V1, AS]`
+- **die Spendenbereitschaft** — Nomen; nur Singular `[AS]`
+- **sperren** `[AD, AS]`
+  - Sie sperrten nach dem Unfall die Straße. `[AD]`
+  - Das System ist nach dem Hackerangriff gesperrt. `[AD]`
+  - das Konto sperren `[AS]`
+  - Die gesamte Innenstadt wurde für Autos gesperrt. `[AS]`
+- **sich spezialisieren auf + Akk.** — Verb; reflexiv `[AD, SI]`
+  - Ihr Start-up spezialisierte sich auf IT-Produkte. `[AD]`
+- **die Spezies** — Nomen; Pl.: die Spezien `[AS]`
+- **spezifisch** `[V2]`
+- **der Spieleabend** — Nomen; Pl.: die Spieleabende `[V1]`
+- **das Spielfeld** — Nomen; Pl.: die Spielfelder `[V2]`
+- **der Spielfilm** — Nomen; Pl.: die Spielfilme `[AS]`
+- **der Spielplan** — Nomen; Pl.: die Spielpläne `[SI]`
+- **der Spielraum** — Nomen; Pl.: die Spielräume `[AS]`
+- **die Spielregel** — Nomen; Pl.: die Spielregeln `[AS]`
+- **der (Spitzen)Forscher** — Nomen; Pl.: - `[SI]`
+- **der/die Sponsor/in** — Nomen; Pl.: die Sponsoren/nen `[AS]`
+- **spontan** `[AS]`
+- **die Spontaneität** — Nomen; Pl.: die Spontaneitäten `[SI]`
+- **das Sportereignis** — Nomen; Pl.: die Sportereignisse `[AS]`
+- **das Sportpensum** — Nomen; Pl.: die Sportpensumpensen `[AS]`
+- **die Sportveranstaltung** — Nomen; Pl.: die Sportveranstaltungen `[AS]`
+- **der Spott** — Nomen; nur Singular `[AS]`
+- **die Sprachenpolitik** — Nomen; nur Singular `[AS]`
+- **das Sprachensterben** — Nomen; nur Singular `[AS]`
+- **die Sprachentwicklung** — Nomen; Pl.: die Sprachentwicklungen `[AS]`
+- **die Sprachenvielfalt** — Nomen; nur Singular `[AS]`
+- **der/die Sprachforscher/in** — Nomen; Pl.: -/-nen `[AS]`
+- **das Sprachgebiet** — Nomen; Pl.: die Sprachgebiete `[AS]`
+- **die Sprachkenntnisse** — Nomen; nur Plural `[AS]`
+- **die Sprachregion** — Nomen; Pl.: die Sprachregionen `[AS]`
+- **der Sprachschatz** — Nomen; nur Singular `[AS]`
+- **die Sprachstörung** — Nomen; Pl.: die Sprachstörungen `[AS]`
+- **der/die Sprachwissenschaftler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **sprechen für / gegen etwas + Akk.** — Verb; Präteritum: sprach; Perfekt: hat gesprochen `[SI]`
+- **das Sprichwort** — Nomen; Pl.: die Sprichwörter `[AD, V1, AS]`
+  - „Arbeit ist das halbe Leben“ ist ein bekanntes Sprichwort. `[AD]`
+- **die Spritze** — Nomen; Pl.: die Spritzen `[SI]`
+- **spritzen** `[AS]`
+- **der Spruch** — Nomen; Pl.: die Sprüche `[AS]`
+- **sprudeln** `[AD]`
+  - Das Wasser sprudelte aus der Quelle. `[AD]`
+- **sprühen** `[AS]`
+  - Graffiti sprühen `[AS]`
+- **das Sprungbrett** — Nomen; Pl.: die Sprungbretter `[V1]`
+- **spüren** `[SI, AS]`
+- **der Staatsbesuch** — Nomen; Pl.: die Staatsbesuche `[AS]`
+- **der Staatsbürger** — Nomen; Pl.: die Staatsbürger; weibl. Form: die Staatsbürgerin, -nen `[V1]`
+- **die Staatsbürgerschaft** — Nomen; Pl.: die Staatsbürgerschaften `[V1]`
+- **der/die Staatschef/in** — Nomen; Pl.: die Staatschefs/nen `[AS]`
+- **der Staatsfeiertag** — Nomen; Pl.: die Staatsfeiertage `[AS]`
+- **der/die Staatsführer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Staatsgeschäfte** — Nomen; nur Plural `[AS]`
+  - die Staatsgeschäfte führen `[AS]`
+- **stabil** `[AD, V2]`
+  - Der Stuhl muss so stabil sein, dass er auch schwere Personen aushält. `[AD]`
+  - Für den Online-Unterricht brauchen Sie eine stabile Internet verbindung. `[AD]`
+- **die Stadtbibliothek** — Nomen; Pl.: die Stadtbibliotheken `[AS]`
+- **der Stadtführer** — Nomen; Pl.: die Stadtführer; weibl. Form: die Stadtführerin, -nen `[V1]`
+- **die Stadtführung** — Nomen; Pl.: die Stadtführungen `[V1]`
+- **die Stadtplanung** — Nomen; Pl.: die Stadtplanungen `[V2]`
+- **der Stadtrand** — Nomen; Pl.: die Stadtränder `[SI]`
+- **der Stadtrat** — Nomen; Pl.: die Stadträte `[V2]`
+- **das Stadttor** — Nomen; Pl.: die Stadttore `[SI]`
+- **stagnieren** — Verb `[SI]`
+- **der Stamm** — Nomen; Pl.: die Stämme `[AS]`
+- **stammen aus** `[SI]`
+- **stammen von** `[SI]`
+- **der Stammkunde** — Nomen; Pl.: die Stammkunden `[SI]`
+- **das Stammlokal** — Nomen; Pl.: die Stammlokale `[V1]`
+- **der Stand** — Nomen; Pl.: die Stände; hier nur Sg. `[V1, AS]`
+  - Der soziale Status hängt oft mit dem Stand der Familie zusammen. `[AS]`
+- **der Standard** — Nomen; Pl.: die Standards `[SI]`
+- **ständig** `[SI, AS]`
+- **der Standort** — Nomen; Pl.: die Standorte `[AD]`
+  - Die Firma hat einen neuen Standort in Peking eröffnet. `[AD]`
+- **der Standpunkt** — Nomen; Pl.: die Standpunkte `[AD, AS]`
+  - Er vertrat den Standpunkt, dass die Stadt zu wenig im Bereich Naturschutz unternahm. `[AD]`
+  - einen Standpunkt vertreten `[AS]`
+- **der Stapel** — Nomen; Pl.: die Stapel `[SI]`
+- **stapfen** `[AS]`
+- **die Stärke** — Nomen; Pl.: die Stärken `[V1]`
+- **stärken** `[V1, AS]`
+- **die Stärkung** — Nomen; Pl.: die Stärkungen `[AD]`
+  - Sie brauchten eine Stärkung und gingen erst einmal zum Mittagessen ins Restaurant. `[AD]`
+  - Die Stärkung der Arbeitnehmerrechte ist eine Aufgabe der Gewerkschaften. `[AD]`
+- **starr** `[AD, V1]`
+  - Sie stand ganz starr und bewegte sich nicht mehr. `[AD]`
+  - Das System ist zu starr, um wirkliche Innovationen zu ermöglichen. `[AD]`
+- **starren** `[SI]`
+- **das Start-up** — Nomen; Pl.: die Start-ups `[AD, V2, AS]`
+  - Für ein Start-up braucht man eine innovative Idee und viel Kapital. `[AD]`
+- **die Startchance** — Nomen; Pl.: die Startchancen `[AS]`
+- **die Startseite** — Nomen; Pl.: die Startseiten `[AS]`
+- **die Statistik** — Nomen; Pl.: die Statistiken `[SI]`
+- **statistisch** `[AS]`
+- **stattdessen** — Hauptsatz- Konnektor, modal `[V1, AS]`
+- **der Status** — Nomen; Pl.: die Status `[AD]`
+  - Ein niedriger gesellschaftlicher Status kann zu sozialer Ausgrenzung führen. `[AD]`
+  - Sie aktualisierte ihren Status in den Sozialen Medien ständig. `[AD]`
+- **die Staubschicht** — Nomen; Pl.: die Staubschichten `[AS]`
+- **staunen über + Akk.** `[SI, AS]`
+- **stechend** `[SI]`
+- **stecken** `[AS]`
+  - hinter etw. stecken `[AS]`
+- **stehen** — Verb; Präteritum: stand; Perfekt: hat gestanden `[AS]`
+  - unter Druck stehen `[AS]`
+  - finanziell auf eigenen Beinen stehen `[AS]`
+  - unter Wasser stehen `[AS]`
+- **stehen für + Akk.** — Verb; Präsens: steht; Präteritum: stand; Perfekt: habe gestanden `[V2]`
+- **stehen zu + Dat.** `[V2]`
+- **steigen** — Verb; Präteritum: stieg; Perfekt: ist gestiegen `[SI]`
+- **steigern** `[AD, AS]`
+  - Die Umsatzzahlen steigerte sie durch ein besseres Marketing. `[AD]`
+- **die Steigerung** — Nomen; Pl.: die Steigerungen `[SI]`
+- **der Stein** — Nomen; Pl.: die Steine `[AS]`
+  - einen Stein im Magen haben `[AS]`
+- **stellen** `[AS]`
+  - eine Frage stellen `[AS]`
+  - vor die Wahl stellen `[AS]`
+  - etw. in Frage stellen `[AS]`
+  - die Weichen für etw. stellen `[AS]`
+  - zur Verfügung stellen `[AS]`
+- **der Stellenabbau** — Nomen; kein Plural `[AD]`
+  - Bei einem Stellenabbau werden viele Menschen entlassen und keine neuen eingestellt. `[AD]`
+- **die Stellenanzeige** — Nomen; Pl.: die Stellenanzeigen `[AS]`
+- **die Stellenausschreibung** — Nomen; Pl.: die Stellenausschreibungen `[AS]`
+- **der Stellenwechsel** — Nomen; Pl.: die Stellenwechsel `[AS]`
+- **stellenweise** `[SI]`
+- **die Stellung** — Nomen; Pl.: die Stellungen `[AS]`
+  - zu etw. Stellung nehmen `[AS]`
+- **Stellung nehmen zu + Akk.** `[V2]`
+- **Stellung nehmen zu etwas** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]`
+- **die Stellungnahme** — Nomen; Pl.: die Stellungnahmen `[SI, AS]`
+- **stellvertretend für + Akk.** `[AS]`
+- **der/die Stellvertreter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **stetig** `[SI, AS]`
+- **stets** `[AS]`
+- **der Steuerberater** — Nomen; Pl.: die Steuerberater; weibl. Form: die Steuerberaterin, -nen `[V1]`
+- **steuern** `[AD, AS]`
+  - Bei einem Smarthome kann man Haushaltsgeräte mit einer App steuern. `[AD]`
+  - Die Fahrschülerin lernte, wie man ein Auto sicher steuert. `[AD]`
+- **der Stich** — Nomen; Pl.: die Stiche `[SI]`
+- **das Stichwort** — Nomen; Pl.: die Stichwörter / die Stichworte `[V1, SI]`
+- **die Stieftochter / der -sohn** — Nomen `[SI]`
+- **die Stil** — Nomen; Pl.: die Stile `[AD]`
+  - Sein Text war informativ, aber er hat keinen schönen Sprachstil. `[AD]`
+  - Der Stil des Hauses ist sehr traditionell. `[AD]`
+- **die Stille** — Nomen; nur Singular `[V2]`
+- **stillen** `[AD]`
+  - Die Mutter stillte ihr Baby, weil es hungrig war. `[AD]`
+- **stimmen** `[AS]`
+  - ein Instrument stimmen `[AS]`
+  - jmd. romantisch stimmen `[AS]`
+- **die Stimmung** — Nomen; Pl.: die Stimmungen `[AD]`
+  - Die Stimmung auf der Party war sehr ausgelassen und fröhlich, es wurde viel gelacht. `[AD]`
+- **der Stipendiengeber** — Nomen; Pl.: die Stipendiengeber `[SI]`
+- **der Stoffwechsel** — Nomen; Pl.: die Stoffwechsel `[AD, AS]`
+  - Die Vorgänge, die im Körper Energie erzeugen, nennt man Stoffwechsel. `[AD]`
+- **stolz sein auf + Akk.** `[SI]`
+- **der Stopp** — Nomen; Pl.: die Stopps `[AS]`
+- **stoßen an + Akk.** `[V1]`
+- **stoßen auf + Akk.** — Verb; Vokalwechsel o→ö `[AD]`
+  - Die Demonstranten und Demonstrantinnen stießen auf viel Kritik bei den Politikern und Politikerinnen. `[AD]`
+- **die Straftat** — Nomen; Pl.: die Straftaten `[V2, AS]`
+- **die Strahlung** — Nomen; Pl.: die Strahlungen `[AD]`
+  - Strahlung bezeichnet die Ausbreitung von Energie. `[AD]`
+- **der Strandurlaub** — Nomen; Pl.: die Strandurlaube `[AS]`
+- **die Strategie** — Nomen; Pl.: die Strategien `[AD, V2, AS]`
+  - Sie entwickelten neue Strategien, um den asiatischen Markt zu erobern. `[AD]`
+- **sich sträuben gegen + Akk.** — Verb; reflexiv `[AS]`
+- **der Strauch** — Nomen; Pl.: die Sträucher `[V2, SI]`
+- **der Strauß** — Nomen; Pl.: die Sträuße `[AS]`
+  - ein Strauß Blumen `[AS]`
+- **streben nach** `[AD]`
+  - Er strebte nach Zufriedenheit im Job, nicht nach dem maximalen Verdienst. `[AD]`
+- **die Strecke** — Nomen; Pl.: die Strecken `[AS]`
+  - auf der Strecke bleiben `[AS]`
+- **streiken** `[AS]`
+- **sich streiten mit + Dat.** — Verb; reflexiv; Präsens: streitet; Präteritum: stritt; Perfekt: hat gestritten `[V1]`
+- **stressen** `[V2]`
+- **stressig** `[AD]`
+  - Ihr Tag war sehr stressig, denn sie hatte keine Minute Pause. `[AD]`
+- **strikt** `[AD, AS]`
+  - Man sollte zwischen Arbeit und Freizeit strikt trennen. `[AD]`
+- **die Stromleitung** — Nomen; Pl.: die Stromleitungen `[AS]`
+- **der Stromstoß** — Nomen; Pl.: die Stromstöße `[AD]`
+  - Er bekam einen kleinen Stromstoß, als er die Steckdose überprüfte und erlitt leichte Verletzungen. `[AD]`
+- **die Strömung** — Nomen; Pl.: die Strömungen `[AS]`
+  - Die „Neue Leipziger Schule“ ist eine Strömung der modernen Malerei. `[AS]`
+- **die Struktur** — Nomen; Pl.: die Strukturen `[AS]`
+- **strukturieren** — Verb `[AD]`
+  - Sein Text war nicht gut strukturiert, sondern sehr chaotisch und unlogisch. `[AD]`
+- **strukturiert** `[SI, AS]`
+- **die Strukturierung** — Nomen; Pl.: die Strukturierungen `[AS]`
+- **das Studentenwerk** — Nomen; Pl.: die Studentenwerke `[SI]`
+- **das Studentenwohnheim** — Nomen; Pl.: die Studentenwohnheime `[AS]`
+- **die Studie** — Nomen; Pl.: die Studien `[AD, SI]`
+  - Das Ministerium gab eine große Studie in Auftrag, um die Zufriedenheit der Deutschen zu ermitteln. `[AD]`
+- **der Studienabbrecher** — Nomen; Pl.: die Studienabbrecher; weibl. Form: die Studien abbrecherin, -nen `[V1]`
+- **der Studienabschluss** — Nomen; Pl.: die Studienabschlüsse `[V1, SI]`
+- **das Studienfach** — Nomen; Pl.: die Studienfächer `[V1, SI]`
+- **der Studiengang** — Nomen; Pl.: die Studiengänge `[V1, SI]`
+- **der Stummfilm** — Nomen; Pl.: die Stummfilme `[V2]`
+- **stundenlang** `[V1]`
+- **der/die Stuntman/Stuntfrau** — Nomen; Pl.: die Stuntmanmen/en `[AS]`
+- **die Stuntschule** — Nomen; Pl.: die Stuntschulen `[AS]`
+- **stürmen** `[AS]`
+- **stylen** `[SI]`
+- **das Styling** — Nomen; Pl.: die Stylings `[SI]`
+- **der Stylist** — Nomen; Pl.: die Stylisten `[SI]`
+- **subjektiv** `[V2]`
+- **die Subjektivität** — Nomen; nur Singular `[V2]`
+- **die Substanz** — Nomen; Pl.: die Substanzen `[AD]`
+  - Die Wissenschaftlerin untersuchte die chemische Struktur der unbekannten Substanz im Labor. `[AD]`
+- **die Subvention** — Nomen; Pl.: die Subventionen `[AD]`
+  - Subventionen sind finanzielle Unterstützungen des Staates für Unternehmen. `[AD]`
+- **die Suche nach + Dat.** — Nomen `[V2]`
+- **suchen nach + Dat.** `[V1]`
+- **die Suchmaschine** — Nomen; Pl.: die Suchmaschinen `[AD, AS]`
+  - Eine Suchmaschine durchsucht das Internet nach Informationen. `[AD]`
+- **die Sucht** — Nomen; Pl.: die Süchte `[AS]`
+- **die Suchtkrankheit** — Nomen; Pl.: die Suchtkrankheiten `[AS]`
+- **die Summe** — Nomen; Pl.: die Summen `[AD, AS]`
+  - Er investierte eine große Summe in das neue Bauprojekt. `[AD]`
+- **surreal** `[AS]`
+- **symbolisch** `[AS]`
+- **die Sympathie** — Nomen; Pl.: die Sympathien `[AS]`
+- **das Symptom** — Nomen; Pl.: die Symptome `[SI]`
+- **das Synonym** — Nomen; Pl.: die Synonyme `[AD, AS]`
+  - „Erwerben“ ist ein Synonym für „kaufen“. `[AD]`
+- **systematisch** `[AS]`
+- **das Szenario** — Nomen; Pl.: die Szenarien `[AD]`
+  - Ein Szenario ist eine Geschichte über eine mögliche Zukunft. `[AD]`
+- **die Szene** — Nomen; Pl.: die Szenen `[SI]`
+
+## T
+
+- **das Tabu** — Nomen; Pl.: die Tabus `[AD, V1]`
+  - Es gilt als Tabu, Witze über bestimmte Gruppen oder Minderheiten zu machen. `[AD]`
+- **tabu sein** `[AD, SI]`
+  - Es ist in Deutschland tabu, anderen vor ihrem tatsächlichen Geburtstag zu gratulieren. `[AD]`
+- **das Taekwondo** — Nomen; nur Singular `[AS]`
+- **das Tagebuch** — Nomen; Pl.: die Tagebücher `[V2, AS]`
+- **der Tagesausflug** — Nomen; Pl.: die Tagesausflüge `[AS]`
+- **das Tageslicht** — Nomen; nur Singular `[V1]`
+- **der Tagesrhythmus** — Nomen; Pl.: die Tagesrhythmen `[V1]`
+- **die Tagesstätte** — Nomen; Pl.: die Tagesstätten `[SI]`
+- **tagsüber** `[AS]`
+- **der Takt** — Nomen; Pl.: die Takte `[AS]`
+- **taktlos ↔ taktvoll** `[AD]`
+  - Jemand, der taktlos ist, respektiert nicht die Gefühle einer anderen Person. `[AD]`
+- **das Talent** — Nomen; Pl.: die Talente `[SI, AS]`
+- **talentlos** `[AS]`
+- **talentvoll** `[AS]`
+- **tatenlos** `[AS]`
+- **tätig** `[AD]`
+  - Er war lange als Journalist tätig, bevor er in die Politik wechselte. `[AD]`
+- **tätig sein** `[V2, SI]`
+- **die Tatsache** — Nomen; Pl.: die Tatsachen `[AS]`
+- **tatsächlich** `[AS]`
+- **taub** `[AD]`
+  - Wer taub ist, kann nicht hören. `[AD]`
+- **taufen** `[AS]`
+- **die Tauschbörse** — Nomen; Pl.: die Tauschbörsen `[V1]`
+- **tauschen** `[SI]`
+- **täuschen** `[AD]`
+  - Er täuschte uns und alle glaubten seine Lügen. `[AD]`
+  - Der Student wurde disqualifiziert, weil er versuchte, in der Prüfung zu täuschen. `[AD]`
+- **der Tauschhandel** — Nomen; kein Plural `[AD]`
+  - Bevor es Geld gab, war der Tauschhandel von Bedeutung, bei dem man z. B. Milch gegen Eier tauschte. `[AD]`
+- **die Täuschung** — Nomen; Pl.: die Täuschungen `[SI, AS]`
+- **die Teamarbeit** — Nomen; Pl.: die Teamarbeiten `[V1]`
+- **die Teambesprechung** — Nomen; Pl.: die Teambesprechungen `[AS]`
+- **die Teambildung** — Nomen; Pl.: die Teambildungen `[AS]`
+- **die Teambildungsaktivität** — Nomen; Pl.: die Teambildungsaktivitäten `[AS]`
+- **das Teamevent** — Nomen; Pl.: die Teamevents `[AS]`
+- **teamfähig** `[SI, AS]`
+- **die Teamfähigkeit** — Nomen; nur Singular `[AS]`
+- **der Teamgeist** — Nomen; nur Singular `[AS]`
+- **der Teamleiter** — Nomen; Pl.: die Teamleiter; weibl. Form: die Teamleiterin, -nen `[V1]`
+- **der/die Techniker/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Technikkonzern** — Nomen; Pl.: die Technikkonzerne `[AS]`
+- **die Technologie** — Nomen; Pl.: die Technologien `[AS]`
+- **der Teenager** — Nomen; Pl.: die Teenager `[SI]`
+- **teilen** `[AD]`
+  - Sie teilte den Kuchen mit ihrem Bruder. `[AD]`
+  - Sie teilte das Video mit ihren Followern im Internet. `[AD]`
+  - Die Lehrerin bat die Schüler und Schülerinnen, ihre Ideen zu teilen. `[AD]`
+- **das Teilthema** — Nomen; Pl.: die Teilthemathemen `[AS]`
+- **die Teilung** — Nomen; Pl.: die Teilungen `[AS]`
+- **teilweise** `[AD]`
+  - Das Geld kam teilweise aus einem Kredit und teilweise hatte sie es selbst angespart. `[AD]`
+- **die Teilzeit** — Nomen; kein Plural `[AD]`
+  - Er arbeitete nur Teilzeit, damit er sich nachmittags um die Kinder kümmern konnte. `[AD]`
+- **der/die Telefonist/in** — Nomen; Pl.: die Telefonisten/nen `[AS]`
+- **die Telemedizin** — Nomen; nur Singular `[AS]`
+- **die Tendenz** — Nomen; Pl.: die Tendenzen `[V2, SI, AS]`
+- **der Tennisplatz** — Nomen; Pl.: die Tennisplätze `[AS]`
+- **der Tennisprofi** — Nomen; Pl.: die Tennisprofis `[AS]`
+- **der Terminkalender** — Nomen; Pl.: die Terminkalender `[AS]`
+- **der Terminvorschlag** — Nomen; Pl.: die Terminvorschläge `[AS]`
+- **die Terrakottafliese** — Nomen; Pl.: die Terrakottafliesen `[AS]`
+- **das Territorium** — Nomen; Pl.: die Territorien `[AD]`
+  - Ein Territorium ist ein Gebiet, das ein Mensch oder ein Tier beherrscht. `[AD]`
+- **der Textilbereich** — Nomen; Pl.: die Textilbereiche `[AS]`
+- **der Textilhersteller** — Nomen; Pl.: die Textilhersteller `[AS]`
+- **die Textilie** — Nomen; Pl.: die Textilien `[AS]`
+- **der/die Textilunternehmer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Textstelle** — Nomen; Pl.: die Textstellen `[AS]`
+- **der Textzusammenhang** — Nomen; Pl.: die Textzusammenhänge `[AS]`
+- **das Theaterstück** — Nomen; Pl.: die Theaterstücke `[V2, AS]`
+- **thematisch** `[AD]`
+  - Thematisch ging es bei der Konferenz um neue Technologien zur Wettervorhersage. `[AD]`
+- **thematisieren** — Verb `[AD, V2, AS]`
+  - Sie thematisierte ihr Problem beim nächsten Gespräch mit ihrer Chefin. `[AD]`
+- **die Themen-Tour** — Nomen; Pl.: die Themen-Touren `[AS]`
+- **die Theologie** — Nomen; nur Singular `[AS]`
+- **die Theorie** — Nomen; Pl.: die Theorien `[AS]`
+- **der/der/die Therapeut** — Nomen; Pl.: die Therapeuten / die Therapeuten/nen `[SI, AS]`
+- **der Thron** — Nomen; Pl.: die Throne `[AS]`
+  - den Thron besteigen `[AS]`
+- **ticken** `[AS]`
+- **das Tief** — Nomen; Pl.: die Tiefs `[V1]`
+- **das Tiefseetauchen** — Nomen; nur Singular `[V1]`
+- **der Tiergarten** — Nomen; Pl.: die Tiergärten `[AS]`
+- **das Tiergehege** — Nomen; Pl.: die Tiergehege `[AS]`
+- **die Tierspur** — Nomen; Pl.: die Tierspuren `[AS]`
+- **das Timing** — Nomen; Pl.: die Timings `[V1]`
+- **das Todesurteil** — Nomen; Pl.: die Todesurteile `[AS]`
+- **tödlich** `[AD]`
+  - Der Verkehrsunfall war tödlich, und es gab keine Überlebenden. `[AD]`
+- **die Toilettenspülung** — Nomen; Pl.: die Toilettenspülungen `[AS]`
+- **die Toleranz** — Nomen; nur Singular `[V2]`
+- **tolerieren** — Verb `[AD, SI]`
+  - Er kann die Partys seines Nachbarn nur schwer tolerieren, denn er kann nicht schlafen. `[AD]`
+- **der Ton** — Nomen; Pl.: die Töne `[V1, AS]`
+- **die Tonne** — Nomen; Pl.: die Tonnen; Maßeinheit `[SI]`
+- **der Topfen** — Nomen; Pl.: die Topfen; österreichisch `[SI]`
+- **der Touchscreen** — Nomen; Pl.: die Touchscreens `[AD]`
+  - Einen Touchscreen kann man mit den Fingern bedienen. `[AD]`
+- **touren** `[AS]`
+- **die Tournee** — Nomen; Pl.: die Tourneen `[V2]`
+- **die Tradition** — Nomen; Pl.: die Traditionen `[V1]`
+- **tragen** — Verb; Präteritum: trug; Perfekt: hat getragen `[AS]`
+  - ein Risiko tragen `[AS]`
+- **die Traktanden** — Nomen; nur Plural; schweizerisch `[SI]`
+- **die Träne** — Nomen; Pl.: die Tränen `[AS]`
+- **die Tränenflüssigkeit** — Nomen; Pl.: die Tränenflüssigkeiten `[AS]`
+- **der Tränensack** — Nomen; Pl.: die Tränensäcke `[AS]`
+- **die Transparenz** — Nomen; nur Singular `[AS]`
+- **die Transplantation** — Nomen; Pl.: die Transplantationen `[AD]`
+  - Bei einer Transplantation wird einem Menschen ein Organ entnommen und einem anderen eingesetzt. `[AD]`
+- **der Traubenzucker** — Nomen; Pl.: die Traubenzucker `[AS]`
+- **trauen** `[AD]`
+  - Viele Menschen trauen den Informationen aus dem Internet nicht, denn sie sind oft unzuverlässig. `[AD]`
+- **die Trauer** — Nomen; nur Singular `[AS]`
+- **die Traurigkeit** — Nomen; kein Plural `[AD]`
+  - Sie verspürte eine große Traurigkeit, als sie ihre Heimatstadt verlassen musste. `[AD]`
+- **treffen** — Verb; Präteritum: traf; Perfekt: hat getroffen `[AS]`
+  - Entscheidungen treffen `[AS]`
+- **treiben** — Verb; Präteritum: trieb; Perfekt: hat getrieben `[AD, AS]`
+  - Die Neugier treibt sie dazu, alles wissen zu wollen. `[AD]`
+  - Im Meer treiben viele Plastiktüten, die die Umwelt verschmutzen. `[AD]`
+  - Sport treiben `[AS]`
+- **der Treibhauseffekt** — Nomen; Pl.: die Treibhauseffekte `[AD]`
+  - Der Treibhauseffekt sorgt dafür, dass die Erde sich immer weiter erwärmt. `[AD]`
+- **der Trend zu + Dat.** — Nomen; Pl.: die Trends `[V1]`
+- **der/die Trendforscher/in** — Nomen; Pl.: -/-nen `[AS]`
+- **trennbar** `[AS]`
+- **sich trennen von + Dat.** — Verb; reflexiv `[V1]`
+- **treu** `[AS]`
+  - etw./jmd. treu bleiben `[AS]`
+- **die Treue** — Nomen; nur Singular `[AS]`
+- **der Trick** — Nomen; Pl.: die Tricks `[V2]`
+- **trödeln** `[V1]`
+- **der Trojaner** — Nomen; Pl.: die Trojaner `[AD]`
+  - Ein Trojaner ist ein Miniprogramm, das auf deinem Computer Schaden anrichten kann. `[AD]`
+  - Ein Trojaner war ein Bewohner der antiken Stadt Troja, die in der heutigen Türkei liegt. `[AD]`
+- **die Trophäe** — Nomen; Pl.: die Trophäen `[AS]`
+- **trösten** `[AD, AS]`
+  - Er tröstete seinen Freund, der nach dem verlorenen Rennen sehr traurig war. `[AD]`
+- **tüfteln** — umgangssprachlich `[AD]`
+  - Er tüftelte lange an seiner neuen Erfindung, bis sie endlich funktionierte. `[AD]`
+- **der Tunnel** — Nomen; Pl.: die Tunnels `[AS]`
+- **turbulent** `[V2, SI]`
+- **das Türenknallen** — Nomen; nur Singular `[AS]`
+- **der Türflügel** — Nomen; Pl.: die Türflügel `[AS]`
+- **das Turnier** — Nomen; Pl.: die Turniere `[AS]`
+- **der Turnschuh** — Nomen; Pl.: die Turnschuhe `[AS]`
+- **der Türöffner** — Nomen; Pl.: die Türöffner `[V2]`
+- **das Tutorial** — Nomen; Pl.: die Tutorials `[V2]`
+
+## U
+
+- **die Übelkeit** — Nomen; nur Singular `[SI]`
+- **üben** `[AS]`
+  - Kritik üben `[AS]`
+- **über den Kopf wachsen** — Verb; Präteritum: wuchs; Perfekt: ist gewachsen `[SI]`
+- **über sechs Ecken kennen** — Verb; Präteritum: kannte; Perfekt: hat gekannt `[SI]`
+- **das Überangebot** — Nomen; Pl.: die Überangebote `[AD]`
+  - Bei einem Überangebot an Waren muss nach Ladenschluss oft viel entsorgt werden. `[AD]`
+- **überarbeiten** `[SI]`
+- **überaus** `[AS]`
+- **der Überblick über + Akk.** — Nomen; nur Singular `[V1, AS]`
+  - sich einen Überblick verschaffen `[AS]`
+- **überdenken** `[AD]`
+  - Wir müssen unser Konzept überdenken, weil es offensichtlich nicht funktioniert. `[AD]`
+- **übereinander** `[AS]`
+  - schlecht übereinander reden `[AS]`
+- **übereinstimmen mit + Dat.** `[AS]`
+- **überfliegen** `[AD]`
+  - Sie überflogen Kanada auf dem Weg nach Mexiko. `[AD]`
+  - Es reicht, den Text kurz zu überfliegen, denn Details sind nicht wichtig. `[AD]`
+- **der Überfluss** — Nomen; nur Singular `[SI]`
+- **überflüssig** `[AD]`
+  - Wir haben genug Stühle, weshalb der neue Stuhl überflüssig ist und wir ihn nicht brauchen. `[AD]`
+- **überfordern** `[AS]`
+- **die Überforderung** — Nomen; Pl.: die Überforderungen `[AD]`
+  - Ständige Überforderung und Stress können zu Burn-out führen. `[AD]`
+- **der Übergang** — Nomen; Pl.: die Übergänge `[SI]`
+- **übergeben** — Verb; Präteritum: übergab; Perfekt: hat übergeben `[AS]`
+  - Er übergibt die Jugendlichen der Polizei. `[AS]`
+- **überlassen** — Verb; Präsens: überlässt; Präteritum: überließ; Perfekt: hat überlassen `[V2, AS]`
+- **überlastet** `[AS]`
+- **überleben** `[AD, V1, AS]`
+  - Er überlebte den Flugzeugabsturz, aber verletzte sich stark. `[AD]`
+- **überlebenswichtig** `[AD]`
+  - Wasser und Sauerstoff sind für den Menschen überlebenswichtig. `[AD]`
+- **überlebenswichtig für + Akk.** `[AS]`
+- **überlegen** `[V2]`
+- **überlegen sein** `[AD]`
+  - Das schnelle, gut trainierte Pferd war den anderen beim Rennen weit überlegen. `[AD]`
+- **die Überlegung** — Nomen; Pl.: die Überlegungen `[AS]`
+- **die Übermittlung** — Nomen; Pl.: die Übermittlungen `[AD]`
+  - Die Übermittlung von Informationen geschieht heute digital und damit viel schneller als früher. `[AD]`
+- **überraschen** `[AD]`
+  - Ihre Gäste überraschen sie mit einer Torte. `[AD]`
+- **überraschend** `[V1]`
+- **überraschenderweise** `[SI]`
+- **überrascht** `[AD]`
+  - Sie war überrascht von den vielen Gästen auf ihrer Party. `[AD]`
+- **überrascht sein über + Akk.** `[SI]`
+- **überregional** `[SI, AS]`
+- **der Überrest** — Nomen; Pl.: die Überreste `[AS]`
+- **überschatten** `[AS]`
+- **überschreiten** — Verb; Präteritum: überschritt; Perfekt: hat überschritten `[SI]`
+- **überschüssig** `[AS]`
+- **die Überschwemmung** — Nomen; Pl.: die Überschwemmungen `[AD]`
+  - Nach den vielen Regenfällen kam es zu Überschwemmungen in der Umgebung des Flusses. `[AD]`
+- **übersehen** — Verb; Präteritum: übersah; Perfekt: hat übersehen `[AS]`
+- **übersetzbar** `[AS]`
+- **die Übersicht** — Nomen; Pl.: die Übersichten `[V2, SI]`
+- **übersichtlich** `[AD, SI, AS]`
+- **übertragen** — Verb; Vokalwechsel a→ä `[AD]`
+  - Wir übertragen die Informationen aus dem Text in eine Tabelle. `[AD]`
+  - Man kann die Vorstellungen der Vergangenheit nicht einfach auf die heutige Zeit übertragen. `[AD]`
+- **die Übertragung** — Nomen; Pl.: die Übertragungen `[AS]`
+- **übertreiben** — Verb; Präteritum: übertrieb; Perfekt: hat übertrieben `[V1, SI]`
+- **die Übertreibung** — Nomen; Pl.: die Übertreibungen `[AS]`
+- **über|treten** — Verb; trennbar; Vokalwechsel e→i `[AD]`
+  - Er trat in die andere Partei über, nachdem er seine Überzeungen geändert hatte. `[AD]`
+  - Bei Hitze tritt Wasser in einen gasförmigen Zustand über. `[AD]`
+- **übertrieben** — Verb; Präteritum: übertrieb; Perfekt: hat übertrieben `[AS]`
+- **überwachen** `[AD, AS]`
+  - Die U-Bahn-Station wird von Kameras überwacht. `[AD]`
+- **überwiegen** `[AD]`
+  - Die Vorteile überwiegen die Nachteile, daher unterstütze ich den Antrag. `[AD]`
+- **überwiegend** `[AS]`
+- **überwinden** — Verb; Präsens: überwindet; Präteritum: überwand; Perfekt: hat überwunden `[AD, V1, AS]`
+  - Er überwand seine Ängste und fuhr mit der Achterbahn. `[AD]`
+- **die Überzeugung** — Nomen; Pl.: die Überzeugungen `[V1]`
+- **die Überzeugungskraft** — Nomen; Pl.: die Überzeugungskräfte `[AS]`
+- **üblich** `[AS]`
+- **üblicherweise** `[V2]`
+- **übrigens** `[AS]`
+- **das Uhrwerk** — Nomen; Pl.: die Uhrwerke `[SI]`
+- **um … herum + Akk.** — Präp., lokal `[V2]`
+- **um jeden Preis** `[V2]`
+- **um|bauen** — Verb; trennbar `[V2]`
+- **um|bringen** — Verb; trennbar; Präteritum: brachte um; Perfekt: hat umgebracht `[AS]`
+- **um|denken** — Verb; trennbar `[AD]`
+  - Die zahlreichen Proteste ließen die Regierung umdenken. `[AD]`
+- **um|fallen** — Verb; trennbar; Präteritum: fiel um; Perfekt: ist umgefallen `[AS]`
+- **der Umfang** — Nomen; Pl.: die Umfänge `[AS]`
+  - in vollem Umfang `[AS]`
+- **umfangreich** `[AS]`
+- **umfassen** `[AD, V2]`
+  - Das Angebot im Supermarkt umfasst auch asiatische Produkte. `[AD]`
+- **umfassend** `[AD]`
+  - Wir wurden umfassend und gründlich informiert. `[AD]`
+- **das Umfeld** — Nomen; Pl.: die Umfelder `[AS]`
+- **die Umfrage** — Nomen; Pl.: die Umfragen `[SI]`
+- **der Umgang** — Nomen; nur Singular `[AD, SI]`
+  - Der Umgang mit Kriminellen erfordert viel Erfahrung und Mut. `[AD]`
+- **Umgang mit + Dat.** `[AS]`
+- **der Umgang mit + Dat.** — Nomen; nur Singular `[V1]`
+- **umgangssprachlich** `[AD, AS]`
+- **der Umgangston** — Nomen; Pl.: die Umgangstöne `[AS]`
+- **die Umgebung** — Nomen; Pl.: die Umgebungen `[SI]`
+- **um|gehen mit mit + Dat.** — Verb; trennbar; Präteritum: ging um; Perfekt: ist umgegangen `[SI, AS]`
+  - Wie gehst du mit deinen Kindern um? `[AS]`
+  - In diesem Haus geht ein Geist um. `[AS]`
+- **um|gestalten** — Verb; trennbar `[V1, AS]`
+- **der Umkreis** — Nomen; Pl.: die Umkreise `[AS]`
+  - im Umkreis von `[AS]`
+- **umrunden** `[AS]`
+- **der Umsatz** — Nomen; Pl.: die Umsätze `[V2, SI]`
+- **die Umsatzsteuer** — Nomen; Pl.: die Umsatzsteuern `[AD]`
+  - Mehrwert- oder Umsatzsteuer muss jede Firma auf ihre Produkte erheben. `[AD]`
+- **um|schreiben** — Verb; trennbar; Präteritum: schrieb um; Perfekt: hat umgeschrieben `[SI]`
+- **die Umschulung** — Nomen; Pl.: die Umschulungen `[AS]`
+- **um|setzen** — Verb; trennbar `[AD, V2, AS]`
+  - Jetzt müssen wir unsere schönen Ideen nur noch in die Realität umsetzen. `[AD]`
+- **die Umsetzung** — Nomen; Pl.: die Umsetzungen `[SI]`
+- **der Umsteigebahnhof** — Nomen; Pl.: die Umsteigebahnhöfe `[AS]`
+- **der Umsteigeweg** — Nomen; Pl.: die Umsteigewege `[AS]`
+- **um|stellen auf + Akk.** — Verb; trennbar `[AD, V1]`
+  - Wir stellen unser Auto auf Elektrobetrieb um. `[AD]`
+- **umstritten** `[AD, V2, AS]`
+  - Das neue Gesetz ist vor allem in der Industrie umstritten. `[AD]`
+- **der Umweg** — Nomen; Pl.: die Umwege `[V2]`
+- **umweltfreundlich** `[V1]`
+- **das Umweltministerium** — Nomen; Pl.: die Umweltministeriumien `[SI]`
+- **umweltschädlich** `[AD]`
+  - Plastik in der Natur ist sehr umweltschädlich. `[AD]`
+- **umweltverträglich** `[AS]`
+- **(un)sachlich** `[SI]`
+- **(un)üblich** `[SI]`
+- **unabhängig** `[SI]`
+- **die Unabhängigkeit** — Nomen; Pl.: die Unabhängigkeiten `[V2]`
+- **unangebracht** `[AS]`
+- **unangemessen** `[AS]`
+- **unbedingt** `[AS]`
+- **unbekümmert** `[SI]`
+- **unbeschreiblich** `[AD]`
+  - Der Palast ist unbeschreiblich schön. `[AD]`
+- **unbestritten** `[V1]`
+- **unbewusst** `[AS]`
+- **unbezahlt** `[AS]`
+- **undenkbar** `[V2, AS]`
+- **unempfindlich gegen + Akk.** `[V2]`
+- **die Unendlichkeit** — Nomen; nur Singular `[AS]`
+- **unentgeltlich** `[AS]`
+- **unentschlossen** `[AS]`
+- **unerfüllt** `[AS]`
+- **unerlässlich** `[AD]`
+  - Ein Führerschein ist für jeden, der Auto fahren will, unerlässlich. `[AD]`
+- **unersetzlich** `[SI]`
+- **unerträglich** `[V2]`
+- **unerwartet** `[AS]`
+- **unförmig** `[AD]`
+  - Unförmiges Gemüse, zum Beispiel krumme Möhren, lassen sich nur schlecht verkaufen. `[AD]`
+- **die Unfreiheit** — Nomen; nur Singular `[AS]`
+- **ungeahnt** `[AD]`
+  - Er kam zu ungeahntem Reichtum, als er im Lotto gewann. `[AD]`
+- **ungebräuchlich** `[AS]`
+- **ungebrochen** `[AS]`
+- **ungefragt** `[AS]`
+- **ungeheuer** `[AD]`
+  - Es kam zu einer ungeheuren Katastrophe, als der Tsunami das Land traf. `[AD]`
+- **ungehindert** `[AD, AS]`
+  - Der Dieb kam ungehindert ins Haus, weil die Tür offen stand. `[AD]`
+- **ungehört** `[AS]`
+- **ungeliebt** `[AS]`
+- **ungeschlagen** `[AS]`
+- **ungewiss** `[AS]`
+- **ungezwungen** `[SI]`
+- **unglaubwürdig für + Akk.** `[AS]`
+- **unglaubwürdig** `[V1]`
+- **universell** `[V2]`
+- **die Unklarheit über + Akk.** — Nomen; Pl.: die Unklarheiten `[V2]`
+- **unkonventionell** `[V1, SI]`
+- **das Unkraut** — Nomen `[AD]`
+  - Das Unkraut wächst sehr schnell und es nimmt meinen Tomaten den Platz und das Licht weg. `[AD]`
+- **unleserlich** `[AS]`
+- **die Unmenschlichkeit** — Nomen; Pl.: die Unmenschlichkeiten `[V2]`
+- **unpassend** `[AS]`
+- **die Unruhe** — Nomen; nur Singular `[V2]`
+- **unschlagbar** `[SI]`
+- **unsterblich** `[AS]`
+- **die Unstimmigkeit** — Nomen; Pl.: die Unstimmigkeiten `[AS]`
+- **die Untätigkeit** — Nomen `[AD]`
+  - Die Untätigkeit der Polizei während der gewaltsamen Proteste machte uns alle wütend. `[AD]`
+- **unter Berücksichtigung + Gen.** `[AD]`
+  - Studienbewerbende sollen einen Studiengang unter Berücksichtigung ihrer Interessen und Fähigkeiten wählen. `[AD]`
+- **unter Beweis stellen** `[V2]`
+- **die Unterbringung** — Nomen; Pl.: die Unterbringungen `[SI]`
+- **unterdessen** `[AD]`
+  - Drinnen gab es Kaffee für die Erwachsenen, unterdessen spielten die Kinder im Garten. `[AD]`
+- **die Unterdrückung** — Nomen; Pl.: die Unterdrückungen `[AS]`
+- **untereinander** `[SI]`
+- **unterfordern** `[AD, AS]`
+- **unter|gehen** — Verb; trennbar; Präteritum: ging unter; Perfekt: ist untergegangen `[AS]`
+  - Die Welt geht davon nicht unter. `[AS]`
+- **unterhalb + Gen.** — Präp., lokal `[V2]`
+- **der Unterhalt** — Nomen; nur Singular `[AS]`
+- **sich unterhalten mit + Dat.** — Verb; reflexiv; Präsens: unterhält; Präteritum: unterhielt; Perfekt: hat unterhalten `[V1]`
+- **unterhaltsam** `[SI]`
+- **der Unterhaltungswert** — Nomen; nur Singular `[AS]`
+- **unterirdisch** `[AD]`
+- **die Unterlage** — Nomen; Pl.: die Unterlagen `[SI]`
+- **das Unternehmen** — Nomen; Pl.: die Unternehmen `[AD, V1, SI, AS]`
+  - In immer mehr Unternehmen gibt es flache Hierarchien. `[AD]`
+- **der Unternehmensberater** — Nomen; Pl.: die Unternehmensberater; weibl. Form: die Unternehmensberaterin, -nen `[V1]`
+- **die Unternehmenskultur** — Nomen; Pl.: die Unternehmenskulturen `[AD]`
+  - Zur Unternehmenskultur gehören bestimmte Umgangsformen und ungeschriebene Regeln innerhalb des Unternehmens. `[AD]`
+- **der/die Unternehmer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **unterschätzen** `[AD]`
+  - Die Menge an benötigtem Papier ist nicht zu unterschätzen. `[AD]`
+- **unterscheiden von + Dat.** — Verb; Präsens: unterscheidet; Präteritum: unterschied; Perfekt: hat unterschieden `[V2]`
+- **unterstreichen** — Verb; Präsens: unterstreicht; Präteritum: unterstrich; Perfekt: hat unterstrichen `[V2]`
+- **die Unterteilung** — Nomen; Pl.: die Unterteilungen `[AS]`
+- **untertreiben** — Verb; Präteritum: untertrieb; Perfekt: hat untertrieben `[AS]`
+- **unübertroffen** `[SI]`
+- **unumgänglich** `[AD]`
+  - Um erfolgreich zu sein, ist es unumgänglich, eine gute Internetseite zu haben. `[AD]`
+- **unverändert** `[AS]`
+- **unvergesslich** `[AD]`
+  - Der Anblick des königlichen Schlosses war für alle unvergesslich. `[AD]`
+- **unverpackt** `[V1]`
+- **unverschlossen** `[AS]`
+- **das Unverständnis** — Nomen; nur Singular `[AS]`
+- **unverzichtbar** `[AD]`
+- **unverzichtbar für + Akk.** `[AS]`
+- **unzählig** `[AS]`
+- **unzureichend** `[AD, SI]`
+  - Eine E-Mail kann ein persönliches Gespräch oft nur unzureichend ersetzen. `[AD]`
+- **das Update** — Nomen; Pl.: die Updates `[AD]`
+  - Ohne ein Update kann man die App nicht mehr nutzen. `[AD]`
+- **üppig** `[AS]`
+- **urban** `[SI]`
+- **die Urform** — Nomen; Pl.: die Urformen `[AD]`
+  - Die Urform des Geräts wurde 1968 entwickelt. `[AD]`
+- **der Urgroßvater** — Nomen; Pl.: die Urgroßväter `[V1]`
+- **ursprünglich** `[SI]`
+- **urteilen über + Akk.** `[V2]`
+- **die Urteilsfindung** — Nomen; Pl.: die Urteilsfindungen; weibl. Form: die Befragte, -n `[V2]`
+- **das Urteilsvermögen** — Nomen; nur Singular `[AS]`
+
+## V
+
+- **der Vandalismus** — Nomen; nur Singular `[V2]`
+- **variieren** — Verb `[SI]`
+- **der Veganer** — Nomen; Pl.: die Veganer `[SI]`
+- **der Vegetarier** — Nomen; Pl.: die Vegetarier `[SI]`
+- **vegetarisch** `[SI]`
+- **vehement** `[AS]`
+- **das Velo** — Nomen; Pl.: die Velos; schweizerisch `[SI]`
+- **der Ventilator** — Nomen; Pl.: die Ventilatoren `[AD]`
+  - Ein Ventilator sorgt an heißen Tagen für kühlere Luft. `[AD]`
+- **verabreichen** `[SI]`
+- **die Verabschiedung** — Nomen; Pl.: die Verabschiedungen `[AS]`
+- **die Verabschiedungshalle** — Nomen; Pl.: die Verabschiedungshallen `[AS]`
+- **verallgemeinern** `[AS]`
+- **die Veränderung** — Nomen; Pl.: die Veränderungen `[V1, SI, AS]`
+- **verankern** `[AS]`
+- **veranschaulichen** `[AD]`
+  - Die Zahlen wurden durch ein Diagramm veranschaulicht. `[AD]`
+- **veranstalten** `[AS]`
+- **der/die Veranstalter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Veranstaltungsagentur** — Nomen; Pl.: die Veranstaltungsagenturen `[AS]`
+- **das Veranstaltungskonzept** — Nomen; Pl.: die Veranstaltungskonzepte `[AS]`
+- **verantworten** `[AS]`
+- **die Verantwortung** — Nomen; nur Singular `[V1]`
+- **die Verantwortung tragen** — Nomen `[AD]`
+  - Nicht nur auf dem Spielplatz tragen Eltern die Verantwortung für ihre Kinder. `[AD]`
+- **Verantwortung übernehmen** — Verb; Präteritum: übernahm; Perfekt: hat übernommen `[SI]`
+- **verantwortungsbewusst** `[V2]`
+- **verantwortungsvoll** `[V1]`
+- **verarbeiten** `[AD, V1, V2, AS]`
+  - Sie verarbeitete das Gemüse zu einem leckeren Salat. `[AD]`
+  - Es fiel ihr schwer, den Tod ihrer Freundin zu verarbeiten. `[AD]`
+- **die Verarbeitung** — Nomen; Pl.: die Verarbeitungen `[AS]`
+- **verärgern** `[AS]`
+- **die Verärgerung** — Nomen; Pl.: die Verärgerungen `[AS]`
+- **verbalisieren** — Verb `[AD]`
+  - Die Therapeutin half ihr dabei, ihre Ängste zu verbalisieren. `[AD]`
+- **der Verband** — Nomen; Pl.: die Verbände `[SI, AS]`
+  - „Die Tafeln“ sind ein Verband. `[AS]`
+- **verbauen** `[AS]`
+  - sich die Zukunft verbauen `[AS]`
+- **verbergen** — Verb; Vokalwechsel e→i; Präteritum: verbarg; Perfekt: hat verborgen `[AD, AS]`
+  - Er verbarg sich im Schrank, damit sie ihn nicht finden konnte. `[AD]`
+- **sich verbergen hinter + Dat.** — Verb; reflexiv `[V2]`
+- **die Verbesserung** — Nomen; Pl.: die Verbesserungen `[AS]`
+- **verbinden mit + Dat.** `[V1]`
+- **verbittern** `[AD]`
+  - Nach dem Verlust seines Jobs war er verbittert. `[AD]`
+  - Seine pessimistische Einstellung verbitterte auch seine Kollegen und Kolleginnen. `[AD]`
+- **verbleiben** — Verb; Präteritum: verblieb; Perfekt: ist verblieben `[AS]`
+  - Dann verbleiben wir so, dass wir uns am Mittwoch treffen. `[AS]`
+- **der/die Verbraucher/in** — Nomen; Pl.: -/-nen `[AD]`
+  - Die Verbraucher und Verbraucherinnen leiden unter den hohen Stromkosten. `[AD]`
+- **das Verbrechen** — Nomen; Pl.: die Verbrechen `[V2, AS]`
+- **verbreiten** `[AD, AS]`
+  - Wir müssen die gute Nachricht verbreiten, damit alle sie hören. `[AD]`
+- **verbreitet** `[AS]`
+  - weit verbreitet `[AS]`
+- **die Verbreitung** — Nomen; nur Singular `[SI, AS]`
+- **verbunden mit + Dat.** `[V1, AS]`
+  - Ich glaube, ich bin falsch verbunden. `[AS]`
+- **der/die Verdächtige** — Nomen; Pl.: die Verdächtigen `[AS]`
+- **verdächtigen für + Akk.** `[AS]`
+- **verdammt** — umgangssprachlich `[V2]`
+- **die Verdauung** — Nomen; kein Plural `[AD]`
+  - Bei Verdauungsproblemen sollte man besser auf seine Ernährung achten. `[AD]`
+- **verdeckt** `[AS]`
+- **verderben** — Verb; Vokalwechsel e→i `[AD]`
+  - Bei Hitze verderben Lebensmittel schneller. `[AD]`
+  - Ein falsches Wort kann eine Freundschaft schnell verderben. `[AD]`
+- **verderblich** `[SI, AS]`
+- **verdeutlichen** `[AD]`
+  - Er verdeutlichte seine Argumente mit einer Tabelle und einer Grafik. `[AD]`
+- **der Verdienst** — Nomen; Pl.: die Verdienste `[SI]`
+- **sich verdoppeln** — Verb; reflexiv `[V2]`
+- **verdrängen** `[AD, AS]`
+  - Kunststoffe haben das Holz weitgehend verdrängt, da sie kostengünstiger und vielseitiger in der Anwendung sind. `[AD]`
+  - Sie verdrängte die schlechten Erinnerungen und sah nur noch nach vorne. `[AD]`
+- **verdreifachen** `[SI]`
+- **sich vereinbaren lassen** — Verb; reflexiv `[AD]`
+  - Regelmäßiges Reisen lässt sich selten mit einem Vollzeitjob vereinbaren. `[AD]`
+- **vereinbaren mit** `[AD]`
+  - Die Erziehung von drei Kindern konnte er nur schwer mit seinem Job als Pilot vereinbaren. `[AD]`
+- **die Vereinbarkeit** — Nomen; nur Singular `[AS]`
+- **vereinen mit + Dat.** `[AS]`
+- **vereinen** `[SI]`
+- **vereinfachen** `[AD]`
+  - Wir vereinfachen den Text, damit ihn jeder verstehen kann. `[AD]`
+- **die Vereinsamung** — Nomen; Pl.: die Vereinsamungen `[V1]`
+- **vereint** `[SI]`
+- **vererben** `[AS]`
+- **das Verfahren** — Nomen; Pl.: die Verfahren `[AD, AS]`
+  - Der 3-D-Druck ist ein neues Verfahren, das auch zu Hause möglich ist. `[AD]`
+- **sich verfahren** — Verb; reflexiv; Präteritum: verfuhr sich; Perfekt: hat sich verfahren `[SI]`
+- **das Verfallsdatum** — Nomen; Pl.: die Verfallsdatumdaten `[SI]`
+- **sich verfangen** — Verb; reflexiv `[AD]`
+  - Der Fisch verfing sich im Netz. `[AD]`
+- **verfassen** `[AD, SI]`
+  - Er verfasste einen Kommentar zu dem Artikel, der ihm nicht gefiel. `[AD]`
+- **die Verfassung** — Nomen; Pl.: die Verfassungen `[V2]`
+- **verfeinern** `[AD]`
+  - Er verfeinerte seine Soße noch mit Kräutern und etwas Zitrone. `[AD]`
+- **die Verflechtung** — Nomen; Pl.: die Verflechtungen `[AD]`
+  - Die Globalisierung ist eine weltweite Verflechtung zwischen Privatpersonen, Unternehmen und Regierungen. `[AD]`
+- **verfolgen** `[SI, AS]`
+- **verfügen über + Akk.** `[AD, SI, AS]`
+  - Sie verfügt über viel Wissen und viel Geld. `[AD]`
+- **die Verfügung** — Nomen; nur Singular `[V1, AS]`
+  - zur Verfügung haben `[AS]`
+  - zur Verfügung stellen `[AS]`
+- **verführerisch** `[SI]`
+- **vergammeln** — umgangssprachlich `[AD]`
+  - Das Obst ist leider draußen in der Sonne vergammelt. `[AD]`
+- **vergangen** `[AS]`
+- **vergehen** — Verb; Präteritum: verging; Perfekt: ist vergangen `[AS]`
+- **vergeuden** `[AD]`
+  - Derzeit werden in Deutschland zu viele Ressourcen vergeudet. `[AD]`
+- **sich vergewissern** — Verb; reflexiv `[AS]`
+- **vergießen** — Verb; Präteritum: vergoss; Perfekt: hat vergossen `[AS]`
+  - Blut vergießen `[AS]`
+- **der Vergleich mit + Dat.** — Nomen `[V2]`
+- **vergleichen mit + Dat.** `[V2]`
+- **vergleichsweise** `[AD, SI]`
+  - Die Lebenshaltungskosten sind vergleichsweise hoch in dieser Stadt. `[AD]`
+- **das Vergnügen** — Nomen; Pl.: die Vergnügen `[AS]`
+- **vergolden** `[AS]`
+- **vergraben** — Verb; Vokalwechsel a→ä `[AD]`
+  - Er vergrub den Schatz am Strand der Insel. `[AD]`
+- **das Verhaltensmuster** — Nomen; Pl.: die Verhaltensmuster `[AD]`
+  - Das Kind zeigte Verhaltensmuster, die dem Lehrer nicht gefielen. `[AD]`
+- **die Verhaltensregel** — Nomen; Pl.: die Verhaltensregeln `[AS]`
+- **das Verhältnis** — Nomen; Pl.: die Verhältnisse `[SI, AS]`
+  - aus einfachen Verhältnissen stammen `[AS]`
+- **die Verhandlung** — Nomen; Pl.: die Verhandlungen `[V2, AS]`
+  - eine Verhandlung führen `[AS]`
+- **das Verhandlungsgeschick** — Nomen; nur Singular `[AS]`
+- **verhandlungssicher** `[AS]`
+  - Ihre Englischkenntnisse sind verhandlungssicher. `[AS]`
+- **verheeren** `[AD]`
+  - Der Tornado verheerte das Land und zerstörte die Natur. `[AD]`
+- **verhindern** `[AS]`
+- **der/die Verkaufsassistent/in** — Nomen; Pl.: die Verkaufsassistenten/nen `[AS]`
+- **die Verkaufsausstellung** — Nomen; Pl.: die Verkaufsausstellungen `[AS]`
+- **die Verkaufsleiterin** — Nomen; Pl.: die Verkaufsleiterinnen `[V2]`
+- **das Verkehrsschild** — Nomen; Pl.: die Verkehrsschilder `[AS]`
+- **verklagen** `[V2]`
+- **verknüpfen** `[AD]`
+  - Sie verknüpfte alle Informationen im Kopf und erkannte schließlich die Lösung. `[AD]`
+- **die Verknüpfung** — Nomen; Pl.: die Verknüpfungen `[SI]`
+- **verkürzen** `[AD]`
+  - Der Unterricht wird heute wegen der Hitze um eine Stunde verkürzt. `[AD]`
+- **verkürzt** `[V1]`
+- **verlagern** `[AS]`
+- **verlangen** `[AS]`
+- **verlangsamen** `[AD]`
+  - Tempolimits sollen die Autos verlangsamen. `[AD]`
+- **sich verlassen auf + Akk.** — Verb; reflexiv; Präteritum: verließ; Perfekt: hat verlassen `[SI]`
+- **verlässlich** `[AS]`
+- **der Verlauf** — Nomen; Pl.: die Verläufe `[SI, AS]`
+- **verlaufen** — Verb; Präteritum: verlief; Perfekt: ist verlaufen `[AS]`
+  - Das Gespräch mit dem Chef ist gut verlaufen. `[AS]`
+- **verlegen** `[AD]`
+  - Die Produktion wurde von Großbritannien nach Spanien verlegt. `[AD]`
+  - Er hat seinen Schlüssel verlegt und jetzt findet er ihn nicht. `[AD]`
+  - In diesem Verlag werden Romane, Kursbücher und wissenschaftliche Literatur verlegt. `[AD]`
+- **die Verlegenheit** — Nomen; Pl.: die Verlegenheiten `[AD]`
+  - Er wurde rot vor Verlegenheit, weil er sie mit dem falschen Namen angesprochen hatte. `[AD]`
+- **verleihen** — Verb; Präteritum: verlieh; Perfekt: hat verliehen `[AS]`
+  - jmd. einen Preis verleihen `[AS]`
+  - etw. einen Sinn verleihen `[AS]`
+- **verletzend** `[V2]`
+- **der/die Verlierer/in** — Nomen; Pl.: -/-nen `[AS]`
+- **verlinken** `[V1]`
+- **verlockend klingen** — Verb; Präteritum: klang; Perfekt: hat geklungen `[SI]`
+- **verloren gehen** `[AD]`
+  - Ich kann meine Schlüssel nicht finden, sie sind verloren gegangen! `[AD]`
+- **vermarkten** `[AD]`
+  - Sie vermarkteten den Kühlschrank nicht nur in Europa, sondern auch in Amerika. `[AD]`
+- **vermehren** `[AS]`
+- **vermehrt** `[AD, AS]`
+  - Aufgrund der hohen Belastung kam es vermehrt zu Krankmeldungen. `[AD]`
+- **vermeidbar** `[SI]`
+- **vermeiden** — Verb; Präteritum: vermied; Perfekt: hat vermieden `[SI]`
+- **vermessen** — Verb; Präteritum: vermaß; Perfekt: hat vermessen `[AS]`
+- **der/die Vermieter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Verminderung** — Nomen `[AD]`
+  - Die Verminderung von CO2-Emissionen ist ein wichtiges Ziel der Politik. `[AD]`
+- **vermitteln** `[V2, SI, AS]`
+- **vermitteln in + Dat.** `[AD]`
+  - Er vermittelte in diesem Konflikt und es kam zu einem Kompromiss. `[AD]`
+  - Seine Mutter vermittelte ihm alles, was er über Pflanzen wissen musste. `[AD]`
+- **das Vermögen** — Nomen; Pl.: die Vermögen `[AS]`
+- **vermögen** `[AD]`
+  - Smartwatches vermögen die Schlafdauer zu messen. `[AD]`
+- **vermögend** `[AD]`
+  - Vermögende Menschen können sich teurere Häuser und Autos leisten. `[AD]`
+- **sich vernetzen + Dat.** — Verb; reflexiv `[AD, V1]`
+  - Die Länder der Welt sind ökonomisch vernetzt und verbunden. `[AD]`
+- **vernetzt sein** `[SI]`
+- **vernichten** `[SI, AS]`
+- **vernünftig** `[AS]`
+- **veröffentlichen** `[AS]`
+- **die Verpackung** — Nomen; Pl.: die Verpackungen `[AD, SI, AS]`
+  - Verpackungen sind oft aus Plastik, Papier oder Metall. `[AD]`
+- **verpennen** `[AS]`
+- **die Verpflegung** — Nomen; nur Singular `[SI]`
+- **verpflichten** `[AD]`
+  - Seine Chefin verpflichtete ihn zu 10 Überstunden im Monat. `[AD]`
+- **verraten** — Verb; Präteritum: verriet; Perfekt: hat verraten `[AS]`
+- **sich verringern** — Verb; reflexiv `[AD, SI]`
+  - Die Temperatur verringerte sich um 3 Grad Celsius. `[AD]`
+  - Man muss den Ausstoß von Kohlendioxid verringern. `[AD]`
+- **die Verringerung** — Nomen; kein Plural `[AD]`
+  - Die Verringerung des Müllaufkommens ist eines der wichtigsten Ziele des Umweltschutzes. `[AD]`
+- **versagen** `[AD]`
+  - Er hatte Angst, in der Prüfung zu versagen und sie nicht zu bestehen. `[AD]`
+- **die Versandkosten** — Nomen; nur Plural `[AS]`
+- **das Versandrisiko** — Nomen; Pl.: die Versandrisikorisiken `[AS]`
+- **das Versäumnis** — Nomen; Pl.: die Versäumnisse `[AD]`
+  - Die Versäumnisse in der Verkehrspolitik führten zu schlechten Straßen und kaputten Brücken. `[AD]`
+- **sich verschaffen** — Verb; reflexiv `[AD, AS]`
+  - Er konnte sich Zugang zu dem Gebäude verschaffen, indem er die Tür aufbrach. `[AD]`
+  - einen Vorteil verschaffen `[AS]`
+  - sich einen Überblick verschaffen `[AS]`
+- **verschärfen** `[AS]`
+- **verschenken** `[V1]`
+- **verschlafen** — Verb; Präsens: verschläft; Präteritum: verschlief; Perfekt: hat verschlafen `[V1]`
+- **verschlechtern** `[AD]`
+  - Die wirtschaftliche Lage verschlechterte sich und die Menschen hatten immer weniger Geld zur Verfügung. `[AD]`
+- **verschleißen** `[AD]`
+  - Bei häufigem Gebrauch verschleißen Elektrogeräte schnell. `[AD]`
+- **verschlucken** `[SI]`
+- **die Verschlüsselung** — Nomen; Pl.: die Verschlüsselungen `[AS]`
+- **verschränken** `[SI]`
+- **verschuldet** `[AS]`
+- **verschwenden** `[AD, SI]`
+  - Energie zu verschwenden ist nicht nur teuer, sondern auch schlecht für die Umwelt. `[AD]`
+- **die Verschwendung** — Nomen; nur Singular `[SI, AS]`
+- **versetzen** `[AS]`
+  - jmd. in Aufregung versetzen `[AS]`
+- **versetzen in + Akk.** `[V1]`
+- **versetzt** `[V1]`
+- **versinken** — Verb; Präteritum: versank; Perfekt: ist versunken `[AS]`
+- **versorgen** `[AD, SI]`
+  - Er versorgte seine Mutter mit Lebensmitteln und Medikamenten. `[AD]`
+- **versorgen mit** `[AD]`
+  - Sie versorgten sich mit Getränken und Essen. `[AD]`
+- **die Versorgung** — Nomen; nur Singular `[SI, AS]`
+  - medizinische Versorgung `[AS]`
+- **verspielt** `[V1]`
+- **verspüren** `[AD]`
+  - Vor der Prüfung verspürte er große Nervosität. `[AD]`
+- **der Verstand** — Nomen; nur Singular `[AS]`
+- **sich verständigen mit + Dat.** — Verb; reflexiv `[V2]`
+- **sich verständigen über + Akk.** — Verb; reflexiv `[V2]`
+- **verständlich machen** `[V2]`
+- **verständlicherweise** `[SI]`
+- **die Verständlichkeit** — Nomen; nur Singular `[SI, AS]`
+- **das Verständnis für + Akk.** — Nomen; nur Singular `[V1]`
+- **Verständnis wecken für** `[AD]`
+  - Er versuchte, mit Erklärungen Verständnis für seine Entscheidungen zu wecken. `[AD]`
+- **verständnislos** `[V1]`
+- **verstärken** `[AD, V2, AS]`
+  - Damit die Tasche hält, müssen wir die Nähte verstärken. `[AD]`
+  - Die Polizei führt verstärkt Kontrollen am Bahnhof durch. `[AD]`
+- **verstärkt** `[AS]`
+- **das Verstecken** — Nomen `[V2]`
+- **verstehen unter + Dat.** — Verb; Präteritum: verstand; Perfekt: hat verstanden `[SI]`
+- **verstehen unter / von + Dat.** `[AD]`
+  - Er verstand unter dem Begriff Lohngerechtigkeit etwas anderes als sie. `[AD]`
+  - Sie versteht viel von Arbeitsrecht. `[AD]`
+- **versterben** — Verb; Präteritum: verstarb; Perfekt: ist verstorben `[AS]`
+- **verstoßen** — Verb; Präsens: verstößt; Präteritum: verstieß; Perfekt: hat verstoßen `[V2]`
+- **der Versuch** — Nomen; Pl.: die Versuche `[V1]`
+- **die Versuchsgruppe** — Nomen; Pl.: die Versuchsgruppen `[AS]`
+- **die Versuchsperson** — Nomen; Pl.: die Versuchspersonen `[AS]`
+- **die Versuchsreihe** — Nomen; Pl.: die Versuchsreihen `[AS]`
+- **die Verteilung** — Nomen; Pl.: die Verteilungen `[AS]`
+- **verteuern** `[AD]`
+  - Die Krise verteuerte das Benzin extrem. `[AD]`
+- **vertiefen** `[AS]`
+- **vertonen** `[AS]`
+- **das Vertrauen** — Nomen; nur Singular; auch: in + A `[AD, SI]`
+  - Sie hatte großes Vertrauen in die Zuverlässigkeit ihres Mannes. `[AD]`
+- **vertrauenswürdig** `[AD]`
+  - Viele Informationsquellen im Internet sind nicht vertrauenswürdig. `[AD]`
+- **vertraut** `[V1, AS]`
+  - jmd. mit etw. vertraut machen `[AS]`
+- **sich vertraut machen mit** — Verb; reflexiv `[SI]`
+- **vertraut mit + Dat.** `[V1]`
+- **die Vertrautheit** — Nomen; nur Singular `[AS]`
+- **vertreiben** — Verb; Präteritum: vertrieb; Perfekt: hat vertrieben `[AS]`
+  - sich die Langeweile vertreiben `[AS]`
+- **Vertreten** — Verb; Präsens: vertritt; Präteritum: vertrat; Perfekt: hat vertreten `[V1]`
+- **vertreten** — Verb; Präteritum: vertrat; Perfekt: hat vertreten `[AS]`
+  - eine Meinung vertreten `[AS]`
+- **der/die Vertreter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **verunsichern** `[V2, AS]`
+- **die Verunsicherung** — Nomen; Pl.: die Verunsicherungen `[SI]`
+- **vervollständigen** `[AD]`
+  - Es fehlen noch Informationen im Text, deshalb müssen wir ihn vervollständigen. `[AD]`
+- **sich verwählen** — Verb; reflexiv `[AS]`
+- **verwahrlost** `[AS]`
+- **verwalten** `[AS]`
+- **die Verwaltung** — Nomen; Pl.: die Verwaltungen `[AS]`
+- **das Verwaltungsgebiet** — Nomen; Pl.: die Verwaltungsgebiete `[SI]`
+- **die Verwaltungssprache** — Nomen; Pl.: die Verwaltungssprachen `[AS]`
+- **verwandeln** `[AS]`
+- **die Verwandtschaft mit + Dat.** — Nomen `[AS]`
+- **verwechseln mit + Dat.** `[AS]`
+- **verweigern** `[AD]`
+  - Sie verweigerte die Auskunft und antwortete dem Richter nicht. `[AD]`
+- **verweilen** `[SI]`
+- **verweisen auf + Akk.** — Verb; Präteritum: verwies; Perfekt: hat verwiesen `[AS]`
+- **verwerten** `[AD]`
+  - Viele Lebensmittel kann man auch nach dem Mindesthaltbarkeitsdatum noch verwerten. `[AD]`
+- **verwirklichen** `[V1]`
+- **verwirren** `[SI]`
+- **verwirrend** `[V2]`
+- **die Verwirrung** — Nomen; nur Singular `[SI]`
+- **verwöhnen** `[AS]`
+- **verwunderlich** `[AS]`
+- **verzehren** `[AD, SI]`
+  - Fleisch und Milchprodukte sollte man schnell verzehren, denn sie verderben schnell. `[AD]`
+- **der Verzicht** — Nomen; nur Singular `[SI]`
+- **verzichten auf + Akk.** `[SI]`
+- **verzweifelt** `[AD, V2, AS]`
+  - Als sein Vermieter ihm die Wohnung kündigte, war er sehr verzweifelt. `[AD]`
+- **die Verzweiflung** — Nomen; nur Singular `[AS]`
+- **verzwickt** `[AS]`
+- **der Videokanal** — Nomen; Pl.: die Videokanäle `[V1]`
+- **vielbeschäftigt** `[AS]`
+- **vielfach** `[AS]`
+- **die Vielfalt** — Nomen; nur Singular `[AD, V2, SI, AS]`
+  - Es gibt eine große Vielfalt an Gemüse in ihrem Garten. `[AD]`
+  - Durch die gesellschaftliche Vielfalt können wir voneinander lernen und uns gegenseitig bereichern. `[AD]`
+- **vielfältig** `[AD, V1, SI]`
+  - Die neuen Technologien sind vielfältig einsetzbar. `[AD]`
+- **vielmehr** `[V2, AS]`
+- **vielseitig** `[AD, SI]`
+  - Die Neuen Medien haben die Kommunikation vielseitiger gemacht. `[AD]`
+- **vielsprachig** `[AS]`
+- **die Vielsprachigkeit** — Nomen; nur Singular `[AS]`
+- **die Vielzahl** — Nomen; nur Singular `[AS]`
+- **der Vierbeiner** — Nomen; Pl.: die Vierbeiner `[SI]`
+- **das Viertel** — Nomen; Pl.: die Viertel `[SI]`
+- **das Virenschutzprogramm** — Nomen; Pl.: die Virenschutzprogramme `[AS]`
+- **virtuell** `[AS]`
+- **der/das Virus** — Nomen; Pl.: die Viren `[SI, AS]`
+- **die Visabestimmungen** — Nomen; nur Plural `[AS]`
+- **das Visier** — Nomen; Pl.: die Visiere `[V2]`
+- **die Vision** — Nomen; Pl.: die Visionen `[AS]`
+- **die Visite** — Nomen; Pl.: die Visiten `[SI]`
+- **die Visitenkarte** — Nomen; Pl.: die Visitenkarten `[SI]`
+- **visuell** `[AS]`
+- **das Vitamin** — Nomen; Pl.: die Vitamine `[AD, SI]`
+  - Die meisten Vitamine stecken in der Schale der Früchte. `[AD]`
+- **vitaminreich** `[V1]`
+- **das Volk** — Nomen; Pl.: die Völker `[AS]`
+- **das Volkslied** — Nomen; Pl.: die Volkslieder `[AS]`
+- **voller** `[AS]`
+- **völlig** `[AS]`
+- **vollkommen** `[AS]`
+- **vollständig** `[AD, SI, AS]`
+- **das Volontariat** — Nomen; Pl.: die Volontariate `[AS]`
+- **das Volumen** — Nomen; Pl.: die Volumen `[AD]`
+  - Das Stundenvolumen des Jobs beträgt 20 Stunden. `[AD]`
+  - Das Volumen gibt man z. B. in Kubikmetern (m3) an. `[AD]`
+- **von … aus + Dat.** — Präp., lokal `[V2]`
+- **von Bedeutung sein** `[AD]`
+  - Bei dieser Konferenz ist die Rede der Vorstandsvorsitzenden von besonderer Bedeutung. `[AD]`
+- **von etw. / jdn. die Nase voll haben** `[V2]`
+- **von etw. genug haben** `[V2]`
+- **von heute auf morgen** `[V2]`
+- **von Kopf bis Fuß** `[SI]`
+- **von Vorteil ↔ Nachteil sein** `[AD]`
+  - Sich gut mit Sozialen Medien auszukennen, ist in vielen Berufen von Vorteil. `[AD]`
+  - Die Lage am Stadtrand war von Nachteil, weil er lange mit dem Bus fahren musste. `[AD]`
+- **vor + Dat.** — Präp., kausal `[V1]`
+- **vor allem** `[AD]`
+  - Sie mag Gemüse, vor allem Bohnen und Zwiebeln. `[AD]`
+- **vorangegangen** `[AD, AS]`
+  - Das Essen war friedlich, obwohl die vorangegangenen Diskussionen heftig gewesen waren. `[AD]`
+- **voranstellen** `[AS]`
+- **voraus|denken** — Verb; trennbar; Präteritum: dachte voraus; Perfekt: hat vorausgedacht `[AS]`
+- **voraus|gehen** — Verb; trennbar; Präteritum: ging voraus; Perfekt: ist vorausgegangen `[AS]`
+- **voraussagen** `[SI]`
+- **voraussetzen** `[AS]`
+- **die Voraussetzung** — Nomen; Pl.: die Voraussetzungen `[AS]`
+- **voraussichtlich** `[AS]`
+- **sich vor|beugen** — Verb; trennbar; reflexiv `[AD, SI]`
+  - Wir müssen der Langeweile vorbeugen und Spiele und Bücher mitnehmen. `[AD]`
+- **die Vorbeugung** — Nomen; nur Singular `[SI]`
+- **das Vorbild** — Nomen; Pl.: die Vorbilder `[V1, SI, AS]`
+- **die Vorbildfunktion** — Nomen; Pl.: die Vorbildfunktionen `[SI]`
+- **vorbildlich** `[AS]`
+- **der Vordergrund** — Nomen; Pl.: die Vordergründe `[SI, AS]`
+  - im Vordergrund stehen `[AS]`
+- **vordergründig** `[AS]`
+- **die Vorderseite** — Nomen; Pl.: die Vorderseiten `[SI]`
+- **der Vorfahr** — Nomen; Pl.: die Vorfahren; auch: die Vorfahrin `[V1]`
+- **vorführen** `[SI]`
+- **der Vorgang** — Nomen; Pl.: die Vorgänge `[AD, AS]`
+  - Der Ladevorgang muss erst abgeschlossen sein, bevor man das Gerät starten darf. `[AD]`
+- **der/die Vorgänger/in** — Nomen; Pl.: -/-nen `[AD]`
+  - Ein Vorgänger ist eine ältere Version eines Gerätes. `[AD]`
+  - Meine Vorgängerin in diesem Job hat alles gut für mich vorbereitet. `[AD]`
+- **vor|geben** — Verb; trennbar; Präteritum: gab vor; Perfekt: hat vorgegeben `[AS]`
+- **vor|gehen** — Verb; trennbar; Präteritum: ging vor; Perfekt: ist vorgegangen `[SI, AS]`
+- **der/die Vorgesetzte** — Nomen; Pl.: die Vorgesetzten `[V1, AS]`
+- **vorhanden** `[AD, AS]`
+  - Leider ist kein Papier mehr zum Drucken vorhanden. `[AD]`
+- **vorhersagen** `[AS]`
+- **vorhersehbar** `[AD]`
+- **sich vor|kommen** — Verb; trennbar; reflexiv; Präsens: kommt vor; Präteritum: kam vor; Perfekt: ist vorgekommen `[V2, AS]`
+  - Streit kommt in den besten Familien vor. `[AS]`
+  - Es kommt mir so vor, als würde ich nicht in dieses Team passen. `[AS]`
+- **die Vorlage** — Nomen; Pl.: die Vorlagen `[SI]`
+- **der Vorläufer** — Nomen; Pl.: die Vorläufer `[AD]`
+  - Die Kutsche war der Vorläufer des Autos. `[AD]`
+- **vorleben** `[AS]`
+- **die Vorlesung** — Nomen; Pl.: die Vorlesungen `[SI, AS]`
+- **das Vorlesungsverzeichnis** — Nomen; Pl.: die Vorlesungsverzeichnisse `[SI]`
+- **die Vorliebe für + Akk.** — Nomen; Pl.: die Vorlieben `[SI, AS]`
+- **vor|liegen** — Verb; trennbar `[AD]`
+  - Das vorliegende Dokument sollten Sie aufmerksam lesen. `[AD]`
+- **der Vormarsch** — Nomen; Pl.: die Vormärsche `[AS]`
+  - auf dem Vormarsch sein `[AS]`
+- **der Vormund** — Nomen; Pl.: die Vormunde `[AS]`
+- **vornehm** `[AD, SI]`
+  - Vornehme Leute kennen alle Regeln der Höflichkeit. `[AD]`
+- **sich vor|nehmen** — Verb; trennbar; reflexiv; Präsens: nimmt sich vor; Präteritum: nahm sich vor; Perfekt: hat sich vorgenommen `[V1]`
+- **der Vorrat** — Nomen; Pl.: die Vorräte `[SI]`
+- **vorschnell** `[AD, V2]`
+  - Man sollte nicht vorschnell reagieren, sondern sich gut überlegen, was man sagt. `[AD]`
+- **vor|schreiben** — Verb; trennbar; Präteritum: schrieb vor; Perfekt: hat vorgeschrieben `[AD, SI]`
+  - Das Gesetz schreibt vor, dass alle Autofahrer und -fahrerinnen einen Führerschein besitzen müssen. `[AD]`
+- **die Vorschrift** — Nomen; Pl.: die Vorschriften `[V1]`
+- **vor|spielen** — Verb; trennbar `[V2]`
+- **vor|sprechen** — Verb; trennbar; Präteritum: sprach vor; Perfekt: hat vorgesprochen `[AS]`
+  - vor Gericht vorsprechen `[AS]`
+- **die Vorstellung** — Nomen; Pl.: die Vorstellungen `[SI, AS]`
+  - Meine Vorstellung von Heimat ist … `[AS]`
+- **das Vorstellungsgespräch** — Nomen; Pl.: die Vorstellungsgespräche `[AS]`
+- **der Vortrag** — Nomen; Pl.: die Vorträge `[V1, AS]`
+- **vor|tragen** — Verb; trennbar; Präteritum: trug vor; Perfekt: hat vorgetragen `[AS]`
+- **die Vortragsreihe** — Nomen; Pl.: die Vortragsreihen `[AS]`
+- **vorüber** `[AS]`
+- **das Vorurteil gegen + Akk.** — Nomen; Pl.: die Vorurteile `[V2]`
+- **die Vorversion** — Nomen; Pl.: die Vorversionen `[AD]`
+  - Die Vorversion des Browsers war besser als die aktuelle Version. `[AD]`
+- **die Vorwarnung** — Nomen; Pl.: die Vorwarnungen `[AS]`
+- **vor|weisen** — Verb; trennbar; Präsens: weist vor; Präteritum: wies vor; Perfekt: hat vorgewiesen `[V2]`
+- **vor|werfen** — Verb; trennbar; Vokalwechsel e→i `[AD]`
+  - Man warf dem Politiker Lügen und Korruption vor. `[AD]`
+- **das Vorwissen** — Nomen; kein Plural `[AD]`
+  - Bei einem Bewerbungsgespräch sollte man Vorwissen über die Firma und die Stelle mitbringen. `[AD]`
+- **der Vorwurf** — Nomen; Pl.: die Vorwürfe `[AS]`
+- **vorzeitig** `[AD]`
+  - Das Projekt wurde aufgrund von Erfolgslosigkeit vorzeitig abgebrochen. `[AD]`
+- **vorzeitlich** `[AD]`
+  - In vorzeitlichen Kulturen lebten die Menschen als Jäger und Sammler. `[AD]`
+- **der Vorzug** — Nomen; Pl.: die Vorzüge `[AS]`
+  - etw./jmd. den Vorzug geben `[AS]`
+- **der Vulkanausbruch** — Nomen; Pl.: die Vulkanausbrüche `[AS]`
+
+## W
+
+- **wach halten** — Verb; Präteritum: hielt wach; Perfekt: hat wachgehalten `[AS]`
+- **der Wachturm** — Nomen; Pl.: die Wachtürme `[AS]`
+- **wackeln** `[AS]`
+- **wacklig** `[AS]`
+- **die Waffe** — Nomen; Pl.: die Waffen `[AD, AS]`
+  - Mit einer Waffe kann man einen anderen Menschen verletzen oder töten. `[AD]`
+- **wagen + Akk.** `[V1, AS]`
+- **die Wahl** — Nomen; Pl.: die Wahlen `[AS]`
+  - jmd. vor die Wahl stellen `[AS]`
+- **der Wahlkampf** — Nomen; Pl.: die Wahlkämpfe `[V2]`
+- **das Wahlrecht** — Nomen; Pl.: die Wahlrechte `[V2]`
+- **während** — Nebensatz- Konnektor, adversativ `[V1]`
+- **währenddessen** — Hauptsatz- Konnektor, temporal `[V1]`
+- **wahr|nehmen** — Verb; trennbar; Vokalwechsel e→i; Präteritum: nahm wahr; Perfekt: hat wahrgenommen `[AD, AS]`
+  - Er nimmt den Klimawandel als die größte Bedrohung wahr. `[AD]`
+  - Er war so krank, dass er den Termin bei der Bank nicht wahrnehmen konnte. `[AD]`
+- **wahr|nehmen als + Akk.** — Verb; trennbar; Präsens: nimmt wahr; Präteritum: nahm war; Perfekt: hat wahrgenommen `[V1]`
+- **die Wahrnehmung** — Nomen; Pl.: die Wahrnehmungen `[V2, AS]`
+- **der Wahrnehmungsbereich** — Nomen; Pl.: die Wahrnehmungsbereiche `[AS]`
+- **der/die Waise** — Nomen; Pl.: die Waisen `[AS]`
+- **wälzen** `[AS]`
+- **der Walzer** — Nomen; Pl.: die Walzer `[AS]`
+- **der Wandel** — Nomen; Pl.: die Wandel `[AD, AS]`
+  - Die Mode unterliegt einem ständigen Wandel, jedes Jahr ist etwas anderes modern. `[AD]`
+- **sich wandeln** — Verb; reflexiv `[AD, SI]`
+  - Die Tabus wandelten sich im Laufe der Zeit. `[AD]`
+- **der/die Wanderarbeiter/in** — Nomen; Pl.: -/-nen `[AS]`
+- **die Wange** — Nomen; Pl.: die Wangen `[AS]`
+- **der Warenstrom** — Nomen; Pl.: die Warenströme `[AD]`
+  - Durch internationale Warenströme, bei denen Produkte über die ganze Welt verschickt werden, steigt die Umweltbelastung. `[AD]`
+- **das Warnsignal** — Nomen; Pl.: die Warnsignale `[AS]`
+- **die Wartezeit** — Nomen; Pl.: die Wartezeiten `[AS]`
+- **das Wartezimmer** — Nomen; Pl.: die Wartezimmer `[AS]`
+- **die Wasserleitung** — Nomen; Pl.: die Wasserleitungen `[SI]`
+- **wasserscheu** `[SI]`
+- **die Webseite** — Nomen; Pl.: die Webseiten `[AS]`
+- **der Wechsel** — Nomen; Pl.: die Wechsel `[AS]`
+- **wechseln** `[AS]`
+  - einen Blick mit jmd. wechseln `[AS]`
+- **wecken** `[V2]`
+- **weder – noch** `[SI]`
+- **der Weg** — Nomen; Pl.: die Wege `[V1, AS]`
+  - jmd. auf den richtigen Weg bringen `[AS]`
+  - etw./jmd. aus dem Weg gehen `[AS]`
+- **weg|bleiben** — Verb; trennbar; Präteritum: blieb weg; Perfekt: ist weggeblieben `[AS]`
+  - Ihm blieb vor Schreck der Atem weg. `[AS]`
+- **weg|fallen** — Verb; trennbar; Vokalwechsel a→ä; Präsens: fällt weg; Präteritum: fiel weg; Perfekt: ist weggefallen `[AD, V2, AS]`
+  - Wenn das Gesetz wegfällt, haben die Firmen wieder mehr Freiheiten. `[AD]`
+- **das Weggeben** — Nomen; nur Singular `[V1]`
+- **weg|geben** — Verb; trennbar; Präsens: gibt weg; Präteritum: gab weg; Perfekt: hat weggegeben `[V1]`
+- **weg|klicken** — Verb; trennbar `[V1]`
+- **weg|kommen** — Verb; trennbar; Präteritum: kam weg; Perfekt: ist weggekommen `[AS]`
+  - Mach, dass du wegkommst. `[AS]`
+- **weg|lassen** — Verb; trennbar; Vokalwechsel a→ä `[AD]`
+  - Er ließ den Alkohol abends weg und fühlte sich schnell viel gesünder. `[AD]`
+- **weg|schmeißen** — Verb; trennbar `[AD]`
+  - Er schmiss den Rest des Essens weg, denn es war verdorben. `[AD]`
+- **weg|sehen** — Verb; trennbar; Vokalwechsel e→ie `[AD]`
+  - Wenn Menschen diskrimiert werden, sollte die Gesellschaft nicht einfach wegsehen. `[AD]`
+- **weg|tun** — Verb; trennbar; Präsens: tut weg; Präteritum: tat weg; Perfekt: hat weggetan; umgangssprachlich `[V1]`
+- **weg|werfen** — Verb; trennbar; Präteritum: warf weg; Perfekt: hat weggeworfen `[AS]`
+- **sich wehren gegen** — Verb; reflexiv `[AD]`
+  - Wenn man angegriffen wird, sollte man sich wehren. `[AD]`
+- **die Weiche** — Nomen; Pl.: die Weichen `[AS]`
+  - die Weichen für etw. stellen `[AS]`
+- **das Weideland** — Nomen; kein Plural `[AD]`
+  - Viel Regenwald wird abgeholzt, um Weideland für Kühe zu schaffen. `[AD]`
+- **die Weile** — Nomen; nur Singular `[V2]`
+- **die Weise** — Nomen; Pl.: die Weisen `[V2, SI]`
+  - auf diese Weise `[SI]`
+- **weisen** — Verb; Präteritum: wies; Perfekt: hat gewiesen `[AS]`
+  - jmd. in die Schranken weisen `[AS]`
+  - in eine Richtung weisen `[AS]`
+- **weiter|bringen** — Verb; trennbar; Präteritum: brachte weiter; Perfekt: hat weitergebracht `[SI]`
+- **weiter|empfehlen** — Verb; trennbar; Präsens: empfiehlt weiter; Präteritum: empfahl weiter; Perfekt: hat weiterempfohlen `[V2]`
+- **die Weiterentwicklung** — Nomen; Pl.: die Weiterentwicklungen `[AD]`
+  - Die Weiterentwicklung des Telefons ist das Smartphone. `[AD]`
+- **weiter|geben an + Akk.** — Verb; trennbar; Präsens: gibt weiter; Präteritum: gab weiter; Perfekt: hat weitergegeben `[V2, AS]`
+- **weiter|gehen** — Verb; trennbar; Präteritum: ging weiter; Perfekt: ist weitergegangen `[AS]`
+- **weiterhin** `[AS]`
+- **weiter|schlafen** — Verb; trennbar; Präsens: schläft weiter; Präteritum: schlief weiter; Perfekt: hat weitergeschlafen `[V1]`
+- **weitreichend** `[AD]`
+  - Der weitreichende Einfluss der smarten Technologie auf Politik, Kunst und Kultur ist unbestreitbar. `[AD]`
+- **die Welle** — Nomen; Pl.: die Wellen `[V1, SI]`
+- **die Welt** — Nomen; Pl.: die Welten `[AS]`
+  - Davon geht die Welt nicht unter. `[AS]`
+- **das Weltall** — Nomen; nur Singular `[V2]`
+- **die Weltbank** — Nomen; Pl.: die Weltbanken `[AS]`
+- **weltbekannt** `[AS]`
+- **das Weltbild** — Nomen; Pl.: die Weltbilder `[AS]`
+- **das Welterbe** — Nomen; nur Singular `[AS]`
+- **die Weltformel** — Nomen; Pl.: die Weltformeln `[AS]`
+- **die Weltgeschichte** — Nomen; nur Singular `[AS]`
+- **der Welthandel** — Nomen; kein Plural `[AD]`
+  - Der Welthandel besteht aus dem Import und Export zwischen allen Staaten. `[AD]`
+- **der Weltkrieg** — Nomen; Pl.: die Weltkriege `[V2]`
+- **das Weltkulturerbe** — Nomen; nur Singular `[V2, AS]`
+- **der Weltmeistertitel** — Nomen; Pl.: die Weltmeistertitel `[AS]`
+- **die Weltwirtschaft** — Nomen; kein Plural `[AD]`
+  - Vor 1990 nahmen kommunistische Staaten gar nicht an der Weltwirtschaft teil. `[AD]`
+- **die Wende** — Nomen; nur Singular `[AS]`
+  - Die Wende in Deutschland fand 1989 statt. `[AS]`
+- **sich wenden gegen + Akk.** — Verb; reflexiv `[AS]`
+- **sich wenden an + Akk.** — Verb; reflexiv `[AD, V1, SI]`
+  - Bei Problemen wenden Sie sich bitte an unsere Hotline. `[AD]`
+- **der Wendepunkt** — Nomen; Pl.: die Wendepunkte `[V1]`
+- **die Werbeagentur** — Nomen; Pl.: die Werbeagenturen `[AS]`
+- **die Werbeaktion** — Nomen; Pl.: die Werbeaktionen `[SI]`
+- **die Werbeanzeige** — Nomen; Pl.: die Werbeanzeigen `[AS]`
+- **die Werbegrafik** — Nomen; Pl.: die Werbegrafiken `[AS]`
+- **werben für + Akk.** — Verb; Präteritum: warb; Perfekt: hat geworben `[AS]`
+- **der/die Werbepartner/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der Werbespruch** — Nomen; Pl.: die Werbesprüche `[SI]`
+- **die Werbestrategie** — Nomen; Pl.: die Werbestrategien `[AD]`
+  - Die Werbestrategie konzentriert sich jetzt mehr auf das Marketing in den sozialen Medien. `[AD]`
+- **die Werbung** — Nomen; Pl.: die Werbungen `[V2]`
+- **werfen** — Verb; Präteritum: warf; Perfekt: hat geworfen `[AS]`
+  - einen Blick in die Zukunft werfen `[AS]`
+- **die Werkstatt** — Nomen; Pl.: die Werkstätten `[AD]`
+  - Er baut in seiner Werkstatt Möbel und repariert Autos. `[AD]`
+- **der Werkstudent** — Nomen; Pl.: die Werkstudenten `[SI]`
+- **der Wert** — Nomen; Pl.: die Werte `[AS]`
+  - Sie weicht nicht von ihren Werten und Einstellungen ab. `[AS]`
+  - Das Thermometer zeigt einen hohen Wert an. `[AS]`
+- **der Wertewandel** — Nomen; Pl.: die Wertewandel `[AS]`
+- **der Wertgegenstand** — Nomen; Pl.: die Wertgegenstände `[AD]`
+  - Bitte lassen Sie keine Wertgegenstände wie Schmuck, Handys und Kameras im Auto. `[AD]`
+- **die Wertschätzung** — Nomen; nur Singular `[V1, AS]`
+- **der Wertstoffhof** — Nomen; Pl.: die Wertstoffhöfe `[V1]`
+- **das Wesen** — Nomen; Pl.: die Wesen `[V2]`
+- **wesentlich** `[AD, V1, AS]`
+  - Das Colosseum in Rom ist wesentlich älter als der Eiffelturm in Paris. `[AD]`
+- **die Weste** — Nomen; Pl.: die Westen `[AS]`
+  - eine weiße Weste haben `[AS]`
+- **weswegen** `[SI]`
+- **der Wettbewerb** — Nomen; Pl.: die Wettbewerbe `[AD, SI]`
+  - Er gewann den ersten Preis im Malwettbewerb. `[AD]`
+  - Die Firmen befinden sich im stetigen Wettbewerb mit der Konkurrenz. `[AD]`
+- **wettbewerbsfähig** `[AD]`
+  - Die Firma war nach der Pandemie nicht mehr wettbewerbsfähig. `[AD]`
+- **die Wette** — Nomen; Pl.: die Wetten `[AS]`
+  - um die Wette laufen `[AS]`
+- **wichtig nehmen** — Verb; Vokalwechsel e→i `[AD]`
+  - Er nahm die neuen Regeln sehr wichtig und folgte jeder einzelnen. `[AD]`
+- **die Wichtigkeit** — Nomen; nur Singular `[AS]`
+- **widerrufen** — Verb; Präteritum: widerrief; Perfekt: hat widerrufen `[AS]`
+- **der Widerspruch** — Nomen; Pl.: die Widersprüche `[SI]`
+- **der Widerstand gegen + Akk.** — Nomen; Pl.: die Widerstände `[V2]`
+- **Widerstand leisten** `[V2]`
+- **widmen** `[AD, V1, AS]`
+  - Er widmete sein Buch seiner Mutter. `[AD]`
+  - Unsere Talkshow widmet sich heute der Frage, wie der Krieg beendet werden kann. `[AD]`
+- **die Wiederaufbereitung** — Nomen `[AD]`
+  - Die Wiederaufbereitung des Abwassers ist ein langer und komplizierter Prozess. `[AD]`
+- **wieder|erkennen** — Verb; trennbar; Präteritum: erkannte wieder; Perfekt: hat wiedererkannt `[AS]`
+- **das Wiedersehen + Dat.** — Nomen; Pl.: die Wiedersehenmit `[V1]`
+- **wieder|treffen** — Verb; trennbar; Präteritum: traf wieder; Perfekt: hat wiedergetroffen `[AS]`
+- **die Wiedervereinigung** — Nomen; Pl.: die Wiedervereinigungen `[AS]`
+- **wild** `[AS]`
+- **willig** `[AD]`
+  - Er war nicht willig, die Wohnung zu renovieren. `[AD]`
+- **wimmeln von** `[SI]`
+- **die Wimper** — Nomen; Pl.: die Wimpern `[SI]`
+- **die Windel** — Nomen; Pl.: die Windeln `[AS]`
+- **die Windeseile** — Nomen; nur Singular `[AS]`
+- **wirken** `[SI]`
+- **wirksam** `[AD]`
+  - Es ist wichtig, seine digitalen Geräte wirksam gegen Viren und Trojaner zu schützen. `[AD]`
+  - Seit seiner Verabschiedung ist das Gesetz wirksam und bindend für alle Bürger und Bürgerinnen. `[AD]`
+- **der Wirkstoff** — Nomen; Pl.: die Wirkstoffe `[AD]`
+  - Es sind verschiedene Medikamente, aber der Wirkstoff ist gleich. `[AD]`
+- **die Wirkung** — Nomen; Pl.: die Wirkungen `[V2, AS]`
+  - eine Wirkung haben `[AS]`
+- **wirkungsvoll** `[AS]`
+- **wirtschaftlich** `[AD, V1, AS]`
+  - Die wirtschaftliche Situation des Staates war stabil. `[AD]`
+- **der Wirtschaftsprozess** — Nomen; Pl.: die Wirtschaftsprozesse `[AS]`
+- **der Wirtschaftssektor** — Nomen; Pl.: die Wirtschaftssektoren `[AS]`
+- **das Wirtschaftswunder** — Nomen; Pl.: die Wirtschaftswunder `[SI]`
+- **Wissen erwerben** — Verb; Präteritum: erwarb; Perfekt: hat erworben `[SI]`
+- **die Wissensbeschaffung** — Nomen; nur Singular `[AS]`
+- **der/die Wissenschaftler/in** — Nomen; Pl.: -/-nen `[AS]`
+- **wissenschaftlich** `[AD, V2, SI]`
+  - Das Phänomen wurde wissenschaftlich untersucht und ein Artikel darüber geschrieben. `[AD]`
+- **die Wissenschaftssprache** — Nomen; Pl.: die Wissenschaftssprachen `[AS]`
+- **das Wissenschaftszentrum** — Nomen; Pl.: die Wissenschaftszentrumzentren `[AS]`
+- **der/die Wissensmanager/in** — Nomen; Pl.: -/-nen `[AS]`
+- **der/die Witwer/Witwe** — Nomen; Pl.: die Witwern/nen `[AS]`
+- **witzig** `[SI, AS]`
+- **die Wochenendbeziehung** — Nomen; Pl.: die Wochenendbeziehungen `[AS]`
+- **das Wohlbefinden** — Nomen; nur Singular `[V2]`
+- **sich wohl|fühlen** — Verb; trennbar; reflexiv `[V1]`
+- **wohltuend** `[AS]`
+- **wohlwollend** `[AS]`
+- **die Wohnform** — Nomen; Pl.: die Wohnformen `[AS]`
+- **der Wohnsitz** — Nomen; Pl.: die Wohnsitze `[AS]`
+- **die Wohnungsnot** — Nomen; Pl.: die Wohnungsnöte `[V2]`
+- **die Wohnungssuche** — Nomen; Pl.: die Wohnungssuchen `[AS]`
+- **der Workaholic** — Nomen; Pl.: die Workaholics `[AD]`
+  - Er war ein Workaholic und fühlte sich ohne Arbeit nie wohl. `[AD]`
+- **das Wort erteilen** — Nomen `[AD]`
+  - Der Moderator erteilte der Politikerin das Wort. `[AD]`
+- **das Wort richten an + Akk.** — Nomen `[AD]`
+  - Er richtete dann das Wort an seine Kollegin und bat sie um ihre Meinung. `[AD]`
+- **das Wortfeld** — Nomen; Pl.: die Wortfelder `[SI]`
+- **wörtlich** `[V2]`
+- **wortreich** `[V1]`
+- **der Wühltisch** — Nomen; Pl.: die Wühltische `[SI]`
+- **die Wunde** — Nomen; Pl.: die Wunden `[SI]`
+- **das Wunder** — Nomen; Pl.: die Wunder `[SI]`
+- **sich wundern über + Akk.** — Verb; reflexiv `[V2]`
+- **wundervoll** `[AS]`
+- **der Wunsch nach + Dat.** — Nomen; Pl.: die Wünsche `[V1, AS]`
+  - einen Wunsch haben `[AS]`
+- **wünschenswert** `[AS]`
+- **würdigen** `[AS]`
+- **die Wurzel** — Nomen; Pl.: die Wurzeln `[AD, SI]`
+  - Sie verwerten das Gemüse vom Blatt bis zur Wurzel. `[AD]`
+- **würzen** `[SI]`
+- **die Wüste** — Nomen; Pl.: die Wüsten `[AS]`
+- **Wut auf + Akk.** `[AS]`
+- **die Wut** — Nomen; nur Singular `[SI]`
+
+## Z
+
+- **die Zahl an + Dat.** — Nomen; Pl.: die Zahlen `[V1]`
+- **zählen zu** `[AD]`
+  - Katzen und Hunde zählen zu den Säugetieren. `[AD]`
+- **das Zahlungsmittel** — Nomen; Pl.: die Zahlungsmittel `[AD]`
+  - Im Euroraum gilt der Euro als gesetzliches Zahlungsmittel. `[AD]`
+- **die Zahlungsmöglichkeit** — Nomen; Pl.: die Zahlungsmöglichkeiten `[AS]`
+- **der Zahlungsverkehr** — Nomen; kein Plural `[AD]`
+  - Der Zahlungsverkehr beschreibt den Weg des Geldes von einem Besitzer zum nächsten. `[AD]`
+- **die Zahnpastatube** — Nomen; Pl.: die Zahnpastatuben `[AS]`
+- **das Zäpfchen** — Nomen; Pl.: die Zäpfchen `[SI]`
+- **der Zauber** — Nomen; Pl.: die Zauber `[SI]`
+- **der Zaun** — Nomen; Pl.: die Zäune `[AS]`
+- **der Zeigefinger** — Nomen; Pl.: die Zeigefinger `[AS]`
+- **die Zeit ein|teilen** — Nomen `[AD]`
+  - Da er im Homeoffice arbeitet, kann er sich seine Zeit frei einteilen. `[AD]`
+- **das Zeitalter** — Nomen; Pl.: die Zeitalter `[AD, AS]`
+  - Wir leben im digitalen Zeitalter. `[AD]`
+- **zeitaufwendig** `[AD]`
+  - Eine Marketingstrategie zu entwickeln, ist sehr zeitaufwendig. `[AD]`
+- **der Zeitdruck** — Nomen; nur Singular `[V2]`
+- **die Zeiterscheinung** — Nomen; Pl.: die Zeiterscheinungen `[AS]`
+- **zeitgemäß** `[AD]`
+  - Die Kommunikation per Brief und Telegramm ist heute nicht mehr zeitgemäß. `[AD]`
+- **zeitgenössisch** `[SI]`
+- **zeitintensiv** `[AS]`
+- **der Zeitmangel** — Nomen; nur Singular `[V1]`
+- **zeitnah** `[AD]`
+  - Wir müssen zeitnah Kontakt mit dem Kunden aufnehmen, weil er auf eine Antwort wartet. `[AD]`
+- **der Zeitplan** — Nomen; Pl.: die Zeitpläne `[AS]`
+- **der Zeitraum** — Nomen; Pl.: die Zeiträume `[AS]`
+- **die Zeitreise** — Nomen; Pl.: die Zeitreisen `[AS]`
+- **der Zeitstrahl** — Nomen; Pl.: die Zeitstrahlen `[AS]`
+- **die Zeitverschiebung** — Nomen; Pl.: die Zeitverschiebungen `[V1]`
+- **der Zeitvertreib** — Nomen; Pl.: die Zeitvertreibe `[AS]`
+- **der/die Zeitzeuge/Zeitzeugin** — Nomen; Pl.: die Zeitzeugen/nen `[AS]`
+- **die Zelle** — Nomen; Pl.: die Zellen `[AD]`
+  - Er saß in seiner Gefängniszelle und bereute seine Tat. `[AD]`
+  - Alle Zellen in dieser Tabelle müssen ausgefüllt sein. `[AD]`
+  - Die kleinste lebende Einheit in einem pflanzlichen oder tierischen Lebewesen nennt man Zelle. `[AD]`
+- **die Zensur** — Nomen; nur Singular `[AS]`
+- **der Zerfall** — Nomen; nur Singular `[AS]`
+- **zerfallen** — Verb; Präteritum: zerfiel; Perfekt: ist zerfallen `[AS]`
+- **zerrissen** `[AS]`
+- **zerschneiden** — Verb; Präteritum: zerschnitt; Perfekt: hat zerschnitten `[AS]`
+- **zerstörerisch** `[AD]`
+  - Der Sturm war zerstörerisch und ließ nichts mehr von dem Dorf übrig. `[AD]`
+- **zeugen von** `[AD]`
+  - Von den ausgestorbenen Dinosauriern zeugen heute nur noch Knochen. `[AD]`
+- **ziehen** — Verb; Präteritum: zog; Perfekt: hat gezogen / ist gezogen `[AS]`
+  - ein Resümee ziehen `[AS]`
+  - Es zieht. Mach das Fenster zu. `[AS]`
+  - von Ort zu Ort ziehen `[AS]`
+  - eine Grenze ziehen `[AS]`
+- **ziehend** `[SI]`
+- **das Ziel** — Nomen; Pl.: die Ziele `[V1]`
+- **zielorientiert** `[AS]`
+- **zielstrebig** `[AD]`
+  - Sie war sehr zielstrebig, hatte immer gute Noten und studierte schneller als alle anderen. `[AD]`
+- **der Zinssatz** — Nomen; Pl.: die Zinssätze `[SI]`
+- **zirkulieren** — Verb `[AD]`
+  - Der Ventilator lässt die Luft im Raum zirkulieren. `[AD]`
+- **das Zitat** — Nomen; Pl.: die Zitate `[AS]`
+- **zittern** `[AS]`
+- **das Zöpfchen** — Nomen; Pl.: die Zöpfchen `[AS]`
+- **sich zu bitten** — Verb; reflexiv `[AD]`
+  - Der Kollege bat mich zu sich in sein Büro, um das Problem in Ruhe zu besprechen. `[AD]`
+- **zu Gast sein bei** `[V2]`
+- **zu guter Letzt** `[V2]`
+- **sich zu Hause fühlen** — Verb; reflexiv `[V1]`
+- **zu sprechen kommen** `[AD]`
+- **zu|bereiten** — Verb; trennbar `[AD, SI]`
+  - Das Essen ist exzellent zubereitet und schmeckt sehr gut. `[AD]`
+- **zudem** `[AD, AS]`
+  - Sie ist ausgebildete Juristin und hat zudem eine Ausbildung als Steuerberaterin abgeschlossen. `[AD]`
+- **zufolge + Dat.** — + Dat., nachgestellt `[AD, V2, SI, AS]`
+  - Einer Studie zufolge ist die Leistungsfähigkeit von der Raumtemperatur abhängig. `[AD]`
+- **zufrieden sein mit** `[SI]`
+- **die Zufriedenheit** — Nomen; nur Singular `[AD, V1, AS]`
+  - Ein Lächeln ist oft ein Zeichen von Zufriedenheit. `[AD]`
+- **zu|frieren** — Verb; trennbar `[AD]`
+  - Auf zugefrorenen Seen kann man Schlittschuh laufen. `[AD]`
+- **die Zugabe** — Nomen; Pl.: die Zugaben `[AS]`
+- **der Zugang zu + Dat.** — Nomen; Pl.: die Zugänge `[AS]`
+  - einen Zugang zu etw./jmd. haben `[AS]`
+- **zugänglich für + Akk.** `[AS]`
+- **zu|geben** — Verb; trennbar; Vokalwechsel e→i; Präteritum: gab zu; Perfekt: hat zugegeben `[AD, SI]`
+  - Er gab den Fehler nicht zu, sondern versuchte, ihn zu verstecken. `[AD]`
+- **zügeln** — schweizerisch `[SI]`
+- **der/die Zugewanderte** — Nomen; Pl.: die Zugewanderten `[AS]`
+- **zugleich** `[AS]`
+- **zu|greifen** — Verb; trennbar; Präteritum: griff zu; Perfekt: hat zugegriffen `[AS]`
+- **zugrunde liegen** — Verb; Präteritum: lag zugrunde; Perfekt: ist zugrunde gelegen `[AS]`
+- **das Zugunglück** — Nomen; Pl.: die Zugunglücke `[AS]`
+- **zu|jubeln** — Verb; trennbar `[V2]`
+- **zukommen auf + Akk.** — Verb; Präteritum: kam ist; Perfekt: ist zugekommen `[AS]`
+  - etw. auf sich zukommen lassen `[AS]`
+- **zukunftssicher** `[AS]`
+- **die Zukunftsvision** — Nomen; Pl.: die Zukunftsvisionen `[AS]`
+- **zukunftsweisend** `[AS]`
+- **zu|lassen** — Verb; trennbar; Präteritum: ließ zu; Perfekt: hat zugelassen `[AS]`
+  - Ihr Terminkalender lässt viel Freizeit zu. `[AS]`
+- **zulässig ↔ unzulässig** `[AD]`
+  - Der Mindestlohn ist der niedrigste gesetzlich zulässige Lohn. `[AD]`
+- **die Zulassung** — Nomen; Pl.: die Zulassungen `[SI]`
+- **zum Ende kommen** `[AD]`
+  - Wir müssen zum Ende kommen, denn unsere Zeit ist bald um. `[AD]`
+- **zumauern** `[AS]`
+- **zumeist** `[AS]`
+- **zumindest** `[SI, AS]`
+- **zu|nehmen** — Verb; trennbar; Präteritum: nahm zu; Perfekt: hat zugenommen `[SI]`
+- **zunehmend** `[AS]`
+- **die Zuneigung** — Nomen; nur Singular `[AD, AS]`
+  - Er empfand ihr gegenüber eine starke Zuneigung, vielleicht sogar Liebe. `[AD]`
+- **die Zuordnung** — Nomen; Pl.: die Zuordnungen `[AS]`
+- **zur Verfügung haben** `[SI]`
+- **zur Verfügung stehen** `[AD]`
+  - Die Informationen stehen online zur Verfügung und können heruntergeladen werden. `[AD]`
+- **zurückerobern** `[AS]`
+- **zurück|fallen** — Verb; trennbar; Präteritum: fällt zurück; Perfekt: ist zurückgefallen `[AS]`
+- **zurück|geben** — Verb; trennbar; Präteritum: gab zurück; Perfekt: hat zurückgegeben `[AS]`
+- **zurück|gehen auf + Akk.** — Verb; trennbar; Präteritum: ging zurück; Perfekt: ist zurückgegangen `[AS]`
+- **sich zurück|halten** — Verb; trennbar; reflexiv; Vokalwechsel a→ä; Präsens: hält sich zurück; Präteritum: hielt sich zurück; Perfekt: hat sich zurückgehalten `[AD, V2]`
+  - Da sie das Projekt nicht kannte, hielt sie sich zuerst einmal zurück und hörte nur zu. `[AD]`
+- **zurückhaltend** `[AS]`
+- **zurück|kehren nach + Dat.** — Verb; trennbar `[V1, AS]`
+- **zurück|lassen** — Verb; trennbar; Präsens: lässt zurück; Präteritum: ließ zurück; Perfekt: hat zurückgelassen `[V1]`
+- **zurück|legen** — Verb; trennbar `[AD]`
+  - Er legte die Hose ins Regal zurück, denn sie war zu teuer. `[AD]`
+  - Mit einer Tankladung kann das Auto 700 km zurücklegen. `[AD]`
+- **zurück|tragen** — Verb; trennbar; Präsens: trägt zurück; Präteritum: trug zurück; Perfekt: hat zurückgetragen `[V2]`
+- **die Zusage** — Nomen; Pl.: die Zusagen `[V2]`
+- **zusammenarbeiten mit + Dat.** `[AS]`
+- **zusammenbinden** — Verb; Präteritum: band zusammen; Perfekt: hat zusammengebunden `[AS]`
+- **zusammen|brechen** — Verb; trennbar; Vokalwechsel e→i; Präteritum: brach zusammen; Perfekt: ist zusammengebrochen `[AD, AS]`
+  - Die Brücke brach mit einem lauten Knall zusammen. `[AD]`
+  - Er brach unter der Belastung zusammen und war für Wochen krankgeschrieben. `[AD]`
+- **der Zusammenbruch** — Nomen; Pl.: die Zusammenbrüche `[AD, SI, AS]`
+  - Der Zusammenbruch der Börsen war eine Katastrophe für viele Anleger und Unternehmen. `[AD]`
+  - Nach der Trennung von ihrem Partner hatte sie einen schweren emotionalen Zusammenbruch. `[AD]`
+- **zusammenfassend** `[V1]`
+- **die Zusammenfassung** — Nomen; Pl.: die Zusammenfassungen `[AS]`
+- **zusammengehören** `[AS]`
+- **der Zusammenhalt der Stolz** — Nomen; nur Singular `[V1]`
+- **zusammen|halten** — Verb; trennbar; Präsens: hält zusammen; Präteritum: hielt zusammen; Perfekt: hat zusammengehalten `[V2]`
+- **der Zusammenhang** — Nomen; Pl.: die Zusammenhänge `[AS]`
+  - mit etw. im Zusammenhang stehen `[AS]`
+- **zusammen|hängen mit + Dat.** — Verb; trennbar; Präsens: hängt zusammen; Präteritum: hing zusammen; Perfekt: hat zusammengehangen `[AD, V1, AS]`
+  - Die hohen Lebensmittelpreise hängen mit der Inflation und der Wirtschaftslage zusammen. `[AD]`
+- **zusammenkommen mit** — Verb; Präteritum: kam zusammen; Perfekt: ist zusammengekommen `[SI]`
+- **das Zusammenleben** — Nomen `[V2]`
+- **zusammen|legen** — Verb; trennbar `[V1]`
+- **zusammen|nehmen** — Verb; trennbar; Präsens: nimmt zusammen; Präteritum: nahm zusammen; Perfekt: hat zusammengenommen `[V1]`
+- **zusammen|rechnen** — Verb; trennbar `[V1]`
+- **zusammen|rücken** — Verb; trennbar `[AD]`
+  - Sie rückten enger zusammen, damit auch Peter noch Platz auf der Bank hatte. `[AD]`
+  - Durch die Globalisierung können Kulturen enger zusammenrücken und voneinander profitieren. `[AD]`
+- **zusammen|schließen** — Verb; trennbar `[AD]`
+  - Beide Firmen schlossen sich zu einem großen Konzern zusammen. `[AD]`
+- **zusammenschreiben** — Verb; Präteritum: schrieb zusammen; Perfekt: hat zusammengeschrieben `[AS]`
+  - Den Konnektor „indem“ wird immer zusammengeschrieben. `[AS]`
+- **zusammensetzen** `[AS]`
+- **zusammen|tragen** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: trug zusammen; Perfekt: hat zusammengetragen `[AD, AS]`
+  - Sie trugen Holz zusammen, um ein Feuer zu machen. `[AD]`
+  - Die Informationen, die sie im Internet zusammengetragen hatten, konnten sie für ihre Präsentation nutzen. `[AD]`
+- **der Zusatz** — Nomen; Pl.: die Zusätze `[AD, SI]`
+  - In Fertigprodukten sind viele Zusätze, die die Lebensmittel haltbar machen sollen. `[AD]`
+  - Die Regierung erließ einen Zusatz zu dem Gesetz. `[AD]`
+- **zu|schlagen** — Verb; trennbar; Präteritum: schlug zu; Perfekt: hat zugeschlagen `[AS]`
+- **der Zuschuss** — Nomen; Pl.: die Zuschüsse `[SI]`
+- **der Zustand** — Nomen; Pl.: die Zustände `[SI]`
+- **zustande kommen** — Verb; Präteritum: kam zustande; Perfekt: ist zustande gekommen `[AS]`
+- **die Zuständigkeit** — Nomen; Pl.: die Zuständigkeiten `[SI]`
+- **zustimmen** `[SI]`
+- **die Zutat** — Nomen; Pl.: die Zutaten `[SI]`
+- **zutiefst** `[V2]`
+- **zutrauen** `[AS]`
+- **zuversichtlich** `[V2, AS]`
+- **der/die Zuwanderer/Zuwanderin** — Nomen; Pl.: -/-nen `[AD]`
+  - Es ist eine große Aufgabe, Zuwanderer und Zuwanderinnen in die Gesellschaft zu integrieren. `[AD]`
+- **die Zuwanderung** — Nomen; Pl.: die Zuwanderungen `[SI]`
+- **der Zuzug** — Nomen; Pl.: die Zuzüge `[AD]`
+  - Der Zuzug von Menschen aus dem Ausland bietet die Chance, dem Fachkräftemangel entgegenzuwirken. `[AD]`
+- **der Zwang** — Nomen; Pl.: die Zwänge `[V2]`
+- **zwanglos** `[V1]`
+- **zwar – aber** `[SI]`
+- **zwei linke Hände haben** `[SI]`
+- **der Zweifel** — Nomen; Pl.: die Zweifel `[AS]`
+- **der Zweig** — Nomen; Pl.: die Zweige `[AS]`
+- **zweisprachig** `[SI, AS]`
+- **zwinkern** `[AD, SI]`
+  - Er zwinkerte ihr mit einem Auge zu und lächelte sie an. `[AD]`
+- **zwischen + Dat.** `[V2]`
+- **zwischendurch** `[AS]`
+- **der Zwischenfall** — Nomen; Pl.: die Zwischenfälle `[AS]`
+- **zwischen|lagern** — Verb; trennbar `[V1]`
+- **die Zwischenüberschrift** — Nomen; Pl.: die Zwischenüberschriften `[V1]`
+- **zwitschern** `[V2]`
