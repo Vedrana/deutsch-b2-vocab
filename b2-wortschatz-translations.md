@@ -1,0 +1,6648 @@
+# Deutsch B2 – Wortliste mit Übersetzungen (work in progress)
+
+Copy of `b2-wortschatz.md` with an English translation appended to every entry (`→ translation`).
+Translations are LLM-generated and then compared against Wiktionary (via kaikki.org) and DWDS.
+
+| Marker | Meaning |
+|---|---|
+| ✓ | Translation shares meaning words with a Wiktionary gloss, or was checked against Wiktionary and DWDS in the review pass (`Reviewed (changed)` lines show what was corrected) |
+| ⚠ | Still unconfirmed after the review pass: the `Check:` line says why and shows Wiktionary and DWDS wording |
+| · | No Wiktionary or DWDS entry found for the lemma (mostly phrases, compounds, inflected forms); LLM translation plus a second LLM review only, so verify by hand |
+
+Status: 4410 ✓ · 7 ⚠ · 396 · · 0 not yet translated
+
+---
+
+## Sources
+
+| Code | Source | Content | Entries |
+|---|---|---|---|
+| `AD` | Hueber, *Akademie Deutsch B2+* (Band 4, ch. 28–33+) Wortliste | headwords + example sentences | 1088 |
+| `V1` | Hueber, *Vielfalt B2.1* Glossar blanko | headwords with grammar | 585 |
+| `V2` | Hueber, *Vielfalt B2.2* Glossar blanko | headwords with grammar | 615 |
+| `SI` | Hueber, *Sicher! B2* Lernwortschatz | headwords with grammar, some set phrases | 1023 |
+| `AS` | Klett, *Aspekte neu B2* Alphabetische Wortliste | headwords with grammar, usage phrases in brackets | 2392 |
+
+`[AD, SI]` after an entry means it occurs in those sources; the same code after an example says where that example comes from. Examples starting with a lowercase letter or without a final period are usage phrases (collocations), not full sentences.
+
+## How to read an entry
+
+- `der Apfel — Nomen; Pl.: die Äpfel`: article, then plural. The plural is spelled out from the source notation (`-¨e`, `..e`, `-n` …). If a source only gave a notation that cannot be applied mechanically (e.g. `-/-nen`), it is shown as written. `kein Plural` / `nur Singular` / `nur Plural` mean what they say.
+- `an|melden — Verb; trennbar`: `|` marks a separable verb (trennbares Verb). Separability is only known where a source marks it with `|` or where the preterite shows the particle (e.g. `brach ab`). Regular verbs that appear only in Sicher! or Aspekte without a `|` are not marked, even if they are separable.
+- `Vokalwechsel e→i`: stem-vowel change in the 3rd person singular (`essen`: er isst). Taken from the Akademie Deutsch notation `[egi]`.
+- `Präsens` / `Präteritum` / `Perfekt`: principal parts as given by the sources (irregular verbs only).
+- `reflexiv`: used with *sich*. `+ Akk.` / `+ Dat.` / `+ Gen.`: case governed by the word; prepositions are part of the headword (`ablenken von + Akk.`).
+- `ugs.` = umgangssprachlich, `österreichisch` / `schweizerisch` = Austrian / Swiss usage. `↔` marks an opposite.
+
+## Caveats
+
+- Merging is by exact headword (nouns by lemma, others by lemma plus preposition). A word whose spelling or form differs between sources (e.g. `sich verlassen auf` vs. `verlassen auf`, or a noun without article in one list) can appear as two entries.
+- The source PDFs are laid out in columns and were extracted automatically. A few entries may have wrapped lines or mis-split notes; the raw wording is preserved wherever the notation could not be interpreted.
+- Compound words such as `der/die Lehrer/in` are listed under the masculine form with the feminine ending as written in the source.
+
+---
+
+
+## #
+
+- **die 68er** — Nomen `[SI]` → **the '68ers (generation/student movement of 1968); 68er (member)** ✓
+  - Check: Reviewed: GENDER: 'die 68er' is the plural/collective; singular person is der/die 68er (Wiktionary gives der).
+
+## A
+
+- **der Abbau** — Nomen; nur Singular `[AS]` → **reduction; dismantling; mining/extraction** ✓
+- **abbauen** `[AS]` → **to reduce; to break down; to overcome (shyness)** ✓
+  - Scheu abbauen `[AS]`
+- **die Abbildung** — Nomen; Pl.: die Abbildungen `[SI]` → **illustration; figure; diagram** ✓
+- **ab|brechen** — Verb; trennbar; Präsens: bricht ab; Präteritum: brach ab; Perfekt: hat abgebrochen `[V1, SI, AS]` → **to break off; to quit, abandon (e.g. school); to cancel** ✓
+  - die Schule abbrechen `[AS]`
+- **abenteuerlich** `[AS]` → **adventurous** ✓
+- **die Abenteuerlust** — Nomen; nur Singular `[AS]` → **thirst for adventure; love of adventure** ✓
+- **abenteuerlustig** `[SI]` → **adventurous; eager for adventure** ✓
+- **die Abfahrt** — Nomen; Pl.: die Abfahrten `[AS]` → **departure (of a train/bus); ski run, downhill** ✓
+- **die Abfalltonne** — Nomen; Pl.: die Abfalltonnen `[SI]` → **rubbish bin; garbage can** ✓
+- **die Abgabe** — Nomen; Pl.: die Abgaben `[AD]` → **handing in, submission; levy, charge (often Pl.: taxes, contributions)** ✓
+  - Nach der Abgabe der Examensarbeit feierte sie eine große Party. `[AD]`
+  - Alle Festanangestellten müssen Sozialabgaben zahlen. `[AD]`
+- **ab|geben** — Verb; trennbar; Präsens: gibt ab; Präteritum: gab ab; Perfekt: hat abgegeben `[V1, AS]` → **to hand in; to give away, sell; to submit** ✓
+  - etw. gegen eine niedrige Gebühr abgeben `[AS]`
+- **abgeschlagen** `[AD]` → **lagging far behind, trailing; worn out, listless** ✓
+  - In der Grafik folgt die Kartenzahlung abgeschlagen an zweiter Stelle. `[AD]`
+  - Nach dem langen Arbeitstag fühlte sie sich abgeschlagen und erschöpft. `[AD]`
+- **abgeschlossen** `[AS]` → **completed; self-contained** ✓
+  - ein abgeschlossenes Studium `[AS]`
+- **abgesehen von + Dat.** `[AS]` → **apart from; except for** ✓
+- **abgesehen** `[AS]` → **to be after someone/something (es auf jmdn./etw. abgesehen haben); apart from (abgesehen von)** ✓
+  - Check: Reviewed (changed): Added common 'abgesehen von' sense.
+  - es auf jmd./etw. abgesehen haben `[AS]`
+- **ab|grenzen von** — Verb; trennbar `[AD, AS]` → **to distinguish from; to separate from; to delimit** ✓
+  - Es ist sehr wichtig, Privates von Beruflichem abzugrenzen. `[AD]`
+- **abhängig machen von** `[AD]` → **to make dependent on** ✓
+  - Die Menschheit hat sich von der Technik abhängig gemacht. `[AD]`
+- **die Abhängigkeit** — Nomen; Pl.: die Abhängigkeiten `[V1, AS]` → **dependence; addiction** ✓
+- **sich ab|heben von + Dat.** — Verb; trennbar; reflexiv; Präsens: hebt ab; Präteritum: hob ab; Perfekt: hat abgehoben `[V2, SI]` → **to stand out from; to contrast with** ✓
+- **die Ablage** — Nomen; Pl.: die Ablageen `[SI]` → **filing; storage place; tray; cloakroom** ✓
+- **der Ablauf** — Nomen; Pl.: die Abläufe `[AD, SI]` → **course, progress; sequence of events; expiry** ✓
+  - Er hat sich Notizen zum Ablauf des Meetings gemacht. `[AD]`
+  - Der Vertrag wird automatisch verlängert, wenn er nicht rechtzeitig vor Ablauf gekündigt wird. `[AD]`
+- **ab|laufen** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: lief ab; Perfekt: ist abgelaufen `[AD, AS]` → **to expire; to run off, drain; to take place, proceed** ✓
+  - Die Frist für die Einreichung der Bewerbungsunterlagen ist heute um Mitternacht abgelaufen. `[AD]`
+  - Trotz des Regens lief die Veranstaltung erfolgreich ab. `[AD]`
+  - Die Milch ist gestern abgelaufen, aber sie ist noch gut und wir können sie problemlos trinken. `[AD]`
+  - In unserem Gehirn laufen viele Prozesse ab. `[AS]`
+- **ab|legen** — Verb; trennbar `[V1, AS]` → **to take off, put aside; to file; to take (an exam); to give (account); to shed (a habit)** ✓
+  - eine Gewohnheit ablegen `[AS]`
+  - jmd. Rechenschaft ablegen `[AS]`
+  - das Abitur ablegen `[AS]`
+- **die Ablehnung** — Nomen; Pl.: die Ablehnungen `[V1]` → **rejection; refusal; disapproval** ✓
+- **ableiten von + Dat.** `[AS]` → **to derive from; to deduce from** ✓
+- **ab|leiten** — Verb; trennbar `[AD]` → **to derive; to deduce; to divert** ✓
+  - Die Bedeutung von Wörtern lässt sich oft auch aus grammatischen Informationen ableiten. `[AD]`
+- **ab|lenken von** — Verb; trennbar `[AD]` → **to distract from; to divert** ✓
+  - Er lenkte sich mit Sport und Ausflügen von seinem Kummer ab. `[AD]`
+  - Lenk deine Mitstudierenden nicht vom Arbeiten ab! `[AD]`
+- **ab|lösen** — Verb; trennbar `[AD]` → **to replace; to take over from, relieve; to detach** ✓
+  - Gegenstände wie Muscheln wurden als Zahlungsmittel schließlich durch das Münzgeld abgelöst. `[AD]`
+  - Ich werde heute Abend meinen Kollegen ablösen und die Nachtschicht übernehmen. `[AD]`
+- **ab|nehmen** — Verb; trennbar; Präteritum: nahm ab; Perfekt: hat abgenommen `[SI]` → **to lose weight; to decrease; to accept, take (delivery); to buy** ✓
+- **der/die Abnehmer/in** — Nomen; Pl.: -/-nen `[AD]` → **buyer; customer; purchaser** ✓
+  - Die Kunden und Kundinnen, die eine Ware kaufen, nennt man auch Abnehmer und Abnehmerinnen. `[AD]`
+- **das Abo** — Nomen; Pl.: die Abos `[SI]` → **subscription (short for Abonnement)** ✓
+- **der Abonnent** — Nomen; Pl.: die Abonnenten; weibl. Form: die Abonnentin, -nen `[V1]` → **subscriber** ✓
+- **ab|raten von** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: riet ab; Perfekt: hat abgeraten `[AD, SI]` → **to advise against; to dissuade from** ✓
+  - Ich würde Ihnen davon abraten, eine eigene Firma zu gründen. `[AD]`
+- **abriegeln** `[AS]` → **to seal off; to cordon off** ✓
+- **abrunden** `[SI]` → **to round off; to round down** ✓
+- **die Absage** — Nomen; Pl.: die Absagen `[AS]` → **refusal; cancellation; rejection (e.g. of an application)** ✓
+- **der Absatz** — Nomen; Pl.: die Absätze `[AD, V1]` → **paragraph; sales; heel (of a shoe); break (in text), landing (stairs)** ✓
+  - Die Bauern in Ghana haben neue Absatzmöglichkeiten für ihre Produkte. `[AD]`
+  - Dieser Text ist klar gegliedert, er besteht aus vier Absätzen. `[AD]`
+- **ab|schaffen** — Verb; trennbar `[AD, SI]` → **to abolish; to do away with; to get rid of** ✓
+  - Schweden ist das erste europäische Land, welches die Banknoten auch wieder offiziell abschaffen möchte. `[AD]`
+- **ab|schalten** — Verb; trennbar `[V2]` → **to switch off; to unwind, relax (colloquial)** ✓
+- **ab|schätzen** — Verb; trennbar `[AD]` → **to assess; to estimate** ✓
+  - Studierende können ihre Chancen bei der Prüfung meist gut abschätzen. `[AD]`
+- **die Abschiedsszene** — Nomen; Pl.: die Abschiedsszenen `[AS]` → **farewell scene** ·
+- **ab|schließen** — Verb; trennbar; Präsens: schließt ab; Präteritum: schloss ab; Perfekt: hat abgeschlossen `[V1]` → **to lock; to complete, finish; to conclude (a contract)** ✓
+- **die Abschlussarbeit** — Nomen; Pl.: die Abschlussarbeiten `[V2]` → **final thesis; final paper (degree dissertation)** ✓
+- **ab|schneiden mit** — Verb; trennbar `[AD]` → **to perform, fare (in an exam/test); to come off (well/badly)** ✓
+  - Sie schnitt mit einer 1,0 ab und beendete die Prüfung als Beste. `[AD]`
+- **ab|schrecken** — Verb; trennbar `[AD]` → **to deter; to put off; to scare off** ✓
+  - Die Sozialen Medien schrecken viele Senioren und Seniorinnen ab. `[AD]`
+- **ab|schreiben** — Verb; trennbar; Präteritum: schreib ab; Perfekt: hat abgeschrieben `[AS]` → **to copy (from someone), cheat; to write off (an asset); to copy out** ✓
+  - Darf ich deine Hausaufgaben abschreiben? `[AS]`
+- **ab|schwächen** — Verb; trennbar `[AD, AS]` → **to weaken; to soften; to lessen** ✓
+  - Ich hoffe, dass sich die Auswirkungen der Globalisierung abschwächen. `[AD]`
+- **ab|schweifen** — Verb; trennbar `[AD]` → **to wander (mind); to digress; to stray** ✓
+  - Die Vorlesung war langweilig und seine Gedanken schweiften immer wieder ab. `[AD]`
+- **absolvieren** — Verb `[V1, SI, AS]` → **to complete (a course/training); to finish; to go through** ✓
+- **die Absperrung** — Nomen; Pl.: die Absperrungen `[AS]` → **barrier; cordon** ✓
+- **die Absprache** — Nomen; Pl.: die Absprachen `[AS]` → **arrangement; agreement** ✓
+- **die Abstammung** — Nomen; Pl.: die Abstammungen `[AS]` → **descent; ancestry; origin** ✓
+- **der Abstand zu + Dat.** — Nomen; Pl.: die Abstände `[V1, V2, AS]` → **distance from; gap to** ✓
+- **ab|stellen** — Verb; trennbar `[V1]` → **to put down; to switch off; to park; to stop** ✓
+- **abstrakt** `[AS]` → **abstract** ✓
+- **das Abteil** — Nomen; Pl.: die Abteile `[AS]` → **compartment (train)** ✓
+- **ab|wägen** — Verb; trennbar; Präsens: wiegt ab; Präteritum: wog ab; Perfekt: hat abgewogen `[AD, V1, AS]` → **to weigh up; to consider carefully** ✓
+  - Wir müssen Vor- und Nachteile abwägen. `[AD]`
+  - Argumente abwägen `[AS]`
+- **abwechslungsreich** `[SI]` → **varied; full of variety** ✓
+- **ab|weichen von + Dat.** — Verb; trennbar; Präteritum: wich ab; Perfekt: ist abgewichen `[AD, V1, SI, AS]` → **to deviate from; to differ from** ✓
+  - Der Plan musste geändert werden, da die Realität stark von den Erwartungen abwich. `[AD]`
+- **ab|wenden** — Verb; trennbar `[AD]` → **to avert; to avoid; to turn away** ✓
+  - Die Autofahrerin konnte den Unfall gerade noch abwenden. `[AD]`
+- **der Account** — Nomen; Pl.: die Accounts `[V2]` → **account (online/user)** ✓
+- **die Acht** — Nomen; nur Singular `[AS]` → **attention, care (sich in Acht nehmen = to be careful, watch out)** ✓
+  - sich in Acht nehmen `[AS]`
+- **die Achterbahn** — Nomen; Pl.: die Achterbahnen `[V1]` → **roller coaster** ✓
+- **das Achterbahnfahren** — Nomen; nur Singular `[V1]` → **riding roller coasters** ·
+- **achtsam ↔ unachtsam** `[AD]` → **attentive; careful (opposite: careless, inattentive)** ✓
+  - Sei achtsam bei der Ausführung deiner Aufgaben, um Fehler zu vermeiden. `[AD]`
+- **der Ackerbau** — Nomen; kein Plural `[AD]` → **arable farming; agriculture** ✓
+  - Korn und Gemüse anzubauen, nennt man auch Ackerbau. `[AD]`
+- **die Agentur** — Nomen; Pl.: die Agenturen `[V2]` → **agency** ✓
+- **die Aggression** — Nomen; Pl.: die Aggressionen `[V2]` → **aggression** ✓
+- **aggressiv** `[AS]` → **aggressive** ✓
+- **agil** `[V1]` → **agile; nimble** ✓
+- **ähneln** `[AD, AS]` → **to resemble; to be similar to** ✓
+  - Die Symptome ähnelten denen einer Coronainfektion. `[AD]`
+- **die Ahnung** — Nomen; Pl.: die Ahnungen `[SI]` → **idea, notion; clue; premonition** ✓
+- **die Akademie** — Nomen; Pl.: die Akademien `[AS]` → **academy** ✓
+- **akademisch** `[V2]` → **academic; university-level** ✓
+- **der Akkumulator** — Nomen; Pl.: die Akkumulatoren `[AD]` → **rechargeable battery; accumulator** ✓
+- **die Aktion** — Nomen; Pl.: die Aktionen `[SI]` → **campaign; action; special offer** ✓
+- **der/die Aktivist/in** — Nomen; Pl.: die Aktivisten/nen `[AD]` → **activist** ✓
+  - Die Klimaaktivisten und -aktivistinnen protestieren vor Parlamenten und Regierungsgebäuden. `[AD]`
+- **die Akupunktur** — Nomen; Pl.: die Akupunkturen `[SI]` → **acupuncture** ✓
+- **akustisch** `[AS]` → **acoustic** ✓
+- **akut** `[SI, AS]` → **acute; urgent** ✓
+- **der Akzent** — Nomen; Pl.: die Akzente `[V1]` → **accent; stress, emphasis** ✓
+- **akzeptabel** `[AD]` → **acceptable** ✓
+- **akzeptieren** — Verb `[SI]` → **to accept** ✓
+- **der Alarm** — Nomen; Pl.: die Alarme `[AD]` → **alarm; alert** ✓
+  - Elektronische Türschlösser sind imstande, bei der Polizei Alarm zu schlagen. `[AD]`
+  - Der Sensor löste einen Alarm bei der Feuerwehr aus. `[AD]`
+- **alarmieren** — Verb `[AD]` → **to alert; to call out (emergency services); alarmed** ✓
+  - Er alarmierte sofort Polizei und Feuerwehr. `[AD]`
+  - Der Chemiker äußerte sich alarmiert über die Verbreitung von Plastikmüll. `[AD]`
+- **das Album** — Nomen; Pl.: die Alben `[V2]` → **album** ✓
+- **der Algorithmus** — Nomen; Pl.: die Algorithmen `[AD]` → **algorithm** ✓
+  - Viele Webseiten erstellen durch Algorithmen Profile von ihren Nutzern und Nutzerinnen. `[AD]`
+- **der/das Alien** — Nomen; Pl.: die Aliens `[V2]` → **alien; extraterrestrial** ✓
+- **alkoholfrei** `[AS]` → **non-alcoholic; alcohol-free** ✓
+- **der/die Alleinernährer/in** — Nomen; Pl.: -/-nen `[AS]` → **sole breadwinner** ·
+- **alleinerziehend** `[AD]` → **single-parent (raising children alone)** ✓
+  - Viele alleinerziehende Eltern müssen Familie und Beruf miteinander vereinbaren. `[AD]`
+- **die/der Alleinerziehende** — Nomen `[SI]` → **single parent** ✓
+- **die/der Alleinstehende** — Nomen `[SI]` → **single person; unmarried person living alone** ✓
+- **die Allergie** — Nomen; Pl.: die Allergien `[AD, SI]` → **allergy** ✓
+  - Er leidet an einer Allergie gegen Pollen. `[AD]`
+- **allergisch** `[SI]` → **allergic** ✓
+- **der/die Allesfresser/in** — Nomen; Pl.: -/-nen `[AS]` → **omnivore** ✓
+- **allmählich** `[AD]` → **gradually; slowly; eventually** ✓
+  - Allmählich verbesserte sich das Arbeitsklima. `[AD]`
+- **das Alltagsprodukt** — Nomen; Pl.: die Alltagsprodukte `[AS]` → **everyday product** ·
+- **die Alltagssprache** — Nomen; nur Singular `[AS]` → **colloquial language; everyday language** ✓
+- **die Alltagsszene** — Nomen; Pl.: die Alltagsszenen `[AS]` → **everyday scene** ✓
+- **allzu** `[AS]` → **all too; far too** ✓
+- **als** — Nebensatz- Konnektor, irrealer Vergleich `[V2]` → **than; as if (irrealer Vergleich); when; as** ✓
+- **als wenn** — Nebensatz- Konnektor, irrealer Vergleich `[V2]` → **as if; as though** ·
+- **die Alternative** — Nomen; Pl.: die Alternativen `[SI]` → **alternative** ✓
+- **der Altersunterschied** — Nomen; Pl.: die Altersunterschiede `[SI]` → **age difference** ✓
+- **altmodisch** `[AD]` → **old-fashioned; outdated** ✓
+  - Meiner Meinung nach sind solche Tabus altmodisch. `[AD]`
+- **die Altstadt** — Nomen; Pl.: die Altstädte `[V1]` → **old town** ✓
+- **der Alzheimer** — Nomen; nur Singular `[AS]` → **Alzheimer's (disease)** ✓
+- **am ehesten** `[AD]` → **most likely; most readily; rather** ·
+  - Ich weiß nicht, welche Erfindung sich am ehesten verkaufen lässt. `[AD]`
+- **am Herzen liegen** — Verb; Präsens: liegt; Präteritum: lag; Perfekt: hat gelegen `[V2]` → **to be close to one's heart; to matter to someone** ·
+- **am Laufen halten** — Verb; Präteritum: hielt; Perfekt: hat gehalten `[SI]` → **to keep going; to keep running** ·
+- **der/die Amateur-Boxer/in** — Nomen; Pl.: -/-nen `[AS]` → **amateur boxer** ·
+- **das Ampelprinzip** — Nomen; nur Singular `[AS]` → **traffic-light principle (eating red/yellow/green foods)** ·
+  - Essen Sie nach dem Ampelprinzip täglich eine Mischung aus rotem, gelbem, grünem Gemüse und Obst. `[AS]`
+- **das Amt** — Nomen; Pl.: die Amter `[AS]` → **office; post; position** ✓
+  - aus einem Amt entlassen werden `[AS]`
+- **amtlich** `[AS]` → **official** ✓
+- **der/die Amtsinhaber/in** — Nomen; Pl.: -/-nen `[AS]` → **office holder; incumbent** ✓
+- **die Amtssprache** — Nomen; Pl.: die Amtssprachen `[SI, AS]` → **official language** ✓
+- **die Amtsübergabe** — Nomen; nur Singular `[SI]` → **handover of office** ·
+- **amüsant** `[SI]` → **amusing; entertaining** ✓
+- **sich an** — Verb; reflexiv `[AS]` → **in itself; per se (an sich)** ✓
+  - Check: Reviewed (changed): Headword is the fixed phrase 'an sich', not a reflexive verb.
+  - Die Handlung an sich ist übertrieben. `[AS]`
+- **an Bedeutung gewinnen** `[AD]` → **to gain importance; to become more important** ·
+- **analog** `[V1]` → **analogous; analog** ✓
+- **analog ↔ digital** `[AD]` → **analog (opposite: digital)** ✓
+  - Briefe und Postkarten sind analoge Wege der Kommunikation. `[AD]`
+- **die Analogie** — Nomen; Pl.: die Analogien `[AS]` → **analogy** ✓
+- **der/die Analphabet/in** — Nomen; Pl.: die Analphabeten/nen / die Analphabeten; weibl. Form: die Analphabetin, -nen `[AD, V2]` → **illiterate person** ✓
+  - Analphabeten und Analphabetinnen können normalerweise weder lesen noch schreiben. `[AD]`
+- **der Analphabetismus** — Nomen; nur Singular `[V2]` → **illiteracy** ✓
+- **die Analyse** — Nomen; Pl.: die Analysen `[AD]` → **analysis** ✓
+  - Die Analyse der Blutproben geschieht im Labor. `[AD]`
+- **analysieren** — Verb `[AD]` → **to analyze** ✓
+  - Er analysierte seine Fehler und verbesserte sich dadurch sehr. `[AD]`
+- **analytisch** `[AS]` → **analytical** ✓
+  - eine analytische Fähigkeit `[AS]`
+- **der Anbau** — Nomen; nur Singular `[AD, V2, AS]` → **cultivation; growing (crops); extension (building)** ✓
+  - Der Anbau von Ananas ist in Nordeuropa nicht möglich. `[AD]`
+  - der Anbau von Baumwolle `[AS]`
+- **an|bauen** — Verb; trennbar `[AD, SI]` → **to grow; to cultivate; to build on (an extension)** ✓
+  - Auf diesem Feld kann man Gemüse anbauen. `[AD]`
+- **an|brechen** — Verb; trennbar; Vokalwechsel e→i `[AD]` → **to start (opened package); to begin, dawn (a new era); to break (be started)** ✓
+  - Wir haben noch ein angebrochenes Paket Nudeln. `[AD]`
+- **an|bringen** — Verb; trennbar; Präteritum: brachte an; Perfekt: hat angebracht `[AS]` → **to attach; to install; to fit; to bring forward (argument)** ✓
+  - Der Kasten ist neben der Tür angebracht. `[AS]`
+- **andernfalls** `[AS]` → **otherwise; failing that** ✓
+- **andeuten** `[AS]` → **to hint at; to indicate; to suggest** ✓
+- **anerkannt** `[AS]` → **recognized; respected (bei/in + Dat.)** ✓
+  - bei + D. / in + D. `[AS]`
+- **an|erkennen** — Verb; trennbar; Präteritum: erkannte an; Perfekt: hat anerkannt `[AS]` → **to recognize; to acknowledge; to accept (qualification)** ✓
+- **anerkennend** `[AS]` → **appreciative; approving** ✓
+- **die Anerkennung** — Nomen; Pl.: die Anerkennungen `[SI]` → **recognition; appreciation; acknowledgement** ✓
+- **an|fallen** — Verb; trennbar; Vokalwechsel a→ä `[AD]` → **to attack (e.g. dog); to accumulate; to arise (waste, costs)** ✓
+  - Der Hund hat die Spaziergängerin angefallen. `[AD]`
+  - In unserem Restaurant fiel ein Berg von Lebensmittelabfällen an. `[AD]`
+- **der Anfang** — Nomen; Pl.: die Anfänge `[AS]` → **beginning; start (den Anfang machen = to make a start)** ✓
+  - den Anfang machen `[AS]`
+- **die Anforderung** — Nomen; Pl.: die Anforderungen `[V1, SI, AS]` → **requirement; demand** ✓
+- **anfügen** `[AS]` → **to add; to append** ✓
+- **sich anfühlen** — Verb; reflexiv `[AS]` → **to feel (like), to feel to the touch** ✓
+- **sich an|fühlen wie** — Verb; trennbar; reflexiv `[V2]` → **to feel like** ✓
+- **an|führen** — Verb; trennbar `[V2]` → **to cite; to state; to lead (a list); to mislead (colloquial)** ✓
+- **an|geben mit + Dat.** — Verb; trennbar; Präsens: gibt an; Präteritum: gab an; Perfekt: hat angegeben `[V1]` → **to boast about; to show off with; to state, give (information)** ✓
+- **angeblich** `[V1]` → **supposedly; allegedly** ✓
+- **angeboren** `[AD, V2]` → **innate; inborn; congenital** ✓
+  - Atmung und Herzschlag sind angeborene Fähigkeiten des Menschen. `[AD]`
+- **das Angebot an + Dat.** — Nomen; Pl.: die Angebote `[V1]` → **offer of; supply of; range of** ✓
+- **die Angebotserstellung** — Nomen; Pl.: die Angebotserstellungen `[AS]` → **preparation of quotations/offers** ·
+- **angebracht** `[V2]` → **appropriate; fitting; suitable** ✓
+- **an|gehen** — Verb; trennbar; Präteritum: ging an; Perfekt: ist angegangen `[AS]` → **to concern; to be about; to tackle; to start (light/to go on)** ✓
+  - Was Erfindungen angeht, findet sich mache Irrtümer in den Geschichtsbüchern. `[AS]`
+- **die Angel** — Nomen; Pl.: die Angeln `[AS]` → **hinge; fishing rod** ✓
+  - Die Tür quietscht in den Angeln. `[AS]`
+- **die Angelegenheit** — Nomen; Pl.: die Angelegenheiten `[V2]` → **matter; affair; concern** ✓
+- **angelehnt an + Akk.** `[AS]` → **based on; modelled on; inspired by** ✓
+- **angemessen** `[AS]` → **appropriate; adequate; reasonable** ✓
+  - Deine Reaktion ist der Situation nicht angemessen. `[AS]`
+- **angenommen werden** `[SI]` → **to be accepted; to be adopted** ✓
+- **angeschlagen sein** `[AD]` → **to be weakened; to be run-down (health); to be damaged** ✓
+  - Falls man gesundheitlich angeschlagen ist, sollte man sich nicht impfen lassen, sondern warten bis man wieder fit ist. `[AD]`
+- **angesehen** `[SI]` → **respected; esteemed** ✓
+- **angesichts + Gen.** `[AS]` → **in view of; given; considering** ✓
+- **angespannt** `[V2]` → **tense; strained** ✓
+- **angestellt** `[V1, AS]` → **employed (bei/in + Dat.)** ✓
+  - bei + D. / in + D. `[AS]`
+  - Ich bin seit drei Monaten bei der Firma fest angestellt. `[AS]`
+- **angewiesen sein auf + Akk.** `[AD, AS]` → **to be dependent on; to rely on** ✓
+  - Die Firma war bei sicherheitstechnischen Fragen auf Experten und Expertinnen angewiesen. `[AD]`
+- **die Angewohnheit** — Nomen; Pl.: die Angewohnheiten `[AS]` → **(bad) habit** ✓
+- **an|greifen** — Verb; trennbar; Präteritum: griff an; Perfekt: hat angegriffen; österreichisch `[SI]` → **to touch; to attack; to wear out (Austrian: to touch, handle)** ✓
+- **der Angriff** — Nomen; Pl.: die Angriffe `[AD, AS]` → **attack** ✓
+  - Auch Privatpersonen melden Angriffe auf ihre Rechner durch Hacker. `[AD]`
+- **die Angst vor + Dat.** — Nomen; Pl.: die Angste `[V1]` → **fear of** ✓
+- **die Angst nehmen** — Nomen `[AD]` → **to take away fear; to relieve anxiety** ✓
+  - Er nahm ihr die Angst vor dem Umzug in ein fremdes Land. `[AD]`
+- **sich ängstigen vor + Dat.** — Verb; reflexiv `[AS]` → **to be afraid of; to fear** ✓
+- **die Angstreaktion** — Nomen; Pl.: die Angstreaktionen `[AS]` → **fear reaction; anxiety response** ·
+- **an|halten** — Verb; trennbar; Vokalwechsel a→ä; Präsens: hält an; Präteritum: hielt an; Perfekt: hat angehalten `[AD, V2]` → **to stop (a vehicle); to last, continue; to urge, encourage** ✓
+  - Er streckt seinen Arm aus und hält das Auto an. `[AD]`
+  - Die Krise hielt lange an und endete erst nach vielen Jahren. `[AD]`
+- **die Anhängerschaft** — Nomen; Pl.: die Anhängerschaften `[AD]` → **following; fan base; supporters** ✓
+  - Das Restaurantkonzept hat in der Gastroszene eine kleine Anhängerschaft gewonnen. `[AD]`
+- **sich an|hören** — Verb; trennbar; reflexiv `[V1, AS]` → **to sound (gut/schlecht = sound good/bad); to listen to** ✓
+  - sich gut/schlecht anhören `[AS]`
+- **animieren zu** `[SI]` → **to encourage to; to motivate to** ✓
+- **ankaufen** `[AS]` → **to buy; to purchase; to acquire** ✓
+  - Das Museum hat einige neue Kunstwerke angekauft. `[AS]`
+- **an|klicken** — Verb; trennbar `[AD]` → **to click on** ✓
+  - Unbekannte Links sollte man auf keinen Fall anklicken. `[AD]`
+- **an|knüpfen an + Akk.** — Verb; trennbar `[AD, AS]` → **to take up; to link up with; to build on** ✓
+  - Das Unternehmen möchte an alte Traditionen anknüpfen und wieder handgefertigte Produkte herstellen. `[AD]`
+- **an|kommen** — Verb; trennbar; Präsens: kommt an; Präteritum: kam an; Perfekt: ist angekommen `[V1]` → **to arrive; to be well received; to matter (es kommt an auf = it depends)** ✓
+- **ankündigen** `[AS]` → **to announce** ✓
+- **die Ankündigung** — Nomen; Pl.: die Ankündigungen `[SI]` → **announcement** ✓
+- **der Ankündigungstext** — Nomen; Pl.: die Ankündigungstexte `[SI]` → **announcement text; teaser text** ·
+- **der Ankunftsabend** — Nomen; Pl.: die Ankunftsabende `[AS]` → **evening of arrival** ·
+- **die Anlage** — Nomen; Pl.: die Anlagen `[AS]` → **grounds; complex; system, installation; enclosure (e-mail attachment)** ✓
+  - die gesamte Anlage von Schloss Schönbrunn `[AS]`
+- **der Anlass** — Nomen; Pl.: die Anlässe `[SI, AS]` → **occasion; reason; cause** ✓
+- **anlässlich** `[AS]` → **on the occasion of; because of** ✓
+- **an|legen** — Verb; trennbar `[AD, AS]` → **to create; to lay out; to invest; to dock (ship); to put on** ✓
+  - Sie legten in ihrem Garten einen Teich mit Fischen an. `[AD]`
+  - Nach einer Beratung bei der Bank entschied sie sich, ihr Geld in Aktien anzulegen. `[AD]`
+  - Unser Gehirn ist dafür angelegt, mehrere Sprachen zu lernen. `[AS]`
+- **an|lehnen an + Akk.** — Verb; trennbar `[AD]` → **to lean against; to base on; to be modeled on** ✓
+  - Er lehnte sich beim Warten an die Wand an. `[AD]`
+  - Der Filmtitel ist an einen Song angelehnt. `[AD]`
+- **das Anliegen** — Nomen; Pl.: die Anliegen `[SI]` → **concern; request; matter** ✓
+- **anmelden** `[AS]` → **to register; to report; to apply for (a patent); to enrol** ✓
+  - zum Patent anmelden `[AS]`
+- **an|merken** — Verb; trennbar `[V2]` → **to remark; to note; to notice (something about someone)** ✓
+- **sich an|nähern** — Verb; trennbar; reflexiv `[AD]` → **to approach; to converge; to come closer** ✓
+  - Die unterschiedlichen Löhne nähern sich langsam an. `[AD]`
+- **die Annahme** — Nomen; Pl.: die Annahmen `[V2]` → **assumption; acceptance; receipt** ✓
+- **an|nehmen** — Verb; trennbar; Präteritum: nahm an; Perfekt: hat angenommen `[AS]` → **to accept; to assume, suppose; to adopt; to take on** ✓
+  - einen Vorschlag annehmen `[AS]`
+  - eine Herausforderung annehmen `[AS]`
+  - Man nimmt an, dass alle zwei Wochen eine Sprache stirbt. `[AS]`
+- **anonym** `[AD]` → **anonymous** ✓
+  - Bei den meisten Browsern lassen sich die Fenster im anonymen Modus öffnen. `[AD]`
+- **anonymisiert** `[V2]` → **anonymized** ✓
+- **die Anonymität** — Nomen; nur Singular `[AD, V1, AS]` → **anonymity** ✓
+  - Die Anonymität bei der Kommunikation im Internet hat mehr Vor- als Nachteile. `[AD]`
+- **an|ordnen** — Verb; trennbar `[AD]` → **to order; to instruct; to arrange** ✓
+  - Der Arbeitgeber darf betrieblich notwendige Mehrarbeit anordnen. `[AD]`
+  - Ich werde die Bücher neu anordnen, um mehr Platz im Regal zu haben. `[AD]`
+- **anormal** `[AS]` → **abnormal; unusual** ✓
+- **sich an|passen + Akk.** — Verb; trennbar; reflexiv `[AD, V1, AS]` → **to adapt (oneself); to adjust; to conform** ✓
+  - Idealerweise müsste man die Temperatur in jedem Büro individuell anpassen. `[AD]`
+- **die Anprobe** — Nomen; Pl.: die Anproben `[AS]` → **fitting (of clothes); trying on** ✓
+- **anrechnen** `[SI]` → **to credit; to count towards; to take into account** ✓
+- **an|regen** — Verb; trennbar `[AD]` → **to stimulate; to encourage; to prompt** ✓
+  - Eine gesunde Ernährung kann den Stoffwechsel anregen. `[AD]`
+  - Bilder und Zitate regten zur Diskussion an. `[AD]`
+- **die Anregung** — Nomen; Pl.: die Anregungen `[V1, SI]` → **suggestion; stimulus; idea** ✓
+- **an|reichern** — Verb; trennbar `[AD]` → **to accumulate; to enrich; to concentrate** ✓
+  - Die Plastikteilchen reichern sich in Fischen an und werden von den Menschen gegessen. `[AD]`
+- **der/die Anrufer/in** — Nomen; Pl.: -/-nen `[AS]` → **caller (on the phone)** ✓
+- **anrühren** `[SI]` → **to mix; to stir; to touch (usually with negation)** ✓
+- **an|sammeln** — Verb; trennbar `[V1]` → **to accumulate; to amass; to pile up** ✓
+- **an|schaffen** — Verb; trennbar `[AD, SI]` → **to acquire; to buy; to purchase** ✓
+  - Die Schulen müssten für alle Schüler und Schülerinnen Computer oder Tablets anschaffen. `[AD]`
+- **anscheinend** `[AD]` → **apparently; evidently; seemingly** ✓
+  - Anscheinend gab es Probleme, von denen wir nichts wussten. `[AD]`
+- **der Anschlag** — Nomen; Pl.: die Anschläge `[V2]` → **attack; notice/poster; stop (e.g. on a stroke)** ✓
+- **sich an|schließen** — Verb; trennbar; reflexiv; Präteritum: schloss sich an; Perfekt: hat sich angeschlossen `[AD, AS]` → **to join; to connect; to adjoin** ✓
+  - Man kann mehrere Geräte an einen Computer anschließen. `[AD]`
+- **anschließend** `[V2]` → **afterwards; subsequently; following** ✓
+- **der Anschluss** — Nomen; Pl.: die Anschlüsse `[AS]` → **connection; link; following on (im Anschluss = afterwards)** ✓
+  - im Anschluss `[AS]`
+- **das Anschreiben** — Nomen; Pl.: die Anschreiben `[AS]` → **cover letter; letter of application** ✓
+- **die Anschrift** — Nomen; Pl.: die Anschriften `[AS]` → **address** ✓
+- **das Ansehen** — Nomen; nur Singular `[V2, AS]` → **reputation; standing; prestige** ✓
+- **an|sehen als + Akk.** — Verb; trennbar; Vokalwechsel e→ie `[AD]` → **to regard as; to see as; to consider** ✓
+  - Stress wird manchmal als Zeichen persönlicher Schwäche angesehen. `[AD]`
+- **ansehnlich** `[SI]` → **considerable; sizeable; handsome** ✓
+- **die Ansicht** — Nomen; Pl.: die Ansichten `[V1]` → **opinion; view; picture (postcard); sight** ✓
+- **ansiedeln in + Dat.** `[AS]` → **to settle in; to resettle in; to introduce into (a region)** ✓
+- **ansonsten** `[SI]` → **otherwise; apart from that; in other respects** ✓
+- **an|spannen** — Verb; trennbar `[AD]` → **to tense; to tighten (muscles); to strain** ✓
+  - Beim Yoga ist es wichtig, die Muskeln bewusst anzuspannen und dann wieder zu entspannen. `[AD]`
+- **an|sprechen auf + Akk.** — Verb; trennbar; Präsens: spricht an; Präteritum: sprach an; Perfekt: hat angesprochen `[V2, AS]` → **to address; to speak to about; to touch on; to appeal to** ✓
+  - Der Artikel spricht ein interessantes Thema an. `[AS]`
+- **ansprechend** `[SI]` → **appealing; attractive; pleasant** ✓
+- **der Anspruch** — Nomen; Pl.: die Ansprüche `[SI]` → **claim; entitlement; demand; standard** ✓
+- **anspruchslos** `[SI]` → **undemanding; unpretentious; modest** ✓
+- **anspruchsvoll** `[V1, SI, AS]` → **demanding; sophisticated; challenging** ✓
+- **anstatt … zu** — Nebensatz- Konnektor, modal `[V1]` → **instead of ... (doing)** ✓
+- **anstatt dass** — Nebensatz- Konnektor, modal `[V1]` → **instead of the fact that; rather than** ✓
+- **sich an|stecken mit** — Verb; trennbar; reflexiv `[AD, SI]` → **to infect (someone) with; to catch from; to infect with enthusiasm** ✓
+  - Er hat mich leider mit seiner Grippe angesteckt. `[AD]`
+  - Ein Freund hat mich mit seiner Begeisterung für technische Neuheiten angesteckt. `[AD]`
+- **an|stehen** — Verb; trennbar; Präteritum: stand an; Perfekt: hat angestanden `[AS]` → **to be pending; to be due; to be on the agenda** ✓
+  - Morgen steht bei uns eine wichtige Prüfung an. `[AS]`
+- **an|steigen** — Verb; trennbar `[AD]` → **to rise; to increase; to slope upwards** ✓
+  - Der Berg stieg an, weshalb wir langsamer gehen mussten. `[AD]`
+  - Die Zahl der Kunden und Kundinnen stieg langsam, aber stetig an. `[AD]`
+- **anstellen** `[AS]` → **to hire; to employ; to turn on; to do (mischief); to carry out (investigations)** ✓
+  - Untersuchungen anstellen `[AS]`
+- **die Anstellung** — Nomen; Pl.: die Anstellungen `[V1]` → **employment; position; job** ✓
+- **der Anstieg** — Nomen; Pl.: die Anstiege `[AD]` → **rise; increase; ascent** ✓
+  - Der Anstieg der Durchschnittstemperatur führt zu einem Rückgang der Gletscher in den Bergen. `[AD]`
+- **die Anstrengung** — Nomen; Pl.: die Anstrengungen `[V1]` → **effort; exertion; strain** ✓
+- **der Anteil** — Nomen; Pl.: die Anteile `[V2]` → **share; portion; proportion** ✓
+- **die Antike** — Nomen; nur Singular `[AD, V2, AS]` → **antiquity; classical antiquity** ✓
+  - Die Antike ist eine Epoche im Mittelmeerraum von ca. 800 v. Chr. `[AD]`
+- **antizipieren** — Verb `[AD]` → **to anticipate** ✓
+  - Manchmal kann man die Lösung einer Aufgabe antizipieren. `[AD]`
+- **an|treiben** — Verb; trennbar `[AD]` → **to drive; to motivate; to propel; to power** ✓
+  - Die Angst vor den Folgen des Klimawandels treibt die Klimaaktivisten und -aktivistinnen an. `[AD]`
+  - Eine Turbine wird durch Dampf angetrieben. `[AD]`
+- **an|treten** — Verb; trennbar; Präteritum: trat an; Perfekt: hat angetreten `[AS]` → **to take up (an office); to start; to line up; to run (in an election)** ✓
+  - ein Amt antreten / zur Wahl antreten `[AS]`
+- **der Antrieb** — Nomen; Pl.: die Antriebe `[AD]` → **drive; propulsion; motivation; incentive** ✓
+  - Die Autofirmen müssen neue Antriebsmethoden für ihre Motoren entwickeln. `[AD]`
+  - Der Wunsch nach Veränderung ist ihr Antrieb, einen neuen Job zu suchen. `[AD]`
+- **die Antwort auf + Akk.** — Nomen; Pl.: die Antworten `[V1]` → **answer to; reply to** ✓
+- **anvertrauen** `[SI]` → **to entrust; to confide in** ✓
+- **die Anwendung** — Nomen; Pl.: die Anwendungen `[SI]` → **application; use; app (software)** ✓
+- **die Anwesenheit** — Nomen; kein Plural `[AD]` → **attendance; presence** ✓
+  - Die Anwesenheit im Kurs wurde streng kontrolliert. `[AD]`
+- **der Anwohner** — Nomen; Pl.: die Anwohner; weibl. Form: die Anwohnerin, - nen `[V2]` → **resident; local (neighbour)** ✓
+- **der Anziehungspunkt** — Nomen; Pl.: die Anziehungspunkte `[SI]` → **attraction; magnet; point of interest** ✓
+- **die App** — Nomen; Pl.: die Apps `[V1, SI, AS]` → **app** ✓
+- **applaudieren** — Verb `[SI]` → **to applaud; to clap** ✓
+- **der Applaus** — Nomen; nur Singular `[SI]` → **applause** ✓
+- **arbeiten an + Dat.** `[V1]` → **to work on** ✓
+- **der/die Arbeitgeber/in** — Nomen; Pl.: -/-nen `[AD]` → **employer** ✓
+  - Ein Arbeitgeber oder eine Arbeitgeberin schafft Stellen für Bewerbende und stellt Menschen ein. `[AD]`
+- **der/die Arbeitnehmer/in** — Nomen; Pl.: die Arbeitnehmer; weibl. Form: die Arbeitnehmerin, -nen `[AD, V1]` → **employee** ✓
+  - Arbeitnehmer und Arbeitnehmerinnen haben das Recht auf eine angemessene Bezahlung und bezahlten Urlaub. `[AD]`
+- **die Arbeitsatmosphäre** — Nomen; Pl.: die Arbeitsatmosphären `[AS]` → **working atmosphere** ✓
+- **der Arbeitsaufwand** — Nomen; nur Singular `[SI]` → **workload; amount of work; effort** ✓
+- **die Arbeitsbedingungen** — Nomen; nur Plural `[AS]` → **working conditions** ✓
+- **die Arbeitschance** — Nomen; Pl.: die Arbeitschancen `[AS]` → **job opportunity; employment prospect** ·
+- **die Arbeitserlaubnis** — Nomen; Pl.: die Arbeitserlaubnisse `[AS]` → **work permit** ✓
+- **arbeitsfrei** `[AS]` → **free from work; off work (e.g. a holiday)** ·
+- **das Arbeitsgebiet** — Nomen; Pl.: die Arbeitsgebiete `[AS]` → **field of work; area of responsibility** ✓
+- **das Arbeitsgericht** — Nomen; Pl.: die Arbeitsgerichte `[SI]` → **labour court; employment tribunal** ✓
+- **das Arbeitsklima** — Nomen; nur Singular `[AS]` → **work climate; working atmosphere** ✓
+- **die Arbeitskraft** — Nomen; Pl.: die Arbeitskräfte `[AD, V2, SI]` → **worker; member of staff; labour (capacity)** ✓
+  - Eine Arbeitskraft ist eine Person, die ihre Fähigkeiten und Energie in den Arbeitsprozess einbringt. `[AD]`
+- **der Arbeitslohn** — Nomen; Pl.: die Arbeitslöhne `[AS]` → **wage; pay** ✓
+- **der/die Arbeitslose** — Nomen; Pl.: die Arbeitslosen `[AS]` → **unemployed person** ✓
+- **der Arbeitsmarkt** — Nomen; Pl.: die Arbeitsmärkte `[V2, AS]` → **labour market; job market** ✓
+- **der Arbeitsrechtler** — Nomen; Pl.: die Arbeitsrechtler `[SI]` → **employment lawyer; labour law specialist** ✓
+- **die Arbeitssituation** — Nomen; Pl.: die Arbeitssituationen `[AS]` → **work situation** ·
+- **das Arbeitsumfeld** — Nomen; Pl.: die Arbeitsumfelder `[AS]` → **work environment** ✓
+- **der Arbeitsvertag** — Nomen; Pl.: die Arbeitsvertäge `[AS]` → **employment contract** ✓
+- **die Arbeitsweise** — Nomen; Pl.: die Arbeitsweisen `[AS]` → **way of working; working method** ✓
+- **die Architektur** — Nomen; nur Singular `[V1]` → **architecture** ✓
+- **arg** `[AS]` → **bad; severe; extremely (colloquial/regional)** ✓
+- **der Ärger** — Nomen; nur Singular `[AS]` → **trouble; annoyance; anger; hassle** ✓
+  - Ärger machen `[AS]`
+- **sich ärgern über + Akk.** — Verb; reflexiv `[AS]` → **to get annoyed about; to be angry about; to be furious (sich schwarz ärgern)** ✓
+  - sich schwarz ärgern `[AS]`
+- **das Argument** — Nomen; Pl.: die Argumente `[V1]` → **argument; reason** ✓
+- **die Arie** — Nomen; Pl.: die Arien `[V2]` → **aria** ✓
+- **die Armut** — Nomen; nur Singular `[AD, V2]` → **poverty** ✓
+  - Wenn Menschen in Armut leben, dann können sie die Lebenshaltungskosten nicht oder fast nicht aufbringen. `[AD]`
+- **das Aroma** — Nomen; Pl.: die Aromen `[SI]` → **aroma; flavour; fragrance** ✓
+- **aromatisch** `[SI]` → **aromatic; fragrant** ✓
+- **arrogant** `[AS]` → **arrogant** ✓
+- **die Art** — Nomen; Pl.: die Arten `[AS]` → **kind; type; way; manner; species** ✓
+  - Fragen jeglicher Art `[AS]`
+- **das Artensterben** — Nomen; kein Plural `[AD]` → **species extinction; loss of species** ✓
+  - Beim Artensterben verschwinden Tierarten für immer von der Erde. `[AD]`
+- **der/die Artgenosse/Artgenossin** — Nomen; Pl.: die Artgenossen/nen `[AS]` → **fellow member of the same species; conspecific** ✓
+- **der Ärztemangel** — Nomen; Pl.: die Ärztemangel `[AS]` → **shortage of doctors** ·
+- **die Arztpraxis** — Nomen; Pl.: die Arztpraxispraxen `[AS]` → **doctor's practice; medical practice** ✓
+- **der Aspekt** — Nomen; Pl.: die Aspekte `[V1, SI]` → **aspect; point of view** ✓
+- **der Assistent** — Nomen; Pl.: die Assistenten; weibl. Form: die Assistentin, -nen `[V2, SI]` → **assistant** ✓
+- **die Assoziation** — Nomen; Pl.: die Assoziationen `[SI]` → **association; connection of ideas** ✓
+- **die Ästhetik** — Nomen; kein Plural `[AD]` → **aesthetics; appearance** ✓
+  - Lebensmittel in Supermärkten sollen perfekt aussehen, denn die Ästhetik zählt. `[AD]`
+- **der/die Astronom/in** — Nomen; Pl.: die Astronomen/nen `[AS]` → **astronomer** ✓
+- **das Asyl** — Nomen `[V1]` → **asylum; refuge; shelter** ✓
+- **der/die Asylberechtigte** — Nomen; Pl.: die Asylberechtigten `[AS]` → **person entitled to asylum** ✓
+- **die Atmosphäre** — Nomen; Pl.: die Atmosphären `[AD, V2, AS]` → **atmosphere (of the earth); mood; ambience** ✓
+  - Die Konzentration an Kohlendioxid in der Atmosphäre steigt weiter an. `[AD]`
+  - Die Musik sorgte für eine entspannte Atmosphäre. `[AD]`
+- **die Atmung** — Nomen; nur Singular `[AD, AS]` → **breathing; respiration** ✓
+  - Wenn die Atmung schneller wird, kommt mehr Sauerstoff ins Blut. `[AD]`
+- **die Atombombe** — Nomen; Pl.: die Atombomben `[AS]` → **atomic bomb; nuclear bomb** ✓
+- **die Atomenergie** — Nomen; Pl.: die Atomenergien `[AS]` → **nuclear energy; atomic energy** ✓
+- **das Atomkraftwerk** — Nomen; Pl.: die Atomkraftwerke `[AS]` → **nuclear power plant** ✓
+- **der Atommeiler** — Nomen; Pl.: die Atommeiler `[AS]` → **nuclear reactor; nuclear power plant (colloquial)** ✓
+  - Check: Reviewed (changed): Atommeiler also commonly means nuclear power plant.
+- **attackieren** — Verb `[AS]` → **to attack; to assault; to criticize sharply** ✓
+- **attraktiv** `[V2, SI]` → **attractive; appealing** ✓
+- **die Attraktivität** — Nomen; kein Plural `[AD]` → **attractiveness; appeal** ✓
+  - Flexiblere Arbeitszeiten erhöhen die Attraktivität einer Firma. `[AD]`
+- **atypisch für + Akk.** `[AS]` → **atypical of; not typical for** ✓
+- **atypisch** `[SI]` → **atypical; untypical** ✓
+- **auch bei + Dat.** — Ausdruck mit Präposition, konzessiv `[V2]` → **even with; even in the case of** ✓
+- **auch wenn** — Nebensatz- Konnektor, konzessiv `[V2]` → **even if; even though** ✓
+- **der Audioguide** — Nomen; Pl.: die Audioguides `[AS]` → **audio guide** ✓
+- **auf + Akk.** `[AD]` → **on; onto; to; for (also: auf ... zu sprechen kommen = to get round to talking about)** ✓
+  - Am Ende des Gesprächs kam er noch auf die Probleme in der Personalabteilung zu sprechen. `[AD]`
+  - Die Ökobilanz zeigt die Auswirkungen, die ein Produkt auf die Umwelt hat. `[AD]`
+- **auf dem Vormarsch sein** `[AD]` → **to be on the advance; to be gaining ground** ·
+  - Elektroautos sind auf dem Vormarsch, in wenigen Jahrzehnten wird es keine benzinbetriebenen Autos mehr geben. `[AD]`
+- **auf dem Weg sein** `[SI]` → **to be on the way** ·
+- **auf die Idee kommen** `[AD]` → **to come up with the idea; to think of** ·
+  - Er kam nie auf die Idee, um Hilfe zu bitten. `[AD]`
+- **auf die Suche gehen** `[AD]` → **to go in search; to start looking** ·
+  - Er ging auf die Suche nach den seltenen Blumen. `[AD]`
+- **auf eigenen Füßen stehen** — Verb; Präteritum: stand; Perfekt: hat gestanden `[SI]` → **to stand on one's own feet; to be independent** ·
+- **auf ein Problem stoßen** `[AD]` → **to come across a problem; to run into a problem** ·
+  - Während ihrer Reise stieß sie immer auf neue Probleme. `[AD]`
+- **auf etwas aus sein** `[SI]` → **to be after something; to be out for something** ·
+- **auf großem Fuß leben** `[SI]` → **to live in grand style; to live extravagantly** ·
+- **auf keinen Fall ↔ auf jeden Fall** `[AD]` → **by no means; under no circumstances (opposite: definitely)** ·
+  - Als Student oder als Studentin kann man es sich auf keinen Fall leisten, ein Haus zu kaufen. `[AD]`
+- **auf Konkurrenz stoßen** `[AD]` → **to meet with competition; to encounter competition** ·
+  - Die Firma stieß im Ausland auf harte Konkurrenz. `[AD]`
+- **der Aufbau** — Nomen; nur Singular `[AD, AS]` → **assembly; construction; structure; build-up** ✓
+  - Eine Anleitung hilft beim Aufbau von Möbeln. `[AD]`
+  - Sie hat sich den Aufbau ihres Textes gut überlegt. `[AD]`
+- **auf|bauen auf + Dat.** — Verb; trennbar `[V1]` → **to build on; to base on; to rely on** ✓
+- **aufbereiten** `[AS]` → **to process; to recycle; to prepare; to refurbish** ✓
+  - Die Kleidungsstücke werden gereinigt und wieder aufbereitet. `[AS]`
+- **auf|bewahren** — Verb; trennbar `[AD]` → **to keep; to store; to preserve** ✓
+  - Kartoffeln sollten kühl und dunkel aufbewahrt werden. `[AD]`
+- **auf|brechen** — Verb; trennbar; Präsens: bricht auf; Präteritum: brach auf; Perfekt: ist aufgebrochen `[V1]` → **to set off; to leave; to break open** ✓
+- **der Aufbruch** — Nomen; Pl.: die Aufbruche `[V2]` → **departure; start; awakening** ✓
+- **aufdrücken** `[AS]` → **to push open; to press on** ✓
+  - Er drückt die Tür auf. `[AS]`
+- **aufeinander** `[AS]` → **on each other; on one another; (to) one another** ✓
+  - Welche Textabschnitte beziehen sich aufeinander? `[AS]`
+- **die Aufenthaltserlaubnis** — Nomen; Pl.: die Aufenthaltserlaubnisse `[SI]` → **residence permit** ✓
+- **auf|fallen** — Verb; trennbar; Präteritum: fiel auf; Perfekt: ist aufgefallen `[SI]` → **to stand out; to be noticed; to strike (someone)** ✓
+- **auffällig** — österreichisch/schweizerisch `[AD, V2, SI]` → **conspicuous; striking; noticeable; unusual** ✓
+  - Auffällige Werte in Grafiken sollten benannt und beschrieben werden. `[AD]`
+- **auffällig in + Dat.** `[AS]` → **conspicuous for; noticeable in** ✓
+- **die Auffassung** — Nomen; Pl.: die Auffassungen `[AS]` → **view; opinion; understanding; conception** ✓
+- **die Auffassungsgabe** — Nomen; Pl.: die Auffassungsgaben `[V2]` → **grasp; ability to understand; comprehension** ✓
+- **auffordern zu + Dat.** `[AS]` → **to call on to; to invite to; to urge to** ✓
+- **auf|fordern** — Verb; trennbar `[AD]` → **to ask; to request; to call upon; to summon** ✓
+  - Er wurde von seiner Chefin schriftlich zur Teilnahme am Meeting aufgefordert. `[AD]`
+- **auffrischen** `[SI]` → **to refresh; to brush up; to revive** ✓
+- **aufführen** `[SI]` → **to perform; to stage; to list; to cite** ✓
+- **das Aufgabengebiet** — Nomen; Pl.: die Aufgabengebiete `[AS]` → **area of responsibility; field of duties** ·
+- **die Aufgabenteilung** — Nomen; Pl.: die Aufgabenteilungen `[AS]` → **division of tasks** ·
+- **auf|geben** — Verb; trennbar; Präteritum: gab auf; Perfekt: hat aufgegeben `[AS]` → **to give up; to abandon; to post (a letter); to place (an ad)** ✓
+  - Er gibt seine deutsche Nationalität auf und wird Bürger der Schweiz. `[AS]`
+- **auf|gehen** — Verb; trennbar; Präteritum: ging auf; Perfekt: ist aufgegangen `[AS]` → **to open (up); to rise (sun); to work out (maths); to come out right** ✓
+  - Im Frühling gehen die Knospen der Pflanzen auf. `[AS]`
+- **aufgeregt** `[AS]` → **excited; nervous; agitated** ✓
+- **aufgeschlossen** `[AD]` → **unlocked; open-minded; receptive** ✓
+  - Die Tür war aufgeschlossen, als ich kam. `[AD]`
+  - Er ist fremden Kulturen gegenüber sehr aufgeschlossen. `[AD]`
+- **die Aufgeschlossenheit** — Nomen; nur Singular `[SI]` → **open-mindedness; receptiveness** ·
+- **auf|greifen** — Verb; trennbar; Präteritum: griff auf; Perfekt: hat aufgegriffen `[AD, SI]` → **to take up; to pick up; to seize on; to apprehend** ✓
+  - Diesen Punkt können wir später in der Diskussion noch einmal aufgreifen. `[AD]`
+- **aufgrund + Gen.** — Präp., kausal `[V1, SI]` → **because of; owing to; on account of** ✓
+- **auf|halten** — Verb; trennbar; Präteritum: hielt auf; Perfekt: hat aufgehalten `[AS]` → **to stop; to hold up; to detain; to keep open; to stay (somewhere)** ✓
+- **auf|heben** — Verb; trennbar; Präteritum: hob auf; Perfekt: hat aufgehoben `[AS]` → **to cancel; to annul; to lift; to pick up; to keep (store)** ✓
+  - einen Kaufvertrag aufheben `[AS]`
+- **auf|heizen** — Verb; trennbar `[AD]` → **to heat up; to warm up** ✓
+  - Millionenmetropolen mit engen Straßen und hohen Häusern heizen sich stark auf. `[AD]`
+- **auf|klären über + Akk.** — Verb; trennbar `[AD]` → **to inform about; to educate about; to enlighten** ✓
+  - Sie klärte mich direkt über die Regeln im Unternehmen auf. `[AD]`
+- **die Aufklärung** — Nomen; nur Singular `[AS]` → **clarification; enlightenment; sex education; (Enlightenment)** ✓
+- **das Aufkommen** — Nomen `[AD]` → **volume, amount (e.g. of waste, traffic); emergence** ✓
+  - Check: Reviewed (changed): Added 'emergence' sense; 'occurrence' was vague.
+  - Wir müssen das Müllaufkommen verringern. `[AD]`
+- **auf|kommen** — Verb; trennbar; Präteritum: kam auf; Perfekt: ist aufgekommen `[AS]` → **to arise; to spring up; to cover (costs); to pay for** ✓
+  - für Kosten aufkommen `[AS]`
+- **auf|laden** — Verb; trennbar; Präteritum: lud auf; Perfekt: hat aufgeladen `[SI]` → **to charge; to recharge; to load** ✓
+- **die Auflage** — Nomen; Pl.: die Auflagen `[SI]` → **edition; print run; condition; requirement** ✓
+- **auf|liegen auf + Dat.** — Verb; trennbar; Präteritum: lag auf; Perfekt: hat aufgelegen `[AS]` → **to rest on; to lie on** ✓
+  - Seine Tränensäcke liegen auf den Wangen auf. `[AS]`
+- **auflisten** `[SI, AS]` → **to list; to itemize** ✓
+- **auf|lösen** — Verb; trennbar `[AD, AS]` → **to dissolve; to break up; to clear (a flat); to resolve** ✓
+  - Zucker löst sich schnell in Wasser auf. `[AD]`
+  - Die Beziehung zwischen den beiden Partnern löste sich nach vielen Jahren langsam auf. `[AD]`
+  - eine Wohnung auflösen `[AS]`
+- **aufmerksam machen auf + Akk.** `[SI]` → **to draw attention to; to point out** ✓
+- **Aufmerksamkeit** `[AD]` → **attention** ✓
+- **die Aufmerksamkeit** — Nomen `[V1]` → **attention; attentiveness; small gift (gesture)** ✓
+- **die Aufnahme** — Nomen; Pl.: die Aufnahmen `[SI]` → **admission; recording; reception; taking up** ✓
+- **die Aufnahmeprüfung** — Nomen; Pl.: die Aufnahmeprüfungen `[SI]` → **entrance exam** ✓
+- **auf|nehmen** — Verb; trennbar; Präsens: nimmt auf; Präteritum: nahm auf; Perfekt: hat aufgenommen `[AD, V1]` → **to take up; to record; to admit; to absorb** ✓
+  - Immer weniger Lehrlinge nehmen eine Ausbildung auf. `[AD]`
+- **auf|poppen** — Verb; trennbar; umgangssprachlich `[V2]` → **to pop up (e.g. on screen); to jazz up (colloquial)** ✓
+  - Check: Reviewed (changed): Typical modern use is 'pop up'; DWDS also gives pop-style design.
+- **das Aufputschmittel** — Nomen; Pl.: die Aufputschmittel `[V1]` → **stimulant; pep pill** ✓
+- **sich aufregen über + Akk.** — Verb; reflexiv `[AS]` → **to get worked up about; to be upset about** ✓
+- **die Aufregung** — Nomen; nur Singular `[V1, SI, AS]` → **excitement; agitation; commotion** ✓
+  - jmd. in Aufregung versetzen `[AS]`
+- **sich auf|reiben** — Verb; trennbar; reflexiv; Präteritum: rieb auf; Perfekt: hat aufgerieben `[AS]` → **to wear oneself out; to be worn down** ✓
+  - sich an etw. aufreiben `[AS]`
+- **auf|reißen** — Verb; trennbar; Präteritum: riss auf; Perfekt: hat aufgerissen `[AS]` → **to tear open; to rip open; to fling open** ✓
+  - Er reißt die Tür zur Wohnung auf. `[AS]`
+- **der Aufruf** — Nomen; Pl.: die Aufrufe `[AS]` → **call; appeal; summons** ✓
+- **auf|rufen zu + Dat.** — Verb; trennbar; Präsens: ruft auf; Präteritum: rief auf; Perfekt: hat aufgerufen `[V2, AS]` → **to call on to; to appeal for; to call for** ✓
+- **der Aufsatz** — Nomen; Pl.: die Aufsätze `[SI]` → **essay; composition; (technical) set-up; top part** ✓
+- **auf|schieben** — Verb; trennbar `[AD]` → **to postpone; to put off; to push back** ✓
+  - Er hat die Arbeit am Projekt immer weiter aufgeschoben, bis es fast zu spät war. `[AD]`
+- **auf|schwingen** — Verb; trennbar; Präteritum: schwang auf; Perfekt: ist aufgeschwungen `[AS]` → **to swing open** ✓
+  - Die Tür schwingt auf. `[AS]`
+- **der Aufschwung** — Nomen; Pl.: die Aufschwünge `[V2]` → **upturn; boom; upswing; recovery** ✓
+- **das Aufsehen** — Nomen; nur Singular `[V2, SI, AS]` → **sensation; stir; attention (Aufsehen erregen = to cause a stir)** ✓
+  - Aufsehen erregen `[SI]`
+  - Aufsehen erregen `[AS]`
+- **aufsehenerregend** `[AS]` → **sensational; spectacular** ✓
+- **der Aufstieg** — Nomen; Pl.: die Aufstiege `[AD]` → **rise; ascent; promotion; advancement** ✓
+  - Aufstiegschancen können Arbeitnehmer und Arbeitehmerinnen motivieren. `[AD]`
+- **der Auftakt** — Nomen; Pl.: die Auftakte `[AS]` → **start; kick-off; prelude** ✓
+- **auftanken** `[AS]` → **to refuel; to fill up; to recharge (oneself)** ✓
+- **die Aufteilung** — Nomen; Pl.: die Aufteilungen `[AS]` → **division; distribution; allocation** ✓
+- **der Auftrag** — Nomen; Pl.: die Aufträge `[V1, SI]` → **order; commission; task; assignment** ✓
+  - in Auftrag geben, gab, hat gegeben `[SI]`
+- **das Auftreten** — Nomen; nur Singular `[AS]` → **appearance; manner; occurrence** ✓
+- **auf|treten** — Verb; trennbar; Vokalwechsel e→i `[AD]` → **to occur; to appear; to perform; to behave** ✓
+  - Als körperliche Folge von Stress können Kopfschmerzen auftreten. `[AD]`
+  - Die Theatergruppe tritt morgen auf der großen Bühne auf. `[AD]`
+- **auf|wachsen** — Verb; trennbar; Präsens: wächst auf; Präteritum: wuchs auf; Perfekt: ist aufgewachsen `[V1, SI]` → **to grow up** ✓
+- **der Aufwand** — Nomen; Pl.: die Aufwände `[V1]` → **expenditure; effort; cost** ✓
+- **aufwärmen** `[AS]` → **to warm up; to reheat** ✓
+- **auf|wenden** — Verb; trennbar `[AD]` → **to expend; to use; to spend** ✓
+  - Um ein Fahrrad zu bewegen, muss man Energie aufwenden. `[AD]`
+- **aufwendig** `[AD]` → **elaborate; costly; involved** ✓
+  - Videokonferenzen sind manchmal aufwendiger als ein altmodisches Meeting. `[AD]`
+- **die Aufzählung** — Nomen; Pl.: die Aufzählungen `[SI, AS]` → **list; enumeration** ✓
+- **die Augenbraue** — Nomen; Pl.: die Augenbrauen `[SI]` → **eyebrow** ✓
+- **aus + Dat.** — Präp., kausal `[V1]` → **out of; from; for (reason, e.g. aus Angst)** ✓
+- **sich aus den Augen verlieren** — Verb; reflexiv; Präteritum: verlor; Perfekt: hat verloren `[SI]` → **to lose touch with each other; to lose sight of each other** ·
+- **aus der Not heraus** `[AD]` → **out of necessity; out of desperation** ·
+  - Sie stahl das Brot aus der Not heraus, denn ihre Kinder hatten Hunger. `[AD]`
+- **die Ausarbeitung** — Nomen; Pl.: die Ausarbeitungen `[AS]` → **elaboration; development; paper; working out** ✓
+- **der Ausbau** — Nomen; Pl.: die Ausbauten `[AS]` → **expansion; extension; removal; dismantling** ✓
+- **ausbauen** `[AS]` → **to expand; to extend; to develop; to remove** ✓
+- **ausbaufähig** `[V1]` → **expandable; with room for improvement** ✓
+- **aus|beuten** — Verb; trennbar `[AD]` → **to exploit; to take advantage of (someone)** ✓
+  - Die Gewerkschaft fordert, dass die Angestellten nicht länger ausgebeutet werden. `[AD]`
+- **die Ausbeutung** — Nomen; Pl.: die Ausbeutungen `[AD]` → **exploitation** ✓
+  - Die Ausbeutung der Arbeitskräfte führte zu dem sehr schlechten Ruf der Firma. `[AD]`
+- **die Ausbildung zu + Dat.** — Nomen; Pl.: die Ausbildungen `[V1]` → **training for; apprenticeship as** ✓
+- **das Ausbildungsangebot** — Nomen; Pl.: die Ausbildungsangebote `[AS]` → **training offer; range of training courses** ·
+- **die Ausbildungsmöglichkeit** — Nomen; Pl.: die Ausbildungsmöglichkeiten `[AS]` → **training opportunity** ·
+- **aus|blenden** — Verb; trennbar `[V2]` → **to fade out; to hide; to ignore** ✓
+- **aus|brechen** — Verb; trennbar; Vokalwechsel e→i `[AD]` → **to break out; to escape** ✓
+  - Der Erste Weltkrieg brach im August 1914 aus. `[AD]`
+- **ausbremsen** `[AS]` → **to slow down; to put the brakes on; to hamper** ✓
+- **die Ausdauer** — Nomen; nur Singular `[V1, AS]` → **stamina; endurance** ✓
+- **der Ausdauersport** — Nomen `[V1]` → **endurance sport** ✓
+- **aus|drücken** — Verb; trennbar `[AD]` → **to express; to squeeze out** ✓
+  - Gefühle lassen sich oft nur schwer mit Worten ausdrücken. `[AD]`
+  - Wenn man eine Orange ausdrückt, bekommt man selbstgemachten Orangensaft. `[AD]`
+- **ausdrücklich** `[V2, SI]` → **explicit; expressly** ✓
+- **auseinander|halten** — Verb; trennbar; Präsens: hält auseinander; Präteritum: hielt auseinander; Perfekt: hat auseinandergehalten `[V2]` → **to tell apart; to keep apart** ✓
+- **auseinanderreißen** — Verb; Präteritum: riss auseinander; Perfekt: hat auseinandergerissen `[AS]` → **to tear apart** ✓
+  - Viele Familien wurden durch den Bau der Mauer auseinandergerissen. `[AS]`
+- **sich auseinander|setzen mit + Dat.** — Verb; trennbar; reflexiv `[V2]` → **to deal with; to debate; to come to terms with** ✓
+- **aus|fallen** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: fiel aus; Perfekt: ist ausgefallen `[AD, AS]` → **to be cancelled; to fail; to break down (power); to fall out** ✓
+  - Der Einsatz von Pestiziden kann dazu führen, dass die Ernte ausfällt. `[AD]`
+  - Der Unterricht fällt heute aus, da die Lehrerin krank ist. `[AD]`
+  - Der Strom ist heute für eine Stunde ausgefallen. `[AS]`
+  - Seine Entscheidung fällt positiv aus. `[AS]`
+- **der Ausflügler** — Nomen; Pl.: die Ausflügler `[SI]` → **day tripper** ✓
+- **ausführen** `[AS]` → **to carry out; to perform; to export (goods)** ✓
+  - eine Tätigkeit ausführen `[AS]`
+- **ausführlich** `[AD, V1, SI]` → **detailed; in detail** ✓
+  - Der Text ist sehr lang und ausführlich. `[AD]`
+- **ausfüllen** `[AS]` → **to fill in; to fill (a role or space)** ✓
+  - ein Formular ausfüllen `[AS]`
+- **die Ausgabe** — Nomen; Pl.: die Ausgaben `[SI]` → **expense; edition; issue; output** ✓
+- **der Ausgang** — Nomen; nur Singular `[AS]` → **exit; outcome** ✓
+  - Welchen Ausgang hat die Geschichte? `[AS]`
+  - Der Ausgang befindet sich neben der Rezeption rechts. `[AS]`
+- **der Ausgangspunkt** — Nomen; Pl.: die Ausgangspunkte `[AS]` → **starting point** ✓
+- **ausgebucht** `[AD]` → **fully booked** ✓
+  - Das berühmte Restaurant ist ein halbes Jahr im Voraus ausgebucht. `[AD]`
+- **ausgeglichen sein** `[SI]` → **to be balanced; to be even-tempered** ✓
+- **aus|gehen von von + Dat.** — Verb; trennbar; Präteritum: ging aus; Perfekt: ist ausgegangen `[AD, AS]` → **to assume; to proceed from; to emanate from** ✓
+  - Wir gehen von einem technischen Problem aus. `[AD]`
+  - Man geht davon aus, dass der richtige Job glücklich machen kann. `[AS]`
+- **ausgelassen** `[V2]` → **boisterous; exuberant** ✓
+- **ausgeliefert sein** `[AS]` → **to be at the mercy of; to be delivered up to** ✓
+- **ausgerechnet** `[AS]` → **of all things; precisely; just** ✓
+  - Ausgerechnet heute komme ich zu spät. `[AS]`
+- **ausgesprochen** `[V2, AS]` → **decidedly; extremely** ✓
+- **ausgewechselt** `[AS]` → **transformed; like a different person** ✓
+  - sich wie ausgewechselt verhalten `[AS]`
+- **ausgewogen** `[AD, AS]` → **balanced** ✓
+  - Eine ausgewogene Ernährung ist wichtig für die Gesundheit. `[AD]`
+- **ausgezeichnet für + Akk.** `[AS]` → **excellent; awarded for** ✓
+- **ausgiebig** `[AD]` → **extensive; thorough; generous** ✓
+  - Das Paar genoss ein ausgiebiges und langes Frühstück am Sonntagmorgen. `[AD]`
+- **aus|gleichen** — Verb; trennbar `[AD]` → **to balance out; to compensate for; to make up for** ✓
+  - Den großen Schaden kann man nicht mehr ausgleichen. `[AD]`
+- **ausgleichend** `[V1]` → **balancing; conciliatory; compensating** ✓
+- **ausgrenzen** `[SI]` → **to exclude; to marginalize** ✓
+- **die Ausgrenzung** — Nomen; Pl.: die Ausgrenzungen `[AS]` → **exclusion; marginalization** ✓
+  - soziale Ausgrenzung `[AS]`
+- **aus|halten** — Verb; trennbar; Präsens: hält aus; Präteritum: hielt aus; Perfekt: hat ausgehalten `[V2, AS]` → **to endure; to bear; to put up with** ✓
+- **aus|handeln** — Verb; trennbar `[AD]` → **to negotiate; to hammer out** ✓
+  - Er hat mit seiner Chefin ein höheres Gehalt ausgehandelt. `[AD]`
+- **der Aushang** — Nomen; Pl.: die Aushänge `[V1]` → **notice; bulletin; notice board posting** ✓
+- **sich aus|kennen mit + Dat.** — Verb; trennbar; reflexiv; Präsens: kennt sich aus; Präteritum: kannte sich aus; Perfekt: hat sich ausgekannt `[V1, SI]` → **to know one's way around; to be well versed in** ✓
+- **aus|kommen** — Verb; trennbar; Präsens: kommt aus; Präteritum: kam aus; Perfekt: ist ausgekommen `[V1, AS]` → **to get by; to manage; to get along (with someone)** ✓
+  - mit/ohne jmd. gut/schlecht auskommen `[AS]`
+- **die Auskunft über + Akk.** — Nomen; Pl.: die Auskünfte `[V1, AS]` → **information about; inquiry; directory enquiries** ✓
+  - Auskunft geben `[AS]`
+- **die Ausländerquote** — Nomen; Pl.: die Ausländerquoten `[AS]` → **proportion of foreigners** ·
+- **der Auslandsaufenthalt** — Nomen; Pl.: die Auslandsaufenthalte `[V1, AS]` → **stay abroad** ·
+- **die Auslandserfahrung** — Nomen; Pl.: die Auslandserfahrungen `[AS]` → **experience abroad** ✓
+- **das Auslandssemester** — Nomen; Pl.: die Auslandssemester `[AS]` → **semester abroad** ✓
+- **der Auslauf** — Nomen; nur Singular `[SI]` → **exercise space; freedom to roam; outflow** ✓
+- **sich ausleben** — Verb; reflexiv `[SI]` → **to live out one's desires; to let oneself go** ✓
+- **aus|leihen** — Verb; trennbar; Präteritum: lieh aus; Perfekt: hat ausgeliehen `[AS]` → **to borrow; to lend (out)** ✓
+- **aus|liefern** — Verb; trennbar `[AD]` → **to deliver; to hand over; to extradite** ✓
+  - Die Waren werden morgen an den Supermarkt ausgeliefert. `[AD]`
+- **auslöschen** `[AS]` → **to extinguish; to wipe out** ✓
+- **aus|lösen** — Verb; trennbar `[AD, AS]` → **to trigger; to cause; to redeem** ✓
+  - Stress kann physische und psychische Veränderungen auslösen. `[AD]`
+  - einen Streit auslösen `[AS]`
+- **der Auslöser** — Nomen; Pl.: die Auslöser `[SI]` → **trigger; cause** ✓
+- **ausmachen** `[AS]` → **to matter; to make a difference; to constitute; to switch off; to arrange** ✓
+  - Reichen Leuten machen hohe Kosten wenig aus. `[AS]`
+  - Ein persönliches Gespräch kann viel ausmachen. `[AS]`
+  - den Reiz ausmachen `[AS]`
+- **aus|malen** — Verb; trennbar `[V2, AS]` → **to imagine in detail; to paint a picture of** ✓
+  - sich die schlimmsten Dinge ausmalen `[AS]`
+- **aus|misten** — Verb; trennbar; umgangssprachlich `[V1]` → **to clear out; to declutter (colloquial)** ✓
+- **ausnahmsweise** `[SI]` → **just this once; as an exception** ✓
+- **ausnutzen** `[V2]` → **to exploit; to take advantage of; to make use of** ✓
+- **aus|probieren** — Verb; trennbar `[V1, SI, AS]` → **to try out; to test** ✓
+- **ausrauben** `[AS]` → **to rob; to burgle** ✓
+- **ausräumen** `[AS]` → **to clear out; to unload; to dispel** ✓
+  - die Spülmaschine einund ausräumen `[AS]`
+- **die Ausrede** — Nomen; Pl.: die Ausreden `[V1]` → **excuse; pretext** ✓
+- **aus|reden** — Verb; trennbar `[V1]` → **to talk out of; to dissuade** ✓
+- **ausreichen** `[AS]` → **to be enough; to suffice** ✓
+- **ausreichend** `[AS]` → **sufficient; adequate** ✓
+- **die Ausreise** — Nomen; Pl.: die Ausreisen `[AS]` → **departure (from a country); exit** ✓
+- **die Ausreisekontrolle** — Nomen; Pl.: die Ausreisekontrollen `[AS]` → **exit control; emigration check** ·
+- **ausreisen** `[AS]` → **to leave the country; to emigrate** ✓
+- **ausrichten** `[AS]` → **to pass on (a message); to accomplish; to align; to organize** ✓
+  - Könnten Sie bitte Frau Weber etwas ausrichten? `[AS]`
+- **die Ausrüstung** — Nomen; Pl.: die Ausrüstungen `[SI]` → **equipment; gear** ✓
+- **die Ausrüstung wird gestellt** — Nomen `[SI]` → **equipment is provided** ✓
+- **aussagekräftig** `[AS]` → **meaningful; revealing; informative** ✓
+- **aus|schlafen** — Verb; trennbar; Präsens: schläft aus; Präteritum: schlief aus; Perfekt: hat ausgeschlafen `[V1, AS]` → **to sleep in; to get enough sleep** ✓
+- **der Ausschlag** — Nomen; Pl.: die Ausschläge `[SI]` → **rash; deflection (of a pointer); decisive factor** ✓
+- **ausschlaggebend** `[V2]` → **decisive; crucial** ✓
+- **sich aus|schließen** — Verb; trennbar; reflexiv; Präteritum: schloss sich aus; Perfekt: hat sich ausgeschlossen `[SI]` → **to exclude oneself; to be ruled out; to lock oneself out** ✓
+- **aus|schreiben** — Verb; trennbar `[AD]` → **to advertise (a job); to put out to tender; to write out** ✓
+  - Die Stelle wird zeitnah auf der Webseite ausgeschrieben. `[AD]`
+- **die Ausschreibung** — Nomen; Pl.: die Ausschreibungen `[SI]` → **job posting; call for tenders; tender** ✓
+- **aus|schütten** — Verb; trennbar `[AD]` → **to pour out; to release; to distribute (dividends)** ✓
+  - Er schüttete die saure Milch aus und öffnete eine neue Tüte. `[AD]`
+  - Diese Hormone werden vom Gehirn ausgeschüttet. `[AD]`
+- **der/die Außenseiter/in** — Nomen; Pl.: -/-nen `[AS]` → **outsider (m./f.)** ✓
+- **die Außenseiterin** — Nomen; Pl.: die Außenseiterinnen; auch: der Außenseiter `[V2]` → **outsider (f.)** ✓
+- **äußere** `[AS]` → **outer; external** ✓
+- **außergewöhnlich** `[SI, AS]` → **extraordinary; exceptional** ✓
+- **das Außergewöhnliche an + Dat.** — Nomen `[V2]` → **the remarkable thing about** ✓
+- **außerhalb + Gen.** — Präp. lokal `[V2]` → **outside (of); beyond** ✓
+- **außerirdisch** `[V2]` → **extraterrestrial; alien** ✓
+- **der/die Außerirdische** — Nomen; Pl.: die Außerirdischen `[V2]` → **alien; extraterrestrial (m./f.)** ✓
+- **die Äußerlichkeit** — Nomen; Pl.: die Äußerlichkeiten `[SI]` → **superficiality; outward appearance; trivial matter** ✓
+- **sich äußern** — Verb; reflexiv `[AD, V2]` → **to express oneself; to comment; to voice (an opinion)** ✓
+  - Die Politikerin äußerte sich zu den aktuellen Ereignissen in einer Pressekonferenz. `[AD]`
+  - Sie äußerte deutlich ihre Meinung. `[AD]`
+- **äußerst** `[AD, V1, AS]` → **extremely; utmost** ✓
+  - Er betrachtet die Mietpreisbremse äußerst skeptisch. `[AD]`
+- **die Aussicht** — Nomen; Pl.: die Aussichten `[AS]` → **view; prospect; outlook** ✓
+  - die Aussicht auf Erfolg `[AS]`
+- **das Aussortieren** — Nomen; nur Singular `[V1]` → **sorting out; weeding out** ✓
+- **aus|sortieren** — Verb; trennbar `[AD]` → **to sort out; to weed out; to discard** ✓
+  - Auch in Supermärkten werden täglich Lebensmittel aussortiert. `[AD]`
+- **sich aus|sprechen** — Verb; trennbar; reflexiv; Vokalwechsel e→i `[AD]` → **to speak one's mind; to have a heart-to-heart; to speak out** ✓
+- **aus|statten** — Verb; trennbar `[AD]` → **to equip; to furnish** ✓
+  - Sie statteten den Raum mit einem Beamer aus. `[AD]`
+- **der/die Aussteller/in** — Nomen; Pl.: -/-nen `[AS]` → **exhibitor (m./f.)** ✓
+- **aus|sterben** — Verb; trennbar; Vokalwechsel e→i; Präteritum: starb aus; Perfekt: ist ausgestorben `[AD, AS]` → **to die out; to become extinct** ✓
+  - Eine Million Tiere könnten laut Experten und Expertinnen bald aussterben. `[AD]`
+- **der Ausstoß** — Nomen; kein Plural `[AD]` → **output; emission; discharge** ✓
+  - Der hohe Ausstoß an Abgasen führt zu schlechter Luftqualität in der Stadt. `[AD]`
+- **aus|stoßen** — Verb; trennbar; Vokalwechsel o→ö `[AD]` → **to emit; to expel; to utter** ✓
+  - Noch immer wird zu viel Kohlenstoffdioxid ausgestoßen. `[AD]`
+- **ausstrecken** `[AS]` → **to stretch out; to extend** ✓
+- **der Austausch** — Nomen; nur Singular `[V1, AS]` → **exchange** ✓
+- **sich aus|tauschen** — Verb; trennbar; reflexiv `[AD, SI]` → **to exchange ideas; to swap; to replace** ✓
+  - Wir haben uns auf der Konferenz mit den Experten und Expertinnen intensiv ausgetauscht. `[AD]`
+  - Wir mussten Reifen austauschen. Sie waren kaputt. `[AD]`
+- **austeilen** `[AS]` → **to hand out; to dish out (criticism)** ✓
+  - Kritik austeilen `[AS]`
+- **aus|üben** — Verb; trennbar `[V1, AS]` → **to exert; to practise (a profession); to carry out** ✓
+  - Druck ausüben `[AS]`
+- **ausverkauft** `[AS]` → **sold out** ✓
+- **ausverkauft sein** `[SI]` → **to be sold out** ✓
+- **die Auswahl** — Nomen; nur Singular `[SI]` → **selection; choice; range** ✓
+- **auswandern nach + Dat.** `[AS]` → **to emigrate to** ✓
+- **aus|wandern** — Verb; trennbar `[V1]` → **to emigrate** ✓
+- **der Ausweg** — Nomen; Pl.: die Auswege `[V2, AS]` → **way out; solution** ✓
+  - keinen Ausweg sehen `[AS]`
+- **aus|weichen** — Verb; trennbar; Präsens: weicht aus; Präteritum: wich aus; Perfekt: ist ausgewichen `[V2]` → **to dodge; to avoid; to evade; to swerve** ✓
+- **der Ausweis** — Nomen; Pl.: die Ausweise `[AS]` → **ID card; proof; evidence** ✓
+  - Eine Nacht durchzuarbeiten gilt als Ausweis besonderer Leistungsfähigkeit. `[AS]`
+- **auswendig lernen** `[V2, SI, AS]` → **to learn by heart** ✓
+- **auswerten** `[AS]` → **to evaluate; to analyze** ✓
+- **die Auswertung** — Nomen; Pl.: die Auswertungen `[SI]` → **evaluation; analysis** ✓
+- **sich auswirken auf + Akk.** — Verb; reflexiv `[V1]` → **to have an effect on; to impact** ✓
+- **die Auswirkung** — Nomen; Pl.: die Auswirkungen `[V2, SI, AS]` → **effect; impact; consequence** ✓
+- **sich auszahlen** — Verb; reflexiv `[AS]` → **to pay off; to be worthwhile** ✓
+- **sich aus|zeichnen durch + Akk.** — Verb; trennbar; reflexiv `[V1, AS]` → **to be distinguished by; to be honoured; to stand out** ✓
+  - Fatih Akın wurde mit vielen Preisen ausgezeichnet. `[AS]`
+- **die Auszeit** — Nomen; Pl.: die Auszeiten `[AD, SI, AS]` → **break; time out; sabbatical** ✓
+  - Er nahm nach der Geburt seines Sohnes eine sechsmonatige Auszeit. `[AD]`
+- **authentisch** `[SI]` → **authentic** ✓
+- **der/die Autofahrer/in** — Nomen; Pl.: -/-nen `[AS]` → **driver; motorist (m./f.)** ✓
+- **die Automatisierung** — Nomen; Pl.: die Automatisierungen `[AD]` → **automation** ✓
+  - Die Automatisierung von Produktionsprozessen geschah unter anderem durch den Einsatz von Fließbändern. `[AD]`
+- **der Automobilhersteller** — Nomen; Pl.: die Automobilhersteller `[AS]` → **car manufacturer** ·
+- **autonom** `[AD]` → **autonomous; self-driving** ✓
+  - Smarte Technologie wird zum Beispiel beim autonomen Fahren eingesetzt. `[AD]`
+- **die Autonomie** — Nomen; Pl.: die Autonomien `[AD]` → **autonomy** ✓
+  - Flexible Arbeitszeiten bieten Arbeitnehmern und Arbeitnehmerinnen deutlich mehr Autonomie. `[AD]`
+- **der/die Autor/in** — Nomen; Pl.: die Autoren/nen `[AS]` → **author (m./f.)** ✓
+- **autoritär** `[V1]` → **authoritarian** ✓
+- **avancieren zu + Dat.** — Verb `[AS]` → **to be promoted to; to rise to become** ✓
+
+## B
+
+- **der Bachelor** — Nomen; nur Singular `[AS]` → **bachelor's degree** ✓
+- **die Bachelorarbeit** — Nomen; Pl.: die Bachelorarbeiten `[V2, AS]` → **bachelor's thesis** ✓
+- **der Backpacker** — Nomen; Pl.: die Backpacker; weibl. Form: die Backpackerin, -nen `[V2]` → **backpacker** ✓
+- **der Badesee** — Nomen; Pl.: die Badeseen `[AS]` → **bathing lake; swimming lake** ✓
+- **die Bahn** — Nomen; Pl.: die Bahnen `[AS]` → **railway; train; track; path; lane (freie Bahn haben: to have a clear path)** ✓
+  - freie Bahn haben `[AS]`
+- **bahnbrechend** `[V2]` → **groundbreaking; pioneering** ✓
+- **die Bakterie** — Nomen; Pl.: die Bakterien `[AS]` → **bacterium (variant of Bakterium)** ✓
+- **das Bakterium** — Nomen; Pl.: die Bakterien `[AD]` → **bacterium** ✓
+  - Eine Studentin der Mikrobiologie arbeitet mit verschiedenen Bakterien. `[AD]`
+- **die Balance** — Nomen; Pl.: die Balancen `[AS]` → **balance; equilibrium** ✓
+- **balancieren** — Verb `[V1]` → **to balance** ✓
+- **der Bambus** — Nomen; Pl.: die Bambusse `[V2]` → **bamboo** ✓
+- **der Bammel** — Nomen; nur Singular `[AS]` → **fear; jitters (colloquial)** ✓
+  - Bammel vor etw./jmd. haben `[AS]`
+- **die Bande** — Nomen; Pl.: die Banden `[AS]` → **gang; band; crew** ✓
+- **bang** `[AS]` → **anxious; worried; uneasy** ✓
+- **die Bank** — Nomen; Pl.: die Bänke `[AS]` → **bench; bank (auf die lange Bank schieben: to put off)** ✓
+  - auf die lange Bank schieben `[AS]`
+- **die Banklehre** — Nomen; Pl.: die Banklehren `[AS]` → **bank apprenticeship** ·
+- **die Banknote** — Nomen; Pl.: die Banknoten `[AD]` → **banknote; bill** ✓
+  - Die ersten offiziellen Banknoten Europas brachte die Bank von Stockholm in Umlauf. `[AD]`
+- **bankrott** `[AS]` → **bankrupt; broke** ✓
+- **der Banktresor** — Nomen; Pl.: die Banktresore `[AS]` → **bank vault** ·
+- **die Barrierefreiheit** — Nomen; Pl.: die Barrierefreiheiten `[V2]` → **accessibility; barrier-free access** ✓
+- **basieren auf + Dat.** — Verb `[AS]` → **to be based on** ✓
+- **die Basis** — Nomen; Pl.: die Basen `[AS]` → **basis; foundation; base** ✓
+- **die Basis für + Akk.** — Nomen `[V1]` → **basis for; foundation for** ✓
+- **der/die Bauarbeiter/in** — Nomen; Pl.: -/-nen `[AS]` → **construction worker (m./f.)** ✓
+- **der Bauch** — Nomen; Pl.: die Bäuche `[AS]` → **belly; stomach; abdomen** ✓
+  - Schmetterlinge im Bauch haben `[AS]`
+- **das Bauchgefühl** — Nomen; Pl.: die Bauchgefühle `[V1]` → **gut feeling; intuition** ✓
+- **bauen** `[AS]` → **to build; to make (Mist bauen: to mess up, colloquial)** ✓
+  - Mist bauen `[AS]`
+- **baumbeschattet** `[AS]` → **shaded by trees** ·
+- **die Baumwolle** — Nomen; nur Singular `[AS]` → **cotton** ✓
+- **der Bauwagen** — Nomen; Pl.: die Bauwagen `[AS]` → **construction trailer; caravan used as a dwelling** ✓
+- **das Bauwerk** — Nomen; Pl.: die Bauwerke `[V2, AS]` → **building; structure** ✓
+- **der/die Bauzeichner/in** — Nomen; Pl.: -/-nen `[AS]` → **architectural draughtsperson (m./f.)** ✓
+  - Check: Reviewed (changed): Gender-neutral form fits der/die.
+- **(be-)merken** `[SI]` → **to notice; to remark** ✓
+- **beabsichtigen** `[AD]` → **to intend; to plan** ✓
+  - Wenn Sie beabsichtigen, ein Produkt zu verkaufen, müssen sie sich über die Steuerarten informieren. `[AD]`
+- **die Beachtung** — Nomen; Pl.: die Beachtungen `[AS]` → **attention; consideration; observance (Beachtung finden: to attract attention)** ✓
+  - Beachtung finden `[AS]`
+- **beängstigend** `[V2]` → **alarming; frightening** ✓
+- **beantragen** `[AS]` → **to apply for; to request** ✓
+- **beauftragen** `[AD, V1]` → **to commission; to instruct; to put in charge** ✓
+  - Er wurde mit der Lieferung der Lebensmittel beauftragt. `[AD]`
+- **bebildert** `[SI]` → **illustrated; with pictures** ✓
+- **der Becher** — Nomen; Pl.: die Becher `[AS]` → **cup; mug; tub (e.g. yoghurt)** ✓
+- **sich bedanken bei + Dat.** — Verb; reflexiv `[V1]` → **to thank; to say thank you to** ✓
+- **Bedarf an + Dat.** `[AS]` → **demand for; need for** ✓
+- **der Bedarf** — Nomen; nur Singular `[SI]` → **demand; need; requirements** ✓
+- **bedauernswert** `[SI]` → **pitiable; pathetic** ✓
+- **bedecken** `[AS]` → **to cover** ✓
+- **bedeckt sein mit** `[SI]` → **to be covered with** ✓
+- **das/die Bedenken** — Nomen; nur Plural; meist im Pl. `[V2, SI]` → **reservations; doubts; concerns** ✓
+- **bedenken** — Verb; Präsens: bedenkt; Präteritum: bedachte; Perfekt: hat bedacht `[AD, V1, AS]` → **to consider; to take into account; to bear in mind** ✓
+  - Es ist auch wichtig, die Risiken des Projekts zu bedenken. `[AD]`
+- **Bedenken äußern** `[SI]` → **to express concerns** ✓
+- **bedenkenlos** `[AD]` → **unhesitating; without a second thought** ✓
+  - Er lief bedenkenlos über die Straße, ohne Angst vor kommenden Autos zu haben. `[AD]`
+- **bedenklich** `[V1, SI]` → **questionable; worrying; dubious** ✓
+- **bedeutend** `[AS]` → **significant; important; considerable** ✓
+- **bedeutsam** `[V1]` → **significant; meaningful** ✓
+- **die Bedeutungsnuance** — Nomen; Pl.: die Bedeutungsnuancen `[AS]` → **nuance of meaning** ·
+- **der Bedeutungsverlust** — Nomen; Pl.: die Bedeutungsverluste `[AS]` → **loss of significance** ·
+- **bedienen** `[AD]` → **to operate; to serve; to wait on** ✓
+  - Dieses Programm ist leicht zu bedienen. `[AD]`
+  - Die Kellnerin bediente alle Gäste im Restaurant höflich. `[AD]`
+- **bedrohen** `[AD, V2]` → **to threaten; to endanger** ✓
+  - Die Pestizide in der Landwirtschaft bedrohen die Insekten. `[AD]`
+- **bedrohlich** `[AD, V2]` → **threatening; menacing; ominous** ✓
+  - Bedrohliche Situationen führen bei vielen Menschen zu Ängsten. `[AD]`
+- **bedroht** `[AS]` → **threatened; endangered** ✓
+- **bedrückend** `[V2]` → **depressing; oppressive; distressing** ✓
+- **das Bedürfnis nach + Dat.** — Nomen; Pl.: die Bedürfnisse `[V2, SI, AS]` → **need for; desire for** ✓
+- **bedürftig nach + Dat.** `[AS]` → **in need of; dependent on** ✓
+- **bedürftig** `[SI]` → **needy; in need** ✓
+- **der/die Bedürftige** — Nomen; Pl.: die Bedürftigen `[AS]` → **needy person; person in need** ✓
+- **beeindruckend** `[V2]` → **impressive** ✓
+- **beeindruckt** `[V2]` → **impressed** ✓
+- **beeindruckt sein von** `[SI]` → **to be impressed by** ✓
+- **die Beeinträchtigung** — Nomen; Pl.: die Beeinträchtigungen `[AD]` → **impairment; disruption; adverse effect** ✓
+  - Die Baustelle führt zu der Beeinträchtigung des Straßenverkehrs. `[AD]`
+- **beerdigen** `[AS]` → **to bury; to inter** ✓
+- **das Beet** — Nomen; Pl.: die Beete `[V2]` → **flower bed; bed (garden)** ✓
+- **sich befassen mit + Dat.** — Verb; reflexiv `[AD, V2, SI, AS]` → **to deal with; to concern oneself with** ✓
+  - Wir müssen uns bald mit diesem Thema befassen. `[AD]`
+- **der Befehl** — Nomen; Pl.: die Befehle `[AS]` → **order; command (also computing)** ✓
+- **befehlen** — Verb; Präteritum: befahl; Perfekt: hat befohlen `[AS]` → **to order; to command** ✓
+- **befestigen** `[AD]` → **to fasten; to attach; to secure** ✓
+  - Das Whiteboard ist an der Wand befestigt. `[AD]`
+- **das Befinden** — Nomen; nur Singular `[AS]` → **state of health; well-being** ✓
+- **sich befinden** — Verb; reflexiv; Präteritum: befand sich; Perfekt: hat sich befunden `[SI]` → **to be (located); to be situated; to find oneself** ✓
+- **befragen** `[AD]` → **to question; to survey; to interview** ✓
+  - Die Gründer wurden von der Reporterin zu ihrem ungewöhnlichen Konzept befragt. `[AD]`
+- **der/die Befragte** — Nomen; Pl.: die Befragten `[AS]` → **respondent; person surveyed** ✓
+- **befreundet sein mit** `[SI]` → **to be friends with** ✓
+- **befristen** `[SI]` → **to limit (in time); to set a deadline for; to make temporary** ✓
+- **befürchten** `[V2]` → **to fear; to be afraid of** ✓
+- **die Befürchtung** — Nomen; Pl.: die Befürchtungen `[SI]` → **fear; concern; apprehension** ✓
+- **befürworten** `[AD, V2, AS]` → **to support; to advocate; to favour** ✓
+  - Als Lehrer befürworte ich den Einsatz moderner Technologien im Unterricht, weil ich diese hilfreich und sinnvoll finde. `[AD]`
+- **der Befürworter** — Nomen; Pl.: die Befürworter; weibl. Form: die Befürworterin, -nen `[V2, SI]` → **supporter; advocate; proponent** ✓
+- **die Begabung für + Akk.** — Nomen; Pl.: die Begabungen `[V2, AS]` → **talent for; aptitude for** ✓
+- **sich begeben auf + Akk.** — Verb; reflexiv; Präteritum: begab sich; Perfekt: hat sich begeben `[AS]` → **to go to; to set off for (formal)** ✓
+  - sich auf eine Expedition begeben `[AS]`
+- **begegnen** `[AS]` → **to meet; to encounter; to face; to counter** ✓
+  - einem Konflikt begegnen `[AS]`
+- **die Begegnung** — Nomen; Pl.: die Begegnungen `[V2]` → **encounter; meeting** ✓
+- **begehen** — Verb; Präsens: begeht; Präteritum: beging; Perfekt: hat begangen `[AD, V2]` → **to commit (a crime, error); to walk (a path); to celebrate (formal)** ✓
+  - Ein offenes Gespräch ist wichtig, wenn jemand einen Tabubruch begeht. `[AD]`
+- **begehrt bei + Dat.** `[AS]` → **sought-after with; popular with** ✓
+- **begeistern für + Akk.** `[V2]` → **to inspire; to enthuse (about); to delight** ✓
+- **begeistert** `[AD, SI]` → **enthusiastic; excited; delighted** ✓
+  - Ich war von den beruflichen Möglichkeiten begeistert. `[AD]`
+- **begeistert sein von** `[SI]` → **to be enthusiastic about** ✓
+- **begeistert von + Dat.** `[V1]` → **enthusiastic about** ✓
+- **die Begeisterung** — Nomen; kein Plural `[AD]` → **enthusiasm; excitement** ✓
+  - Die Begeisterung über die technischen Neuheiten war groß. `[AD]`
+- **die Begeisterung für + Akk.** — Nomen; nur Singular `[V1]` → **enthusiasm for** ✓
+- **der/die Begleiter/in** — Nomen; Pl.: -/-nen `[AS]` → **companion; escort; accompanying person** ✓
+- **die Begleitung** — Nomen; Pl.: die Begleitungen `[SI]` → **accompaniment; company; escort** ✓
+- **begreifen** — Verb; Präteritum: begriff; Perfekt: hat begriffen `[AS]` → **to understand; to grasp; to comprehend** ✓
+- **begrenzen** `[AD, SI]` → **to limit; to restrict; to border** ✓
+  - Vermutlich gibt es eine begrenzte Anzahl angeborener Basisemotionen. `[AD]`
+  - Die schöne Wiese wird von einem Wald begrenzt. `[AD]`
+- **begrenzt sein** `[SI]` → **to be limited; to be restricted** ✓
+- **der Begriff** — Nomen; Pl.: die Begriffe `[AD, V2]` → **term; concept; notion** ✓
+  - Der Begriff „Globalisierung“ wird seit den 1960er-Jahren gebraucht. `[AD]`
+- **begründen** `[AS]` → **to justify; to give reasons for; to found; to establish** ✓
+- **die Begrüßung** — Nomen; Pl.: die Begrüßungen `[V2]` → **greeting; welcome** ✓
+- **behandeln** `[V2]` → **to treat (patient); to handle; to deal with (a topic)** ✓
+- **die Behandlung** — Nomen; Pl.: die Behandlungen `[SI]` → **treatment; handling** ✓
+- **die Behandlungsmöglichkeit** — Nomen; Pl.: die Behandlungsmöglichkeiten `[AS]` → **treatment option** ·
+- **behaupten** `[AD, AS]` → **to claim; to assert; to maintain** ✓
+  - Der Vermieter hat behauptet, er würde das ganze Haus renovieren. `[AD]`
+- **beherrschen** `[AD, V1, SI, AS]` → **to master; to command (a language); to dominate; to control oneself (sich beherrschen)** ✓
+  - Er beherrscht die Sprache auf muttersprachlichem Niveau. `[AD]`
+  - Er musste sich beherrschen, um in der Situation nicht zu lachen. `[AD]`
+  - Der Schauspieler beherrscht die Bühne und zieht das Publikum in seinen Bann. `[AD]`
+  - eine Sprache fließend beherrschen `[AS]`
+- **behindern** `[AD]` → **to hinder; to obstruct; to impede** ✓
+  - Die Rückstrahlung der Energie in die Atmosphäre wird behindert. `[AD]`
+- **die Behindertenwerkstatt** — Nomen; Pl.: die Behindertenwerkstätten `[SI]` → **sheltered workshop (for people with disabilities)** ✓
+- **die Behinderung** — Nomen; Pl.: die Behinderungen `[V2, AS]` → **disability; handicap; obstruction; hindrance** ✓
+- **bei + Dat.** — Präp., konditional `[V1]` → **at; with; near; in case of (conditional: if); during** ✓
+- **bei|bringen** — Verb; trennbar; Präsens: bringt bei; Präteritum: brachte bei; Perfekt: hat beigebracht `[V1, AS]` → **to teach (a skill); to impart; to tell gently (bad news)** ✓
+- **beide Augen zudrücken** `[SI]` → **to turn a blind eye; to let something slide** ✓
+  - Check: Reviewed (changed): Idiom is well known; removed doubt marker.
+- **bei|fügen** — Verb; trennbar `[AD, SI]` → **to enclose; to attach** ✓
+  - Dem Text ist eine Grafik beigefügt. `[AD]`
+- **beigefügt sein** `[V2]` → **enclosed; attached** ✓
+- **die Beihilfe zu + Dat.** — Nomen; Pl.: die Beihilfen `[V2]` → **aiding and abetting; complicity in; subsidy (allowance)** ✓
+- **die Beilage** — Nomen; Pl.: die Beilagen `[AD]` → **side dish; supplement; insert (in a newspaper)** ✓
+  - Die Kohlrabiknolle wird zu einer Beilage verarbeitet. `[AD]`
+- **beiläufig** `[SI]` → **casual; offhand; in passing** ✓
+- **das Bein** — Nomen; Pl.: die Beine `[AS]` → **leg; (on one's own feet: to be independent)** ✓
+  - auf eigenen Beinen stehen `[AS]`
+- **beiseite|schieben** — Verb; trennbar `[AD]` → **to push aside; to brush aside; to set aside** ✓
+  - Er schob ihn beiseite und ging durch die Tür an ihm vorbei. `[AD]`
+  - Er schob seine Zweifel beiseite und sagte Ja. `[AD]`
+- **beispielsweise** `[AD, V2]` → **for example; for instance; e.g.** ✓
+  - Gegen Kälte hilft beispielsweise eine Jacke oder eine Heizung. `[AD]`
+- **der Beitrag** — Nomen; Pl.: die Beiträge `[AD, V1, AS]` → **contribution; fee; article (post)** ✓
+  - Der Beitrag pro Person beträgt 5 €. `[AD]`
+  - einen Beitrag leisten `[AS]`
+- **bei|tragen zu + Dat.** — Verb; trennbar; Vokalwechsel a→ä; Präsens: trägt bei; Präteritum: trug bei; Perfekt: hat beigetragen `[AD, V1, AS]` → **to contribute to; to help bring about** ✓
+  - Zum Buffet soll jeder etwas beitragen. `[AD]`
+  - Mit seiner Arbeit hat er maßgeblich zum Erfolg beigetragen. `[AD]`
+- **bei|treten** — Verb; trennbar; Präteritum: trat bei; Perfekt: ist beigetreten `[AS]` → **to join (an organisation); to accede to** ✓
+  - einer Organisation beitreten `[AS]`
+- **bekannt für + Akk.** `[V2]` → **known for; famous for** ✓
+- **bekannt machen** `[AD]` → **to make known; to publicize; to promote** ✓
+  - Die Firma möchte ihre neue Marke auch im Ausland bekannt machen. `[AD]`
+- **bekannt sein für** `[SI]` → **to be known for** ✓
+- **die Bekanntmachung** — Nomen; Pl.: die Bekanntmachungen `[AS]` → **announcement; notice; proclamation** ✓
+- **die Bekanntschaft** — Nomen; Pl.: die Bekanntschaften `[AS]` → **acquaintance; acquaintanceship** ✓
+- **die Bekleidung** — Nomen; Pl.: die Bekleidungen `[AS]` → **clothing; clothes; apparel** ✓
+- **beladen** — Verb; Präteritum: belud; Perfekt: hat beladen `[AS]` → **to load; to burden (as adj: laden)** ✓
+- **belastbar** `[V2, SI]` → **resilient; able to take stress; durable (load-bearing)** ✓
+- **belasten** `[AD, V1]` → **to burden; to put a strain on; to pollute; to incriminate; to debit** ✓
+  - Ressourcenverschwendung belastet die Umwelt extrem. `[AD]`
+- **die Belastung** — Nomen; Pl.: die Belastungen `[AS]` → **burden; strain; stress; load** ✓
+- **sich belaufen auf + Akk.** — Verb; reflexiv; Vokalwechsel a→ä `[AD]` → **to amount to; to come to; to total** ✓
+  - Die Zahl der Auszubildenden belief sich im Jahr 2015 auf 364 000. `[AD]`
+- **der Beleg** — Nomen; Pl.: die Belege `[AS]` → **receipt; proof; evidence; reference** ✓
+- **belegen** `[V2]` → **to prove; to document; to occupy; to reserve; to enrol in (a course)** ✓
+- **die Beleidigung** — Nomen; Pl.: die Beleidigungen `[V2]` → **insult** ✓
+- **beleuchten** `[AS]` → **to illuminate; to light up; to examine (a topic)** ✓
+  - eine Frage von allen Seiten beleuchten `[AS]`
+- **beleuchtet** `[V1]` → **lit; illuminated** ✓
+- **beliebt sein bei** `[SI]` → **to be popular with** ✓
+- **die Beliebtheitsskala** — Nomen; Pl.: die Beliebtheitsskalaen `[SI]` → **popularity scale** ·
+- **belüften** `[AD]` → **to ventilate; to air** ✓
+  - Beim Renovieren sollte man regelmäßig die Räume belüften, um frische Luft hereinzulassen. `[AD]`
+- **bemerkenswert** `[V2, SI, AS]` → **remarkable; noteworthy; notable** ✓
+- **bemessen** `[AD]` → **to measure out; to dimension; to allot** ✓
+  - Die Portion Nudeln war für ein Kind zu groß bemessen. `[AD]`
+- **sich bemühen um + Akk.** — Verb; reflexiv `[AS]` → **to try hard to get; to strive for; to take trouble over** ✓
+- **benachrichtigen** `[AS]` → **to notify; to inform** ✓
+- **benachteiligt gegenüber + Dat.** `[AS]` → **disadvantaged compared to** ✓
+- **benachteiligt** `[V2]` → **disadvantaged; at a disadvantage** ✓
+- **das Benehmen** — Nomen; nur Singular `[AS]` → **behaviour; conduct** ✓
+- **sich benehmen** — Verb; reflexiv; Präteritum: benahm sich; Perfekt: hat sich benommen `[AS]` → **to behave** ✓
+- **beneiden** `[V2]` → **to envy** ✓
+- **benennen** — Verb; Präteritum: benannte; Perfekt: hat benannt `[AD, AS]` → **to name; to designate; to nominate** ✓
+  - Die Röntgenstrahlen wurden nach dem bekannten Physiker Wilhelm Conrad Röntgen benannt. `[AD]`
+- **benutzbar** `[V1]` → **usable; serviceable** ✓
+- **benutzen** `[SI]` → **to use; to utilize** ✓
+- **das Benutzerkonto** — Nomen; Pl.: die Benutzerkontokonten `[AS]` → **user account** ✓
+- **der Benzinmotor** — Nomen; Pl.: die Benzinmotoren `[AS]` → **petrol engine; gasoline engine** ✓
+- **die Bequemlichkeit** — Nomen; Pl.: die Bequemlichkeiten `[AS]` → **convenience; comfort; laziness** ✓
+- **der/der/die Berater** — Nomen; Pl.: die Berater `[V1, AS]` → **advisor; consultant; counsellor** ✓
+- **die Beratungsagentur** — Nomen; Pl.: die Beratungsagenturen `[AS]` → **consulting agency; advisory agency** ·
+- **berechnen** `[AD]` → **to calculate; to charge; to bill** ✓
+  - Die Preise für Waren aus dem Ausland werden neu berechnet. `[AD]`
+- **berechtigt sein** `[AD, SI]` → **entitled; authorised; justified** ✓
+  - Zur Nutzung von Bildern aus dem Internet ist man oft nur mit Genehmigung berechtigt. `[AD]`
+- **der Bereich** — Nomen; Pl.: die Bereiche `[SI]` → **area; field; sector; range** ✓
+- **bereichern** `[AD]` → **to enrich; to enhance** ✓
+  - Die lokalen Supermärkte werden durch Produkte aus dem Ausland bereichert. `[AD]`
+- **die Bereicherung** — Nomen; Pl.: die Bereicherungen `[SI]` → **enrichment; asset; addition** ·
+- **der Bereichsleiter** — Nomen; Pl.: die Bereichsleiter `[SI]` → **division head; department manager; area manager** ✓
+- **bereisen** `[AD]` → **to travel (through) a country; to tour** ✓
+  - Wir haben 15 Länder und drei Kontinente bereist. `[AD]`
+- **bereit für + Akk.** `[V1]` → **ready for; prepared for** ✓
+- **bereiten** `[AS]` → **to cause; to give (joy, trouble); to prepare** ✓
+  - Das Buch hat mir viel Freude bereitet. `[AS]`
+- **die Bereitschaft zu + Dat.** — Nomen; kein Plural `[AD, AS]` → **willingness to; readiness for; standby duty** ✓
+  - Die Firma erwartet von ihren Mitarbeitern und Mitarbeiterinnen die Bereitschaft zur Wochenendarbeit. `[AD]`
+- **bereuen** `[AD, V1, AS]` → **to regret; to be sorry for** ✓
+  - Er bereut, ihr nicht die Wahrheit gesagt zu haben. `[AD]`
+- **bergauf gehen** — Verb; Präsens: geht bergauf; Präteritum: ging bergauf; Perfekt: ist bergauf gegangen `[V2]` → **to go uphill; to improve (things are looking up)** ✓
+- **berücksichtigen** `[AD, V2, AS]` → **to take into account; to consider** ✓
+  - Bei der Entscheidung sind viele Argumente zu berücksichtigen. `[AD]`
+- **der/die Berufsanfänger/in** — Nomen; Pl.: -/-nen `[AS]` → **person starting their career; career starter** ✓
+- **die Berufsausbildung** — Nomen; Pl.: die Berufsausbildungen `[AS]` → **vocational training; apprenticeship** ✓
+- **der Berufsbereich** — Nomen; Pl.: die Berufsbereiche `[AS]` → **occupational field; professional area** ✓
+- **der Berufseinstieg** — Nomen; Pl.: die Berufseinstiege `[V1]` → **career entry; start of working life** ·
+- **die Berufsentscheidung** — Nomen; Pl.: die Berufsentscheidungen `[AS]` → **career decision** ·
+- **die Berufserfahrung** — Nomen; Pl.: die Berufserfahrungen `[AS]` → **professional experience; work experience** ✓
+- **das Berufsfeld** — Nomen; Pl.: die Berufsfelder `[V2]` → **occupational field; career field** ✓
+- **die Berufsorientierung** — Nomen `[SI]` → **career orientation** ✓
+- **die Berufsorientierungsmesse** — Nomen; Pl.: die Berufsorientierungsmessen `[SI]` → **career orientation fair** ·
+- **die Berufsschule** — Nomen; Pl.: die Berufsschulen `[AS]` → **vocational school; trade school** ✓
+- **berufstätig** `[AD]` → **employed; working; in employment** ✓
+  - Er ist jetzt Rentner und nicht länger berufstätig. `[AD]`
+- **die Berufswahl** — Nomen; kein Plural `[AD]` → **career choice; choice of profession** ·
+  - Freiheit bei der Berufswahl bedeutet, dass man seinen Beruf frei wählen darf. `[AD]`
+- **die Berufswelt** — Nomen; nur Singular `[AS]` → **working world; professional world** ·
+- **der Berufswunsch** — Nomen; Pl.: die Berufswünsche `[AS]` → **desired career; career aspiration** ·
+- **beruhigend** `[V2, AS]` → **calming; soothing; reassuring** ✓
+- **berühmt sein für** `[SI]` → **to be famous for** ✓
+- **berühren** `[SI, AS]` → **to touch; to move (emotionally); to affect; to mention** ✓
+- **besagen** `[AS]` → **to state; to say; to mean; to indicate** ✓
+  - Eine Studie besagt, dass … `[AS]`
+- **die Besatzungszone** — Nomen; Pl.: die Besatzungszonen `[AS]` → **occupation zone** ✓
+- **beschädigen** `[AS]` → **to damage** ✓
+- **sich beschäftigen mit + Dat.** — Verb; reflexiv `[AS]` → **to occupy oneself with; to deal with; to employ (sb); to preoccupy** ✓
+  - Die meisten Menschen beschäftigen sich gern mit anspruchsvollen Aufgaben. `[AS]`
+  - Sie beschäftigt 100 Angestellte. `[AS]`
+  - Der Prozess beschäftigt die ganze Nation. `[AS]`
+- **der/die/die/der/der/die Beschäftigte** — Nomen; Pl.: die Beschäftigten `[V2, SI, AS]` → **employee; person in employment** ✓
+- **der Bescheid** — Nomen; Pl.: die Bescheide `[AS]` → **notice; information (Bescheid sagen: to let know); official decision** ✓
+  - Bescheid sagen `[AS]`
+- **Bescheid wissen** — Verb; Präsens: weiß; Präteritum: wusste; Perfekt: hat gewusst `[V2]` → **to know about; to be informed; to know the score** ✓
+- **beschleunigen** `[AD]` → **to accelerate; to speed up** ✓
+  - Das Internet hat den Austausch von Daten erheblich beschleunigt. `[AD]`
+- **sich beschränken auf + Akk.** — Verb; reflexiv `[SI, AS]` → **to limit oneself to; to restrict oneself to** ✓
+  - zeitlich beschränkt `[AS]`
+- **beschreiten** `[V2]` → **to tread (a path); to take (a route); to embark on** ✓
+- **beschriften** `[AS]` → **to label; to inscribe; to caption** ✓
+- **die Beschwerde** — Nomen; Pl.: die Beschwerden `[SI]` → **complaint; (pl.) ailments; discomfort** ✓
+- **der Beschwerdebrief** — Nomen; Pl.: die Beschwerdebriefe `[AS]` → **letter of complaint** ✓
+- **beschweren** `[AS]` → **to weigh down; to burden (sich beschweren: to complain)** ✓
+  - Wenn du den Tisch zu sehr beschwerst, bricht er zusammen. `[AS]`
+- **beseelt von + Dat.** `[AS]` → **inspired by; animated by** ✓
+- **sich besehen** — Verb; reflexiv; Präteritum: besah sich; Perfekt: hat sich besehen `[AS]` → **to look at; to inspect; to examine (oneself)** ✓
+- **der Besen** — Nomen; Pl.: die Besen `[SI]` → **broom** ✓
+- **besetzen** `[AS]` → **to occupy; to fill (a position); to cast; to squat (a house)** ✓
+  - ein Haus besetzen `[AS]`
+- **besetzt ↔ unbesetzt** `[AD]` → **occupied; taken; filled (opposite: unoccupied; vacant)** ✓
+  - Trotz zahlreicher Bewerbungen konnte die Stelle nicht besetzt werden. `[AD]`
+- **besiegen** `[V1]` → **to defeat; to beat; to overcome** ✓
+- **der Besitz** — Nomen; Pl.: die Besitze `[V1]` → **possession; property; estate** ✓
+- **besitzen** `[AD]` → **to own; to possess; to have** ✓
+  - Früher habe ich eine Wohnung gemietet, aber heute besitze ich selbst ein Haus. `[AD]`
+- **der/die Besitzer/in** — Nomen; Pl.: -/-nen `[AS]` → **owner; proprietor** ✓
+- **besorgt um + Akk.** `[AS]` → **worried about; concerned about** ✓
+- **die Besprechung** — Nomen; Pl.: die Besprechungen `[SI, AS]` → **meeting; discussion; review (of a book)** ✓
+  - die Besprechung mit dem Chef `[AS]`
+  - die Besprechung eines Buchs `[AS]`
+- **der Besprechungstermin** — Nomen; Pl.: die Besprechungstermine `[AS]` → **meeting appointment; appointment for a meeting** ·
+- **Bestand haben** `[AD]` → **to last; to endure; to remain valid** ✓
+  - Der Rekord hatte drei Jahre Bestand, dann lief jemand die 100 Meter noch schneller. `[AD]`
+- **beständig** `[V1]` → **stable; constant; lasting; steady** ✓
+- **der Bestandteil** — Nomen; Pl.: die Bestandteile `[AD, SI, AS]` → **component; constituent; part; ingredient** ✓
+  - E-Mail-Adresse, Betreff, Anrede und Gruß sind wichtige Bestandteile einer E-Mail. `[AD]`
+- **bestätigen** `[AD]` → **to confirm; to approve; to acknowledge** ✓
+  - Das Experiment bestätigte seine Vermutung. `[AD]`
+  - Der Vorgesetzte muss die Urlaubsanfrage der Mitarbeiterin bestätigen. `[AD]`
+- **bestäuben** `[AD]` → **to pollinate** ✓
+  - Bienen sind wichtig, weil sie viele Nutzpflanzen bestäuben. `[AD]`
+- **bestechend** `[AS]` → **captivating; convincing; striking** ✓
+  - Die Idee ist bestechend einfach. `[AS]`
+- **bestehen** — Verb; Präteritum: bestand; Perfekt: hat bestanden `[AS]` → **to exist; to pass (an exam); to survive** ✓
+  - eine Prüfung bestehen `[AS]`
+- **bestehen aus + Dat.** — Verb; Präteritum: bestand aus; Perfekt: hat aus bestanden `[SI]` → **to consist of** ✓
+- **bestehen bleiben** — Verb; Präteritum: blieb; Perfekt: ist geblieben `[SI]` → **to remain; to continue to exist** ✓
+- **bestehen in + Dat.** `[V1]` → **to consist in; to lie in** ✓
+- **bestehend** `[V2]` → **existing; current** ✓
+- **besteigen** — Verb; Präteritum: bestieg; Perfekt: hat bestiegen `[AS]` → **to climb; to mount; to ascend; to board** ✓
+  - den Thron besteigen `[AS]`
+- **das Bestellformular** — Nomen; Pl.: die Bestellformulare `[AS]` → **order form** ✓
+- **die Bestellung** — Nomen; Pl.: die Bestellungen `[AS]` → **order; ordering; reservation** ✓
+- **der Bestellvorgang** — Nomen; Pl.: die Bestellvorgänge `[AS]` → **ordering process; order procedure** ·
+- **bestimmen** `[V1, AS]` → **to determine; to decide; to define; to set; to be in charge of** ✓
+- **bestmöglich** `[AS]` → **best possible; the best possible** ✓
+- **bestreiten** — Verb; Präsens: bestreitet; Präteritum: bestritt; Perfekt: hat bestritten `[V2]` → **to dispute; to deny; to finance; to bear (costs)** ✓
+- **die Bestseller-Liste** — Nomen; Pl.: die Bestseller-Listen `[AS]` → **bestseller list** ·
+- **die Besucherzelle** — Nomen; Pl.: die Besucherzellen `[AS]` → **visiting booth; visitor cell** ·
+- **betätigen** `[AD]` → **to operate; to activate; to engage (in); to be active** ✓
+  - Ein Smartphone ermöglicht es den Nutzern und Nutzerinnen, sich im weltweiten Netz interaktiv zu betätigen. `[AD]`
+- **die/der Beteiligte** — Nomen; Pl.: die Beteiligteen `[SI]` → **participant; person involved; party concerned** ✓
+- **die Beteiligung an + Dat.** — Nomen; Pl.: die Beteiligungen `[AS]` → **participation in; involvement in; stake in** ✓
+- **betonen** `[V2, AS]` → **to emphasize; to stress; to accentuate** ✓
+- **die Betonung** — Nomen; Pl.: die Betonungen `[AS]` → **emphasis; stress (in speech)** ✓
+- **Betracht** — nur Singular `[AS]` → **consideration (in Betracht kommen: to be considered; to come into question)** ✓
+  - ohne Artikel `[AS]`
+  - in Betracht kommen `[AS]`
+- **betrachten** `[AD]` → **to look at; to consider; to regard as; to view** ✓
+  - Dieses Thema kann man von vielen Seiten betrachten. `[AD]`
+  - Die Kunstwerke im Museum sind wirklich sehenswert und sollten genauer betrachtet werden. `[AD]`
+  - Sie betrachtete die Prüfung als Herausforderung. `[AD]`
+- **der/die Betrachter/in** — Nomen; Pl.: -/-nen `[AS]` → **viewer; observer; beholder** ✓
+- **betragen** — Verb; Vokalwechsel a→ä `[AD]` → **to amount to; to come to; to total** ✓
+  - Der Anteil der Frauen beträgt 50 Prozent in unserer Firma. `[AD]`
+- **betreffen** — Verb; Vokalwechsel e→i; Präteritum: betraf; Perfekt: hat betroffen `[AD, AS]` → **to concern; to affect (to be about)** ✓
+  - Die neue Vorschrift betrifft alle Mitarbeitenden im Homeoffice. `[AD]`
+- **die Betreffzeile** — Nomen; Pl.: die Betreffzeilen `[AS]` → **subject line (of an email)** ✓
+- **betreiben** — Verb; Präsens: betreibt; Präteritum: betrieb; Perfekt: hat betrieben `[AD, V1, AS]` → **to run (a business); to operate; to pursue (a hobby, study)** ✓
+  - Er betreibt ein kleines Café in Neustadt. `[AD]`
+  - einen Blog betreiben `[AS]`
+- **der/die Betreiber/in** — Nomen; Pl.: die Betreiber `[AD, SI, AS]` → **operator; proprietor; provider** ✓
+  - Der Netzbetreiber stellt das Mobilfunknetz und den Internet zugang bereit. `[AD]`
+  - Die Betreiberin des Pflegeheims sorgt für eine angemessene Betreuung der Bewohner und Bewohnerinnen. `[AD]`
+- **betreten** — Verb; Präteritum: betrat; Perfekt: hat betreten `[AS]` → **to enter; to step onto (set foot in)** ✓
+- **betreuen** `[AS]` → **to look after; to care for; to supervise; to mentor** ✓
+- **die Betreuung** — Nomen; nur Singular `[SI, AS]` → **care; supervision; childcare** ✓
+- **der Betrieb** — Nomen; Pl.: die Betriebe `[AD, V2, SI]` → **company; business; operation; traffic; activity (in Betrieb sein: to be in operation)** ✓
+  - Viele Betriebe leiden unter der Wirtschaftskrise und verzeichnen Umsatzrückgänge. `[AD]`
+  - in Betrieb sein `[SI]`
+- **die Betriebswirtschaft** — Nomen; Pl.: die Betriebswirtschaften `[AS]` → **business administration; business management** ✓
+- **betriebswirtschaftlich** `[AD]` → **business-related; economically; from a business viewpoint** ✓
+  - Das Projekt ergab betriebswirtschaftlich keinen Sinn, denn man konnte damit kein Geld verdienen. `[AD]`
+- **betroffen** `[V2, AS]` → **affected; shocked; concerned; moved** ✓
+- **der/der/die Betroffene** — Nomen; Pl.: die Betroffenen `[V2, AS]` → **affected person; person concerned** ✓
+- **der Betrug** — Nomen; CH Pl.: Betrüge `[V2]` → **fraud; deception; swindle** ✓
+- **der Bettflüchter** — Nomen; Pl.: die Bettflüchter `[AS]` → **early riser (person who cannot stay in bed)** ✓
+  - Check: Reviewed (changed): Removed doubt marker; word means someone who wakes early and gets up.
+- **das Bettzeug** — Nomen; Pl.: die Bettzeuge `[AS]` → **bedding; bed linen** ✓
+- **beurteilen** `[AD, SI]` → **to judge; to assess; to evaluate** ✓
+  - Jeder muss selbst beurteilen, ob ein Smarthome für ihn sinnvoll ist. `[AD]`
+- **das Bevölkerungswachstum** — Nomen; nur Singular `[AS]` → **population growth** ✓
+- **bevorzugen** `[AD]` → **to prefer; to favour; to give preference to** ✓
+  - Die digitale Kommunikation wird in der Arbeitswelt heute bevorzugt, weil ein Brief oft zu lange dauert. `[AD]`
+- **bewachen** `[AS]` → **to guard; to watch over** ✓
+- **die Bewachung** — Nomen; Pl.: die Bewachungen `[AS]` → **guarding; guard; surveillance** ✓
+  - unter strenger Bewachung stehen `[AS]`
+- **bewahren** `[V2]` → **to preserve; to protect; to keep** ✓
+- **sich bewähren** — Verb; reflexiv `[SI]` → **to prove oneself; to prove its worth** ✓
+- **bewältigen** `[AS]` → **to cope with; to manage; to overcome** ✓
+- **bewässern** `[SI]` → **to water; to irrigate** ✓
+- **der Beweggrund** — Nomen; Pl.: die Beweggründe `[SI]` → **motive; reason** ✓
+- **die Beweglichkeit** — Nomen; nur Singular `[SI]` → **mobility; flexibility; agility** ✓
+- **die Bewegungsstörung** — Nomen; Pl.: die Bewegungsstörungen `[AS]` → **movement disorder** ✓
+- **der/die Bewerber/in** — Nomen; Pl.: -/-nen `[AS]` → **applicant; candidate** ✓
+- **der Bewerbungsbrief** — Nomen; Pl.: die Bewerbungsbriefe `[AS]` → **application letter** ·
+- **das Bewerbungsschreiben** — Nomen; Pl.: die Bewerbungsschreiben `[AS]` → **application letter; cover letter** ·
+- **der/die Bewerbungstrainer/in** — Nomen; Pl.: -/-nen `[AS]` → **job application coach** ·
+- **die Bewerbungsunterlagen** — Nomen; nur Plural `[V2]` → **application documents** ✓
+- **bewerten** `[AD, V1, SI]` → **to evaluate; to rate; to grade** ✓
+  - Sein Projekt wurde gut bewertet und die Lehrerin war zufrieden mit ihm. `[AD]`
+- **die Bewertung** — Nomen; Pl.: die Bewertungen `[V1, AS]` → **evaluation; assessment; review; rating** ✓
+- **bewirken** `[AS]` → **to bring about; to cause; to effect** ✓
+- **der/die Bewunderer/Bewunderin** — Nomen; Pl.: -/-nen `[AS]` → **admirer** ✓
+- **bewundern** `[AD]` → **to admire** ✓
+  - Die Professorin wurde wegen ihres großen Fachwissens von vielen Studierenden bewundert. `[AD]`
+- **bewundernswert** `[V2]` → **admirable; remarkable** ✓
+- **bewusst** `[V1, SI, AS]` → **conscious; aware; deliberate** ✓
+  - sich einer Sache bewusst sein `[AS]`
+  - der bewusste Umgang mit etw. `[AS]`
+  - sich etw. bewusst machen `[AS]`
+- **bewusst machen** `[V2]` → **to make aware of; to make conscious** ✓
+- **bewusst ↔ unbewusst** `[AD]` → **conscious; deliberate (opposite: unconscious); aware** ✓
+  - Der Politiker traf seine Entscheidungen stets bewusst und bedacht. `[AD]`
+  - Die Firma legt großen Wert darauf, umweltbewusst zu handeln. `[AD]`
+  - Bezug nehmen auf + A Die Chefin nahm in ihrer E-Mail Bezug auf meine Anmerkungen von letzter Woche. `[AD]`
+- **das Bewusstsein für + Akk.** — Nomen `[V1]` → **awareness of** ✓
+- **bezeichnen** `[AD, SI]` → **to describe; to designate; to call** ✓
+  - Der Begriff Handelsweg bezeichnet den Weg eines Produktes vom Hersteller bis zu den Kunden oder Kundinnen. `[AD]`
+- **bezeichnen als** `[SI]` → **to describe as; to call; to label as** ✓
+- **sich beziehen auf + Akk.** — Verb; reflexiv `[AD]` → **to refer to; to relate to** ✓
+  - Der Kommentar bezog sich auf einen Artikel in einer Tageszeitung. `[AD]`
+- **die Beziehung** — Nomen; Pl.: die Beziehungen `[SI]` → **relationship; relation; connection** ✓
+  - eine Beziehung haben `[SI]`
+- **der Bezug** — Nomen; Pl.: die Bezüge `[SI, AS]` → **reference; relation; cover (of furniture); (pl.) earnings** ✓
+  - Bezug nehmen auf (+ Akk.) `[SI]`
+  - einen Bezug haben zu `[AS]`
+- **Bezug nehmen auf** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]` → **to refer to; to make reference to** ✓
+- **bezweifeln** `[AD, V2]` → **to doubt; to question** ✓
+  - Sie bezweifelt, dass das Bargeld in Deutschland in den nächsten Jahren abgeschafft wird. `[AD]`
+- **der/die Bibliothekar/in** — Nomen; Pl.: die Bibliothekare/nen `[AS]` → **librarian** ✓
+- **bieder** `[V1]` → **conventional; staid; plain (slightly derogatory)** ✓
+- **bikulturell** `[SI]` → **bicultural** ·
+- **der Bildband** — Nomen; Pl.: die Bildbände `[V2, SI]` → **picture book; illustrated book** ·
+- **bilderreich** `[SI]` → **richly illustrated; full of imagery** ✓
+- **der Bildungsabschluss** — Nomen; Pl.: die Bildungsabschlüsse `[AS]` → **educational qualification** ·
+- **die Bildungschance** — Nomen; Pl.: die Bildungschancen `[AS]` → **educational opportunity** ✓
+- **der Bildungserfolg** — Nomen; Pl.: die Bildungserfolge `[AS]` → **educational success** ·
+- **die Bildungserwartung** — Nomen; Pl.: die Bildungserwartungen `[AS]` → **educational expectation; expected level of education** ·
+- **das Bildungswerk** — Nomen; Pl.: die Bildungswerke `[SI]` → **educational institution; adult education centre** ·
+- **bilingual** `[AS]` → **bilingual** ✓
+- **das Billiglohnland** — Nomen; Pl.: die Billiglohnländer `[AS]` → **low-wage country** ✓
+- **binnen** — temporal `[V1]` → **within (a period of time)** ✓
+- **die Biobaumwolltasche** — Nomen; Pl.: die Biobaumwolltasche `[AS]` → **organic cotton tote bag** ·
+- **die Biografie** — Nomen; Pl.: die Biografien `[V2]` → **biography** ✓
+- **bis 500 n. Chr.** `[AD]` → **until 500 AD** ✓
+- **bis dahin** `[V2]` → **until then; by then** ✓
+- **bisherig** `[AS]` → **previous; up to now; existing** ✓
+- **bislang** `[V2]` → **so far; until now; up to now** ✓
+- **bitter** `[V2]` → **bitter; harsh; painful** ✓
+- **sich blamieren vor + Dat.** — Verb; reflexiv `[AS]` → **to embarrass oneself in front of; to make a fool of oneself before** ✓
+- **der Blaumann** — Nomen; Pl.: die Blaumänner `[AS]` → **blue overalls; workman's overalls** ✓
+- **das Blei** — Nomen; Pl.: die Bleie `[AS]` → **lead (metal)** ✓
+- **bleiben** — Verb; Präteritum: blieb; Perfekt: ist geblieben `[AS]` → **to stay; to remain; to be left** ✓
+  - auf der Strecke bleiben `[AS]`
+- **der Blick** — Nomen; Pl.: die Blicke `[V1]` → **look; glance; view** ✓
+- **sich blicken lassen** — Verb; reflexiv; Präteritum: ließ; Perfekt: hat gelassen `[SI]` → **to show one's face; to put in an appearance (colloquial)** ✓
+- **blinken** `[AD]` → **to flash; to blink; to indicate (car)** ✓
+  - Die LED-Lampe blinkte rot und signalisierte, dass die Batterien leer waren. `[AD]`
+- **blitzen** `[AS]` → **to flash (lightning); to sparkle; to speed (colloquial)** ✓
+- **blockieren** — Verb `[SI]` → **to block; to obstruct; to lock up (wheels)** ✓
+- **der Blog** — Nomen; Pl.: die Blogs `[AS]` → **blog** ✓
+- **der/die Blogger/in** — Nomen; Pl.: -/-nen `[AS]` → **blogger** ✓
+- **bloß|stellen** — Verb; trennbar `[AD]` → **to expose; to show up; to embarrass** ✓
+  - Niemand wollte ihn bloßstellen, also sprach ihn niemand auf die offene Hose an. `[AD]`
+- **der Blumenstrauß** — Nomen; Pl.: die Blumensträuße `[SI]` → **bouquet of flowers** ✓
+- **der Blutdruck** — Nomen; nur Singular `[AS]` → **blood pressure** ✓
+- **der Bluthochdruck** — Nomen; nur Singular `[SI, AS]` → **high blood pressure; hypertension** ✓
+- **der Blutwert** — Nomen; Pl.: die Blutwerte `[AS]` → **blood value; blood test result** ·
+- **der Blutzucker** — Nomen; nur Singular `[V1, AS]` → **blood sugar** ✓
+- **der Blutzuckerspiegel** — Nomen; Pl.: die Blutzuckerspiegel `[AS]` → **blood sugar level** ✓
+- **die Bohrmaschine** — Nomen; Pl.: die Bohrmaschinen `[V1]` → **drill; power drill** ✓
+- **die Bombe** — Nomen; Pl.: die Bomben `[AS]` → **bomb** ✓
+- **boomen** `[V2]` → **to boom; to flourish** ✓
+- **die Börse** — Nomen; Pl.: die Börsen `[V2]` → **stock exchange** ✓
+- **die Botschaft** — Nomen; Pl.: die Botschaften `[V2]` → **embassy; message** ✓
+- **boykottieren** — Verb `[AD]` → **to boycott** ✓
+  - Die Schüler und Schülerinnen boykottierten die Schule, um auf den Klimawandel aufmerksam zu machen. `[AD]`
+- **die Branche** — Nomen; Pl.: die Branchen `[AD, V2, SI, AS]` → **industry; sector; line of business** ✓
+  - Die Textilbranche verzeichnete steigende Umsatzzahlen. `[AD]`
+- **der Branchenverband** — Nomen; Pl.: die Branchenverbände `[AS]` → **industry association; trade association** ✓
+- **breit** `[AS]` → **wide; broad** ✓
+  - ein breites Lächeln `[AS]`
+- **die Bremse** — Nomen; Pl.: die Bremsen `[AD]` → **brake (also: horsefly)** ✓
+  - Er hatte einen Unfall, weil die Bremsen seines Autos kaputt waren. `[AD]`
+- **bremsen** `[AD]` → **to brake** ✓
+  - Ich konnte (den Wagen) gerade noch vor der roten Ampel bremsen. `[AD]`
+- **das Brettspiel** — Nomen; Pl.: die Brettspiele `[V2]` → **board game** ✓
+- **brillieren mit + Dat.** — Verb `[AS]` → **to shine with; to excel at** ✓
+- **bringen** — Verb; Präteritum: brachte; Perfekt: hat gebracht `[AS]` → **to bring; to take; to cause** ✓
+  - jmd. auf den richtigen Weg bringen `[AS]`
+  - jmd. aus dem Konzept bringen `[AS]`
+- **der Browser** — Nomen; Pl.: die Browser `[AD, AS]` → **browser** ✓
+  - In den meisten Browsern kann man die Fenster auch im anonymen Modus öffnen. `[AD]`
+- **das Brückenjahr** — Nomen; Pl.: die Brückenjahre `[SI]` → **bridging year (between two phases, e.g. kindergarten and school)** ✓
+  - Check: Reviewed (changed): 'Gap year' is imprecise; DWDS: year bridging two educational/life stages.
+- **der Brustkorb** — Nomen; Pl.: die Brustkörbe `[AS]` → **chest; thorax; rib cage** ✓
+- **brutal** `[V2]` → **brutal; violent; harsh** ✓
+- **die Brutalität** — Nomen; Pl.: die Brutalitäten `[V2]` → **brutality; cruelty** ✓
+- **der Bub** — Nomen; Pl.: die Buben; österreichisch `[SI]` → **boy (Austrian/southern German)** ✓
+- **die Buchbesprechung** — Nomen; Pl.: die Buchbesprechungen `[AS]` → **book review** ·
+- **der Buchdruck** — Nomen; Pl.: die Buchdrucke `[AS]` → **book printing; letterpress** ✓
+- **die Buchhändlerin** — Nomen; Pl.: die Buchhändlerinnen `[SI]` → **bookseller (female)** ✓
+- **die Büchse** — Nomen; Pl.: die Büchseen `[SI]` → **can; tin (also: rifle, colloquial)** ✓
+- **die Buchseite** — Nomen; Pl.: die Buchseiten `[AS]` → **book page** ·
+- **das Budget** — Nomen; Pl.: die Budgets `[AS]` → **budget** ✓
+- **budgetverantwortlich** `[AS]` → **responsible for the budget** ·
+- **das Bügeleisen** — Nomen; Pl.: die Bügeleisen `[V1]` → **iron (for clothes)** ✓
+- **bügeln** `[V2]` → **to iron** ✓
+- **das Bühnenbild** — Nomen; Pl.: die Bühnenbilder `[SI]` → **stage set; scenery** ✓
+- **bummeln** `[V1]` → **to stroll; to dawdle; to slack off (colloquial)** ✓
+- **der Bund** — Nomen; Pl.: die Bünde `[SI]` → **federation; association; bond; (federal) government** ✓
+- **bündeln** `[AS]` → **to bundle; to pool; to consolidate** ✓
+- **der Bundesfreiwilligendienst** — Nomen; Pl.: die Bundesfreiwilligendienste `[SI]` → **federal voluntary service** ✓
+  - (Bundes)Freiwilligendienst leisten `[SI]`
+- **das Bundesgebiet** — Nomen; Pl.: die Bundesgebiete `[SI]` → **federal territory** ✓
+- **der/die Bundeskanzler/in** — Nomen; Pl.: -/-nen `[AS]` → **federal chancellor** ✓
+- **die Bundesliga** — Nomen `[V2]` → **Bundesliga (German top football league)** ✓
+- **der/die Bundesminister/in** — Nomen; Pl.: -/-nen `[AS]` → **federal minister** ✓
+- **die Bundespolizei** — Nomen; nur Singular `[AS]` → **federal police** ✓
+- **der Bundestag** — Nomen; nur Singular `[AS]` → **Bundestag (German federal parliament)** ✓
+- **die Bundestagsfraktion** — Nomen; Pl.: die Bundestagsfraktionen `[AS]` → **parliamentary group in the Bundestag** ✓
+- **die Bundestagswahl** — Nomen; Pl.: die Bundestagswahlen `[AS]` → **federal election** ✓
+- **der Bundesverband** — Nomen; Pl.: die Bundesverbände `[AS]` → **national association** ✓
+- **bundesweit** `[AS]` → **nationwide; across Germany** ✓
+- **die Burgdame** — Nomen; Pl.: die Burgdamen `[AS]` → **castle lady; lady of the castle** ·
+- **die Bürgerinitiative** — Nomen; Pl.: die Bürgerinitiativen `[V2]` → **citizens' initiative; citizens' action group** ✓
+- **bürgerlich** `[AS]` → **middle-class; bourgeois; civil** ✓
+- **die Bürgerversammlung** — Nomen; Pl.: die Bürgerversammlungen `[V2]` → **town hall meeting; residents' meeting** ✓
+- **der Burn-out** — Nomen; Pl.: die Burn-outs `[AD]` → **burnout** ✓
+  - Wer nicht zwischen Privat- und Berufsleben trennt, kann schneller einen Burn-out bekommen. `[AD]`
+- **die Bürokauffrau** — Nomen; Pl.: die Bürokauffrauen `[AS]` → **office clerk (female); commercial office assistant** ✓
+- **die Bürokratie** — Nomen; kein Plural `[AD]` → **bureaucracy; red tape** ✓
+  - In vielen Behörden gibt es zu viel Bürokratie, die einfache Prozesse unnötig kompliziert macht. `[AD]`
+- **bürokratisch** `[AD]` → **bureaucratic** ✓
+  - Wer in Deutschland arbeiten will, muss viele bürokratische Hürden überwinden. `[AD]`
+- **die Busanbindung** — Nomen; Pl.: die Busanbindungen `[V1]` → **bus connection** ·
+- **der Busch** — Nomen; Pl.: die Büsche `[SI]` → **bush; shrub** ✓
+- **das Business-Outfit** — Nomen; Pl.: die Business-Outfits `[AS]` → **business attire; business outfit** ·
+
+## C
+
+- **das Calcium** — Nomen; nur Singular `[V1]` → **calcium** ✓
+- **das Camp** — Nomen; Pl.: die Camps `[AS]` → **camp** ✓
+- **der Campus** — Nomen; nur Singular `[SI]` → **campus** ✓
+- **der Cartoon** — Nomen; Pl.: die Cartoons `[AS]` → **cartoon** ✓
+- **das Catering** — Nomen; Pl.: die Caterings `[AS]` → **catering** ✓
+- **das Cello** — Nomen; Pl.: die Celli `[AS]` → **cello** ✓
+- **die Chance verschenken** — Nomen `[V2]` → **to waste a chance; to squander an opportunity** ✓
+- **die Chancengleichheit** — Nomen; nur Singular `[V2, AS]` → **equal opportunities** ✓
+- **der Charakter** — Nomen; nur Singular `[V2, AS]` → **character; nature; (fictional) character** ✓
+  - Diese Aussage hat einen sehr allgemeinen Charakter. `[AS]`
+  - Die Charaktere im Buch sind gut geschildert. `[AS]`
+- **charakteristisch** `[SI, AS]` → **characteristic; typical** ✓
+- **checken** `[AS]` → **to check; to get (understand, colloquial)** ✓
+- **die Checkliste** — Nomen; Pl.: die Checklisten `[AS]` → **checklist** ✓
+- **der Chip** — Nomen; Pl.: die Chips `[AS]` → **chip; (pl.) crisps/chips** ✓
+- **die Choreographie** — Nomen; Pl.: die Choreographien `[SI]` → **choreography** ✓
+- **christlich** `[V2]` → **Christian** ✓
+- **die Chronik** — Nomen; Pl.: die Chroniken `[AS]` → **chronicle** ✓
+- **chronisch** `[AD, SI, AS]` → **chronic** ✓
+  - Eine chronische Krankheit ist eine Einschränkung, die das gesamte Leben betrifft. `[AD]`
+  - chronische Schmerzen `[AS]`
+- **der Coach** — Nomen; Pl.: die Coach / die Coachs; (e)s `[V1, AS]` → **coach** ✓
+- **das Cockpit** — Nomen; Pl.: die Cockpits `[V2]` → **cockpit** ✓
+- **der Comic** — Nomen; Pl.: die Comics `[AS]` → **comic; comic strip** ✓
+- **die Computerspielsucht** — Nomen; nur Singular `[AS]` → **computer game addiction** ·
+- **der Container** — Nomen; Pl.: die Container `[AD]` → **container; skip** ✓
+  - Der Müll wurde in großen Containern entsorgt. `[AD]`
+- **der Cyberangriff** — Nomen; Pl.: die Cyberangriffe `[AD]` → **cyberattack** ✓
+  - Ein Cyberangriff kann zu Systemausfällen und schweren Schäden führen. `[AD]`
+
+## D
+
+- **das Dach** — Nomen; Pl.: die Dächer `[AS]` → **roof** ✓
+  - ein Dach über dem Kopf haben `[AS]`
+- **dadurch** — Hauptsatz- Konnektor, modal `[V1]` → **thereby; through this; as a result** ✓
+- **dadurch, dass** — Nebensatz- Konnektor, modal `[V1]` → **by (doing something); due to the fact that** ✓
+  - Check: Reviewed (changed): 'because' is too loose; modal use 'by -ing' is primary.
+- **dafür** — Hauptsatz- Konnektor, final `[V1, SI]` → **for it; for that purpose; instead, in return; (on the other hand)** ✓
+  - Check: Reviewed (changed): Added compensating sense common in speech.
+- **dagegen** — Hauptsatz- Konnektor, adversativ `[V1, SI]` → **against it; on the other hand; however** ✓
+- **daheim** `[AD]` → **at home (southern German/Austrian/Swiss)** ✓
+  - Nach einem langen Arbeitstag freut sie sich darauf, endlich wieder daheim zu sein. `[AD]`
+- **daher|kommen** — Verb; trennbar; Präteritum: kam daher; Perfekt: ist dahergekommen `[AS]` → **to turn up; to come along; to come across (as)** ✓
+- **dahinterstecken** `[SI]` → **to be behind it; to be the reason behind something** ✓
+- **damalig** `[V2]` → **then; of that time; former** ✓
+- **der Damm** — Nomen; Pl.: die Dämme `[AS]` → **dam; embankment; dyke** ✓
+- **daneben|gehen** — Verb; trennbar; Präsens: geht daneben; Präteritum: ging daneben; Perfekt: ist danebengegangen `[V2]` → **to go wrong; to fail; to miss (colloquial)** ✓
+- **dank + Dat. oder Gen.** — Präp., kausal `[V1, SI]` → **thanks to** ✓
+- **die Dankbarkeit** — Nomen; nur Singular `[V2, SI]` → **gratitude; thankfulness** ✓
+- **die Danksagung** — Nomen; Pl.: die Danksagungen `[AD]` → **thank-you note; acknowledgements** ✓
+  - Die Danksagungen für die Hochzeitsgeschenke verschickten sie bald nach der Trauung. `[AD]`
+- **daraufhin** `[V2, AS]` → **thereupon; after that; as a result** ✓
+- **dar|legen** — Verb; trennbar `[AD]` → **to set out; to explain; to present** ✓
+  - Wir möchten Ihnen unsere Argumente gern darlegen, bevor Sie eine Entscheidung treffen. `[AD]`
+- **sich dar|stellen** — Verb; trennbar; reflexiv `[V1]` → **to present oneself; to appear; to turn out** ✓
+- **darüber hinaus** `[V2, AS]` → **moreover; in addition; furthermore** ✓
+- **dasselbe in Grün** `[V2]` → **the same thing all over again; more of the same (colloquial)** ✓
+- **das Date** — Nomen; Pl.: die Dates / die Daten `[V2, AS]` → **date (romantic meeting)** ✓
+  - Ich habe heute ein Date mit dem Typ von Marinas Party. `[AS]`
+- **die Daten** — Nomen; nur Plural `[SI]` → **data** ✓
+- **Daten auswerten** `[SI]` → **to evaluate data; to analyse data** ✓
+- **Daten erfassen** `[SI]` → **to record data; to collect data** ✓
+- **Daten erheben** `[AD]` → **to collect data; to gather data** ✓
+  - Er musste eine große Anzahl Daten erheben, bevor er seine Analyse beginnen konnte. `[AD]`
+- **der Datenschutz** — Nomen; nur Singular `[AS]` → **data protection; privacy** ✓
+- **die Datensicherheit** — Nomen; nur Singular `[AS]` → **data security** ✓
+- **die Datenverarbeitung** — Nomen `[AD]` → **data processing** ✓
+  - Datenverarbeitung geschieht heute fast ausschließlich digital. `[AD]`
+- **die Datumsangabe** — Nomen; Pl.: die Datumsangaben `[AS]` → **date specification; indication of the date** ·
+- **die Dauer** — Nomen; nur Singular `[AS]` → **duration; length; long term** ✓
+  - Auf Dauer sind die Angestellten nicht mehr motiviert. `[AS]`
+- **der Dauerbrenner** — Nomen; Pl.: die Dauerbrenner `[SI]` → **evergreen; perennial favourite; long-running hit** ✓
+- **dauerhaft** `[AD, AS]` → **lasting; permanent; long-term** ✓
+  - Der Staat darf die persönlichen Daten seiner Bürger und Bürgerinnen nicht dauerhaft speichern. `[AD]`
+- **der Daumen** — Nomen; Pl.: die Daumen `[AS]` → **thumb** ✓
+- **dazu** — Hauptsatz- Konnektor, final `[V1]` → **for that purpose; in addition; to that end** ✓
+- **dazu|gehören** — Verb; trennbar `[V2]` → **to belong to it; to be part of it; to be included** ✓
+- **die Debatte** — Nomen; Pl.: die Debatten `[SI]` → **debate; discussion** ✓
+- **der Defekt** — Nomen; Pl.: die Defekte `[AS]` → **defect; fault** ✓
+- **definieren** — Verb `[AS]` → **to define** ✓
+- **definitiv** `[AD, V2]` → **definitely; definitive; final** ✓
+  - Das Ergebnis der Mathematikaufgabe ist definitiv falsch. `[AD]`
+- **das Defizit** — Nomen; Pl.: die Defizite `[AS]` → **deficit; shortfall; shortcoming** ✓
+- **deklarieren** — Verb `[SI]` → **to declare (e.g. customs); to label** ✓
+- **dekorieren** — Verb `[AS]` → **to decorate** ✓
+- **die Demenz** — Nomen; Pl.: die Demenzen `[AS]` → **dementia** ✓
+- **die Demontage** — Nomen; Pl.: die Demontagen `[AD]` → **dismantling; disassembly** ✓
+  - Eine Demontage bedeutet, dass man etwas auseinanderbaut und in Einzelteile zerlegt. `[AD]`
+- **demotivieren** — Verb `[AS]` → **to demotivate** ✓
+- **den Beitrag leisten** `[AD]` → **to contribute; to do one's share** ✓
+  - Damit die Hausgemeinschaft funktioniert, muss jeder seinen Beitrag leisten und zum Beispiel die Treppe putzen. `[AD]`
+- **den Blick werfen auf + Akk.** `[AD]` → **to take a look at; to glance at** ✓
+  - Lassen Sie uns jetzt einen Blick auf die Grafik werfen. `[AD]`
+- **den Job kosten** `[SI]` → **to cost one's job** ✓
+- **den Kopf verlieren** — Verb; Präteritum: verlor; Perfekt: hat verloren `[SI]` → **to lose one's head; to panic** ✓
+- **den Überblick verlieren** `[AD]` → **to lose track of things; to lose the overview** ✓
+- **der Denkanstoß** — Nomen; Pl.: die Denkanstöße `[AD]` → **food for thought; stimulus; impetus** ✓
+  - Ein Denkanstoß kann Menschen dazu bringen, über Probleme nachzudenken oder ihre Meinung zu ändern. `[AD]`
+- **die Denkpause** — Nomen; Pl.: die Denkpausen `[V1, AS]` → **thinking break; pause for thought** ✓
+- **die Denksportaufgabe** — Nomen; Pl.: die Denksportaufgaben `[AS]` → **brain teaser; puzzle** ✓
+- **dennoch** — Hauptsatz- Konnektor, konzessiv `[V2]` → **nevertheless; still; yet** ✓
+- **die Depression** — Nomen; Pl.: die Depressionen `[V2]` → **depression** ✓
+- **depressiv** `[AS]` → **depressed; depressive** ✓
+- **deprimierend** `[AS]` → **depressing** ✓
+- **derjenig-** — dasjenig-; diejenig- `[AD]` → **the one (who); that (demonstrative pronoun, e.g. derjenige, der ...)** ·
+  - Mein Mann ist derjenige, der am meisten putzt. `[AD]`
+- **dermaßen** `[AS]` → **so much; to such an extent** ✓
+  - Er hat dermaßen übertrieben, dass niemand ihm glaubt. `[AS]`
+- **derzeit** `[AS]` → **currently; at present** ✓
+- **das Design** — Nomen; Pl.: die Designs `[AD, V1, AS]` → **design** ✓
+  - Der Roboter erhielt ein komplett neues Design und sieht jetzt wie ein Mensch aus. `[AD]`
+- **das Design-Objekt** — Nomen; Pl.: die Design-Objekte `[V2]` → **design object** ·
+- **designen** `[AD]` → **to design (esp. websites, products)** ✓
+  - Es kostet viel Geld, eine Webseite zu designen. `[AD]`
+- **desillusioniert** `[SI]` → **disillusioned** ✓
+- **das Desinteresse** — Nomen; nur Singular `[AS]` → **lack of interest; indifference** ✓
+- **destruktiv** `[AS]` → **destructive** ✓
+- **das Detail** — Nomen; Pl.: die Details `[AD, SI]` → **detail** ✓
+  - Ich erinnere mich an den Tag, aber die Details der Konferenz habe ich vergessen. `[AD]`
+- **detailliert** `[SI]` → **detailed; in detail** ✓
+- **der/die Detektiv/in** — Nomen; Pl.: die Detektive/nen `[AS]` → **detective** ✓
+- **deuten** `[AS]` → **to interpret; to point (to/at)** ✓
+- **deutlich machen** `[AD]` → **to make clear; to make plain** ✓
+  - Die Chefin machte sehr deutlich, dass sie mehr Einsatz von ihren Mitarbeitenden erwartete. `[AD]`
+- **deutschsprachig** `[V1]` → **German-speaking** ✓
+- **die Devise** — Nomen; Pl.: die Devisen `[SI]` → **motto; slogan; (pl.) foreign currency** ✓
+- **dezimieren** — Verb `[AD]` → **to decimate; to drastically reduce in number** ✓
+  - Die Zahl der Tiger ist durch Großwildjagd stark dezimiert worden. `[AD]`
+- **die Diagnose** — Nomen; Pl.: die Diagnosen `[V2, AS]` → **diagnosis** ✓
+- **diagnostizieren** — Verb `[SI, AS]` → **to diagnose** ✓
+- **das Diagramm** — Nomen; Pl.: die Diagramme `[AS]` → **diagram; chart** ✓
+- **der Dialekt** — Nomen; Pl.: die Dialekte `[SI, AS]` → **dialect** ✓
+- **der Diamant** — Nomen; Pl.: die Diamanten `[AS]` → **diamond** ✓
+- **dicht** — umgangssprachlich `[V2, SI]` → **dense; tight; watertight; (colloquial) drunk/stoned; (colloquial) great** ✓
+- **der/der/die Dichter** — Nomen; Pl.: die Dichter `[SI, AS]` → **poet** ✓
+- **sich die Zeit vertreiben** — Verb; reflexiv; Präteritum: vertrieb; Perfekt: hat vertrieben `[SI]` → **to pass the time; to while away the time** ✓
+- **der Diebstahl** — Nomen; Pl.: die Diebstähle `[SI, AS]` → **theft** ✓
+- **die Dienstleistung** — Nomen; Pl.: die Dienstleistungen `[AD, V2, SI, AS]` → **service** ✓
+  - Auch ein Haarschnitt ist eine Dienstleistung, für die man bezahlen muss. `[AD]`
+- **das Dienstrad** — Nomen; Pl.: die Diensträder `[V2]` → **company bike; service bicycle** ✓
+- **der Dienstwagen** — Nomen; Pl.: die Dienstwagen `[V2]` → **company car** ✓
+- **die Digitalisierung** — Nomen; nur Singular `[AD, AS]` → **digitalization; digitization** ✓
+  - Die Digitalisierung der Daten dauerte lange, aber jetzt sind alle Informationen online verfügbar. `[AD]`
+- **die Diktatur** — Nomen; Pl.: die Diktaturen `[V2]` → **dictatorship** ✓
+- **das Dilemma** — Nomen; Pl.: die Dilemmas `[AS]` → **dilemma** ✓
+- **das Diplom** — Nomen; Pl.: die Diplome `[AS]` → **diploma; university degree** ✓
+- **diskret** `[V1]` → **discreet; confidential** ✓
+- **diskriminierend** `[V2]` → **discriminatory** ✓
+- **die Diskriminierung** — Nomen; Pl.: die Diskriminierungen `[V2, AS]` → **discrimination** ✓
+- **der Diskussionsbedarf** — Nomen; Pl.: die Diskussionsbedarfe `[AS]` → **need for discussion** ·
+- **disqualifizieren** — Verb `[AS]` → **to disqualify** ·
+- **die Dissertation** — Nomen; Pl.: die Dissertationen `[AD]` → **dissertation; doctoral thesis** ✓
+  - Er hat in Heidelberg promoviert und seine Dissertation zum Thema Digitalisierung geschrieben. `[AD]`
+- **die Distanz** — Nomen; Pl.: die Distanzen `[AD, SI]` → **distance; (emotional) detachment** ✓
+  - Die Distanz zwischen seinem Zuhause und seinem Büro beträgt 4 km. `[AD]`
+  - Beim Wandern in den Bergen genoss sie die Möglichkeit, Distanz zur Hektik des Alltags zu erhalten. `[AD]`
+- **sich distanzieren von + Dat.** — Verb; reflexiv `[AS]` → **to distance oneself from** ✓
+- **die Disziplin** — Nomen; Pl.: die Disziplinen `[SI, AS]` → **discipline; field (of sport/study)** ✓
+- **die Diversität** — Nomen; nur Singular `[V2]` → **diversity** ✓
+- **das Diversitätsmanagement** — Nomen; Pl.: die Diversitätsmanagements `[V2]` → **diversity management** ·
+- **der Diversitätsmanager** — Nomen; Pl.: die Diversitätsmanager; weibl. Form: die Diversitätsmanagerin, -nen `[V2]` → **diversity manager** ·
+- **die Doktorarbeit** — Nomen; Pl.: die Doktorarbeiten `[V2]` → **doctoral thesis; PhD thesis** ✓
+- **das Dokument** — Nomen; Pl.: die Dokumente `[AS]` → **document** ✓
+- **der Dokumentarfilm** — Nomen; Pl.: die Dokumentarfilme `[SI]` → **documentary film** ✓
+- **der Dom** — Nomen; Pl.: die Dome `[V1]` → **cathedral** ✓
+- **dominant** `[SI]` → **dominant** ✓
+- **donnern** `[AS]` → **to thunder; to boom; to rumble** ✓
+- **doof** `[AS]` → **silly; stupid (colloquial)** ✓
+- **der Doppelklick** — Nomen; Pl.: die Doppelklicks `[AS]` → **double click** ✓
+- **dösen** `[AS]` → **to doze; to snooze** ✓
+- **der Dozent** — Nomen; Pl.: die Dozenten `[SI]` → **lecturer (university); instructor** ✓
+- **drahtlos** `[AD]` → **wireless** ✓
+  - Drahtloses Internet nennt man in Deutschland WLAN. `[AD]`
+- **dramatisch** `[AD, AS]` → **dramatic; dramatically** ✓
+  - Die Situation der Firma hat sich dramatisch verschlechtert. `[AD]`
+- **dran** `[AS]` → **on it/at it; (spät dran sein) to be late; (dran sein) to be one's turn** ✓
+  - Check: Reviewed (changed): Original ignored the common 'it's your turn' sense.
+  - spät dran sein `[AS]`
+- **drauf** `[AS]` → **on it; on top; on that (short for darauf, colloquial)** ✓
+  - Abk. v. darauf `[AS]`
+- **drauf|gehen** — Verb; trennbar; Präsens: geht drauf; Präteritum: ging drauf; Perfekt: ist draufgegangen; umgangssprachlich `[V1]` → **to be used up; to be spent (colloquial); to die; to perish (colloquial)** ✓
+- **draufhauen** `[AS]` → **to hit hard; to lash out (colloquial)** ✓
+- **drauflos** `[AS]` → **straight ahead; without a plan (e.g. drauflosreden = to just start talking)** ✓
+  - Check: Reviewed (changed): Clarified: used with verbs to mean doing something right away without thinking.
+- **dreckig** `[AS]` → **dirty; filthy** ✓
+- **das Drehbuch** — Nomen; Pl.: die Drehbücher `[V2, SI]` → **screenplay; script** ✓
+- **der/der/die Drehbuchautor** — Nomen; Pl.: die Drehbuchautoren / die Drehbuchautoren/nen; weibl. Form: die Drehbuchautorin, -nen `[V2, AS]` → **screenwriter** ✓
+- **der Drehbuchpreis** — Nomen; Pl.: die Drehbuchpreise `[AS]` → **screenplay award** ·
+- **drehen** `[AS]` → **to turn; to rotate; to shoot (a film); (sich drehen um) to be about** ✓
+- **der Drehort** — Nomen; Pl.: die Drehorte `[SI]` → **filming location; film location** ✓
+- **die Dringlichkeit** — Nomen; Pl.: die Dringlichkeiten `[AS]` → **urgency** ✓
+- **das Drittel** — Nomen; Pl.: die Drittel `[SI]` → **third (fraction)** ✓
+- **drohen** `[AD]` → **to threaten; to be imminent (esp. consequences)** ✓
+  - Ihm drohen Konsequenzen, falls er seine Arbeit nicht ordentlich macht. `[AD]`
+- **dröhnen** `[V2]` → **to boom; to roar; to drone** ✓
+- **die Drohung** — Nomen; Pl.: die Drohungen `[V2, SI]` → **threat** ✓
+- **der Druck** — Nomen; nur Singular `[V1, AS]` → **pressure; printing; print** ✓
+  - unter Druck stehen `[AS]`
+  - Druck ausüben `[AS]`
+  - der Druck eines Buches `[AS]`
+- **Druck ausüben auf + Akk.** `[SI]` → **to put pressure on; to exert pressure on** ✓
+- **Druck machen** `[AD]` → **to put pressure on someone; to pressure; to hurry** ✓
+  - Die Kollegen und Kolleginnen machten ihm Druck, weil der Abgabetermin für das Projekt näher kam. `[AD]`
+- **sich drücken vor + Dat.** — Verb; reflexiv; umgangssprachlich `[V1]` → **to shirk; to dodge; to get out of (colloquial)** ✓
+- **die Drucktafel** — Nomen; Pl.: die Drucktafeln `[AS]` → **printing plate; print panel** ⚠
+  - Check: Reviewed (unsure): Rare word, no dictionary support; examples absent.
+  - Check: LLM was unsure and no source found
+- **dummerweise** `[SI]` → **unfortunately; stupidly; as bad luck would have it** ✓
+- **dumpf** `[SI]` → **dull; muffled; vague** ✓
+- **durch den Kopf gehen** `[AD]` → **to think over; to go through one's mind** ·
+  - Er ließ sich den Gedanken schon mehrere Wochen durch den Kopf gehen. `[AD]`
+- **durch und durch** `[V1]` → **through and through; thoroughly** ·
+- **durcharbeiten** `[AS]` → **to work through; to study thoroughly; to work without a break** ✓
+- **durchatmen** `[SI]` → **to breathe deeply; to take a breather** ✓
+- **durchaus** `[V1, AS]` → **absolutely; quite; certainly (durchaus möglich = quite possible)** ✓
+- **durchblättern** `[SI]` → **to leaf through; to flip through** ✓
+- **durchbrechen** — Verb; Vokalwechsel e→i `[AD]` → **to break through** ✓
+  - Bei dem Unfall durchbrach das Auto die Absperrung. `[AD]`
+  - 1899 durchbrach das erste Auto die 100-Stundenkilometer-Grenze. `[AD]`
+- **der Durchbruch** — Nomen; Pl.: die Durchbrüche `[AS]` → **breakthrough** ✓
+- **der Durchfall** — Nomen; Pl.: die Durchfälle `[SI]` → **diarrhea; (also) failure (an exam)** ✓
+- **durchführbar** `[AS]` → **feasible; practicable** ✓
+- **durch|führen** — Verb; trennbar `[AD, V1]` → **to carry out; to conduct; to perform** ✓
+  - Die Ärztin führte die Operation am nächsten Morgen durch. `[AD]`
+- **die Durchführung** — Nomen; Pl.: die Durchführungen `[AS]` → **implementation; execution** ✓
+- **durch|halten** — Verb; trennbar; Präsens: hält durch; Präteritum: hielt durch; Perfekt: hat durchgehalten `[V1, AS]` → **to hold out; to persevere; to keep going** ✓
+- **der Durchmesser** — Nomen; Pl.: die Durchmesser `[AS]` → **diameter** ✓
+- **der Durchschnitt** — Nomen; nur Singular `[SI, AS]` → **average** ✓
+- **sich durch|setzen gegen** — Verb; trennbar; reflexiv `[AD, SI, AS]` → **to assert oneself against; to prevail over; to win through** ✓
+  - Die frühen E-Autos konnten sich gegen Benzinautos nicht durchsetzen. `[AD]`
+- **durchsetzungsstark** `[SI]` → **assertive; forceful** ·
+- **durchsichtig** `[AS]` → **transparent; see-through** ✓
+- **die Durchwahl** — Nomen; Pl.: die Durchwahlen `[AS]` → **direct dial extension; extension number** ✓
+- **die Dürre** — Nomen; Pl.: die Dürren `[AD]` → **drought** ✓
+  - Die extreme Dürre führte zu weltweiten Ernteausfällen. `[AD]`
+- **die Dürreperiode** — Nomen; Pl.: die Dürreperioden `[AS]` → **dry spell; period of drought** ✓
+- **düster** `[V2]` → **gloomy; dark; dismal** ✓
+- **dynamisch** `[AD, V1]` → **dynamic** ✓
+  - Wenn Sie den Job bekommen, werden Sie in einem jungen und dynamischen Team arbeiten. `[AD]`
+
+## E
+
+- **die E-Gitarre** — Nomen; Pl.: die E-Gitarren `[AS]` → **electric guitar** ·
+- **die EDV** — Nomen; nur Singular `[AS]` → **data processing; IT (abbr. of elektronische Datenverarbeitung)** ✓
+- **die EDV-Kenntnisse** — Nomen; nur Singular `[AS]` → **IT skills; computer skills** ·
+- **der Effekt** — Nomen; Pl.: die Effekte `[SI, AS]` → **effect** ✓
+- **effektiv** `[SI]` → **effective; actually; in fact** ✓
+- **effektiv ↔ ineffektiv** `[AD]` → **effective ↔ ineffective** ✓
+  - Mit Aussicht auf mehr Freizeit arbeiten viele Arbeitnehmende effektiver und motivierter. `[AD]`
+- **effizient ↔ ineffizient** `[AD]` → **efficient ↔ inefficient** ✓
+  - Die effiziente Nutzung von Ressourcen trägt dazu bei, Kosten zu senken und die Umwelt zu schonen. `[AD]`
+- **ehe** — Nebensatz- Konnektor, temporal `[V1, SI]` → **before (conjunction, temporal); (also) rather (as in "ehe ... als")** ✓
+- **ehemalig** `[AD, V1]` → **former; ex-** ✓
+  - Ich besuche meine ehemalige Nachbarin noch immer oft. `[AD]`
+- **das Ehrenamt** — Nomen; Pl.: die Ehrenämter `[SI]` → **voluntary position; honorary office** ✓
+- **ehrenamtlich** `[V2, SI]` → **voluntary; unpaid; honorary** ✓
+- **der Ehrentag** — Nomen; Pl.: die Ehrentage `[AS]` → **special day; day of honor (e.g. birthday, wedding)** ✓
+- **ehrgeizig** `[AD, SI]` → **ambitious** ✓
+  - Wer ehrgeizig ist, will Erfolg um fast jeden Preis. `[AD]`
+- **ehrlich** `[V1]` → **honest; frank; sincere** ✓
+- **die Eidechse** — Nomen; Pl.: die Eidechsen `[AS]` → **lizard** ✓
+- **die Eierspeis** — Nomen; Pl.: die Eierspeisn; österreichisch `[SI]` → **scrambled eggs (Austrian)** ✓
+- **der Eifer** — Nomen; nur Singular `[AS]` → **zeal; eagerness; enthusiasm** ✓
+- **die Eifersucht** — Nomen; Pl.: die Eifersüchte `[AS]` → **jealousy** ✓
+- **eifersüchtig auf + Akk.** `[AS]` → **jealous of** ✓
+- **die Eigeninitiative** — Nomen; nur Singular `[V1, AS]` → **own initiative; self-motivation** ✓
+- **eigensinnig** `[AS]` → **stubborn; headstrong; willful** ✓
+- **eigenständig** `[AS]` → **independent; self-reliant** ✓
+- **eilen** `[SI]` → **to hurry; to rush; to be urgent** ✓
+- **eilig** `[AS]` → **hurried; urgent (es eilig haben = to be in a hurry)** ✓
+  - es eilig haben `[AS]`
+- **ein Gespräch führen** `[SI]` → **to have a conversation; to hold a talk** ✓
+- **ein Problem lösen** `[AD]` → **to solve a problem** ✓
+  - Sie konnten das Problem innerhalb kürzester Zeit lösen. `[AD]`
+- **ein Tabu brechen** `[AD]` → **to break a taboo** ✓
+  - Er brach viele Tabus, als er sich nach dem Verdienst seiner Kollegin erkundigte. `[AD]`
+- **ein|arbeiten in + Akk.** — Verb; trennbar `[AD]` → **to get up to speed in; to familiarize oneself with** ✓
+  - Er musste sich in die neue Aufgabe einarbeiten, denn er kannte die Strukturen noch nicht. `[AD]`
+- **einatmen** `[AS]` → **to breathe in; to inhale** ✓
+- **ein|bauen** — Verb; trennbar `[AD]` → **to install; to build in; to fit** ✓
+  - Nicht jeder möchte smarte Technologie in sein Haus einbauen lassen. `[AD]`
+- **der Einblick** — Nomen; Pl.: die Einblicke `[SI]` → **insight; glimpse** ✓
+- **ein|brechen** — Verb; trennbar; Vokalwechsel e→i `[AD]` → **to break in; to burgle; to collapse; to fall through (ice)** ✓
+  - Ein Dieb bricht oft im Dunkeln in ein Haus ein. `[AD]`
+- **ein|bringen** — Verb; trennbar; Präsens: bringt ein; Präteritum: brachte ein; Perfekt: hat eingebracht `[V1, AS]` → **to bring in; to contribute; to yield (profit)** ✓
+  - Erfahrungen einbringen `[AS]`
+- **der Einbruch** — Nomen; Pl.: die Einbrüche `[AS]` → **break-in; burglary; slump; collapse; onset (of night/winter)** ✓
+- **ein|dämmen** — Verb; trennbar `[AD]` → **to contain; to curb; to check (e.g. a spread)** ✓
+  - Die Menge an Plastikmüll in den Meeren muss eingedämmt werden. `[AD]`
+- **eindeutig** `[AD, AS]` → **clear; unambiguous** ✓
+  - Er beantwortete die Frage mit einem eindeutigen Ja. `[AD]`
+- **ein|dringen in + Akk.** — Verb; trennbar `[AD]` → **to penetrate; to break into; to enter by force** ✓
+  - Hacker dringen in Computersysteme ein und stehlen Daten. `[AD]`
+- **der Eindringling** — Nomen; Pl.: die Eindringlinge `[AD]` → **intruder** ✓
+  - Ein Eindringling ist jemand, der sich ohne Erlaubnis in einem Haus oder einer Wohnung aufhält. `[AD]`
+- **der Eindruck** — Nomen; Pl.: die Eindrücke `[SI, AS]` → **impression** ✓
+  - den Eindruck haben `[SI]`
+  - den Eindruck wecken `[AS]`
+- **eindrucksvoll** `[SI]` → **impressive** ✓
+- **eine Ausbildung** `[AD]` → **vocational training; apprenticeship (eine Ausbildung machen/absolvieren)** ✓
+- **eine Auswirkung haben** `[AD]` → **to have an impact; to have an effect** ✓
+- **eine Buchvorlage umschreiben** `[SI]` → **to adapt a book (e.g. into a screenplay); to rewrite a source text** ✓
+  - Check: Reviewed (changed): Removed the [?]; Umschreiben of a Buchvorlage means adapting it for another medium.
+- **eine Entscheidung treffen** `[AD]` → **to make a decision** ✓
+  - Eine Entscheidung zwischen den Wohnungen zu treffen, fiel ihm schwer, weil ihm beide gefielen. `[AD]`
+- **eine Erfahrung nicht missen wollen** `[SI]` → **not to want to miss an experience; to be glad to have had an experience** ✓
+- **eine Karriere einschlagen** — Verb; Präteritum: schlug ein; Perfekt: hat eingeschlagen `[SI]` → **to embark on a career; to pursue a career** ✓
+- **eine Meinung vertreten** — Verb; Präteritum: vertrat; Perfekt: hat vertreten `[AD, SI]` → **to hold an opinion; to advocate a view** ✓
+  - Der Verfasser des Textes vertritt die Meinung, dass Schokolade gesund ist. `[AD]`
+- **eine Prüfung ablegen** `[SI]` → **to take an exam; to pass an exam (formal)** ✓
+- **eine Reihe von** `[SI]` → **a number of; a series of** ✓
+- **eine Renaissance erleben** `[AD]` → **to experience a revival; to make a comeback** ✓
+  - Nach 50 Jahren erlebte das Buch eine Renaissance und wurde wieder von vielen gelesen. `[AD]`
+- **eine Rolle spielen** `[AD]` → **to play a role; to be important; to matter** ✓
+  - Das schöne Büro spielte eine große Rolle bei seiner Entscheidung für die neue Stelle. `[AD]`
+  - Er spielt die Rolle des Hamlet in der Theateraufführung. `[AD]`
+- **eine starke Schulter zum Anlehnen brauchen** `[SI]` → **to need a strong shoulder to lean on** ✓
+- **eine Tätigkeit / einen Beruf ausüben** `[SI]` → **to practice an activity / a profession (formal)** ✓
+- **einen Effekt erzielen** `[AD]` → **to achieve an effect** ✓
+  - Mit gezielten Maßnahmen konnte die Regierung einen nachhaltigen Effekt erzielen. `[AD]`
+- **einen Eindruck bekommen von** — Verb; Präteritum: bekam; Perfekt: hat bekommen `[SI]` → **to get an impression of** ✓
+- **einen Eindruck gewinnen von** — Verb; Präteritum: gewann; Perfekt: hat gewonnen `[SI]` → **to gain an impression of** ✓
+- **einen Eindruck haben von** — Verb; Präteritum: hatte; Perfekt: hat gehabt `[SI]` → **to have an impression of** ✓
+- **einen Eindruck hinterlassen bei** — Verb; Präteritum: hinterließ; Perfekt: hat hinterlassen `[SI]` → **to leave an impression on** ✓
+- **einen Film drehen** `[SI]` → **to shoot a film** ✓
+- **einen Kredit auf|nehmen** — Verb; trennbar `[AD]` → **to take out a loan** ✓
+  - Er ist reich und brauchte für sein Haus keinen Kredit aufzunehmen. `[AD]`
+- **einen Vergleich ziehen** `[AD]` → **to draw a comparison** ✓
+  - Sie zog einen Vergleich zwischen ihrem alten und ihrem neuen Auto und war froh über den Kauf. `[AD]`
+- **einer Bitte nachkommen** — Verb; Präteritum: kam nach; Perfekt: ist nachgekommen `[SI]` → **to comply with a request; to fulfil a request** ✓
+- **einerseits – andererseits** `[SI]` → **on the one hand – on the other hand** ✓
+- **die Einfachheit** — Nomen; nur Singular `[SI]` → **simplicity; (der Einfachheit halber = for simplicity's sake)** ✓
+  - der Einfachheit halber `[SI]`
+- **der Einfluss** — Nomen; Pl.: die Einflüsse `[AS]` → **influence** ✓
+  - an Einfluss gewinnen `[AS]`
+- **Einfluss haben** `[AD]` → **to have influence** ✓
+  - Sport hat einen positiven Einfluss auf das persönliche Wohlbefinden. `[AD]`
+- **einflussreich** `[V2]` → **influential** ✓
+- **ein|frieren** — Verb; trennbar; Präteritum: fror ein; Perfekt: hat eingefroren `[AD, AS]` → **to freeze (food); to freeze up; to freeze over; to freeze (assets)** ✓
+  - Eingefrorenes Gemüse hält sich oft viele Monate. `[AD]`
+- **die Einfuhr** — Nomen; Pl.: die Einfuhren `[AS]` → **import** ✓
+- **einführen** `[AS]` → **to introduce; to establish; to implement** ✓
+  - Regeln einführen `[AS]`
+- **die Eingabe** — Nomen; Pl.: die Eingaben `[SI]` → **input; entry; submission; petition** ✓
+- **die Eingangstür** — Nomen; Pl.: die Eingangstüren `[AS]` → **front door; entrance door** ✓
+- **ein|geben** — Verb; trennbar; Vokalwechsel e→i; Präteritum: gab ein; Perfekt: hat eingegeben `[AD, AS]` → **to enter (data, code); to input; to administer (medication)** ✓
+  - Um in das Haus zu kommen, muss man an der Tür einen Code eingeben. `[AD]`
+  - das Passwort falsch eingeben `[AS]`
+- **ein|gehen auf + Akk.** — Verb; trennbar; Präsens: geht ein; Präteritum: ging ein / ging auf ein; Perfekt: ist eingegangen / ist auf eingegangen `[AD, V1, SI, AS]` → **to address; to deal with; to respond to; to go into (a topic)** ✓
+  - In einer guten Diskussion muss man auf seine Gesprächspartnerin oder seinen Gesprächspartner eingehen. `[AD]`
+  - in die Geschichte eingehen `[AS]`
+- **eingerechnet** `[AS]` → **included; factored in** ✓
+- **eingesperrt** `[V1]` → **locked up; confined; imprisoned** ✓
+- **sich ein|gestehen** — Verb; trennbar; reflexiv; Präteritum: gestand sich ein; Perfekt: hat sich eingestanden `[AS]` → **to admit to oneself; to concede to oneself** ✓
+  - sich einen Fehler eingestehen `[AS]`
+- **eingrenzen** `[AS]` → **to narrow down; to limit; to restrict** ✓
+- **ein|haken** — Verb; trennbar `[V1]` → **to hook in; to link arms; to cut in (in a conversation, colloquial)** ✓
+- **ein|halten** — Verb; trennbar; Vokalwechsel a→ä; Präsens: hält ein; Präteritum: hielt ein; Perfekt: hat eingehalten `[AD, V1]` → **to comply with; to keep to; to observe (rules, deadlines)** ✓
+  - Im Klassenraum müssen die Schülerinnen und Schüler bestimmte Regeln einhalten. `[AD]`
+- **einheimisch** `[AD, SI]` → **native; local; indigenous** ✓
+  - Die einheimischen Tiere kommen gut mit dem Winter in Deutschland zurecht. `[AD]`
+- **der/die/die/der Einheimische** — Nomen; Pl.: die Einheimischen / die Einheimischeen `[V1, SI]` → **local; native (person); resident** ✓
+- **einheitlich** `[AS]` → **uniform; consistent; standardized** ✓
+- **einholen** `[AS]` → **to catch up with; to obtain; to fetch; to do (shopping, colloquial); to seek (advice, permission)** ✓
+- **einig in + Dat.** `[AS]` → **agreed; united in (sich in etw. einig sein = to agree on sth)** ✓
+  - sich in etw. einig sein `[AS]`
+- **sich einigen auf + Akk.** — Verb; reflexiv `[AD, V1, SI]` → **to agree on; to settle on** ✓
+  - Auch wenn alle unterschiedliche Meinungen hatten, einigte man sich am Ende auf einen guten Kompromiss. `[AD]`
+- **einigermaßen** `[V2]` → **somewhat; reasonably; fairly** ✓
+- **die Einigung** — Nomen; nur Singular `[SI]` → **agreement; settlement** ✓
+- **die Einkaufspassage** — Nomen; Pl.: die Einkaufspassagen `[SI]` → **shopping arcade; covered shopping passage** ✓
+  - Check: Reviewed (changed): Passage means a covered arcade of shops, not necessarily a mall.
+- **das Einkaufsviertel** — Nomen; Pl.: die Einkaufsviertel `[V1]` → **shopping district** ✓
+- **sich ein|lassen auf + Akk.** — Verb; trennbar; reflexiv; Präteritum: ließ sich ein; Perfekt: hat sich eingelassen `[AS]` → **to get involved in; to engage with; to take a chance on** ✓
+- **sich einleben** — Verb; reflexiv `[AS]` → **to settle in; to get used to a new place** ✓
+- **einlenken** `[AS]` → **to relent; to give in; to come round** ✓
+- **ein|leuchten** — Verb; trennbar `[V2]` → **to make sense; to be clear; to be obvious** ✓
+- **einleuchtend** `[AS]` → **plausible; convincing; evident** ✓
+- **einmalig** `[V1]` → **unique; one-time; (colloquial) fantastic** ✓
+- **die Einnahme** — Nomen; nur Singular `[AS]` → **intake; taking (e.g. medication); capture; takings (income)** ✓
+  - die Einnahme von Medikamenten `[AS]`
+- **die Einnahmequelle** — Nomen; Pl.: die Einnahmequellen `[SI]` → **source of income** ✓
+- **einpflanzen** `[AS]` → **to plant; to implant** ✓
+- **einplanen** `[AS]` → **to plan for; to include in the schedule** ✓
+- **sich ein|prägen** — Verb; trennbar; reflexiv `[AD, AS]` → **to memorize; to commit to memory** ✓
+  - Er prägte sich für den Mathematiktest alle Formeln gut ein. `[AD]`
+- **einräumen** `[AS]` → **to put away (dishes, groceries); to load (dishwasher); to arrange (furniture)** ✓
+  - die Spülmaschine einräumen `[AS]`
+- **ein|reden auf + Akk.** — Verb; trennbar `[AD]` → **to keep talking at; to persuade insistently** ✓
+  - Sie war überfordert, weil zu viele Leute gleichzeitig auf sie einredeten. `[AD]`
+- **ein|reiben** — Verb; trennbar; Präteritum: rieb ein; Perfekt: hat eingerieben `[SI]` → **to rub in; to apply (cream, ointment)** ✓
+- **die Einreise** — Nomen; nur Singular `[AS]` → **entry (into a country); immigration** ✓
+- **einrichten** `[AS]` → **to furnish; to set up; to arrange** ✓
+  - die Wohnung einrichten `[AS]`
+- **die Einrichtung** — Nomen; Pl.: die Einrichtungen `[SI, AS]` → **furnishings; facility, institution; setting up** ✓
+- **der Einsatz** — Nomen; Pl.: die Einsätze `[AD, V2, AS]` → **use, deployment; effort, commitment; stake (in a bet)** ✓
+  - Der Einsatz von Robotern in der Gastronomie ist umstritten. `[AD]`
+- **die Einsatzmöglichkeit** — Nomen; Pl.: die Einsatzmöglichkeiten `[AS]` → **possible use; application possibility** ✓
+- **ein|schätzen** — Verb; trennbar `[AD, V2]` → **to assess; to estimate** ✓
+  - Wir konnten nicht einschätzen, wie viel Geld wir für die Reise benötigen würden. `[AD]`
+- **die Einschätzung** — Nomen; Pl.: die Einschätzungen `[V2, SI]` → **assessment; estimate; opinion** ✓
+- **ein|schlafen** — Verb; trennbar; Präsens: schläft ein; Präteritum: schlief ein; Perfekt: ist eingeschlafen `[V1]` → **to fall asleep; to go numb (limbs); to die peacefully** ✓
+- **der Einschlag** — Nomen; Pl.: die Einschläge `[AD]` → **impact; strike (of lightning); influence** ✓
+  - Der Einschlag des Meteoriten beendete das Leben der Dinosaurier auf der Erde. `[AD]`
+- **ein|schlagen** — Verb; trennbar; Präsens: schlägt ein; Präteritum: schlug ein; Perfekt: hat eingeschlagen `[V1]` → **to smash in; to hit; to take hold, be a hit; to take (a path); to agree (by handshake)** ✓
+- **der Einschnitt** — Nomen; Pl.: die Einschnitte `[AD]` → **turning point; cut, incision; break** ✓
+  - Die Geburt ihres Kindes war ein großer Einschnitt in ihrem Leben. `[AD]`
+- **ein|schränken** — Verb; trennbar `[AD, V2]` → **to restrict; to limit; to reduce** ✓
+  - Der gebrochene Fuß schränkte ihn in seiner Bewegungsfreiheit ein. `[AD]`
+  - Die begrenzte finanzielle Unterstützung könnte die Möglichkeiten des Unternehmens einschränken. `[AD]`
+- **die Einschränkung** — Nomen; Pl.: die Einschränkungen `[AD, SI, AS]` → **restriction; limitation; reduction** ✓
+  - Die Straßenreparaturen führen zu Einschränkungen im Straßenverkehr. `[AD]`
+- **sich ein|schreiben** — Verb; trennbar; reflexiv; Präteritum: schrieb sich ein; Perfekt: hat sich eingeschrieben `[SI]` → **to enrol; to register (at a university)** ✓
+- **ein|sehen** — Verb; trennbar; Präteritum: sah ein; Perfekt: hat eingesehen `[AS]` → **to realize; to see (and accept); to look at, inspect** ✓
+  - Ich habe eingesehen, dass mein Talent nicht reicht. `[AS]`
+- **einseitig** `[AD]` → **one-sided; biased; single-sided (printing)** ✓
+  - Viele beurteilten die Meinung des Politikers als zu einseitig. `[AD]`
+  - Druck deine Hausarbeit nicht doppelseitig, sondern einseitig aus. `[AD]`
+- **ein|sparen** — Verb; trennbar `[AD]` → **to save (money, energy); to cut back** ✓
+  - Wir müssen Geld einsparen, sonst können wir die Miete bald nicht mehr bezahlen. `[AD]`
+- **ein|speisen** — Verb; trennbar `[AD]` → **to feed in (electricity into the grid); to enter (data into a system)** ✓
+  - Die Energie, die das Windrad erzeugt hatte, wurde in das öffentliche Stromnetz eingespeist. `[AD]`
+  - Die Daten wurden nach und nach in das System eingespeist. `[AD]`
+- **einsprachig** `[AS]` → **monolingual** ✓
+- **einspurig** `[SI]` → **single-lane; single-track** ✓
+- **ein|stecken** — Verb; trennbar `[AD, V1, AS]` → **to pocket; to put in one's pocket; to take (criticism, blows); to put in** ✓
+  - Er steckte das Geld ein und ging zum Supermarkt. `[AD]`
+  - Er konnte viel einstecken, besonders empfindlich war er nicht. `[AD]`
+  - Kritik einstecken `[AS]`
+- **sich einstellen auf + Akk.** — Verb; reflexiv `[AS]` → **to adjust to; to prepare for; to set in, to appear; to adjust (medication)** ✓
+  - Als Koch muss man sich auf Arbeitszeiten am Wochenende einstellen. `[AS]`
+  - Erfolg stellt sich nicht über Nacht ein. `[AS]`
+  - jmd. auf Medikamente einstellen `[AS]`
+- **die Einstellung zu + Dat.** — Nomen; Pl.: die Einstellungen `[V1, SI]` → **attitude to; opinion on; employment, hiring; setting** ✓
+- **der Einstieg in + Akk.** — Nomen; Pl.: die Einstiege `[V1, V2]` → **entry into; start in; way in** ✓
+- **einstig** `[SI]` → **former; one-time** ✓
+- **einstürzen** `[AS]` → **to collapse; to cave in** ✓
+- **eintauchen in + Akk.** `[AS]` → **to dive into; to immerse oneself in** ✓
+- **ein|tauchen** — Verb; trennbar `[V2]` → **to dip in; to immerse** ✓
+- **einteilen in + Akk.** `[AS]` → **to divide into; to classify into** ✓
+- **der Eintopf** — Nomen; Pl.: die Eintöpfe `[AD]` → **stew; one-pot dish** ✓
+  - Aus Gemüse und Fleisch kann man einen leckeren Eintopf kochen. `[AD]`
+- **der Eintrag** — Nomen; Pl.: die Einträge `[SI]` → **entry (in a list, register, dictionary); record** ✓
+- **die Eintragung** — Nomen; Pl.: die Eintragungen `[AS]` → **registration; entry (in an official record)** ✓
+- **ein|treten** — Verb; trennbar; Präteritum: trat ein; Perfekt: ist eingetreten `[AS]` → **to enter; to join (a party, club); to occur, happen (event)** ✓
+  - in eine Partei eintreten `[AS]`
+- **die Eintrittskarte in + Akk.** — Nomen; Pl.: die Eintrittskarten `[V2]` → **admission ticket to; entrance ticket for** ✓
+- **einvernehmlich** `[AD]` → **by mutual agreement; amicable; consensual** ✓
+  - Gewerkschaften und Arbeitgeber einigten sich dieses Jahr einvernehmlich auf höhere Löhne. `[AD]`
+- **einverstanden sein mit + Dat.** `[AS]` → **to agree with; to consent to** ✓
+- **das Einverständnis** — Nomen; Pl.: die Einverständnisse `[SI]` → **consent; agreement; understanding** ✓
+- **der/die Einwanderer/Einwanderin** — Nomen; Pl.: -/-nen `[AS]` → **immigrant** ✓
+- **ein|wandern** — Verb; trennbar `[V1]` → **to immigrate** ✓
+- **einwandfrei** `[AS]` → **flawless; perfect; impeccable** ✓
+- **die Einwegverpackung** — Nomen; Pl.: die Einwegverpackungen `[AD]` → **disposable packaging; single-use packaging** ✓
+  - Eine Einwegverpackung muss man nach dem Gebrauch wegwerfen. `[AD]`
+- **ein|wenden gegen + Akk.** — Verb; trennbar `[V2]` → **to object to; to raise an objection against** ✓
+- **ein|werfen** — Verb; trennbar; Präteritum: warf ein; Perfekt: hat eingeworfen `[AS]` → **to post (a letter); to insert (a coin); to throw in; to interject (a remark)** ✓
+  - Wirf die Post im Briefkasten ein. `[AS]`
+- **der Einzelfall** — Nomen; Pl.: die Einzelfälle `[AS]` → **individual case; isolated case** ✓
+- **der Einzelgänger** — Nomen; Pl.: die Einzelgänger; weibl. Form: die Einzelgängerin, -nen `[V2]` → **loner; lone wolf** ✓
+- **der Einzelhandel** — Nomen; kein Plural `[AD]` → **retail trade; retail sector** ✓
+  - Der Einzelhandel leidet unter der Konkurrenz großer Einkaufszentren. `[AD]`
+- **der Einzelkämpfer** — Nomen; Pl.: die Einzelkämpfer; weibl. Form: die Einzelkämpferin, -nen `[V1]` → **lone fighter; lone wolf; special-forces soldier** ✓
+  - Check: Reviewed (changed): Added the figurative and military senses from DWDS.
+- **einzigartig** `[SI]` → **unique; one of a kind** ✓
+- **das Eisbaden** — Nomen; nur Singular `[V1]` → **ice bathing; cold-water swimming** ✓
+- **eitel** `[AD]` → **vain; conceited** ✓
+  - Er ist so eitel, dass er jeden Tag eine Stunde vor dem Spiegel verbringt. `[AD]`
+- **der Ekel** — Nomen; kein Plural `[AD]` → **disgust; revulsion** ✓
+  - Sie verspüren großen Ekel vor dem Essen von Innereien. `[AD]`
+- **sich ekeln vor + Dat.** — Verb; reflexiv `[AD]` → **to be disgusted by; to find repulsive** ✓
+  - Er ekelte sich vor dem Geruch. `[AD]`
+- **die Elektrizität** — Nomen; nur Singular `[AS]` → **electricity** ✓
+- **das Elektrogerät** — Nomen; Pl.: die Elektrogeräte `[V1]` → **electrical appliance** ✓
+- **die Elektromobilität** — Nomen; kein Plural `[AD]` → **electric mobility; e-mobility** ✓
+  - Viele Automobilhersteller investieren in die Entwicklung von Elektrofahrzeugen, um die Elektromobilität voranzutreiben. `[AD]`
+- **elektronisch** `[AD]` → **electronic** ✓
+  - Elektronische Türschlösser können Einbruchsversuche registrieren. `[AD]`
+- **das Element** — Nomen; Pl.: die Elemente `[AD, SI]` → **element; component; factor** ✓
+  - Wasserstoff, Kohlenstoff, Stickstoff, Sauerstoff und Fluor sind alle chemische Elemente. `[AD]`
+  - Cyberattacken sind ein neues Element der Kriegsführung. `[AD]`
+- **die Elite** — Nomen; Pl.: die Eliten `[AS]` → **elite** ✓
+- **das Elternhaus** — Nomen; Pl.: die Elternhäuser `[V2]` → **parental home; family home; upbringing** ✓
+- **der Elternurlaub** — Nomen; Pl.: die Elternurlaube `[V2]` → **parental leave (Elternzeit in Germany; Elternurlaub used in Switzerland/Luxembourg)** ✓
+  - Check: Reviewed (changed): Elternurlaub is the less common term in Germany; regional note added.
+- **die Elternzeit** — Nomen; Pl.: die Elternzeiten `[AD]` → **parental leave** ✓
+  - Nach der Geburt eines Babys dürfen beide Eltern Elternzeit nehmen. `[AD]`
+- **die Emanzipation** — Nomen; Pl.: die Emanzipationen `[V2]` → **emancipation; liberation (e.g. of women)** ✓
+- **emigrieren** — Verb `[V1]` → **to emigrate** ✓
+- **die Emission** — Nomen; Pl.: die Emissionen `[AD]` → **emission; discharge; issue (of shares)** ✓
+  - Die CO2-Emissionen sind hauptverantwortlich für den Klimawandel. `[AD]`
+- **die Emotion** — Nomen; Pl.: die Emotionen `[AD, V2, SI, AS]` → **emotion; feeling** ✓
+  - Angst und Freude sind Emotionen. `[AD]`
+- **die Empathie** — Nomen; Pl.: die Empathien `[V2, AS]` → **empathy** ✓
+- **empfehlenswert** `[V1]` → **recommendable; worth recommending** ✓
+- **empfinden** — Verb; Präsens: empfindet; Präteritum: empfand; Perfekt: hat empfunden `[AD, V2, AS]` → **to feel; to experience; to perceive (as)** ✓
+  - Er empfand Freude und Glück am Tag seiner Hochzeit. `[AD]`
+  - Sie empfindet die Klausurenphase als belastende Stresssituation. `[AD]`
+- **empfindlich** `[AD]` → **sensitive; delicate; touchy; severe (e.g. penalty, cold)** ✓
+  - Sie hat einen sehr empfindlichen Magen. `[AD]`
+  - Er reagiert sehr empfindlich auf Kritik. `[AD]`
+- **die Empfindung** — Nomen; Pl.: die Empfindungen `[AS]` → **sensation; feeling; perception** ✓
+- **die Empörung** — Nomen; nur Singular `[AD, AS]` → **outrage; indignation** ✓
+  - Nach den vielen Überstunden war die Empörung bei den Mitarbeitenden groß. `[AD]`
+- **das Ende** — Nomen; Pl.: die Enden `[V1]` → **end; ending; extremity** ✓
+- **endgültig** `[AS]` → **final; definitive; permanent** ✓
+- **endlos** `[AD]` → **endless; interminable** ✓
+  - Das Warten auf die Ergebnisse erschien ihnen endlos. `[AD]`
+- **das Endorphin** — Nomen; Pl.: die Endorphine `[AS]` → **endorphin** ✓
+- **energiegeladen** `[V1]` → **full of energy; energetic** ✓
+- **energiesparend** `[V1, AS]` → **energy-saving** ✓
+- **das Engagement** — Nomen; nur Singular `[SI]` → **commitment; involvement; engagement (e.g. at a theatre)** ✓
+- **das Engagement für + Akk.** — Nomen `[V2]` → **commitment to; involvement in** ✓
+- **sich engagieren für + Akk.** — Verb; reflexiv `[V2, SI]` → **to be committed to; to get involved in; to campaign for** ✓
+- **enorm** `[AD, AS]` → **enormous; huge; immense** ✓
+  - Viele Arbeitnehmer und Arbeitnehmerinnen leiden unter enormem Leistungsdruck. `[AD]`
+- **der/die Entdecker/in** — Nomen; Pl.: -/-nen `[AS]` → **discoverer; explorer** ✓
+- **entdeckt werden** `[SI]` → **to be discovered; to be spotted** ✓
+- **die Entdeckung** — Nomen; Pl.: die Entdeckungen `[SI]` → **discovery** ✓
+- **sich entfalten** — Verb; reflexiv `[AS]` → **to unfold; to develop (fully); to blossom** ✓
+- **die Entfernung** — Nomen; Pl.: die Entfernungen `[AS]` → **distance; removal** ✓
+- **entfliehen** — Verb; Präteritum: entfloh; Perfekt: ist entflohen `[AS]` → **to escape; to flee (from)** ✓
+  - Sie ist vor der Anonymität der Großstadt geflohen. `[AS]`
+- **sich entfremden** — Verb; reflexiv `[SI]` → **to become estranged; to grow apart** ✓
+- **entführen** `[AS]` → **to kidnap; to abduct; to hijack** ✓
+- **entgegen|bringen** — Verb; trennbar; Präsens: bringt entgegen; Präteritum: brachte entgegen; Perfekt: hat entgegengebracht `[AD, V1, AS]` → **to show (trust, respect) towards; to bring towards** ✓
+  - Die Schüler und Schülerinnen bringen der Lehrerin viel Vertrauen entgegen. `[AD]`
+  - jmd. Respekt entgegenbringen `[AS]`
+- **entgegen|fiebern** — Verb; trennbar `[AD]` → **to look forward to eagerly; to await with excitement** ✓
+  - Er fieberte seinem Geburtstag entgegen und konnte ihn kaum erwarten. `[AD]`
+- **entgegensehen** — Verb; Präteritum: sah entgegen; Perfekt: hat entgegengesehen `[AS]` → **to look forward to; to anticipate** ✓
+  - einer Sache positiv entgegensehen `[AS]`
+- **entgegen|wirken** — Verb; trennbar `[AD]` → **to counteract; to work against** ✓
+  - Wie können wir den Problemen entgegenwirken? `[AD]`
+- **entgegnen** `[V2]` → **to reply; to retort** ✓
+- **entgehen** `[AD]` → **to escape; to evade; to elude** ✓
+  - Der Bankräuber konnte der Verhaftung nicht entgehen. `[AD]`
+- **enthalten** — Verb; Vokalwechsel a→ä `[AD]` → **to contain; to include** ✓
+  - Die Liste enthielt die Namen aller Kunden und Kundinnen. `[AD]`
+- **entkräften** `[SI]` → **to refute; to invalidate (an argument); to weaken** ✓
+- **entlang + Gen.** — Präp., lokal `[V2]` → **along** ✓
+- **entlassen** — Verb; Präteritum: entließ; Perfekt: hat entlassen `[AS]` → **to dismiss; to fire; to discharge (from hospital, prison)** ✓
+- **entlaufen** — Verb; Präteritum: entlief; Perfekt: ist entlaufen `[AS]` → **to run away; to escape (animal, person)** ✓
+- **entmutigen + Akk.** `[V1]` → **to discourage** ✓
+- **entrichten** `[AD]` → **to pay (a fee); to settle (formal)** ✓
+  - Bitte entrichten Sie die Gebühr an der Kasse, bevor Sie das Museum betreten. `[AD]`
+- **entrümpeln** `[V1]` → **to clear out; to declutter** ✓
+- **die Entrümpelung** — Nomen; Pl.: die Entrümpelungen `[V1]` → **clearing out; decluttering** ✓
+- **die Entschädigung** — Nomen; Pl.: die Entschädigungen `[SI]` → **compensation; indemnity** ✓
+- **entscheiden über + Akk.** — Verb; Präsens: entscheidet; Präteritum: entschied; Perfekt: hat entschieden `[V1]` → **to decide on; to rule on** ✓
+- **sich entscheiden zwischen + Dat.** — Verb; reflexiv; Präsens: entscheidet; Präteritum: entschied; Perfekt: hat entschieden `[V2]` → **to choose between; to decide between** ✓
+- **entscheidend** `[V1, AS]` → **decisive; crucial** ✓
+- **die Entscheidung** — Nomen; Pl.: die Entscheidungen `[V1, AS]` → **decision** ✓
+  - eine Entscheidung treffen `[AS]`
+  - zu einer Entscheidung kommen `[AS]`
+- **der Entschluss** — Nomen; Pl.: die Entschlüsse `[V1]` → **decision; resolution** ✓
+- **entschlüsseln** `[V2]` → **to decipher; to decode; to decrypt** ✓
+- **entsorgen** `[AD]` → **to dispose of; to get rid of** ✓
+  - Verdorbenes Gemüse sollte man im Müll entsorgen. `[AD]`
+- **sich entspannen** — Verb; reflexiv `[V1]` → **to relax** ✓
+- **entspannt** `[AD, V2, AS]` → **relaxed; calm** ✓
+  - Man sollte entspannt bleiben, weil nichts im Leben wirklich planbar ist. `[AD]`
+- **entsprechen** — Verb; Vokalwechsel e→i `[AD]` → **to correspond to; to match; to meet (requirements)** ✓
+  - Diese Aussage entspricht nicht dem Text. `[AD]`
+  - Die Mitarbeitenden möchten mehr Freiheiten und haben entsprechende Anfragen an den Betriebsrat geschickt. `[AD]`
+- **entsprechend** `[SI, AS]` → **corresponding; appropriate; accordingly** ✓
+- **entspringen** — Verb; Präteritum: entsprang; Perfekt: ist entsprungen `[SI]` → **to originate (spring, river); to arise from** ✓
+- **entstammen** `[AS]` → **to come from; to stem from; to descend from** ✓
+- **entstehen** — Verb; Präteritum: entstand; Perfekt: ist enstanden / ist entstanden `[SI, AS]` → **to arise; to come into being; to develop** ✓
+- **die Entstehung** — Nomen; Pl.: die Entstehungen `[AS]` → **origin; emergence; formation** ✓
+- **die Enttäuschung** — Nomen; Pl.: die Enttäuschungen `[SI]` → **disappointment** ✓
+- **entweder – oder** `[SI]` → **either ... or** ✓
+- **entweichen** `[AD]` → **to escape (gas, liquid); to leak out** ✓
+  - Das Gas entwich mit einem lauten Quietschen aus dem Ballon. `[AD]`
+- **entwerfen** — Verb; Vokalwechsel e→i; Präsens: entwirft; Präteritum: entwarf; Perfekt: hat entworfen `[AD, V2, SI]` → **to design; to draft; to sketch** ✓
+  - Bevor wir mit dem Projekt beginnen, müssen wir einen guten Plan entwerfen. `[AD]`
+- **entwickeln** `[AS]` → **to develop; to evolve; to devise** ✓
+- **das Entwicklungsland** — Nomen; Pl.: die Entwicklungsländer `[AD, SI]` → **developing country** ✓
+  - Entwicklungsland ist ein gebräuchlicher, aber problematischer Begriff für arme Länder mit wenig Industrie. `[AD]`
+- **die Entwicklungsperspektive** — Nomen; Pl.: die Entwicklungsperspektiven `[AS]` → **development prospects; prospects for growth** ✓
+- **der Entwurf** — Nomen; Pl.: die Entwürfe `[AD, V2]` → **draft; design; sketch** ✓
+  - Es gibt einen ersten Entwurf für den Arbeitsvertrag, aber wir müssen ihn noch überarbeiten. `[AD]`
+- **entziehen** `[AD]` → **to withdraw; to deprive of; to take away from; to draw out** ✓
+  - Salz und Kaffee entziehen dem Körper Wasser. `[AD]`
+  - Die Regierung kündigte an, der Organisation die finanzielle Unterstützung zu entziehen. `[AD]`
+- **die Entzündung** — Nomen; Pl.: die Entzündungen `[SI]` → **inflammation** ✓
+- **die Epidemie** — Nomen; Pl.: die Epidemien `[AS]` → **epidemic** ✓
+- **das Erachten** — Nomen; nur Singular `[V1, AS]` → **opinion; view (as in 'meines Erachtens' = in my opinion)** ✓
+  - Meines Erachtens … `[AS]`
+- **erachten** `[AS]` → **to consider (as); to regard (as) (formal)** ✓
+  - als `[AS]`
+- **erarbeiten** `[V2]` → **to work out; to develop; to acquire through effort** ✓
+- **erben** `[AS]` → **to inherit** ✓
+- **das Erbrechen** — Nomen; nur Singular `[SI]` → **vomiting** ✓
+- **die Erdbeere** — Nomen; Pl.: die Erdbeeren `[SI]` → **strawberry** ✓
+- **die Erdbevölkerung** — Nomen; nur Singular `[SI]` → **world population** ✓
+- **sich ereignen** — Verb; reflexiv `[AS]` → **to occur; to happen; to take place** ✓
+- **erfahren sein + Dat.** `[SI]` → **to be experienced in; to be versed in** ✓
+- **die Erfahrung** — Nomen; Pl.: die Erfahrungen `[V1, AS]` → **experience** ✓
+  - die Erfahrung machen `[AS]`
+  - Erfahrungen sammeln `[AS]`
+  - Erfahrungen einbringen `[AS]`
+- **erfassen** `[AD, V1, AS]` → **to record; to capture; to grasp; to seize (grip)** ✓
+  - Die Papiere aus diesen Ordnern sind noch nicht vollständig digital erfasst. `[AD]`
+  - Die Lehrerin überprüfte, ob die Schüler und Schülerinnen den Lernstoff richtig erfasst hatten. `[AD]`
+- **der/die Erfinder/in** — Nomen; Pl.: -/-nen `[AS]` → **inventor** ✓
+- **der Erfindungsreichtum** — Nomen; nur Singular `[AS]` → **inventiveness; ingenuity** ·
+- **erfolgen** `[AS]` → **to take place; to occur; to follow (formal)** ✓
+- **erfolglos** `[AS]` → **unsuccessful** ✓
+- **erfolglos ↔ erfolgreich** `[AD]` → **unsuccessful ↔ successful** ✓
+  - Das Meeting war erfolglos, weil keinerlei Beschlüsse gefasst wurden. `[AD]`
+- **erforderlich** `[AD]` → **necessary; required** ✓
+  - Für viele ausländische Studierende ist ein Visum erforderlich. `[AD]`
+- **erforschen** `[V1]` → **to explore; to research; to investigate** ✓
+- **erfreulicherweise** `[SI]` → **fortunately; happily** ✓
+- **erfüllen** `[V1, SI, AS]` → **to fulfil; to meet (expectations, requirements); to carry out** ✓
+  - Erwartungen erfüllen `[AS]`
+- **sich ergeben** — Verb; reflexiv; Präteritum: ergab sich; Perfekt: hat sich ergeben `[AS]` → **to result; to arise; to surrender (to give in)** ✓
+  - Die Zahlen ergeben sich aus diversen Untersuchungen. `[AS]`
+- **ergehen** — Verb; Präteritum: erging; Perfekt: ist ergangen `[AS]` → **to fare (es ergeht jdm. gut/schlecht); to be issued (decree); etw. über sich ergehen lassen: to endure** ✓
+  - Check: Reviewed (changed): Added the main senses: 'fare', 'be issued', and the idiom 'to endure patiently'.
+  - etw. über sich ergehen lassen `[AS]`
+- **ergiebig** `[AD]` → **productive; plentiful; substantial (meal)** ✓
+  - Ein ergiebiges Frühstück mit Vollkornprodukten, Proteinen und gesunden Fetten ist ideal für einen guten Start in den Tag. `[AD]`
+  - Die Zusammenarbeit zwischen den Parteien ist nicht sehr ergiebig, denn es gibt zu viele Konflikte. `[AD]`
+- **ergreifen** — Verb; Präteritum: ergriff; Perfekt: hat ergriffen `[AS]` → **to seize; to grab; to take (e.g. flight); to move (emotionally)** ✓
+  - die Flucht ergreifen `[AS]`
+- **erhalten** — Verb; Präsens: erhält; Präteritum: erhielt; Perfekt: hat erhalten `[V2, AS]` → **to receive; to get; to preserve; to maintain** ✓
+  - gut erhaltene Kleidungsstücke `[AS]`
+  - einen Ruf an die Universität erhalten `[AS]`
+- **erhältlich** `[SI]` → **available; obtainable** ✓
+- **erheben** `[AD]` → **to raise; to levy (taxes, fees); to collect (data); to lift up** ✓
+  - Beim Import von Waren werden Zölle erhoben. `[AD]`
+- **erheblich** `[AD]` → **considerable; substantial; significantly** ✓
+  - Navigationssysteme machen unseren Alltag und unsere Urlaubsreisen erheblich leichter. `[AD]`
+- **die Erhebung** — Nomen; Pl.: die Erhebungen `[AD]` → **survey; collection (of data); elevation; bump; uprising** ✓
+  - Eine Erhebung in der Straße ließ die Autos langsamer fahren. `[AD]`
+  - Die Erhebung der Daten nahm viel Zeit in Anspruch. `[AD]`
+- **erhitzen** `[AD]` → **to heat; to warm up** ✓
+  - Wenn man Tee kochen möchte, muss man zuerst Wasser erhitzen. `[AD]`
+- **sich erhoffen von + Dat.** — Verb; reflexiv `[AS]` → **to hope for from; to expect from** ✓
+- **sich erhöhen** — Verb; reflexiv `[AD, SI, AS]` → **to increase; to rise; to raise** ✓
+  - Die Temperatur erhöhte sich um 5 Grad Celsius. `[AD]`
+  - Sie erhöhten die Gehälter. `[AD]`
+- **die Erhöhung** — Nomen; Pl.: die Erhöhungen `[AD]` → **increase; rise; raise** ✓
+  - Die Gehaltserhöhung war schon lange überfällig. `[AD]`
+- **erholsam** `[V1]` → **restful; relaxing** ✓
+- **erholungsbedürftig** `[SI]` → **in need of rest; in need of recovery** ✓
+- **erkennbar** `[AS]` → **recognizable; discernible** ✓
+- **die Erkenntnis** — Nomen; Pl.: die Erkenntnisse `[AS]` → **insight; realization; finding** ✓
+- **sich erkundigen nach / über + Akk.** — Verb; reflexiv `[AD]` → **to enquire about; to ask about** ✓
+  - Er erkundigte sich nach einem Deutschkurs in Aachen. `[AD]`
+  - Man sollte sich nicht im Internet über Krankheiten erkundigen. `[AD]`
+- **erläutern** `[SI]` → **to explain; to elucidate; to clarify** ✓
+- **die Erledigung** — Nomen; Pl.: die Erledigungen `[AS]` → **handling; completion; errand** ✓
+- **erleichtert** `[V2]` → **relieved** ✓
+- **erlernen** `[AD]` → **to learn; to master (a skill or language)** ✓
+  - Er erlernte die neue Sprache schnell. `[AD]`
+- **ermitteln** `[AD]` → **to determine; to establish; to investigate** ✓
+  - Die Daten wurden anhand von Umfragen ermittelt. `[AD]`
+- **ermöglichen** `[AD, SI, AS]` → **to make possible; to enable** ✓
+  - Smartphones ermöglichen den Nutzern, eine Verbindung zum Internet herzustellen. `[AD]`
+- **die Ermunterung** — Nomen; Pl.: die Ermunterungen `[AS]` → **encouragement** ✓
+- **ernennen zu + Dat.** — Verb; Präteritum: ernannte; Perfekt: hat ernannt `[AS]` → **to appoint as; to name (as)** ✓
+- **erneut** `[AS]` → **again; anew; once more** ✓
+- **ernst meinen** `[AS]` → **to mean seriously; to be serious about** ✓
+- **ernst nehmen** `[AD]` → **to take seriously** ✓
+  - Der Chef nahm die Kritik seines Teams ernst und setzte sich mit den Problemen auseinander. `[AD]`
+- **die Ernte** — Nomen; Pl.: die Ernten `[AS]` → **harvest; crop** ✓
+- **ernten** `[V2]` → **to harvest; to reap** ✓
+- **erobern** `[AD]` → **to conquer; to capture; to win over** ✓
+  - Die feindlichen Truppen eroberten die Brücke nach harten Kämpfen. `[AD]`
+  - Das Internet hat die Welt im Sturm erobert. `[AD]`
+- **eröffnen** `[AD, AS]` → **to open; to launch; to start (proceedings); to open (an account)** ✓
+  - Die Handelskette wird eine Filiale in einem neuen Stadtviertel eröffnen. `[AD]`
+  - Sie möchte ein Konto bei der Bank eröffnen. `[AD]`
+  - ein Konto eröffnen `[AS]`
+- **erpressen** `[AD, AS]` → **to blackmail; to extort** ✓
+  - Die Hacker legten die Systeme lahm und versuchten, das Unternehmen zu erpressen. `[AD]`
+- **die Erpressung** — Nomen; Pl.: die Erpressungen `[AS]` → **blackmail; extortion** ✓
+- **erregen** `[AS]` → **to arouse; to excite; to cause (e.g. attention); to anger** ✓
+  - Aufsehen erregen `[AS]`
+- **erreichbar für + Akk.** `[AS]` → **reachable for; accessible to** ✓
+- **errichten** `[AS]` → **to erect; to build; to set up** ✓
+  - ein Gebäude errichten `[AS]`
+- **der Ersatz** — Nomen; nur Singular `[AS]` → **replacement; substitute; compensation** ✓
+- **erschaffen** `[AD]` → **to create; to bring into being** ✓
+  - Ein Erfinder oder eine Erfinderin erschafft etwas völlig Neues. `[AD]`
+- **erscheinen** — Verb; Präsens: erscheint; Präteritum: erschien; Perfekt: ist erschienen `[AD, V2]` → **to appear; to show up; to be published; to seem** ✓
+  - Der Bewerber erschien 10 Minuten zu spät zum Bewerbungsgespräch. `[AD]`
+  - Die Zeitschrift erscheint monatlich. `[AD]`
+  - Der Film erschien uns zuerst interessant, war dann aber langweilig. `[AD]`
+- **erschließen** — Verb; Präsens: erschließt; Präteritum: erschloss; Perfekt: hat erschlossen `[AD, V2, SI]` → **to deduce; to infer; to open up (develop a resource or area)** ✓
+  - Manchmal kann man eine Wortbedeutung ohne Wörterbuch erschließen. `[AD]`
+- **erschreckend** `[AS]` → **alarming; frightening; shocking** ✓
+  - Check: Reviewed (changed): Added common sense 'shocking' (e.g. alarming statistics).
+- **erschweren** `[AD]` → **to make more difficult; to aggravate** ✓
+  - Wasserknappheit erschwert sowohl Viehzucht als auch Landwirtschaft. `[AD]`
+- **ersetzen** `[AS]` → **to replace; to compensate for; to make good (damage)** ✓
+  - einen Schaden ersetzen `[AS]`
+- **erstarren zu + Dat.** `[AS]` → **to solidify into; to freeze into; to become rigid** ✓
+- **erstatten** `[AS]` → **to refund; to reimburse** ✓
+  - jmd. Geld erstatten `[AS]`
+- **erstaunlich** `[V1, AS]` → **astonishing; amazing** ✓
+- **erstaunlicherweise** `[SI]` → **surprisingly; amazingly** ✓
+- **erstaunt sein über + Akk.** `[V2]` → **to be amazed at; to be astonished by** ✓
+- **die Erstellung** — Nomen; Pl.: die Erstellungen `[V2]` → **creation; preparation; drawing up** ✓
+- **ersticken** `[AD]` → **to suffocate; to choke** ✓
+  - Fische ersticken oft an im Wasser treibenden Plastiktüten. `[AD]`
+- **erstrebenswert** `[AD, AS]` → **desirable; worth striving for** ✓
+  - Eine 70-Stunden-Woche ist für die meisten Leute nicht erstrebenswert. `[AD]`
+- **ertragen** — Verb; Vokalwechsel a→ä; Präteritum: ertrug; Perfekt: hat ertragen `[AD, V2, AS]` → **to bear; to endure; to tolerate** ✓
+  - Er konnte die Schmerzen kaum ertragen und bekam daher Medikamente. `[AD]`
+- **erträglich** `[AD, AS]` → **bearable; tolerable** ✓
+- **ertragreich** `[SI]` → **productive; high-yielding; profitable** ✓
+- **erwähnen** `[V2, SI, AS]` → **to mention** ✓
+- **erwärmen** `[AD]` → **to warm up; to heat** ✓
+  - Man kann Speisen auf dem Herd oder in der Mikrowelle erwärmen. `[AD]`
+- **die Erwartung an + Akk.** — Nomen; Pl.: die Erwartungen `[V1, AS]` → **expectation (of/to)** ✓
+- **erwecken** `[AS]` → **to arouse; to awaken; to evoke** ✓
+- **sich erweisen als + Akk.** — Verb; reflexiv `[AD]` → **to prove to be; to turn out to be** ✓
+  - Nicht alle Quellen im Internet erweisen sich als vertrauenswürdig. `[AD]`
+  - Er erwies sich als Krimineller. `[AD]`
+- **erweitern** `[AS]` → **to broaden; to expand; to extend** ✓
+  - den Horizont erweitern `[AS]`
+- **der Erwerb** — Nomen; kein Plural `[AD]` → **acquisition; purchase; gaining (of skills)** ✓
+  - Der Erwerb eines Hauses ist immer mit finanziellen Risiken verbunden. `[AD]`
+  - Der Erwerb der deutschen Sprache ist wichtig für sein Studium. `[AD]`
+- **erwerben** — Verb; Vokalwechsel e→i; Präsens: erwirbt; Präteritum: erwarb; Perfekt: hat erworben `[AD, V2, AS]` → **to acquire; to purchase; to gain (knowledge)** ✓
+  - Er erwarb im Modegeschäft nicht nur eine Krawatte, sondern auch passende Socken. `[AD]`
+  - Durch dieses Seminar können Sie ein umfangreiches Allgemein wissen über aktuelle politische Fragen erwerben. `[AD]`
+- **die Erwerbsarbeit** — Nomen; Pl.: die Erwerbsarbeiten `[AS]` → **gainful employment; paid work** ✓
+- **erwerbstätig** `[AD]` → **employed; gainfully employed; working** ✓
+  - Sie ist jetzt Pensionärin und nicht länger erwerbstätig. `[AD]`
+- **die Erwerbstätigkeit** — Nomen; Pl.: die Erwerbstätigkeiten `[AS]` → **employment; gainful occupation** ✓
+- **erwischen** `[V2, AS]` → **to catch; to nab (colloquial); to get hold of** ✓
+- **erzeugen** `[AD, SI, AS]` → **to produce; to generate; to cause** ✓
+  - Windkraftanlagen erzeugen saubere Energie. `[AD]`
+- **der Erzeuger** — Nomen; Pl.: die Erzeuger `[AD]` → **producer; grower; manufacturer** ✓
+  - Vom Erzeuger bis hin zum Supermarkt legt das Produkt einen langen Weg zurück. `[AD]`
+- **das Erzeugnis** — Nomen; Pl.: die Erzeugnisse `[AD]` → **product; produce** ✓
+  - Getreide ist ein landwirtschaftliches Erzeugnis. `[AD]`
+- **die Erzeugung** — Nomen; nur Singular `[AS]` → **production; generation** ✓
+- **die Erziehungsfragen** — Nomen; nur Plural `[AS]` → **child-rearing issues; parenting questions** ·
+- **erzielen** `[AD, V1]` → **to achieve; to score; to fetch (a price)** ✓
+  - Er erzielte mit seinen Bildern gute Preise. `[AD]`
+- **erzwingen** — Verb; Präteritum: erzwang; Perfekt: hat erzwungen `[AS]` → **to force; to extort; to enforce** ✓
+- **es besser haben** `[V1]` → **to have it better; to be better off** ·
+- **der/die Essayist/in** — Nomen; Pl.: die Essayisten/nen `[AS]` → **essayist** ✓
+- **das Essverhalten** — Nomen; nur Singular `[V1]` → **eating habits** ·
+- **etablieren** — Verb `[AD]` → **to establish; to set up** ✓
+  - Er etablierte das Geschäft in der Fußgängerzone. `[AD]`
+  - Namhafte, etablierte Verlage können mehr Umsatz machen als kleinere. `[AD]`
+- **die Etappe** — Nomen; Pl.: die Etappen `[SI]` → **stage; leg (of a journey or race); phase** ✓
+- **ethisch** `[SI]` → **ethical; moral** ✓
+- **das Etikett** — Nomen; Pl.: die Etiketten `[SI]` → **label; tag; price sticker** ✓
+- **sich etw. aus|denken** — Verb; trennbar; reflexiv; Präsens: denkt sich aus; Präteritum: dachte sich aus; Perfekt: hat sich ausgedacht `[V2]` → **to think up; to invent; to make up** ·
+- **sich etw. ein|gestehen** — Verb; trennbar; reflexiv; Präsens: gesteht ein; Präteritum: gestand ein; Perfekt: hat eingestanden `[V2]` → **to admit to oneself; to face up to** ·
+- **etw. in Frage stellen** `[V2]` → **to question; to call into question** ·
+- **etw. in Kauf nehmen** `[V2]` → **to accept (a disadvantage); to put up with** ·
+- **etw. vermarkten** `[V2]` → **to market; to commercialize** ✓
+- **etw. zu|geben** — Verb; trennbar; Präsens: gibt zu; Präteritum: gab zu; Perfekt: hat zugegeben `[V1]` → **to admit; to concede; to add (an ingredient)** ✓
+- **etwas abbrechen** — Verb; Präteritum: brach ab; Perfekt: hat abgebrochen `[SI]` → **to break off; to abort; to cancel** ✓
+- **sich etwas aneignen** — Verb; reflexiv `[SI]` → **to acquire; to teach oneself; to adopt (a habit)** ✓
+- **etwas auf die leichte Schulter nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]` → **to take something lightly; to underestimate** ✓
+- **sich etwas auf zukommen lassen** — Verb; reflexiv; Präteritum: ließ; Perfekt: hat gelassen `[SI]` → **to wait and see; to let things take their course** ✓
+- **etwas Ausgefallenes** `[SI]` → **something unusual; something out of the ordinary** ✓
+- **etwas aussagen** `[SI]` → **to state; to say; to testify** ✓
+  - Check: Reviewed (changed): General sense 'to state/say something' is the most common; testify is legal usage.
+- **etwas äußern** `[SI]` → **to express; to voice; to utter (an opinion)** ✓
+- **etwas bereuen** `[SI]` → **to regret** ✓
+- **sich etwas durch den Kopf gehen lassen** — Verb; reflexiv; Präteritum: ließ; Perfekt: hat gelassen `[SI]` → **to think something over; to mull something over** ✓
+- **etwas einnehmen** — Verb; Präteritum: nahm ein; Perfekt: hat eingenommen `[SI]` → **to take (medicine); to occupy (a position); to capture** ✓
+- **sich etwas erarbeiten** — Verb; reflexiv `[SI]` → **to work for something; to earn through effort** ✓
+- **etwas erfordern** `[SI]` → **to require; to demand** ✓
+- **sich etwas erfüllen** — Verb; reflexiv `[SI]` → **to fulfil (a wish/dream) for oneself** ✓
+- **etwas hängt einem zum Hals heraus** — Verb; Präteritum: hing; Perfekt: hat gehangen `[SI]` → **to be sick and tired of something (colloquial)** ✓
+- **etwas in Anspruch nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]` → **to make use of; to claim; to take up (time, services)** ✓
+- **etwas in die Hand nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]` → **to take something on; to take charge of something** ✓
+- **sich etwas leisten** — Verb; reflexiv `[SI]` → **to afford; to treat oneself to** ✓
+- **etwas spricht einen an** — Verb; Präteritum: sprach an; Perfekt: hat angesprochen `[SI]` → **to appeal to someone; to strike a chord with someone** ✓
+- **etwas übertreiben** — Verb; Präteritum: übertrieb; Perfekt: hat übertrieben `[SI]` → **to exaggerate; to overdo** ✓
+- **etwas vortragen** — Verb; Präteritum: trug vor; Perfekt: hat vorgetragen `[SI]` → **to present; to recite; to perform; to deliver** ✓
+- **etwas wiedergeben** — Verb; Präteritum: gab wieder; Perfekt: hat wiedergegeben `[SI]` → **to reproduce; to convey; to render** ✓
+- **sich etwas zur Gewohnheit machen** — Verb; reflexiv `[SI]` → **to make something a habit** ✓
+- **die Euphorie** — Nomen; kein Plural `[AD]` → **euphoria** ✓
+  - Die guten Geschäftszahlen führten zu einer großen Euphorie bei den Mitarbeitenden. `[AD]`
+- **der/das Event** — Nomen; Pl.: die Events `[V1, AS]` → **event** ✓
+- **das Eventmanagement** — Nomen; nur Singular `[AS]` → **event management** ✓
+- **der/die Eventmanager/in** — Nomen; Pl.: -/-nen `[AS]` → **event manager** ✓
+- **das Eventmarketing** — Nomen; nur Singular `[AS]` → **event marketing** ✓
+- **eventuell** — = evtl. `[AD]` → **possibly; perhaps (false friend: not "eventually")** ✓
+  - Ich komme eventuell später vorbei, aber ich bin noch nicht sicher. `[AD]`
+- **die Evolution** — Nomen; nur Singular `[AS]` → **evolution** ✓
+- **ewig** `[AD, V1]` → **eternal; forever; (colloquial) for ages** ✓
+  - Niemand kann ewig leben. `[AD]`
+  - Sie wartete schon ewig auf den Bus, der einfach nicht kam. `[AD]`
+- **die/der Ex** — Nomen `[SI]` → **ex; ex-partner** ✓
+- **das Examen** — Nomen; Pl.: die Examen `[AS]` → **exam (university or state exam); final examination** ✓
+- **das Exemplar** — Nomen; Pl.: die Exemplare `[AD]` → **copy (of a book etc.); specimen** ✓
+  - Ein Exemplar des neuen Deutschbuchs können Sie in der Buchhandlung nebenan kaufen. `[AD]`
+- **die Exfrau / der -mann** — Nomen `[SI]` → **ex-wife / ex-husband** ✓
+- **die Existenz** — Nomen `[V2]` → **existence; livelihood** ✓
+- **existieren** — Verb `[AS]` → **to exist** ✓
+- **die Exotik** — Nomen; Pl.: die Exotik `[SI]` → **exoticism; exotic quality** ✓
+- **exotisch** `[SI]` → **exotic** ✓
+- **die Expedition** — Nomen; Pl.: die Expeditionen `[AS]` → **expedition** ✓
+  - sich auf eine Expedition begeben `[AS]`
+- **das Experiment** — Nomen; Pl.: die Experimente `[AS]` → **experiment** ✓
+- **experimentieren** — Verb `[SI, AS]` → **to experiment** ✓
+- **experimentieren mit** `[AD]` → **to experiment with** ✓
+  - Im Labor experimentiert man mit verschiedenen Stoffen. `[AD]`
+- **explodieren** — Verb `[AD]` → **to explode; to skyrocket; to blow up (in anger)** ✓
+  - Die Preise stiegen rapide an, weil die Produktionskosten explodierten. `[AD]`
+  - Als er die Nachricht erhielt, dass er die Prüfung nicht bestanden hatte, schien er vor Wut zu explodieren. `[AD]`
+- **der Export** — Nomen; Pl.: die Exporte `[AD]` → **export** ✓
+  - Viele Länder verdienen viel Geld mit dem Export von Handelsgütern. `[AD]`
+- **exportieren** — Verb `[AD]` → **to export** ✓
+  - Deutschland exportiert viele Kraftwagen und chemische Produkte ins Ausland. `[AD]`
+  - Nach dem Speichern kannst du die Datei exportieren. `[AD]`
+- **expressionistisch** `[AS]` → **expressionist; expressionistic** ✓
+- **extrovertiert** `[SI]` → **extroverted** ✓
+
+## F
+
+- **der Fachanwalt** — Nomen; Pl.: die Fachanwälte `[SI]` → **specialist lawyer (certified in a field of law)** ·
+- **die Facharbeit** — Nomen; Pl.: die Facharbeiten `[SI]` → **term paper; specialised paper (school/vocational)** ✓
+- **der Fachbereich** — Nomen; Pl.: die Fachbereiche `[SI]` → **department; faculty; field** ✓
+- **der Fächer** — Nomen; Pl.: die Fächer `[AD]` → **(hand) fan** ✓
+  - Sie wedelte sich mit einem Fächer Luft zu. `[AD]`
+- **der Fachkräftemangel** — Nomen; kein Plural `[AD]` → **shortage of skilled workers** ✓
+  - Der Fachkräftemangel ist ein großes Problem für Krankenhäuser und das Handwerk. `[AD]`
+- **fachlich** `[AS]` → **professional; technical; subject-related** ✓
+- **die Fachliteratur** — Nomen; nur Singular `[SI]` → **specialist literature; technical literature** ✓
+- **der Fachmann** — Nomen; Pl.: die Fachmänner `[SI]` → **expert; specialist** ✓
+- **die Fachwelt** — Nomen; nur Singular `[AS]` → **professional circles; the experts** ✓
+- **das Fachwort** — Nomen; Pl.: die Fachwörter `[AD]` → **technical term; specialist term** ✓
+  - Das Fachwort für chronisches Aufschieben ist Prokrastination. `[AD]`
+- **fähig** `[AD]` → **capable (of); able (to)** ✓
+  - Taube Menschen sind nicht fähig zu hören. `[AD]`
+- **fahrlässig** `[V2]` → **negligent; careless; reckless** ✓
+- **die Fairness** — Nomen; nur Singular `[AS]` → **fairness; sportsmanship** ✓
+- **der Fakt** — Nomen; Pl.: die Fakten `[AD, SI, AS]` → **fact** ✓
+  - Im Internet werden manchmal unbewiesene Behauptungen als Fakten präsentiert. `[AD]`
+- **der Faktor** — Nomen; Pl.: die Faktoren `[AD]` → **factor** ✓
+  - Viele Faktoren sind dafür verantwortlich, ob ein Mensch glücklich ist oder nicht. `[AD]`
+- **die Fakultät** — Nomen; Pl.: die Fakultäten `[SI]` → **faculty (university department)** ✓
+- **fällen** `[AS]` → **to make (a decision); to pass (judgement); to fell (a tree)** ✓
+  - eine Entscheidung fällen `[AS]`
+- **fallen unter + Akk.** — Verb; Vokalwechsel a→ä; Präteritum: fiel; Perfekt: ist gefallen `[AD, AS]` → **to fall below; to come under; to fall into (a category); to fail (an exam: durch ... fallen)** ✓
+  - Der Wasserpegel fiel unter 10 Meter. `[AD]`
+  - Tomaten fallen unter die Kategorie Gemüse. `[AD]`
+  - durch die Prüfung fallen `[AS]`
+  - Als die Mauer fiel, war ich noch gar nicht auf der Welt. `[AS]`
+- **das Fallschirmspringen** — Nomen; nur Singular `[V1]` → **skydiving; parachuting** ✓
+- **fälschlicherweise** `[AS]` → **mistakenly; wrongly; erroneously** ✓
+- **der Familienbesuch** — Nomen; Pl.: die Familienbesuche `[AS]` → **family visit** ·
+- **die Familiengründung** — Nomen; nur Singular `[AS]` → **starting a family** ✓
+- **das Fangen** — Nomen `[V2]` → **catching; tag (children's game)** ✓
+- **die Fantasiewelt** — Nomen; Pl.: die Fantasiewelten `[AS]` → **fantasy world; imaginary world** ·
+- **färben** `[SI]` → **to dye; to colour; to tint** ✓
+- **farbenfroh** `[AS]` → **colourful; brightly coloured** ✓
+- **farblos** `[V2]` → **colourless; pale; bland** ✓
+- **die Fassade** — Nomen; Pl.: die Fassaden `[AD, V2, SI]` → **facade; front (of a building); outward appearance** ✓
+  - Sie strichen die Fassade ihres Hauses gelb und fielen damit in der Straße auf. `[AD]`
+- **fassen** `[V1, AS]` → **to catch; to seize; to grasp; to phrase (in words)** ✓
+  - Die Polizei fasst den Täter. `[AS]`
+- **die Faszination** — Nomen; nur Singular `[AS]` → **fascination** ✓
+- **faszinieren** — Verb `[V2]` → **to fascinate** ✓
+- **faszinierend** `[V2]` → **fascinating** ✓
+- **das Faulenzertum** — Nomen; nur Singular `[AS]` → **laziness; idleness; slacking** ·
+- **die Faust** — Nomen; Pl.: die Fäuste `[SI, AS]` → **fist; on one's own initiative (auf eigene Faust)** ✓
+  - etwas auf eigene Faust unternehmen, unternahm, hat unternommen `[SI]`
+- **die Faustregel** — Nomen; Pl.: die Faustregeln `[AS]` → **rule of thumb** ✓
+- **das Fazit** — Nomen; Pl.: die Fazite / die Fazits; auch: -s; meist Sg. `[V1, SI, AS]` → **conclusion; summing up; bottom line** ✓
+- **das Feedback** — Nomen; Pl.: die Feedbacks `[SI, AS]` → **feedback** ✓
+- **das Feedback zu + Dat.** — Nomen `[V2]` → **feedback on** ✓
+- **fehlen** `[AS]` → **to be missing; to be lacking; to be absent (Weit gefehlt!: far from it)** ✓
+  - Weit gefehlt! `[AS]`
+- **die Fehlentscheidung** — Nomen; Pl.: die Fehlentscheidungen `[AS]` → **wrong decision; bad call** ✓
+- **fehlerfrei** `[V1]` → **error-free; flawless** ✓
+- **fehlerlos** `[AS]` → **flawless; faultless; without mistakes** ✓
+- **fein** `[V1, AS]` → **fine; delicate; subtle; (colloquial) great** ✓
+- **der/die Feind/in** — Nomen; Pl.: die Feinde/nen `[AS]` → **enemy; foe** ✓
+- **die Feldtheorie** — Nomen; Pl.: die Feldtheorien `[AS]` → **field theory** ✓
+- **die Felsenwand** — Nomen; Pl.: die Felsenwände `[V2]` → **rock face; cliff face** ✓
+- **die Fernbeziehung** — Nomen; Pl.: die Fernbeziehungen `[SI]` → **long-distance relationship** ✓
+- **fern|bleiben** — Verb; trennbar `[AD]` → **to stay away; to be absent** ✓
+  - Es ist verboten, dem Unterricht unentschuldigt fernzubleiben. `[AD]`
+- **fern|liegen** — Verb; trennbar; Präteritum: lag fern; Perfekt: hat ferngelegen `[AS]` → **to be far from; to be remote (e.g. an idea)** ✓
+- **Fernost** — ohne Artikel `[V1]` → **Far East** ✓
+- **das Fernweh** — Nomen; nur Singular `[V1, AS]` → **wanderlust; longing for faraway places** ✓
+- **fertigen** `[AD]` → **to manufacture; to produce; to make** ✓
+  - In der Fabrik fertigt man Knöpfe. `[AD]`
+- **die Fertigstellung** — Nomen; nur Singular `[AS]` → **completion** ✓
+- **die Fertigung** — Nomen `[AD]` → **production; manufacturing** ✓
+  - Die Fertigung von individuellen Möbeln ist sehr teuer. `[AD]`
+- **die Festanstellung** — Nomen; Pl.: die Festanstellungen `[AD]` → **permanent position; permanent employment** ✓
+  - Er konnte sich nicht zwischen einer Festanstellung und der Selbstständigkeit entscheiden. `[AD]`
+- **fest|halten** — Verb; trennbar; Präsens: hält fest; Präteritum: hielt fest; Perfekt: hat festgehalten `[V2, AS]` → **to hold on to; to record; to capture; to detain** ✓
+- **festlegen** `[SI, AS]` → **to set; to fix; to determine; to commit (oneself)** ✓
+- **das Festspiel** — Nomen; Pl.: die Festspiele `[AS]` → **festival (of performing arts); festival performances** ✓
+- **feststellen** `[SI, AS]` → **to establish; to find out; to notice** ✓
+- **die Feststellung** — Nomen; Pl.: die Feststellungen `[AS]` → **finding; observation; statement** ✓
+- **das Fett** — Nomen; Pl.: die Fette `[AD]` → **fat; grease** ✓
+  - Butter und Öl sind Fette. `[AD]`
+- **der Fettabbau** — Nomen; nur Singular `[V1]` → **fat loss; fat reduction** ·
+- **fettarm** `[V1]` → **low-fat** ✓
+- **fettreich** `[V1]` → **high-fat; fatty** ✓
+- **das Feuerholz** — Nomen; nur Singular `[AS]` → **firewood** ✓
+- **das Feuerwerk** — Nomen; Pl.: die Feuerwerke `[AS]` → **fireworks** ✓
+- **der Feuilleton** — Nomen; Pl.: die Feuilletons `[AS]` → **feuilleton; arts and culture section (of a newspaper)** ✓
+  - Check: Reviewed (changed): GENDER: standard is das Feuilleton (DWDS/Wiktionary); der is wrong for the German usage.
+- **der/die Feuilletonist/in** — Nomen; Pl.: die Feuilletonisten/nen `[AS]` → **feuilleton writer; arts columnist** ✓
+- **das Fieberthermometer** — Nomen; Pl.: die Fieberthermometer `[AS]` → **clinical thermometer** ✓
+- **die Fiktion** — Nomen; Pl.: die Fiktionen `[AD]` → **fiction** ✓
+  - Die Realität ist das Gegenteil von Fiktion. `[AD]`
+- **die Filiale** — Nomen; Pl.: die Filialen `[AD]` → **branch; branch office** ✓
+  - Die Supermarktkette eröffnete eine neue Filiale in der Stadt. `[AD]`
+- **der Filmemacher** — Nomen; Pl.: die Filmemacher; weibl. Form: die Filmemacherin, -nen `[V2]` → **filmmaker** ✓
+- **die Filmindustrie** — Nomen; Pl.: die Filmindustrien `[V2]` → **film industry** ✓
+- **der/die Filmregisseur/in** — Nomen; Pl.: die Filmregisseure/nen `[AS]` → **film director** ✓
+- **filmreif** `[AS]` → **worthy of a film; spectacular; dramatic** ✓
+- **filtern** `[AD]` → **to filter** ✓
+  - Um Trinkwasser zu erhalten, muss man schmutziges Wasser filtern. `[AD]`
+  - Wir müssen alle Informationen filtern, um die Wahrheit zu erfahren. `[AD]`
+- **final** `[AS]` → **final; conclusive** ✓
+- **das Finanzamt** — Nomen; Pl.: die Finanzämter `[AD]` → **tax office; revenue authority** ✓
+  - Das Finanzamt sorgt dafür, dass alle ihre Steuern korrekt bezahlen. `[AD]`
+- **die Finanzkrise** — Nomen; Pl.: die Finanzkrisen `[AS]` → **financial crisis** ✓
+- **der Finanzplan** — Nomen; Pl.: die Finanzpläne `[V2]` → **financial plan; budget** ✓
+- **das Fingerspitzengefühl** — Nomen; nur Singular `[AS]` → **tact; sensitivity; delicate touch** ✓
+- **die Firewall** — Nomen; Pl.: die Firewalls `[AS]` → **firewall** ✓
+- **die Firmenkultur** — Nomen; nur Singular `[AS]` → **corporate culture; company culture** ·
+- **der/die Fischer/in** — Nomen; Pl.: -/-nen `[AS]` → **fisherman; fisherwoman** ✓
+- **die Fitness** — Nomen; nur Singular `[SI]` → **fitness** ✓
+- **fix und fertig** `[V1]` → **exhausted; worn out; completely finished/ready (colloquial)** ✓
+  - Check: Reviewed (changed): Fix und fertig also means completely done/ready, besides exhausted.
+- **fixieren** — Verb `[AD, SI]` → **to fix; to fasten; to record in writing; to stare at (a person)** ✓
+  - Er fixierte das Plakat an der Wand. `[AD]`
+  - Tabus sind selten schriftlich fixiert. `[AD]`
+- **ﬂach** `[V1]` → **flat; level; shallow** ·
+- **flächendeckend** `[AD]` → **nationwide; comprehensive; blanket (coverage)** ✓
+  - Deutschland ist flächendeckend mit fließendem Wasser versorgt. `[AD]`
+- **flanieren** — Verb `[SI]` → **to stroll; to saunter** ✓
+- **ﬂanieren** — Verb `[V1]` → **to stroll; to saunter** ✓
+- **flechten** — Verb; Präteritum: flocht; Perfekt: hat geflochten `[AS]` → **to braid; to plait; to weave** ✓
+  - ein geflochtener Zopf `[AS]`
+- **die Flexibilität** — Nomen; nur Singular `[AD, V1, SI]` → **flexibility** ✓
+  - Arbeitnehmer und Arbeitnehmerinnen müssen heute mehr Flexibilität als früher zeigen und manchmal für ihren Job umziehen. `[AD]`
+- **ﬂiehen** — Verb; Präsens: flieht; Präteritum: floh; Perfekt: ist geflohen `[V1]` → **to flee; to escape** ✓
+- **das Fließband** — Nomen; Pl.: die Fließbänder `[AD]` → **assembly line; conveyor belt** ✓
+  - Die Arbeit am Fließband ermöglichte eine deutlich schnellere Produktion. `[AD]`
+- **flitzen** `[SI]` → **to dash; to zip; to whiz** ✓
+- **fluchen** `[AS]` → **to swear; to curse** ✓
+- **die Flucht** — Nomen; Pl.: die Fluchten `[AS]` → **flight; escape (die Flucht ergreifen: to flee)** ✓
+  - die Flucht ergreifen `[AS]`
+- **der Flüchtling** — Nomen; Pl.: die Flüchtlinge `[AD, V1, AS]` → **refugee** ✓
+  - Menschen, die vor Krieg oder Umweltkatastrophen fliehen, nennt man Flüchtlinge. `[AD]`
+- **das Flugblatt** — Nomen; Pl.: die Flugblätter `[V2]` → **flyer; leaflet; pamphlet** ✓
+- **der Flügel** — Nomen; Pl.: die Flügel `[AS]` → **wing; leaf (of a door); grand piano** ✓
+  - die Flügel eines Vogels `[AS]`
+  - die Flügel einer Tür `[AS]`
+- **das Flugpersonal** — Nomen; nur Singular `[V1]` → **flight crew; cabin crew; aircrew** ✓
+- **flüssig** `[SI]` → **liquid; fluid; fluent; smooth-flowing** ✓
+- **die Flüssigkeit** — Nomen; Pl.: die Flüssigkeiten `[AD]` → **liquid; fluid** ✓
+  - Wasser, Öl und Benzin sind Flüssigkeiten. `[AD]`
+- **die Flut** — Nomen; Pl.: die Fluten `[AD, V2]` → **flood; high tide; flood (of information)** ✓
+  - Bei einer Flut steigt das Wasser über die Ufer. `[AD]`
+  - In der heutigen digitalen Welt sind wir einer ständigen Informationsflut ausgesetzt. `[AD]`
+- **der Flyer** — Nomen; Pl.: die Flyer `[SI, AS]` → **flyer; leaflet** ✓
+- **der Fokus** — Nomen; Pl.: die Fokusse `[AD, V2]` → **focus** ✓
+  - Als Architekt lag der Fokus seiner Arbeit auf nachhaltigen Bauprojekten. `[AD]`
+- **fokussieren** — Verb `[AD]` → **to focus (on); to concentrate** ✓
+  - Der Begriff Arbeit 4.0 fokussiert die Arbeitsformen und -verhältnisse. `[AD]`
+- **die Folge** — Nomen; Pl.: die Folgen `[V1]` → **consequence; result; episode (of a series)** ✓
+- **folglich** `[AS]` → **consequently; therefore** ✓
+- **die Folie** — Nomen; Pl.: die Folien `[SI]` → **foil; plastic film; transparency (for projector)** ✓
+- **die Fördermaßnahme** — Nomen; Pl.: die Fördermaßnahmen `[AS]` → **support measure; funding measure** ✓
+- **die Förderung** — Nomen; Pl.: die Förderungen `[SI]` → **support; promotion; funding** ✓
+- **die Forelle** — Nomen; Pl.: die Forellen `[AS]` → **trout** ✓
+- **die Formalität** — Nomen; Pl.: die Formalitäten `[AD]` → **formality** ✓
+  - Die Unterschrift unter dem Vertrag war nur noch eine Formalität, denn sie hatte die Stelle bereits sicher. `[AD]`
+- **formulieren** — Verb `[AD]` → **to formulate; to word** ✓
+  - Er formulierte die E-Mail sorgfältig, damit sie niemand falsch verstehen konnte. `[AD]`
+- **forschen** `[V2, SI]` → **to research; to do research** ✓
+- **der/der/die Forscher** — Nomen; Pl.: die Forscher; weibl. Form: die Forscherin,- nen `[V1, AS]` → **researcher; scientist** ✓
+- **die Forschungseinrichtung** — Nomen; Pl.: die Forschungseinrichtungen `[AS]` → **research institution** ✓
+- **das Forschungsteam** — Nomen; Pl.: die Forschungsteams `[AS]` → **research team** ·
+- **der Fortschritt** — Nomen; Pl.: die Fortschritte `[AD]` → **progress; advance** ✓
+  - Ich spreche mit meinem Professor über den Fortschritt meiner Dissertation. `[AD]`
+  - Innovationen beschleunigen den technischen Fortschritt. `[AD]`
+- **fortschrittlich** `[AD]` → **progressive; forward-looking** ✓
+  - Während ihr Mann eher konservativ ist, denkt sie sehr fortschrittlich. `[AD]`
+- **der Forumsbeitrag** — Nomen; Pl.: die Forumsbeiträge `[AS]` → **forum post** ✓
+- **die Fotomontage** — Nomen; Pl.: die Fotomontagen `[SI]` → **photomontage** ✓
+- **fraglich** `[AS]` → **questionable; doubtful; in question** ✓
+- **die Frauensache** — Nomen; nur Singular `[AS]` → **women's matter; women's business** ✓
+- **die Frauenzeitschrift** — Nomen; Pl.: die Frauenzeitschriften `[AS]` → **women's magazine** ✓
+- **freiberuflich** `[V1]` → **freelance; self-employed** ✓
+- **frei|halten** — Verb; trennbar; Präteritum: hielt frei; Perfekt: hat freigehalten `[AS]` → **to keep free; to reserve; to treat (someone) to** ✓
+- **das Freiklettern** — Nomen; nur Singular `[V1]` → **free climbing** ✓
+- **frei|schalten** — Verb; trennbar `[AD]` → **to unlock; to activate; to enable** ✓
+  - Die Hacker wollen die Computer nur gegen Zahlung eines Lösegeldes wieder freischalten. `[AD]`
+- **frei|setzen** — Verb; trennbar `[AD]` → **to release; to set free (e.g. gases)** ✓
+  - Bei einer Verbrennung wird Kohlendioxid freigesetzt. `[AD]`
+- **die Freisprechanlage** — Nomen; Pl.: die Freisprechanlagen `[SI]` → **hands-free kit; speakerphone system** ✓
+- **die Freizeitkleidung** — Nomen; nur Singular `[AS]` → **casual clothing; leisurewear** ✓
+- **die Fremdenfeindlichkeit** — Nomen; Pl.: die Fremdenfeindlichkeiten `[V2]` → **xenophobia; hostility to foreigners** ✓
+- **die Freude** — Nomen; nur Singular `[V1]` → **joy; pleasure; delight** ✓
+- **die Freundlichkeit** — Nomen; Pl.: die Freundlichkeiten `[AS]` → **kindness; friendliness** ✓
+- **Freundschaft schließen mit** `[SI]` → **to make friends with** ✓
+- **freundschaftlich** `[AS]` → **friendly; amicable; on friendly terms** ✓
+- **die Freundschaftsanfrage** — Nomen; Pl.: die Freundschaftsanfragen `[SI]` → **friend request** ·
+- **der Freundschaftspreis** — Nomen; Pl.: die Freundschaftspreise `[SI]` → **mate's rate; special price for a friend** ✓
+- **der Friedhof** — Nomen; Pl.: die Friedhöfe `[AS]` → **cemetery; graveyard** ✓
+- **friedlich** `[V2, AS]` → **peaceful; non-violent; calm** ✓
+- **fristlos** `[SI]` → **without notice; immediate (dismissal)** ✓
+- **der Frühaufsteher** — Nomen; Pl.: die Frühaufsteher; weibl. Form: die Frühaufsteherin, -nen `[V1]` → **early riser** ✓
+- **der Frühbucherrabatt** — Nomen; Pl.: die Frühbucherrabatte `[AS]` → **early-booking discount** ✓
+- **der Frust** — Nomen; kein Plural `[AD]` → **frustration; frustration (colloquial: annoyance)** ✓
+  - Frust ist das Gefühl einer starken Unzufriedenheit. `[AD]`
+- **frustriert** `[AD, AS]` → **frustrated** ✓
+  - Er war sehr frustriert über die Absage. `[AD]`
+- **führen** `[SI, AS]` → **to lead; to run; to conduct (an interview, negotiation); to direct (a film)** ✓
+  - ein Interview / Regie führen `[SI]`
+  - ein Geschäft führen `[AS]`
+  - eine Verhandlung führen `[AS]`
+- **die Führung** — Nomen; Pl.: die Führungen `[AS]` → **leadership; management; guided tour** ✓
+  - die politische Führung eines Landes `[AS]`
+- **die Führungskraft** — Nomen; Pl.: die Führungskräfte `[AD, V2]` → **manager; executive; person in a leadership role** ✓
+  - Eine Führungskraft ist für ein Team von Mitarbeitern und Mitarbeiterinnen verantwortlich. `[AD]`
+- **die Führungsposition** — Nomen; Pl.: die Führungspositionen `[V1]` → **management position; leadership position** ✓
+- **der Führungsstil** — Nomen; Pl.: die Führungsstile `[V1]` → **leadership style; management style** ✓
+- **das Führungszeugnis** — Nomen; Pl.: die Führungszeugnisse `[AS]` → **certificate of good conduct (police clearance); criminal record certificate** ✓
+- **die Fülle** — Nomen; nur Singular `[SI]` → **abundance; wealth; plenty** ✓
+- **füllig** `[AS]` → **plump; stout; full-figured** ✓
+- **fulminant** `[SI]` → **brilliant; spectacular; sensational** ✓
+- **die Funktion** — Nomen; Pl.: die Funktionen `[AD, V2]` → **function; role; position** ✓
+  - Meine Kaffeemaschine hat viele verschiedene Funktionen. `[AD]`
+  - Diese Politikerin hat eine leitende Funktion in der Partei inne. `[AD]`
+- **die Funktionsweise** — Nomen; Pl.: die Funktionsweisen `[SI]` → **way of functioning; mode of operation** ✓
+- **für Kritik sorgen** `[AD]` → **to cause criticism; to draw criticism** ·
+  - Die Schulstreiks sorgten bei Politikern und Politikerinnen teilweise für scharfe Kritik. `[AD]`
+- **die Fürsorge** — Nomen; nur Singular `[V1]` → **care; welfare; provision (for others)** ✓
+- **fürsorglich** `[AS]` → **caring; solicitous; attentive** ✓
+- **fusionieren** — Verb `[AS]` → **to merge** ✓
+- **die Fußstapfe** — Nomen; Pl.: die Fußstapfen `[V1]` → **footprint; footstep (in jmds. Fußstapfen treten = to follow in someone's footsteps)** ✓
+
+## G
+
+- **die Galerie** — Nomen; Pl.: die Galerien `[SI]` → **gallery** ✓
+- **der/die Galerist/in** — Nomen; Pl.: die Galeristen/nen `[AS]` → **gallery owner; art dealer** ✓
+- **gängig** `[AD]` → **common; usual; widespread; popular** ✓
+  - Die meisten gängigen Smartphones sind nicht nachhaltig. `[AD]`
+- **das Gangsterkino** — Nomen; nur Singular `[AS]` → **gangster movies; gangster film genre** ·
+- **die Gänsehaut** — Nomen; nur Singular `[AS]` → **goosebumps; goose pimples** ✓
+- **die Garderobe** — Nomen; Pl.: die Garderoben `[SI]` → **cloakroom; wardrobe; clothes (also: actor's dressing room)** ✓
+- **das Garn** — Nomen; Pl.: die Garne `[AS]` → **yarn; thread** ✓
+- **der Gärtner** — Nomen; Pl.: die Gärtner `[SI]` → **gardener** ✓
+- **die Gasse** — Nomen; Pl.: die Gassen `[V1]` → **alley; lane (Austrian/South German: street)** ✓
+- **der Gastarbeiter** — Nomen; Pl.: die Gastarbeiter; weibl. Form: die Gastarbeiterin, -nen `[V1]` → **guest worker; foreign worker (historic, West Germany)** ✓
+- **die Gastfreundschaft** — Nomen; Pl.: die Gastfreundschaften `[V2]` → **hospitality** ✓
+- **der/die Gastronom/in** — Nomen; Pl.: die Gastronomen/nen `[AD]` → **restaurateur; person in the hospitality trade** ✓
+  - Ein Gastronom oder eine Gastronomin führt ein Restaurant oder Café. `[AD]`
+- **die Gastronomie** — Nomen; Pl.: die Gastronomien `[AD]` → **hospitality industry; catering; gastronomy** ✓
+  - Köchinnen und Kellner arbeiten in der Gastronomie. `[AD]`
+- **der Gatte** — Nomen; Pl.: die Gatten `[SI]` → **husband; spouse (formal/dated)** ✓
+- **der/die Gealterte** — Nomen; Pl.: die Gealterten `[AS]` → **elderly person; aged person** ·
+- **die Gebärdensprache** — Nomen; nur Singular `[AS]` → **sign language** ✓
+- **geben** — Verb; Präteritum: gab; Perfekt: hat gegeben `[AS]` → **to give; to hold; to exist (es gibt = there is); to put forward** ✓
+  - eine Antwort geben `[AS]`
+  - eine Erklärung geben `[AS]`
+  - den Vorzug geben `[AS]`
+  - sich Mühe geben `[AS]`
+  - Auskunft geben `[AS]`
+- **der/die Gebildete** — Nomen; Pl.: die Gebildeten `[AS]` → **educated person; cultured person** ·
+- **das Gebirge** — Nomen; Pl.: die Gebirge `[AS]` → **mountains; mountain range** ✓
+- **die Geborgenheit** — Nomen; nur Singular `[V1, SI]` → **security; sense of safety; feeling of being sheltered** ✓
+- **gebraucht** `[AS]` → **used; second-hand** ✓
+- **die Gebühr** — Nomen; Pl.: die Gebühren `[AS]` → **fee; charge; due** ✓
+- **gebürtig in + Dat.** `[AS]` → **born in; native of** ✓
+- **gebürtig** `[SI]` → **by birth; native** ✓
+- **gedacht für + Akk.** `[AS]` → **intended for; meant for** ✓
+  - Das Projekt ist für Menschen ohne festen Wohnsitz gedacht. `[AS]`
+- **das Gedächtnis** — Nomen; Pl.: die Gedächtnisse `[V2, AS]` → **memory; memorial** ✓
+- **der Gedächtnisinhalt** — Nomen; Pl.: die Gedächtnisinhalte `[AS]` → **memory content** ✓
+- **der Gedanke** — Nomen; Pl.: die Gedanken `[V1]` → **thought; idea** ✓
+- **der Gedankenschritt** — Nomen; Pl.: die Gedankenschritte `[AS]` → **step in a train of thought** ✓
+- **geduldig bei + Dat.** `[AS]` → **patient with; tolerant when dealing with** ✓
+- **geeignet sein für** `[SI]` → **to be suited for; to be suitable for** ✓
+- **die Gefahr** — Nomen; Pl.: die Gefahren `[AS]` → **danger; risk; to run the risk (Gefahr laufen)** ✓
+  - Gefahr laufen `[AS]`
+- **gefährden** `[AD]` → **to endanger; to jeopardize** ✓
+  - Ein Hackerangriff auf das Krankenhaus gefährdete die Gesundheit der Patientinnen und Patienten. `[AD]`
+- **gefährdet** `[AS]` → **at risk; endangered** ✓
+- **das Gefährt** — Nomen; Pl.: die Gefährte `[AD]` → **vehicle (jocular or dated); conveyance** ✓
+  - Sein neues Gefährt war ein schicker Sportwagen. `[AD]`
+- **der Gefallen** — Nomen `[V2]` → **favour; (pl.) liking; (also: Gefallen finden = to take pleasure)** ✓
+- **der/die Geflüchtete** — Nomen; Pl.: die Geflüchteten `[AD]` → **refugee; person who has fled** ✓
+  - Die Geflüchtete fand in Deutschland eine neue Heimat. `[AD]`
+- **gefragt sein** `[AS]` → **to be in demand; to be sought after** ✓
+- **gegen + Akk.** `[AD, V2]` → **against; opposed to; (also: versus)** ✓
+  - Er hat sich gegen eine Obergrenze bei der Erhöhung der Mieten ausgesprochen. `[AD]`
+- **der Gegensatz** — Nomen; Pl.: die Gegensätze `[AD, V1, SI]` → **contrast; opposite; in contrast to this** ✓
+  - „Kalt“ und „warm“ sind Gegensätze. `[AD]`
+  - im Gegensatz dazu `[SI]`
+- **gegenseitig** `[V1]` → **mutual; reciprocal; each other** ✓
+- **die Gegenseitigkeit** — Nomen; nur Singular `[SI]` → **reciprocity; mutuality; to be mutual** ✓
+  - auf Gegenseitigkeit beruhen `[SI]`
+- **gegenständlich** `[AS]` → **concrete; representational; tangible** ✓
+- **das Gegenüber** — Nomen; Pl.: die Gegenüber `[AS]` → **person opposite; counterpart; the other party** ✓
+  - Sprechen Sie mit Ihrem Gegenüber. `[AS]`
+- **gegenüberliegend** `[SI]` → **opposite; facing** ✓
+- **der/die Gegner/in** — Nomen; Pl.: -/-nen `[AS]` → **opponent; adversary; opposing party** ✓
+- **gehen** — Verb; Präteritum: ging; Perfekt: ist gegangen `[AS]` → **to go; to walk; to work/function; to be possible (colloquial); to play it safe (auf Nummer sicher gehen)** ✓
+  - auf Nummer sicher gehen `[AS]`
+  - jmd. aus dem Weg gehen `[AS]`
+- **der/die Gehilfe/Gehilfin** — Nomen; Pl.: die Gehilfen/nen `[AS]` → **assistant; helper; apprentice (dated); accomplice** ✓
+- **das Gehirn** — Nomen; Pl.: die Gehirne `[V1, AS]` → **brain** ✓
+- **die Gehirnaktivität** — Nomen; Pl.: die Gehirnaktivitäten `[AS]` → **brain activity** ·
+- **die Gehirnregion** — Nomen; Pl.: die Gehirnregionen `[AS]` → **brain region** ·
+- **gehoben** `[AS]` → **upscale; elevated; superior; refined (language)** ✓
+  - Bis nach Mitternacht auszugehen gilt als Teil gehobener Lebenskunst. `[AS]`
+- **das Gehör** — Nomen; nur Singular `[V2]` → **hearing; sense of hearing; (musical) ear** ✓
+- **gehören zu** `[SI]` → **to belong to; to be part of** ✓
+- **der Gehweg** — Nomen; Pl.: die Gehwege `[V2, AS]` → **pavement; sidewalk** ✓
+- **geil** — umgangssprachlich `[V2]` → **cool; awesome; great (colloquial); horny (vulgar)** ✓
+- **der Geist** — Nomen; Pl.: die Geister `[AS]` → **mind; spirit; ghost; intellect** ✓
+- **geisteswissenschaftlich** `[V2]` → **relating to the humanities** ✓
+- **geistig** `[V1, AS]` → **mental; intellectual; spiritual** ✓
+- **gekleidet** `[V2]` → **dressed; clothed** ✓
+- **das Gel** — Nomen; Pl.: die Gele/s `[AD]` → **gel** ✓
+  - Ein Gel ist eine eingedickte Flüssigkeit, die man z. B. als Medizin einsetzt. `[AD]`
+- **das Gelände** — Nomen; Pl.: die Gelände `[SI, AS]` → **grounds; site; terrain** ✓
+- **gelangen** `[AD, SI]` → **to reach; to get to; to arrive at; to come into (e.g. possession)** ✓
+  - Sie gelangte schnell zu ihrem Ziel. `[AD]`
+  - Über das Internet gelangen Informationen schnell in die ganze Welt. `[AD]`
+- **gelangen in + Akk.** `[V2]` → **to get into; to end up in; to reach** ✓
+- **die Geldbörse** — Nomen; Pl.: die Geldbörsen `[AS]` → **wallet; purse (also: Austrian "Geldbörse" common word)** ✓
+- **die Geldnot** — Nomen; Pl.: die Geldnöte `[V1]` → **shortage of money; financial hardship** ·
+- **der Geldverkehr** — Nomen; kein Plural `[AD]` → **money transactions; payments** ✓
+  - Der Geldverkehr beschreibt den Weg des Geldes vom Sender zum Empfänger. `[AD]`
+- **der Gelegenheitsjob** — Nomen; Pl.: die Gelegenheitsjobs `[SI]` → **odd job; casual job** ✓
+- **gelegentlich** `[AS]` → **occasionally; from time to time; (adj.) occasional** ✓
+- **das Gelenk** — Nomen; Pl.: die Gelenke `[SI]` → **joint** ✓
+- **gelenkig** `[SI]` → **supple; flexible; agile** ✓
+- **die Gelenkschmerzen** — Nomen; nur Plural `[AS]` → **joint pain** ✓
+- **geltend** `[V2]` → **valid; applicable; in force; to assert (geltend machen)** ✓
+- **gelungen** `[AS]` → **successful; well done; (colloquial) funny; amusing** ✓
+- **das Gemälde** — Nomen; Pl.: die Gemälde `[AS]` → **painting; picture** ✓
+- **der Gemälderaub** — Nomen; Pl.: die Gemälderaube `[AS]` → **art theft; painting theft** ·
+- **gemein** `[AD, AS]` → **mean; nasty; unkind; (colloquial) common/vulgar** ✓
+  - Die Frau beschimpfte ihren Mann und war sehr gemein zu ihm. `[AD]`
+- **gemeinnützig** `[SI]` → **non-profit; charitable** ✓
+- **die Gemeinschaft** — Nomen; Pl.: die Gemeinschaften `[AS]` → **community; fellowship; society** ✓
+- **das Gemüse** — Nomen; nur Singular `[SI]` → **vegetables** ✓
+- **das Gemüsebeet** — Nomen; Pl.: die Gemüsebeete `[AS]` → **vegetable bed; vegetable patch** ✓
+- **das Gemüsegeschäft** — Nomen; Pl.: die Gemüsegeschäfte `[AS]` → **greengrocer's; vegetable shop** ✓
+- **die Gemüsesorte** — Nomen; Pl.: die Gemüsesorten `[SI]` → **type of vegetable** ✓
+- **das Gen** — Nomen; Pl.: die Gene `[V1]` → **gene** ✓
+- **die Genauigkeit** — Nomen; nur Singular `[AS]` → **accuracy; precision** ✓
+- **die Genehmigung** — Nomen; Pl.: die Genehmigungen `[SI, AS]` → **permit; approval; authorization** ✓
+- **die Genehmigung -en** — Nomen `[AD]` → **permit; approval; authorization** ✓
+  - Man darf den Präsidentenpalast nur mit Genehmigung betreten. `[AD]`
+- **die Generation** — Nomen; Pl.: die Generationen `[SI, AS]` → **generation** ✓
+- **das Generationenwohnprojekt** — Nomen; Pl.: die Generationenwohnprojekte `[AS]` → **multigenerational housing project** ·
+- **genervt** `[V2]` → **annoyed; irritated** ✓
+- **genetisch** `[V1]` → **genetic** ✓
+- **genial** `[V2]` → **brilliant; ingenious; great (colloquial)** ✓
+- **das Genie** — Nomen; Pl.: die Genies `[AS]` → **genius** ✓
+- **genießbar** `[SI]` → **edible; palatable; (colloquial) bearable** ✓
+- **genügend** `[AS]` → **sufficient; enough; adequate** ✓
+- **der Genuss** — Nomen; Pl.: die Genüsse `[AS]` → **enjoyment; pleasure; consumption (of food, drink, drugs)** ✓
+- **genussorientiert** `[SI]` → **pleasure-oriented; hedonistic** ·
+- **genussvoll** `[SI]` → **enjoyable; delightful; with relish** ·
+- **der/die Gepäckermittler/in** — Nomen; Pl.: -/-nen `[AS]` → **baggage tracer; lost-luggage agent** ✓
+  - Check: Reviewed (changed): Removed the [?]; the job is tracing lost luggage at airports.
+- **gepflegt** `[AS]` → **well-kept; neat; groomed; refined** ✓
+- **geprägt von + Dat.** `[AS]` → **shaped by; characterized by** ✓
+- **geradezu** `[AD]` → **virtually; simply; downright** ✓
+  - Er wurde vor Freude geradezu verrückt. `[AD]`
+- **geraten in + Akk.** — Verb; Vokalwechsel a→ä; Präteritum: geriet; Perfekt: ist geraten `[AD, V1, AS]` → **to get into; to fall into; to end up in; to get out of control (außer Kontrolle geraten)** ✓
+  - Auf dem Heimweg geriet er unerwartet in einen Schneesturm. `[AD]`
+  - außer Kontrolle geraten `[AS]`
+- **das Geräusch** — Nomen; Pl.: die Geräusche `[AD, V1, SI]` → **noise; sound** ✓
+  - Das Geräusch des Regens auf dem Fenster beruhigte ihn. `[AD]`
+- **der Gerechtigkeitssinn** — Nomen; nur Singular `[AS]` → **sense of justice** ·
+- **das Gericht** — Nomen; Pl.: die Gerichte `[AS]` → **court; (legal) trial; dish; meal** ✓
+  - Der Verbrecher landet vor Gericht. `[AS]`
+- **der/die Geringverdiener/in** — Nomen; Pl.: -/-nen `[AS]` → **low-income earner** ✓
+- **die Germanistik** — Nomen; nur Singular `[V2]` → **German studies; German language and literature** ✓
+- **der Geruch** — Nomen; Pl.: die Gerüche `[AS]` → **smell; odor** ✓
+- **der Geruchssinn** — Nomen; nur Singular `[AS]` → **sense of smell** ✓
+- **gesamt** `[AS]` → **whole; entire; total; overall** ✓
+- **die Gesamtwiederholung** — Nomen; Pl.: die Gesamtwiederholungen `[AS]` → **complete revision; full repetition** ·
+- **die Geschäftsbedingungen** — Nomen; nur Plural `[AS]` → **terms and conditions** ✓
+- **der Geschäftsbericht** — Nomen; Pl.: die Geschäftsberichte `[SI]` → **annual report; business report** ✓
+- **die Geschäftsbeziehung** — Nomen; Pl.: die Geschäftsbeziehungen `[AS]` → **business relationship** ✓
+- **der/die Geschäftsführer/in** — Nomen; Pl.: -/-nen `[AS]` → **managing director; general manager** ✓
+- **die Geschäftsidee** — Nomen; Pl.: die Geschäftsideen `[V2]` → **business idea** ✓
+- **die Geschäftsleitung** — Nomen; Pl.: die Geschäftsleitungen `[AS]` → **management; board of directors** ✓
+- **das Geschäftsmodell** — Nomen; Pl.: die Geschäftsmodelle `[V2, AS]` → **business model** ✓
+- **die Geschäftsverhandlung** — Nomen; Pl.: die Geschäftsverhandlungen `[AS]` → **business negotiation** ·
+- **das Geschehen** — Nomen; nur Singular `[SI]` → **events; happenings; action** ✓
+- **das Geschick** — Nomen; Pl.: die Geschicke `[AS]` → **skill; dexterity; (dated) fate** ✓
+  - handwerkliches Geschick `[AS]`
+- **der Geschmack** — Nomen; Pl.: die Geschmäcker `[SI]` → **taste; flavor; to have the same taste** ✓
+  - denselben Geschmack haben `[SI]`
+- **das Geschrei** — Nomen; nur Singular `[V2]` → **screaming; shouting; yelling; din** ✓
+- **geschützt** `[AS]` → **protected; sheltered** ✓
+- **gesellig** `[AD, V1]` → **sociable; convivial; gregarious** ✓
+  - Ein geselliger Abend ist ein fröhlicher Abend mit netten Menschen. `[AD]`
+- **die Gesellschaftskritik** — Nomen; nur Singular `[AS]` → **social criticism** ✓
+- **die Gesetzesreform** — Nomen; Pl.: die Gesetzesreformen `[AS]` → **legal reform** ·
+- **gesetzlich** `[AD, AS]` → **legal; statutory; by law** ✓
+  - Es gibt gesetzliche Regelungen für den Mindestlohn in Deutschland. `[AD]`
+- **gesetzt sein** `[AD]` → **to be settled; to be a given; to be decided and fixed** ✓
+  - Check: Reviewed (changed): Cleaned up the malformed parenthetical; sense matches the example.
+  - „Die Maßnahme ist gesetzt“ bedeutet, dass die Maßnahme beschlossen ist und nicht mehr verändert wird. `[AD]`
+- **das Gesicht** — Nomen; Pl.: die Gesichter `[V1]` → **face** ✓
+- **der Gesichtsausdruck** — Nomen; Pl.: die Gesichtsausdrücke `[AD]` → **facial expression** ✓
+  - An der Körperhaltung und dem Gesichtsausdruck kann man die Gefühle eines Menschen erkennen. `[AD]`
+- **das Gespräch mit + Dat.** — Nomen; Pl.: die Gespräche `[V1]` → **conversation with; talk with** ✓
+- **die Gesprächsrunde** — Nomen; Pl.: die Gesprächsrunden `[V2, SI]` → **discussion round; panel discussion** ✓
+- **gestalten** `[AD, V1, SI, AS]` → **to design; to shape; to arrange; to organize** ✓
+  - Sie gestaltete ihr Wohnzimmer mit hellen Farben und dunklen Möbeln. `[AD]`
+- **die Gestaltung** — Nomen; Pl.: die Gestaltungen `[SI]` → **design; layout; arrangement; shaping** ✓
+- **gestatten** `[AD]` → **to permit; to allow (formal)** ✓
+  - Der Gebrauch von Handys ist in Prüfungen nicht gestattet. `[AD]`
+- **die Geste** — Nomen; Pl.: die Gesten `[SI, AS]` → **gesture; (kind) gesture** ✓
+- **gestehen** — Verb; Präteritum: gestand; Perfekt: hat gestanden `[AS]` → **to confess; to admit** ✓
+  - eine Tat gestehen `[AS]`
+- **das Gestein** — Nomen; Pl.: die Gesteine `[AD]` → **rock; stone (geological)** ✓
+  - Unter dem Haus befindet sich festes Gestein. `[AD]`
+- **gestellt werden** `[SI]` → **to be posed; to be set (e.g. a question or task); to be provided** ✓
+- **die Gestik** — Nomen; nur Singular `[AD, V2]` → **gestures; body language (hand movements)** ✓
+  - Bewegungen der Hände beim Sprechen bezeichnet man als Gestik. `[AD]`
+- **gestresst von + Dat.** `[AS]` → **stressed by; stressed out by** ✓
+- **gesundheitlich** `[AS]` → **health-related; in terms of health** ✓
+- **gesundheitsfördernd** `[AS]` → **health-promoting; beneficial to health** ✓
+- **das Gesundheitsgerät** — Nomen; Pl.: die Gesundheitsgeräte `[AS]` → **health device (e.g. fitness tracker, blood pressure monitor)** ·
+  - mobile Gesundheitsgeräte `[AS]`
+- **geteilt in + Dat.** `[AS]` → **divided in; of divided opinion (geteilter Meinung sein = to disagree)** ✓
+  - geteilter Meinung sein `[AS]`
+- **das Getreide** — Nomen; Pl.: die Getreide `[AS]` → **grain; cereal; crops** ✓
+- **das Gewächshaus** — Nomen; Pl.: die Gewächshäuser `[AD, V2]` → **greenhouse** ✓
+  - In einem Gewächshaus kann man Obst und Gemüse anbauen, das viel Wärme braucht. `[AD]`
+- **gewährleisten** `[AD]` → **to guarantee; to ensure** ✓
+  - Die Gesetze sollen die Rechte der Bürgerinnen und Bürger gewährleisten. `[AD]`
+- **die Gewalt** — Nomen; Pl.: die Gewalten `[AS]` → **violence; force; power (e.g. separation of powers)** ✓
+- **der Gewaltübergriff** — Nomen; Pl.: die Gewaltübergriffe `[AS]` → **violent assault; act of violence** ·
+- **das Gewässer** — Nomen; Pl.: die Gewässer `[AD]` → **body of water; waters** ✓
+  - Meere, Seen, Flüsse und Bäche sind Gewässer. `[AD]`
+- **das Gewerbe** — Nomen; Pl.: die Gewerbe `[AD]` → **trade; business; commercial enterprise** ✓
+  - Wenn jemand ein Gewerbe betreibt, dann arbeitet er selbstständig und kann seine eigenen Visionen umsetzen. `[AD]`
+- **die Gewerkschaft** — Nomen; Pl.: die Gewerkschaften `[AD, AS]` → **trade union** ✓
+  - Die Gewerkschaft kümmert sich um soziale und wirtschaftliche Interessen von Arbeitnehmern und Arbeitnehmerinnen. `[AD]`
+- **gewillt sein** `[AD]` → **to be willing; to be prepared (usually negated: not willing)** ✓
+  - Ich bin nicht gewillt, die Arbeit des Kollegen auch noch zu übernehmen. `[AD]`
+- **der/die Gewinner/in** — Nomen; Pl.: -/-nen `[AS]` → **winner** ✓
+- **gewiss** `[V1]` → **certain; sure; a certain (some)** ✓
+- **das Gewissen** — Nomen; nur Singular `[SI, AS]` → **conscience** ✓
+  - nach bestem Wissen und Gewissen `[AS]`
+- **gewittern** `[AS]` → **to thunder; to have a thunderstorm (impersonal: es gewittert)** ✓
+- **die Gewohnheit** — Nomen; Pl.: die Gewohnheiten `[AS]` → **habit; custom** ✓
+- **gewohnt sein** `[AS]` → **to be used to; to be accustomed to** ✓
+- **gezeichnet sein** `[AS]` → **to be marked (by); to be scarred; to be signed** ✓
+- **gezielt** `[V1]` → **targeted; purposeful; deliberate** ✓
+- **das Gezwitscher** — Nomen; nur Singular `[V2]` → **twittering; chirping (of birds)** ✓
+- **gierig** `[AD]` → **greedy; eager; hungry** ✓
+  - Der Hund schnappte gierig nach dem Futter. `[AD]`
+  - Sie ist geldgierig und denkt nur an ihren Vorteil. `[AD]`
+- **die Gießkanne** — Nomen; Pl.: die Gießkannen `[AS]` → **watering can** ✓
+- **die Giraffe** — Nomen; Pl.: die Giraffen `[AS]` → **giraffe** ✓
+- **das Gitter** — Nomen; Pl.: die Gitter `[AS]` → **grid; bars; lattice; railing** ✓
+- **glänzen** `[V2, AS]` → **to shine; to gleam; to sparkle** ✓
+- **der Glaseinsatz** — Nomen; Pl.: die Glaseinsätze `[AS]` → **glass insert** ·
+- **die Glaserlehre** — Nomen; Pl.: die Glaserlehren `[AS]` → **glazier apprenticeship** ·
+- **das Glashaus** — Nomen; Pl.: die Glashäuser `[V1, AS]` → **glasshouse; greenhouse (living in a glass house = being vulnerable)** ✓
+- **glaubhaft** `[AS]` → **credible; plausible; believable** ✓
+- **gläubig** `[AS]` → **religious; devout; believing** ✓
+- **glaubwürdig für + Akk.** `[AS]` → **credible for; trustworthy for** ✓
+- **die/der Gleichaltrige** — Nomen; Pl.: die Gleichaltrigen `[SI]` → **person of the same age; peer** ·
+- **gleichberechtigt** `[AS]` → **having equal rights; equal** ✓
+- **gleichermaßen** `[AD, AS]` → **equally; to the same degree** ✓
+  - Wenn man als Team zusammenarbeitet, kann man gleichermaßen vom Erfolg profitieren. `[AD]`
+- **gleichgesinnt** `[AD]` → **like-minded** ✓
+  - Sie lernten Leute kennen, die ihr gleichgesinnt waren und die gleichen Ziele verfolgten. `[AD]`
+- **das Gleichgewicht** — Nomen; Pl.: die Gleichgewichte `[AD, SI]` → **balance; equilibrium** ✓
+  - Sie verlor das Gleichgewicht und fiel hin. `[AD]`
+  - Empfindliche Ökosysteme geraten schnell aus dem Gleichgewicht. `[AD]`
+- **gleichnamig** `[SI]` → **of the same name; eponymous** ✓
+- **gliedern in + Dat.** `[AS]` → **to divide into; to structure into** ✓
+- **die Gliederung** — Nomen; Pl.: die Gliederungen `[AD, SI]` → **structure; organisation; outline** ✓
+  - Die Gliederung des Textes ist sehr gut gelungen, denn man kann der Argumentation gut folgen. `[AD]`
+- **global** `[AS]` → **global; worldwide; overall** ✓
+- **global ↔ lokal** `[AD]` → **global as opposed to local** ✓
+  - Globaler Handel erstreckt sich über die ganze Welt. `[AD]`
+- **die Globalisierung** — Nomen `[AD]` → **globalization** ✓
+  - Mit dem Begriff der Globalisierung ist die weltweite Verflechtung zwischen Privatpersonen, Unternehmen und Regierungen gemeint. `[AD]`
+- **die Glocke** — Nomen; Pl.: die Glocke `[V2]` → **bell** ✓
+- **glücklicherweise** `[AD]` → **fortunately; luckily** ✓
+  - Glücklicherweise fand jemand ihre Schlüssel und brachte sie ihr zurück. `[AD]`
+- **der Goldbarren** — Nomen; Pl.: die Goldbarren `[AS]` → **gold bar; gold ingot** ✓
+- **golden** `[AS]` → **golden; gold** ✓
+- **gönnen** `[AS]` → **to not begrudge; to treat oneself to; to grant** ✓
+- **das Grab** — Nomen; Pl.: die Gräber `[AS]` → **grave; tomb** ✓
+- **das Graffiti** — Nomen; Pl.: die Graffitis `[AS]` → **graffiti** ✓
+- **die Grafik** — Nomen; Pl.: die Grafiken `[SI]` → **graphic; illustration; chart** ✓
+- **der Grafikdesigner** — Nomen; Pl.: die Grafikdesigner; weibl. Form: die Grafikdesignerin, -nen `[V2]` → **graphic designer** ·
+- **der/die Grafiker/in** — Nomen; Pl.: -/-nen `[AS]` → **graphic artist; graphic designer** ✓
+- **grafisch** `[AS]` → **graphic; graphical; visual** ✓
+- **die Grauzone** — Nomen; Pl.: die Grauzonen `[V2]` → **grey area** ✓
+- **die Gravitation** — Nomen; nur Singular `[AS]` → **gravitation; gravity** ✓
+- **greifbar** `[AD]` → **tangible; palpable; within reach** ✓
+  - Elektronische Zahlungsmittel sind nicht greifbar. `[AD]`
+  - Die Mitarbeiterin hatte deutlich erkennbare, also greifbare Vorteile in ihrer Rolle. `[AD]`
+- **greifen zu** — Verb; Präteritum: griff zu / griff; Perfekt: hat zugegriffen / hat gegriffen `[SI, AS]` → **to reach for; to grab; to resort to (e.g. a lie); to take (e.g. an offer)** ✓
+  - nach einer Lüge greifen `[AS]`
+- **die Grenze** — Nomen; Pl.: die Grenzen `[V1, AS]` → **border; boundary; limit** ✓
+  - eine Grenze ziehen `[AS]`
+  - jmd. Grenzen setzen `[AS]`
+- **das Grenzgebiet** — Nomen; Pl.: die Grenzgebiete `[AS]` → **border area; border region** ✓
+- **die Grenzkontrolle** — Nomen; Pl.: die Grenzkontrollen `[AS]` → **border check; border control** ✓
+- **die Grenzöffnung** — Nomen; nur Singular `[AS]` → **opening of the border** ✓
+- **der/die Grenzsoldat/in** — Nomen; Pl.: die Grenzsoldaten/nen `[AS]` → **border guard; border soldier** ✓
+- **der Griff** — Nomen; Pl.: die Griffe `[V1, AS]` → **grip; grasp; handle; hold** ✓
+  - etw./jmd. fest im Griff haben `[AS]`
+- **grillieren** — Verb; schweizerisch `[SI]` → **to grill; to barbecue (Swiss)** ✓
+- **der/die Grillmeister/in** — Nomen; Pl.: -/-nen `[AS]` → **grill master; barbecue chef** ✓
+- **grinsen** `[V1]` → **to grin; to smirk** ✓
+- **grob** `[AD]` → **rough; coarse; crude; rough (approximate)** ✓
+  - Er fasste ihn so grob an, dass er blaue Flecken bekam. `[AD]`
+  - Man sollte den Text zuerst einmal grob lesen, also nur überfliegen. `[AD]`
+- **der Groll** — Nomen; Pl.: die Grolle `[AS]` → **grudge; resentment** ✓
+- **gross werden CH** — Verb; Präsens: wird gross; Präteritum: wurde gross; Perfekt: ist gross geworden `[V2]` → **to grow up (Swiss spelling)** ✓
+- **großartig** `[V1, SI]` → **great; magnificent; fantastic** ✓
+- **großformatig** `[AS]` → **large-format** ✓
+- **der Großkonzern** — Nomen; Pl.: die Großkonzerne `[AD]` → **large corporation; major group** ✓
+  - Ein Großkonzern hat mindestens 500 Mitarbeiter und Mitarbeiter innen oder einen Umsatz von über 50 Millionen Euro jährlich. `[AD]`
+- **die Großleinwand** — Nomen; Pl.: die Großleinwände `[SI]` → **large screen; big screen** ·
+- **das Großraumbüro** — Nomen; Pl.: die Großraumbüros `[AS]` → **open-plan office** ✓
+- **die Großstadt** — Nomen; Pl.: die Großstädte `[V1]` → **large city; big city** ✓
+- **großteils** `[AS]` → **for the most part; largely (Austrian/Swiss also: mostly)** ✓
+- **grübeln über + Dat.** `[AS]` → **to brood over; to ponder about** ✓
+- **das Grün** — Nomen; Pl.: die Grüns `[V2]` → **green; greenery; green space** ✓
+- **der Grund für + Akk.** — Nomen; Pl.: die Gründe `[V1]` → **reason for; cause of** ✓
+- **der/die Gründer/in** — Nomen; Pl.: -/-nen `[AS]` → **founder** ✓
+- **die Grundlage** — Nomen; Pl.: die Grundlagen `[AD, SI, AS]` → **basis; foundation; groundwork** ✓
+  - Eine gute Ernährung ist die Grundlage eines gesunden Lebens. `[AD]`
+- **gründlich** `[AS]` → **thorough; careful; thoroughly** ✓
+- **das Grundrecht** — Nomen; Pl.: die Grundrechte `[AD]` → **fundamental right; basic right** ✓
+  - Der Schutz der Menschenwürde ist ein Grundrecht. `[AD]`
+- **grundsätzlich** `[AD, V1, SI, AS]` → **basically; generally; in principle** ✓
+  - Sie ist grundsätzlich gut vorbereitet, wenn sie eine Rede hält. `[AD]`
+- **das Grundstück** — Nomen; Pl.: die Grundstücke `[AD, SI]` → **plot of land; piece of property; estate** ✓
+  - Er kaufte ein Grundstück und baute ein Haus darauf. `[AD]`
+- **die Gründung** — Nomen; Pl.: die Gründungen `[AS]` → **founding; foundation; establishment** ✓
+- **die Grundvoraussetzung** — Nomen; Pl.: die Grundvoraussetzungen `[AS]` → **basic prerequisite; fundamental requirement** ✓
+- **das Grundwasser** — Nomen; nur Singular `[AS]` → **groundwater** ✓
+- **grünes Licht geben** `[V2]` → **to give the green light; to approve** ✓
+- **die Grünfläche** — Nomen; Pl.: die Grünflächen `[V2]` → **green area; green space; park** ✓
+- **gruselig** `[SI]` → **creepy; spooky; eerie** ✓
+- **die Gunst** — Nomen; Pl.: die Günste `[AS]` → **favour; goodwill; benevolence** ✓
+- **das Gut** — Nomen; Pl.: die Güter `[AD]` → **asset; good; commodity; estate (farm)** ✓
+  - Bildung ist in jedem Land ein hohes Gut. `[AD]`
+  - Auf dem Gut werden verschiedene Getreidesorten mit traditionellen Landwirtschaftsmethoden angebaut. `[AD]`
+- **gut/schlecht ankommen** — Verb; Präteritum: kam an; Perfekt: ist angekommen `[SI]` → **to go down well / badly; to be well / poorly received** ·
+- **gut/schlecht ausgehen** — Verb; Präteritum: ging aus; Perfekt: ist ausgegangen `[SI]` → **to turn out well / badly; to end well / badly** ·
+- **gutbürgerlich** `[SI]` → **plain and traditional; home-style (of cooking/restaurants)** ✓
+- **gütig** `[AS]` → **kind; kindly; benevolent (somewhat formal/dated)** ✓
+- **der Gutschein** — Nomen; Pl.: die Gutscheine `[SI]` → **voucher; coupon; gift certificate** ✓
+- **guttun** `[V2]` → **to do good; to be good for (someone)** ✓
+- **die Gymnastik** — Nomen; nur Singular `[AS]` → **gymnastics; exercises; calisthenics** ✓
+
+## H
+
+- **haben** — Verb; Präteritum: hatte; Perfekt: hat gehabt `[AS]` → **to have; to possess; to have at one's disposal** ✓
+  - zur Verfügung haben `[AS]`
+- **der Hacker** — Nomen; Pl.: die Hacker `[AD]` → **hacker** ✓
+  - Ein Hacker dringt illegal in ein Computersystem ein. `[AD]`
+- **die Haftung** — Nomen `[AD]` → **liability; responsibility (for damage)** ✓
+  - Die Firma übernimmt keine Haftung für Schäden, wenn man das Gerät falsch benutzt. `[AD]`
+- **hageln** `[AS]` → **to hail (es hagelt); to rain down (e.g. blows, criticism)** ✓
+- **der Hai** — Nomen; Pl.: die Haie `[AS]` → **shark** ✓
+- **halbieren** — Verb `[AD]` → **to halve; to cut in half** ✓
+  - Der Umsatz halbierte sich von 100.000 auf 50.000 Euro. `[AD]`
+- **die Hälfte** — Nomen; Pl.: die Hälften `[SI]` → **half** ✓
+- **Hals über Kopf** `[SI]` → **headlong; in a rush; abruptly** ✓
+  - Check: Reviewed (changed): 'Head over heels' mostly means in love in English; Hals über Kopf means hastily, without preparation.
+- **halten** — Verb; Präteritum: hielt; Perfekt: hat gehalten `[AS]` → **to hold; to keep; to stop (e.g. a bus); to take (a nap, a speech)** ✓
+  - Mittagsschlaf halten `[AS]`
+- **halten für** `[V1]` → **to consider as; to regard as** ✓
+- **halten für/von** — Verb; Vokalwechsel a→ä `[AD]` → **to hold; to adhere to; to consider (as); to think of (halten von)** ✓
+  - Wer sich nicht an Gesetze hält, muss ins Gefängnis. `[AD]`
+  - Ich halte sie für eine gute Politikerin, ich halte viel von ihr. `[AD]`
+- **halten von / für** — Verb; Vokalwechsel a→ä `[AD]` → **to think of; to consider as (halten von = to have an opinion of; halten für = to take for)** ✓
+  - Er hält nichts von seinem neuen Kollegen, denn er hält ihn für unqualifiziert. `[AD]`
+- **die Haltung** — Nomen; Pl.: die Haltungen `[SI, AS]` → **posture; attitude; stance; keeping (of animals)** ✓
+- **die Handbewegung** — Nomen; Pl.: die Handbewegungen `[AS]` → **hand gesture; movement of the hand** ✓
+- **die Handelsbeziehung** — Nomen; Pl.: die Handelsbeziehungen `[AS]` → **trade relationship; commercial relation** ✓
+- **die Handelskette** — Nomen; Pl.: die Handelsketten `[AD]` → **retail chain; supply chain (trade chain)** ✓
+  - Eine Handelskette beschreibt den Weg eines Produktes vom Erzeuger bis zum Verbraucher. `[AD]`
+- **die Handelsschule** — Nomen; Pl.: die Handelsschulen `[AS]` → **commercial school; business school** ✓
+- **das Handelsunternehmen** — Nomen; Pl.: die Handelsunternehmen `[AS]` → **trading company; retail business** ·
+- **die Handfläche** — Nomen; Pl.: die Handflächen `[AS]` → **palm (of the hand)** ✓
+- **handlich** `[AD]` → **handy; convenient; easy to handle; compact** ✓
+  - Der Laptop ist so handlich, dass er in jeden Rucksack passt. `[AD]`
+- **die Handlung** — Nomen; Pl.: die Handlungen `[AD, V2]` → **action; act; plot (of a story)** ✓
+  - Seine Handlungen waren so irrational, dass niemand verstand, was er wollte. `[AD]`
+  - Die Handlung des Films dreht sich um einen Detektiv, der einen mysteriösen Mordfall lösen muss. `[AD]`
+- **handlungsarm** `[SI]` → **low in action; with little plot** ✓
+- **die Handlungsempfehlung** — Nomen; Pl.: die Handlungsempfehlungen `[V2]` → **recommendation for action** ✓
+- **das Handwerk** — Nomen; nur Singular `[AD, AS]` → **craft; trade; skilled manual trade** ✓
+  - Zum Handwerk gehören z. B. Tischlereien und Bäckereien. `[AD]`
+- **handwerklich** `[AS]` → **manual; craft-related; technical (skill)** ✓
+- **der Handyvertrag** — Nomen; Pl.: die Handyverträge `[AS]` → **mobile phone contract** ✓
+- **der Hang** — Nomen; Pl.: die Hänge `[V2]` → **slope; hillside; tendency; inclination** ✓
+- **hängen** — Verb; Präteritum: hing; Perfekt: hat gehangen `[AS]` → **to hang; to be suspended; to depend (on); to be attached (to)** ✓
+  - den Job an den Nagel hängen `[AS]`
+  - an den Lippen hängen `[AS]`
+- **harmlos** `[AD, SI]` → **harmless** ✓
+  - Sie sagte, ihr Hund sei harmlos, aber er sah sehr gefährlich aus. `[AD]`
+- **die Harmonie** — Nomen; Pl.: die Harmonien; in dieser Bedeutung nur Sg. `[V2, SI]` → **harmony; accord** ✓
+- **harmonisch** `[V1]` → **harmonious; balanced** ✓
+- **die Härte** — Nomen; nur Singular `[SI, AS]` → **hardness; harshness; severity** ✓
+- **hartnäckig** `[V2]` → **stubborn; persistent; tenacious** ✓
+- **der Hass** — Nomen; nur Singular `[V2]` → **hatred; hate** ✓
+- **die Hauptattraktion** — Nomen; Pl.: die Hauptattraktionen `[AS]` → **main attraction** ✓
+- **hauptberuflich** `[AS]` → **full-time (as a profession); as a main occupation** ✓
+- **die Hauptfigur** — Nomen; Pl.: die Hauptfiguren `[AS]` → **main character; protagonist** ✓
+- **die Haupthandlung** — Nomen; nur Singular `[AS]` → **main plot** ✓
+- **das Hauptmotiv** — Nomen; Pl.: die Hauptmotive `[SI]` → **main motif; central theme** ✓
+- **die Hauptrolle** — Nomen; Pl.: die Hauptrollen `[AS]` → **leading role; starring role** ✓
+- **die Hauptsache** — Nomen; Pl.: die Hauptsachen `[V1]` → **main thing; the main point** ✓
+- **hauptsächlich** `[AS]` → **mainly; mostly; primarily** ✓
+- **das Hauptthema** — Nomen; Pl.: die Hauptthemathemen `[AS]` → **main topic; main theme** ✓
+- **die Hauptverkehrsader** — Nomen; Pl.: die Hauptverkehrsadern `[SI]` → **main traffic artery; major road** ·
+- **das Hauptwerk** — Nomen; Pl.: die Hauptwerke `[AS]` → **main work; magnum opus** ✓
+- **die Hausarbeit** — Nomen; Pl.: die Hausarbeiten `[V2, SI]` → **housework; homework (school/university paper)** ✓
+- **der Hausarzt** — Nomen; Pl.: die Hausärzte `[AS]` → **family doctor; general practitioner** ✓
+- **das Haushaltsgerät** — Nomen; Pl.: die Haushaltsgeräte `[V1]` → **household appliance** ✓
+- **der Hausrat** — Nomen; nur Singular `[AS]` → **household effects; household goods** ✓
+- **das Hausverbot** — Nomen; Pl.: die Hausverbote `[AS]` → **ban from premises; house ban** ✓
+- **die Hausverwaltung** — Nomen; Pl.: die Hausverwaltungen `[AS]` → **property management; building management** ✓
+- **die Hautcreme** — Nomen; Pl.: die Hautcremes `[AS]` → **skin cream; moisturizer** ✓
+- **die Hautfarbe** — Nomen; Pl.: die Hautfarben `[V2]` → **skin colour** ✓
+- **heben** — Verb; Präteritum: hob; Perfekt: hat gehoben `[AS]` → **to lift; to raise; to rise (sich heben)** ✓
+  - Der Brustkorb hebt sich beim Atmen. `[AS]`
+- **heftig** `[AD]` → **violent; intense; fierce; heated** ✓
+  - Die Diskussion war laut und heftig, alle schrien sich gegenseitig an. `[AD]`
+- **heikel** `[V2]` → **delicate; tricky; touchy; sensitive** ✓
+- **heilen** `[AD, SI]` → **to heal; to cure; to recover (of a wound)** ✓
+  - Die Ärztin heilte die Krankheit mit Salben und Tabletten. `[AD]`
+  - Die Wunde ist durch die Salben schnell geheilt. `[AD]`
+- **die Heilkunde** — Nomen; nur Singular `[SI]` → **medical science; the art of healing** ✓
+- **das Heilmittel** — Nomen; Pl.: die Heilmittel `[SI]` → **remedy; medicine; therapeutic aid** ✓
+- **der Heilpraktiker** — Nomen; Pl.: die Heilpraktiker `[SI]` → **non-medical practitioner; alternative medicine practitioner** ✓
+- **die Heilung** — Nomen; Pl.: die Heilungen `[V2]` → **healing; cure; recovery** ✓
+- **die Heimat** — Nomen; nur Singular `[V1]` → **home; homeland; native country** ✓
+- **heimisch** `[AD, AS]` → **native; local; domestic; at home (feeling)** ✓
+  - Heimische Früchte haben sich dem Klima angepasst. `[AD]`
+  - Er fühlte sich schnell heimisch in dem neuen Land. `[AD]`
+- **sich heimisch fühlen** — Verb; reflexiv `[V1]` → **to feel at home** ✓
+- **der Heiratsantrag** — Nomen; Pl.: die Heiratsanträge `[V1]` → **marriage proposal** ✓
+- **heiter** `[V2, AS]` → **cheerful; bright; serene; out of the blue (aus heiterem Himmel)** ✓
+  - aus heiterem Himmel `[AS]`
+- **hektisch** `[AS]` → **hectic; frantic; rushed** ✓
+- **der/die Helfer/in** — Nomen; Pl.: -/-nen `[AS]` → **helper; assistant** ✓
+- **hellauf** `[V1]` → **wholeheartedly; thoroughly (hellauf begeistert = absolutely thrilled)** ✓
+- **der Helm** — Nomen; Pl.: die Helme `[V2]` → **helmet** ✓
+- **hemmen** `[AS]` → **to inhibit; to hinder; to impede** ✓
+- **heranführen an + Akk.** `[AS]` → **to introduce to; to lead up to; to familiarize with** ✓
+- **die/der Heranwachsende** — Nomen; Pl.: die Heranwachsenden `[SI]` → **adolescent; teenager; young person** ✓
+- **heraus|arbeiten** — Verb; trennbar `[V1]` → **to work out; to bring out; to emphasize** ✓
+- **heraus|filtern** — Verb; trennbar `[V1, SI]` → **to filter out** ✓
+- **die Herausforderung** — Nomen; Pl.: die Herausforderungen `[AD, SI, AS]` → **challenge** ✓
+  - Die DSH-Prüfung ist eine große Herausforderung. `[AD]`
+- **heraus|ziehen** — Verb; trennbar `[AD]` → **to pull out; to extract; to draw out** ✓
+  - Er zog ein Taschentuch aus seiner Tasche heraus. `[AD]`
+- **die Herkunft** — Nomen; nur Singular `[SI]` → **origin; background; descent** ✓
+- **herrschen** `[AD, V2]` → **to rule; to prevail; to reign; to exist (silence, etc.)** ✓
+  - Die Königin herrschte 30 Jahre über ihr Land. `[AD]`
+  - Während des Essens herrschte Schweigen. `[AD]`
+- **her|stellen** — Verb; trennbar `[V1, AS]` → **to produce; to manufacture; to establish (a connection)** ✓
+- **(herum)hüpfen** `[SI]` → **to hop around; to jump about** ✓
+- **herum|probieren** — Verb; trennbar `[V2]` → **to try things out; to experiment; to fiddle around** ✓
+- **sich herum|schlagen mit + Dat.** — Verb; trennbar; reflexiv; Präteritum: schlug sich herum; Perfekt: hat sich herumgeschlagen `[AS]` → **to struggle with; to wrestle with; to grapple with** ✓
+- **sich herum|sprechen** — Verb; trennbar; reflexiv; Vokalwechsel e→i `[AD]` → **to get around; to become known; to spread (news)** ✓
+  - Dass sie einen Unfall gehabt hatte, sprach sich schnell in der Familie herum. `[AD]`
+- **heruntergekommen** `[SI]` → **run-down; dilapidated; shabby; decayed** ✓
+- **hervorragend** `[V1, SI, AS]` → **excellent; outstanding; superb** ✓
+- **das Herz** — Nomen; Pl.: die Herzen `[V2, AS]` → **heart; to take to one's heart (jmd. ins Herz schließen)** ✓
+  - jmd. ins Herz schließen `[AS]`
+- **das Herz ausschütten** — Nomen `[SI]` → **to pour one's heart out** ✓
+- **der Herzenswunsch** — Nomen; Pl.: die Herzenswünsche `[AS]` → **heart's desire; dearest wish** ✓
+- **die Herzfrequenz** — Nomen; Pl.: die Herzfrequenzen `[AS]` → **heart rate** ✓
+- **der Herzinfarkt** — Nomen; Pl.: die Herzinfarkte `[AS]` → **heart attack** ✓
+- **das Herzproblem** — Nomen; Pl.: die Herzprobleme `[AS]` → **heart problem** ·
+- **hetzen** `[V1]` → **to rush; to hurry; to hound; to incite (against)** ✓
+- **heulen** — umgangssprachlich `[AD]` → **to cry; to bawl; to howl (colloquial)** ✓
+  - Kleine Kinder heulen oft, wenn sie keine Süßigkeiten bekommen. `[AD]`
+- **heutzutage** `[V1]` → **nowadays; these days** ✓
+- **die Hierarchie** — Nomen; Pl.: die Hierarchien `[AD, V1]` → **hierarchy** ✓
+  - In der Firma gibt es eine strenge Hierarchie und niemand diskutiert mit dem Chef. `[AD]`
+- **die Hieroglyphe** — Nomen; Pl.: die Hieroglyphen `[AS]` → **hieroglyph** ✓
+- **hierzulande** `[SI, AS]` → **in this country; here (in our country)** ✓
+- **das Highlight** — Nomen; Pl.: die Highlights `[V2, AS]` → **highlight; best part** ✓
+- **hilflos** `[V2]` → **helpless** ✓
+- **hilfreich bei + Dat.** `[AS]` → **helpful with** ✓
+- **das Hilfsangebot** — Nomen; Pl.: die Hilfsangebote `[V2]` → **offer of help** ✓
+- **hilfsbereit** `[SI]` → **helpful; willing to help** ✓
+- **die Hilfsbereitschaft** — Nomen; nur Singular `[AS]` → **willingness to help** ✓
+- **das Hilfsmittel** — Nomen; Pl.: die Hilfsmittel `[SI]` → **aid; tool; means of assistance** ✓
+- **die Hilfsorganisation** — Nomen; Pl.: die Hilfsorganisationen `[AS]` → **aid organization; relief organization** ✓
+- **der Himmel** — Nomen; Pl.: die Himmel `[AS]` → **sky; heaven (out of the blue = aus heiterem Himmel; promise the moon)** ✓
+  - aus heiterem Himmel `[AS]`
+  - das Blaue vom Himmel versprechen `[AS]`
+- **hin und wieder** `[V1]` → **now and then; from time to time** ·
+- **hin- und hergerissen sein** `[SI]` → **to be torn (between options)** ·
+- **hinauf|gehen** — Verb; trennbar; Präsens: geht hinauf; Präteritum: ging hinauf; Perfekt: ist hinaufgegangen `[V1]` → **to go up; to walk up** ✓
+- **hinauf|laufen** — Verb; trennbar; Präsens: läuft hinauf; Präteritum: lief hinauf; Perfekt: ist hinaufgelaufen `[V1]` → **to run up; to walk up** ✓
+- **hinaus|tragen** — Verb; trennbar; Präteritum: trug hinaus; Perfekt: hat hinausgetragen `[AS]` → **to carry out; to spread (a name) into the world** ✓
+  - einen Namen in die Welt hinaustragen `[AS]`
+- **hinauszögern** `[AS]` → **to delay; to put off** ✓
+- **sich hinein|versetzen** — Verb; trennbar; reflexiv `[V2]` → **to put oneself in someone's position; to empathize** ✓
+- **hingegen** — Hauptsatz- Konnektor, adversativ `[V1]` → **however; whereas; on the other hand** ✓
+- **hin|gehören** — Verb; trennbar `[V1]` → **to belong (somewhere); to have its place** ✓
+- **hingezogen zu** `[AD]` → **drawn to; attracted to** ✓
+  - Er fühlte sich stark zu ihr hingezogen und verliebte sich bald in sie. `[AD]`
+- **hinhören** `[AS]` → **to listen carefully; to pay attention** ✓
+- **hin|kriegen** — Verb; trennbar; umgangssprachlich `[V1]` → **to manage; to pull off (colloquial); to fix** ✓
+- **hin|nehmen** — Verb; trennbar; Präteritum: nahm hin; Perfekt: hat hingenommen `[AS]` → **to accept; to put up with; to tolerate** ✓
+- **hin|richten** — Verb; trennbar `[V2]` → **to execute (a person); to direct (toward)** ✓
+- **hin|sehen** — Verb; trennbar; Präteritum: sah hin; Perfekt: hat hingesehen `[AS]` → **to look (at it); to look in that direction** ✓
+- **die Hinsicht** — Nomen; Pl.: die Hinsichten `[SI]` → **respect; regard; aspect** ✓
+  - in Hinsicht auf (+ Akk.) `[SI]`
+- **hinsichtlich + Gen.** `[AD]` → **regarding; with regard to** ✓
+  - Hinsichtlich der technischen Störungen haben wir noch keine neuen Informationen. `[AD]`
+- **hinterfragen** `[V1, V2]` → **to question; to challenge; to scrutinize** ✓
+- **der Hintergrund** — Nomen; Pl.: die Hintergründe `[V1, SI]` → **background** ✓
+- **hinterherhinken** `[AS]` → **to lag behind; to trail** ✓
+  - Viele Unternehmen hinken der Digitalisierung hinterher. `[AS]`
+- **der Hinterhof** — Nomen; Pl.: die Hinterhöfe `[AS]` → **backyard; courtyard** ✓
+- **hinterlassen** — Verb; Präteritum: hinterließ; Perfekt: hat hinterlassen `[SI, AS]` → **to leave behind; to bequeath** ✓
+- **hinund hergerissen sein** `[V1]` → **to be torn (between options)** ·
+- **hinunter|gehen** — Verb; trennbar; Präsens: geht hinunter; Präteritum: ging hinunter; Perfekt: ist hinuntergegangen `[V1]` → **to go down; to walk down** ✓
+- **hinunter|laufen** — Verb; trennbar; Präsens: läuft hinunter; Präteritum: lief hinunter; Perfekt: ist hinuntergelaufen `[V1]` → **to run down; to walk down** ✓
+- **der Hinweis** — Nomen; Pl.: die Hinweise `[V2, AS]` → **hint; tip; note; notice** ✓
+- **hin|weisen auf + Akk.** — Verb; trennbar; Präteritum: wies hin; Perfekt: hat hingewiesen `[SI]` → **to point out; to refer to** ✓
+- **hinzu|fügen** — Verb; trennbar `[V1]` → **to add** ✓
+- **hinzu|kommen** — Verb; trennbar; Präsens: kommt hinzu; Präteritum: kam hinzu; Perfekt: ist hinzugekommen `[V1]` → **to be added; to come on top; to join** ✓
+- **das Hirn** — Nomen; Pl.: die Hirne `[AS]` → **brain** ✓
+- **der Hirnschaden** — Nomen; Pl.: die Hirnschäden `[AS]` → **brain damage** ✓
+- **hitzig** `[AS]` → **heated; hot-tempered; fiery** ✓
+- **das Hoch** — Nomen; Pl.: die Hochs `[V1, AS]` → **cheer; toast; high (pressure area)** ✓
+  - Ein Hoch auf uns! `[AS]`
+- **das Hochhaus** — Nomen; Pl.: die Hochhäuser `[V2]` → **high-rise building; tower block** ✓
+- **hoch|laden** — Verb; trennbar; Vokalwechsel a→ä `[AD]` → **to upload** ✓
+  - Er lud alle seine Bilder auf den Server hoch. `[AD]`
+- **die Hochschulreife** — Nomen; nur Singular `[AS]` → **university entrance qualification; school-leaving certificate (Abitur)** ✓
+- **die Hochtechnologie** — Nomen; Pl.: die Hochtechnologien `[AS]` → **high technology; high-tech** ✓
+- **hochwertig** `[AD]` → **high-quality; premium** ✓
+  - Ein hochwertiges Produkt hält viele Jahre und geht nicht so schnell kaputt. `[AD]`
+- **hofieren** — Verb `[AS]` → **to flatter; to court (someone's favor)** ✓
+- **die Höflichkeit** — Nomen; Pl.: die Höflichkeiten `[AS]` → **politeness; courtesy** ✓
+- **das Hofzeremoniell** — Nomen; Pl.: die Hofzeremonielle `[AS]` → **court ceremonial** ·
+- **der Höhepunkt** — Nomen; Pl.: die Höhepunkte `[AS]` → **high point; climax; peak** ✓
+- **holen** `[AS]` → **to get; to fetch; to pick up (seek advice = sich Rat holen)** ✓
+  - sich Rat holen `[AS]`
+- **die Holzplatte** — Nomen; Pl.: die Holzplatten `[AS]` → **wooden board; wooden panel** ✓
+- **die Holztür** — Nomen; Pl.: die Holztüren `[AS]` → **wooden door** ✓
+- **das Homeoffice** — Nomen; Pl.: die Homeoffices `[AD, V2]` → **home office; working from home** ✓
+  - Homeoffice bedeutet, dass man von zu Hause aus arbeitet. `[AD]`
+- **die Hommage an + Akk.** — Nomen `[AS]` → **homage to; tribute to** ✓
+- **die Homöopathie** — Nomen; nur Singular `[SI]` → **homeopathy** ✓
+- **die Honorarprofessur** — Nomen; Pl.: die Honorarprofessuren `[AS]` → **honorary professorship** ✓
+- **das Hörbuch** — Nomen; Pl.: die Hörbücher `[V1]` → **audiobook** ✓
+- **hören von + Dat.** `[V2]` → **to hear from; to hear about** ✓
+- **der Horizont** — Nomen; Pl.: die Horizonte `[AS]` → **horizon (broaden one's horizons)** ✓
+  - den Horizont erweitern `[AS]`
+- **das Hormon** — Nomen; Pl.: die Hormone `[AD]` → **hormone** ✓
+  - Unser Gehirn steuert den Körper mithilfe von Hormonen. `[AD]`
+- **der Horrorfilm** — Nomen; Pl.: die Horrorfilme `[SI]` → **horror film** ✓
+- **der Hörsaal** — Nomen; Pl.: die Hörsaäle `[SI]` → **lecture hall** ✓
+- **das Hörspiel** — Nomen; Pl.: die Hörspiele `[AD, AS]` → **radio play; audio drama** ✓
+  - Ein Hörspiel ist eine Geschichte, die von mehreren Leuten vorgelesen wird. `[AD]`
+- **die Hosentasche** — Nomen; Pl.: die Hosentaschen `[AS]` → **trouser pocket; pants pocket** ✓
+- **die Hospitation** — Nomen; Pl.: die Hospitationen `[SI]` → **sitting in (observing a class or workplace); work shadowing** ✓
+- **humorvoll** `[SI]` → **humorous; good-humored** ✓
+- **die Hundehütte** — Nomen; Pl.: die Hundehütten `[AS]` → **doghouse; kennel** ✓
+- **die Hürde** — Nomen; Pl.: die Hürden `[AD, SI]` → **hurdle; obstacle** ✓
+  - Das Pferd sprang problemlos über die Hürden. `[AD]`
+  - Auf dem Weg zu seinem Traumjob musste er viele Hürden überwinden. `[AD]`
+
+## I
+
+- **die Ich-Botschaft** — Nomen; Pl.: die Ich-Botschaften `[AS]` → **I-message (statement from one's own perspective)** ·
+- **der/die Ich-Erzähler/in** — Nomen; Pl.: -/-nen `[AS]` → **first-person narrator** ✓
+- **die Idee** — Nomen; Pl.: die Ideen `[V1]` → **idea** ✓
+- **die Identifikation** — Nomen; kein Plural `[AD]` → **identification** ✓
+  - Die Identifikation des Mannes war schwierig, er hatte keinen Pass. `[AD]`
+- **sich identifizieren** — Verb; reflexiv `[AD, SI]` → **to identify (with); to identify oneself** ✓
+  - Sie identifizierte sich mit den Protesten und unterstützte sie sehr. `[AD]`
+- **die Identität** — Nomen; Pl.: die Identitäten `[V2, AS]` → **identity** ✓
+- **der/die Idiot/in** — Nomen; Pl.: die Idioten/nen `[AS]` → **idiot** ✓
+- **ignorieren** — Verb `[AS]` → **to ignore** ✓
+- **im Gegensatz zu + Dat.** — Präp., adversativ `[V1]` → **in contrast to; unlike** ·
+- **im Grunde genommen** `[AD]` → **basically; when all is said and done** ·
+  - Die Partei spielte im Grunde genommen bei den letzten Wahlen überhaupt keine Rolle. `[AD]`
+- **im Nachhinein** `[AD]` → **in retrospect; afterwards** ·
+- **im Prinzip** `[AD]` → **in principle; basically** ·
+  - Im Prinzip wollen alle Menschen nur glücklich sein. `[AD]`
+- **im Rahmen** `[AD]` → **within the framework of; as part of; in the context of** ·
+  - Im Rahmen der gesetzlichen Vorgaben ist man zur Mehrarbeit verpflichtet. `[AD]`
+  - Die Diskussionen fanden im Rahmen von Workshops statt. `[AD]`
+- **im Rennen liegen** `[AD]` → **to be in the race; to be in the running** ·
+  - Das Pferd lag gut im Rennen und kam als zweites ins Ziel. `[AD]`
+- **im Trend liegen** — Verb; Präteritum: lag; Perfekt: hat gelegen `[SI]` → **to be trendy; to be in fashion** ·
+- **im Übrigen** `[AD]` → **besides; moreover; for the rest** ✓
+  - Check: Reviewed (changed): 'By the way' is too casual; im Übrigen adds a further point or covers the remainder.
+  - Im Übrigen bin ich auch der Meinung, dass diese Reform sinnvoll ist. `[AD]`
+- **im Voraus** `[AD]` → **in advance; beforehand** ·
+  - Sag mir bitte zwei Tage im Voraus Bescheid, wann du kommst, damit ich mich darauf einstellen kann. `[AD]`
+- **im Vordergrund stehen** `[AD]` → **to be in the foreground; to be the main focus** ·
+  - Bei der Diskussion sollte das Wohl der Kinder im Vordergrund stehen. `[AD]`
+- **das Image** — Nomen; Pl.: die Images `[V1]` → **image; reputation** ✓
+- **der Imbissstand** — Nomen; Pl.: die Imbissstände `[SI]` → **snack stand; fast-food stand** ✓
+- **imitieren** — Verb `[AD, SI]` → **to imitate; to copy** ✓
+  - Das Kind imitierte seine Mutter und saß genauso wie sie. `[AD]`
+- **immerwährend** `[AS]` → **everlasting; perpetual; eternal** ✓
+- **die Immobilie** — Nomen; Pl.: die Immobilien `[AS]` → **property; real estate** ✓
+- **das Immunsystem** — Nomen; Pl.: die Immunsysteme `[V2, AS]` → **immune system** ✓
+- **das Implantat** — Nomen; Pl.: die Implantate `[AD]` → **implant** ✓
+  - Nachdem sein Zahn gezogen war, setzte ihm die Zahnärztin ein Implantat ein. `[AD]`
+- **implantieren** — Verb `[AD]` → **to implant** ✓
+  - Ihm wurde eine neue Niere implantiert. `[AD]`
+- **importieren** — Verb `[AD, AS]` → **to import** ✓
+  - Mangos werden nach Deutschland importiert, denn hier ist es für Mangobäume zu kalt. `[AD]`
+  - Wenn du auf „Importieren“ klickst, kannst du die Datei in diesem Programm öffnen. `[AD]`
+- **imposant** `[AS]` → **impressive; imposing** ✓
+- **der Impuls** — Nomen; Pl.: die Impulse `[AD]` → **impulse; stimulus; inspiration** ✓
+  - Durch das Gespräch mit ihrer Professorin bekam sie neue Impulse für ihre Doktorarbeit. `[AD]`
+- **imstande sein** `[AD]` → **to be able to; to be capable of** ✓
+  - Er ist nicht imstande, selbst zu programmieren, aber zum Glück gibt es eine App für sein Problem. `[AD]`
+- **in Auftrag geben** `[AD]` → **to commission; to order** ·
+  - Die Studie wurde vom Ministerium in Auftrag gegeben. `[AD]`
+- **in Betrieb nehmen** `[AD]` → **to put into operation; to start up** ·
+  - Das Gerät darf nur in Betrieb genommen werden, wenn es unbeschädigt ist. `[AD]`
+- **in den Fokus stellen** `[AD]` → **to put in the focus; to make a priority** ·
+  - Wir müssen Kinderrechte noch mehr in den politischen Fokus stellen. `[AD]`
+- **in der Hand sein** `[AD]` → **to be in the hands of; to be held by** ·
+  - Das Geld ist noch in der Hand der Bankräuber. `[AD]`
+- **in der Lage sein** `[AD]` → **to be able to; to be in a position to** ·
+  - Er war nicht in der Lage zu arbeiten, so krank war er. `[AD]`
+- **in der Regel** `[SI]` → **as a rule; usually** ·
+- **in der Tat** `[V1]` → **indeed; in fact** ·
+- **in die Irre führen** `[SI]` → **to mislead; to lead astray** ·
+- **in die Länge ziehen** `[AD]` → **to drag out; to prolong** ·
+  - Die vielen Nachfragen und Kommentare zogen das Meeting in die Länge. `[AD]`
+- **in festen Händen sein** `[SI]` → **to be spoken for; to be in a relationship** ·
+- **in Haft sitzen** `[AD]` → **to be in custody; to be in prison** ·
+  - Wer in Haft sitzt, muss eine Gefängnisstrafe absitzen. `[AD]`
+- **in Klammern** `[AD]` → **in parentheses; in brackets** ·
+  - Man kann zusätzliche Informationen (zum Beispiel Jahreszahlen) in Klammern ergänzen. `[AD]`
+- **in Kontakt bleiben** — Verb; Präsens: bleibt; Präteritum: blieb; Perfekt: ist geblieben `[V1]` → **to stay in touch** ·
+- **in Umlauf bringen** `[AD]` → **to put into circulation** ·
+  - Die Regierung brachte neues Geld in Umlauf. `[AD]`
+- **in vollem Gange sein** `[SI]` → **to be in full swing** ·
+- **inakzeptabel** `[AD]` → **unacceptable** ✓
+- **der Inbegriff** — Nomen; Pl.: die Inbegriffe `[AS]` → **epitome; embodiment; quintessence** ✓
+  - als Inbegriff von etw. gelten `[AS]`
+- **inbegriffen sein** `[SI]` → **to be included** ✓
+- **die Inbetriebnahme** — Nomen; Pl.: die Inbetriebnahmen `[AD]` → **commissioning; start of operation** ✓
+  - Vor der Inbetriebnahme eines neuen Produktes sollte man die Bedienungsanleitung gründlich lesen. `[AD]`
+- **der Indie-Pop** — Nomen; nur Singular `[AS]` → **indie pop** ·
+- **individuell** `[AD]` → **individual; personal; varying from person to person** ✓
+  - Wie viel jeder arbeiten möchte, ist sehr individuell. `[AD]`
+- **das Individuum** — Nomen; Pl.: die Individuen `[AD]` → **individual (person)** ✓
+  - Ich bin ein Individuum und habe eigene Wünsche und Vorstellungen. `[AD]`
+- **die Industrialisierung** — Nomen; Pl.: die Industrialisierungen `[AD]` → **industrialization** ✓
+  - Die Industrialisierung führte zu Revolutionen in der Arbeitswelt. `[AD]`
+- **industriell** `[AD]` → **industrial; on an industrial scale** ✓
+  - Die Herstellung von Tomatenmark erfolgt heute industriell und nicht mehr per Hand. `[AD]`
+- **der Industriestaat** — Nomen; Pl.: die Industriestaaten `[AD]` → **industrialized nation; industrial country** ✓
+  - Ein Industriestaat verfügt über eine weit entwickelte Industrie und Wirtschaft. `[AD]`
+- **die Infektion** — Nomen; Pl.: die Infektionen `[SI]` → **infection** ✓
+- **die Inflation** — Nomen; Pl.: die Inflationen `[V2]` → **inflation** ✓
+- **infolge** `[AS]` → **as a result of; owing to** ✓
+- **der/die Informant/in** — Nomen; Pl.: die Informanten/nen `[AS]` → **informant** ✓
+- **die Informatik** — Nomen; nur Singular `[AS]` → **computer science; informatics** ✓
+- **der/die Informatiker/in** — Nomen; Pl.: -/-nen `[AS]` → **computer scientist** ✓
+- **die Informationsbeschaffung** — Nomen; nur Singular `[AS]` → **gathering of information; obtaining information** ·
+- **das Informationsmaterial** — Nomen; Pl.: die Informationsmaterialien `[V2, AS]` → **information material; informational materials** ✓
+- **informativ** `[AS]` → **informative** ✓
+- **infrage kommen** — Verb; Präteritum: kam infrage; Perfekt: ist infrage gekommen `[AS]` → **to be an option; to come into question** ✓
+- **infrage kommen für** — Verb; Präteritum: kam; Perfekt: ist gekommen `[SI]` → **to be a candidate for; to be suitable for** ✓
+- **infrage stellen** `[AD]` → **to question; to call into question** ✓
+  - Er stellte den Sinn des Projekts infrage und wollte es lieber beenden. `[AD]`
+- **die Infrastruktur** — Nomen; Pl.: die Infrastrukturen `[AD, SI, AS]` → **infrastructure** ✓
+  - Eine gute Infrastruktur sichert Verkehrswege und die Versorgung einer Region. `[AD]`
+- **die Ingenieurwissenschaft** — Nomen; Pl.: die Ingenieurwissenschaften `[V2, AS]` → **engineering sciences; engineering** ✓
+- **inhaltlich** `[AS]` → **regarding content; in terms of content** ✓
+- **inhaltsleer** `[AS]` → **empty of content; vacuous** ✓
+- **der Inhaltspunkt** — Nomen; Pl.: die Inhaltspunkte `[AS]` → **content item; topic point** ⚠
+  - Check: Reviewed (unsure): Rare word; DWDS entry does not match. Probably an item of content/agenda point.
+  - Check: DWDS: Information, Hinweis, auf die bzw. den sich eine Ansicht, Aussage o. Ä. stützen oder beziehen kann
+- **das Inhaltsverzeichnis** — Nomen; Pl.: die Inhaltsverzeichnisse `[SI]` → **table of contents** ✓
+- **die Initiative** — Nomen; Pl.: die Initiativen `[AS]` → **initiative; (citizens') action group** ✓
+- **initiieren** — Verb `[AS]` → **to initiate; to launch** ✓
+- **die Injektion** — Nomen; Pl.: die Injektionen `[AD]` → **injection** ✓
+  - Bei einer Injektion verabreicht man Medikamente mit einer Spritze. `[AD]`
+- **inkognito** `[AD]` → **incognito** ✓
+  - Die Königin mischte sich inkognito unter das Volk und niemand erkannte sie. `[AD]`
+- **inmitten** `[AS]` → **in the middle of; amid** ✓
+- **die Innenarchitektur** — Nomen; Pl.: die Innenarchitekturen `[AS]` → **interior design** ✓
+- **innerlich ↔ äußerlich** `[AD]` → **inwardly; internal(ly) (opposite of outwardly)** ✓
+  - Er wirkte ruhig, aber innerlich war er nervös und unsicher. `[AD]`
+- **die Innovation** — Nomen; Pl.: die Innovationen `[AD, AS]` → **innovation** ✓
+  - Eine Innovation ist eine bedeutende Neuerung. `[AD]`
+- **der Innovationsmotor** — Nomen; Pl.: die Innovationsmotoren `[V2]` → **engine of innovation; driver of innovation** ·
+- **innovativ** `[AD, V2]` → **innovative** ✓
+  - Die Firma war sehr innovativ und brachte viele neue Produkte auf den Markt. `[AD]`
+- **ins Abseits drängen** `[AD]` → **to push to the sidelines; to marginalize** ·
+  - Die steigende Beliebtheit von Elektromobilität drängt Benzinautos zunehmend ins Abseits. `[AD]`
+- **ins Netz stellen** `[AD]` → **to put online; to post online** ·
+  - Die Künstlerin stellt ihre neuesten Gemälde ins Netz, damit sie online erhältlich sind. `[AD]`
+- **ins Stocken geraten** — Verb; Präteritum: geriet; Perfekt: ist geraten `[SI]` → **to stall; to falter; to come to a standstill** ·
+- **insbesondere** `[AD, AS]` → **especially; in particular** ✓
+  - Innovationen sind wichtig, insbesondere für die Wirtschaft. `[AD]`
+- **das Insekt** — Nomen; Pl.: die Insekten `[SI]` → **insect** ✓
+- **der Inserent** — Nomen; Pl.: die Inserenten `[SI]` → **advertiser (placing an ad)** ✓
+- **insofern** `[V2]` → **in this respect; to that extent; insofar as** ✓
+- **die Inspiration** — Nomen; Pl.: die Inspirationen `[AS]` → **inspiration** ✓
+- **inspirieren** — Verb `[AD, SI]` → **to inspire** ✓
+  - Der Gastronom wurde von einer Rezeptidee aus Asien inspiriert. `[AD]`
+- **sich inspirieren lassen** — Verb; reflexiv `[V2]` → **to be inspired; to draw inspiration** ✓
+- **installieren** — Verb `[AD]` → **to install** ✓
+  - Sie installierte die Apps auf ihrem Handy. `[AD]`
+- **instinktiv** `[AS]` → **instinctive; instinctively** ✓
+- **der Instrumentenbauer** — Nomen; Pl.: die Instrumentenbauer; weibl. Form: die Instrumentenbauerin, -nen `[V1]` → **instrument maker** ✓
+- **intakt** `[AS]` → **intact; in working order** ✓
+- **integrieren** — Verb `[AD, SI]` → **to integrate** ✓
+  - Zuwanderer und Zuwanderinnen sollten möglichst gut integriert werden. `[AD]`
+  - Wenn man Sport in sein Leben integriert, fühlt man sich schnell fitter und gesünder. `[AD]`
+- **intellektuell** `[AS]` → **intellectual** ✓
+- **der/die Intellektuelle** — Nomen; Pl.: die Intellektuellen `[AS]` → **intellectual (person)** ✓
+- **die Intelligenz** — Nomen; Pl.: die Intelligenzen `[V2]` → **intelligence; intelligentsia** ✓
+- **intensiv** `[SI]` → **intensive; intense** ✓
+- **interagieren mit + Dat.** — Verb `[AS]` → **to interact with** ✓
+- **interaktiv** `[AD]` → **interactive** ✓
+  - Das interaktive Spiel fordert die Spielenden auf, Entscheidungen zu treffen und Rätsel zu lösen. `[AD]`
+- **das Interesse an + Dat.** — Nomen `[V1]` → **interest in** ✓
+- **interessiert an + Dat.** `[V2]` → **interested in** ✓
+- **intern ↔ extern** `[AD]` → **internal (opposite of external)** ✓
+  - Die Firma hat eine interne Zeitung, die nur Mitarbeitende lesen können. `[AD]`
+- **das (Internet)Portal** — Nomen; Pl.: -e `[SI]` → **(internet) portal; web portal** ✓
+- **der Interneteinkauf** — Nomen; Pl.: die Interneteinkäufe `[AS]` → **online purchase; internet shopping** ·
+- **das Internetmanagement** — Nomen; nur Singular `[AS]` → **internet management** ·
+- **das Internetportal** — Nomen; Pl.: die Internetportale `[AS]` → **internet portal; web portal** ✓
+- **die Internetredaktion** — Nomen; Pl.: die Internetredaktionen `[AS]` → **online editorial team; web editorial office** ·
+- **interpretieren** — Verb `[SI]` → **to interpret** ✓
+- **intim** `[AD]` → **intimate; private** ✓
+  - Über intime Dinge spricht man nicht mit Fremden. `[AD]`
+- **intolerant** `[AS]` → **intolerant** ✓
+- **das Intro** — Nomen; Pl.: die Intros `[V1]` → **intro; introduction** ✓
+- **introvertiert** `[SI]` → **introverted** ✓
+- **investieren in + Akk.** — Verb `[AD, AS]` → **to invest in** ✓
+  - Er hat große Summen in das Start-up investiert. `[AD]`
+- **die Investition** — Nomen; Pl.: die Investitionen `[AD, SI, AS]` → **investment** ✓
+  - Die Investition in das neue Produkt lohnte sich und sie verdiente viel Geld. `[AD]`
+- **inwiefern** `[V2]` → **to what extent; in what way** ✓
+- **irgendwas** `[V2]` → **anything; something (colloquial)** ✓
+- **irgendwie** `[V2]` → **somehow; in some way** ✓
+- **ironisch** `[AD]` → **ironic; ironical** ✓
+  - Seine Kommentare sind meistens ironisch und sollten nicht ernst genommen werden. `[AD]`
+- **irrational ↔ rational** `[AD]` → **irrational (opposite of rational)** ✓
+  - Irrationale Entscheidungen kann man nicht verstehen. `[AD]`
+- **irreal** `[AS]` → **unreal; contrary to fact** ✓
+- **irrelevant** `[SI]` → **irrelevant** ✓
+- **irren** `[AS]` → **to err; to be mistaken; to wander about** ✓
+- **irreparabel** `[AD]` → **irreparable** ✓
+- **irritieren** — Verb `[V2, SI]` → **to irritate; to confuse; to unsettle** ✓
+- **irritierend** `[V2]` → **irritating; confusing** ✓
+- **irritiert** `[V2]` → **irritated; confused, unsettled** ✓
+- **der Irrtum** — Nomen; Pl.: die Irrtümer `[V1]` → **mistake, error; delusion** ✓
+- **der Islam** — Nomen; nur Singular `[V2]` → **Islam** ✓
+- **die Isolation** — Nomen; Pl.: die Isolationen `[AS]` → **isolation; insulation** ✓
+- **isolieren** — Verb `[AD]` → **to insulate (cables); to isolate; to isolate oneself (socially)** ✓
+  - Elektrische Kabel muss man isolieren, sonst bekommt man einen Stromschlag. `[AD]`
+  - Sie isolierte sich sozial und traf niemanden mehr. `[AD]`
+- **isoliert** `[V2]` → **isolated; secluded; insulated** ✓
+  - Check: Reviewed (changed): Added common technical sense 'insulated' (isolieren = insulate); adjective from past participle.
+- **der IT-Bereich** — Nomen; Pl.: die IT-Bereich `[AS]` → **IT sector; IT department** ✓
+  - Check: Reviewed (changed): Fixed punctuation to the '; ' style; both senses match DWDS.
+
+## J
+
+- **die Jagd** — Nomen; Pl.: die Jagden `[SI]` → **hunt, hunting; chase, pursuit** ✓
+- **das Jahrhundert** — Nomen; Pl.: die Jahrhunderte `[AD]` → **century** ✓
+  - Das 20. Jahrhundert war eine Zeit der technologischen Innovationen. `[AD]`
+- **das Jahrtausend** — Nomen; Pl.: die Jahrtausende `[AD]` → **millennium** ✓
+  - Ein Jahrtausend besteht aus 1 000 Jahren. `[AD]`
+- **sich jdn. / an|lügen** — Verb; trennbar; reflexiv; Präsens: lügt an; Präteritum: log an; Perfekt: hat angelogen `[V1]` → **to lie to someone; to lie to oneself** ✓
+  - Check: Reviewed (changed): Headword is jdn. anlügen (to lie to someone); reflexive 'sich anlügen' means lie to oneself. Put the common sense first.
+- **sich jdn. / trösten mit + Dat.** — Verb; reflexiv `[V1]` → **to console oneself with; to comfort someone** ✓
+- **jdn. in eine Schublade stecken** `[V2]` → **to pigeonhole someone; to put someone in a box** ·
+- **jdn. unter Druck setzen** `[V1]` → **to put pressure on someone** ·
+- **je nachdem** `[V2]` → **it depends; depending on (how/what)** ✓
+- **jedem selbst überlassen sein** `[SI]` → **to be left up to each person** ✓
+- **jedenfalls** `[V2]` → **in any case, at any rate; anyhow** ✓
+- **jedermanns Sache sein** `[SI]` → **to be everyone's cup of tea (usually negated: not for everybody)** ✓
+- **jedoch** `[AS]` → **however; nevertheless** ✓
+- **jeglich** `[AS]` → **any; every (formal)** ✓
+- **jemandem absagen** `[SI]` → **to cancel on someone; to decline someone's invitation** ✓
+- **jemandem die Augen öffnen** `[SI]` → **to open someone's eyes** ✓
+- **jemandem etwas ausmachen** `[SI]` → **to mind (e.g. "does it bother you?"); to matter to someone** ✓
+- **jemandem etwas überlassen** — Verb; Präteritum: überließ; Perfekt: hat überlassen `[SI]` → **to leave something to someone; to let someone have something** ✓
+- **jemandem etwas zufügen** `[SI]` → **to inflict something on someone (e.g. pain, harm)** ✓
+- **jemandem liegt etwas nicht** — Verb; Präteritum: lag; Perfekt: hat gelegen `[SI]` → **something doesn't suit someone; someone is not good at something** ✓
+- **jemandem um den Hals fallen** — Verb; Präteritum: fiel; Perfekt: ist gefallen `[SI]` → **to fling one's arms around someone's neck; to hug someone warmly** ✓
+- **jemandem zusagen** `[SI]` → **to appeal to someone; to suit someone; to accept (an invitation, offer)** ✓
+- **sich jemanden / verkleiden als** — Verb; reflexiv `[SI]` → **to dress up as; to disguise oneself as** ✓
+- **jemanden abhalten von + Akk.** — Verb; Präteritum: hielt ab; Perfekt: hat abgehalten `[SI]` → **to keep someone from; to stop someone from** ✓
+- **jemanden nerven** `[SI]` → **to annoy someone; to get on someone's nerves** ✓
+- **jemanden zufriedenstellen** `[SI]` → **to satisfy someone; to please someone** ✓
+- **jetzig** `[AS]` → **present, current** ✓
+- **jeweilig** `[AS]` → **respective; relevant at the time** ✓
+- **der Jobwechsel** — Nomen; Pl.: die Jobwechsel `[AS]` → **job change; change of job** ·
+- **der Jugendbereich** — Nomen; Pl.: die Jugendbereiche `[AS]` → **youth sector; youth department; youth section (of a sports club)** ✓
+  - Check: Reviewed (changed): DWDS lists youth section of a sports club as a main sense; added.
+- **die Jugendzeit** — Nomen; Pl.: die Jugendzeiten `[AS]` → **youth, adolescence (period)** ✓
+- **Jura** `[AS]` → **law (as a field of study)** ✓
+  - Sg., ohne Artikel `[AS]`
+- **der/die Jurist/in** — Nomen; Pl.: die Juristen/nen `[AS]` → **jurist, lawyer; legal professional** ✓
+- **juristisch** `[V2]` → **legal; juridical** ✓
+- **der Juryvorsitz** — Nomen; nur Singular `[AS]` → **chairmanship of the jury/panel** ·
+- **das Juweliergeschäft** — Nomen; Pl.: die Juweliergeschäfte `[AS]` → **jeweller's shop, jewellery store** ·
+
+## K
+
+- **das Kabarett** — Nomen; Pl.: die Kabaretts `[AS]` → **cabaret; satirical stage show** ✓
+- **der/der/die Kabarettist** — Nomen; Pl.: die Kabarettisten / die Kabarettisten/nen; weibl. Form: die Kabarettistin, -nen `[V1, AS]` → **cabaret performer** ✓
+- **der Kader** — Nomen; Pl.: die Kader `[AS]` → **core group, squad (sports); cadre** ✓
+- **das Kaffeehaus** — Nomen; Pl.: die Kaffeehäuser `[AS]` → **coffee house, café** ✓
+- **der Käfig** — Nomen; Pl.: die Käfige `[AS]` → **cage; the golden cage (comfortable but confining life)** ✓
+  - der goldene Käfig `[AS]`
+- **kahl** `[AS]` → **bald; bare, barren** ✓
+- **der/die Kaiser/in** — Nomen; Pl.: -/-nen `[AS]` → **emperor/empress** ✓
+- **kaiserlich** `[AS]` → **imperial** ✓
+- **die Kakerlake** — Nomen; Pl.: die Kakerlaken `[AS]` → **cockroach** ✓
+- **die Kalkulation** — Nomen; Pl.: die Kalkulationen `[AS]` → **calculation; costing, estimate** ✓
+- **kalkulieren** — Verb `[AD]` → **to calculate; to estimate, to reckon** ✓
+  - Die Entwicklungen in den nächsten Jahren kann man nicht kalkulieren. `[AD]`
+- **die Kalorie** — Nomen; Pl.: die Kalorien `[V1, AS]` → **calorie** ✓
+- **kalorienarm** `[V1]` → **low-calorie** ✓
+- **kalte Füße bekommen** — Verb; Präteritum: bekam; Perfekt: hat bekommen `[SI]` → **to get cold feet** ✓
+- **der Kamm** — Nomen; Pl.: die Kämme `[AS]` → **comb; crest, ridge; "etw. über einen Kamm scheren" = to lump everything together** ✓
+  - etw. über einen Kamm scheren `[AS]`
+- **die Kammer** — Nomen; Pl.: die Kammern `[SI]` → **chamber; small room; (professional) chamber/association** ✓
+- **die Kampagne** — Nomen; Pl.: die Kampagnen `[SI, AS]` → **campaign** ✓
+- **der Kampf mit + Dat.** — Nomen; Pl.: die Kämpfe `[V2]` → **fight, struggle with** ✓
+- **kämpfen gegen + Akk.** `[V1]` → **to fight against** ✓
+- **kämpfen mit + Dat.** `[V2]` → **to fight with; to struggle with** ✓
+- **der/die Kämpfer/in** — Nomen; Pl.: -/-nen `[AS]` → **fighter** ✓
+- **die Kampfkunst** — Nomen; Pl.: die Kampfkünste `[AS]` → **martial art** ✓
+- **der Kampfsport** — Nomen; nur Singular `[AS]` → **combat sport, martial arts** ✓
+- **der/die Kandidat/in** — Nomen; Pl.: die Kandidaten/nen `[AS]` → **candidate** ✓
+- **das Kanu** — Nomen; Pl.: die Kanus `[SI]` → **canoe** ✓
+- **der/die Kanzler/in** — Nomen; Pl.: -/-nen `[AS]` → **chancellor** ✓
+- **der/die Kanzlerkandidat/in** — Nomen; Pl.: die Kanzlerkandidaten/nen `[AS]` → **chancellor candidate (a party's lead candidate for chancellor)** ✓
+  - Check: Reviewed (changed): Clarified the German-politics meaning per DWDS.
+- **kapieren** — Verb; umgangssprachlich `[V2]` → **to get it, to understand (colloquial)** ✓
+- **das Karo** — Nomen `[V2]` → **check pattern, squares; diamond (cards)** ✓
+- **die Karriereplanung** — Nomen; Pl.: die Karriereplanungen `[AS]` → **career planning** ·
+- **die Kartoffelsuppe** — Nomen; Pl.: die Kartoffelsuppen `[AS]` → **potato soup** ✓
+- **der Karton** — Nomen; Pl.: die Kartons `[V1]` → **cardboard; cardboard box** ✓
+- **das Kartrennen** — Nomen; Pl.: die Kartrennen `[AS]` → **go-kart race** ✓
+- **katapultieren** — Verb `[AS]` → **to catapult; to launch, to fling** ✓
+- **katholisch** `[AS]` → **Catholic** ✓
+- **der Kaufvertrag** — Nomen; Pl.: die Kaufverträge `[AS]` → **purchase agreement, sales contract** ✓
+- **die Kaution** — Nomen; Pl.: die Kautionen `[AS]` → **deposit, security deposit; bail** ✓
+- **die Keilschrift** — Nomen; Pl.: die Keilschriften `[AS]` → **cuneiform** ✓
+- **kein Auge zutun** — Verb; Präteritum: tat zu; Perfekt: hat zugetan `[SI]` → **to not sleep a wink** ·
+- **keinerlei** `[V2]` → **no ... whatsoever, no kind of** ✓
+- **keineswegs** `[V2]` → **by no means, not at all** ✓
+- **der Keks** — Nomen; Pl.: die Kekse `[SI, AS]` → **biscuit, cookie** ✓
+- **die Kenntnis** — Nomen; Pl.: die Kenntnisse `[AS]` → **knowledge; awareness (Kenntnis nehmen = take note)** ✓
+- **Kenntnisse anwenden** — Verb; Präteritum: wendete/wandte an; Perfekt: hat angewendet/angewandt `[SI]` → **to apply knowledge** ✓
+- **Kenntnisse vertiefen** `[SI]` → **to deepen one's knowledge** ✓
+- **kennzeichnen** `[AS]` → **to mark, to characterise, to identify (by/with)** ✓
+  - durch + A. / mit + D. `[AS]`
+- **kennzeichnend** `[V2]` → **characteristic, typical** ✓
+- **kentern** `[AS]` → **to capsize** ✓
+- **der Kfz-Betrieb** — Nomen; Pl.: die Kfz-Betriebe `[AS]` → **car repair shop, garage** ·
+- **das Kickboxen** — Nomen; nur Singular `[AS]` → **kickboxing** ✓
+- **die Kids** — Nomen; nur Plural `[AS]` → **kids** ✓
+- **der Kiefer** — Nomen; Pl.: die Kiefer `[AS]` → **jaw; pine tree (der Kiefer / die Kiefer)** ✓
+- **der Kiez** — Nomen; Pl.: die Kieze `[AS]` → **neighbourhood, district (Berlin/Hamburg, colloquial)** ✓
+- **die Kindererziehung** — Nomen; nur Singular `[AS]` → **child-rearing, raising children** ✓
+- **kinderfeindlich** `[AS]` → **hostile to children, unfriendly to children** ✓
+- **das Kindergartenalter** — Nomen; nur Singular `[AS]` → **kindergarten age** ·
+- **die Kindergartenpflicht** — Nomen; nur Singular `[AS]` → **compulsory kindergarten attendance** ·
+- **kinderleicht** `[AS]` → **very easy, childishly simple** ✓
+- **kinderreich** `[AS]` → **having many children, large (family)** ✓
+- **der Kinderwunsch** — Nomen; Pl.: die Kinderwünsche `[AS]` → **desire to have children** ✓
+- **die Kinderzahl** — Nomen; Pl.: die Kinderzahlen `[AS]` → **number of children** ·
+- **das Kindesbein** — Nomen; Pl.: die Kindesbeine `[AS]` → **child's leg; "von Kindesbeinen an" = from early childhood** ·
+  - von Kindesbeinen an `[AS]`
+- **der Kinofilm** — Nomen; Pl.: die Kinofilme `[AS]` → **feature film, movie** ✓
+- **die Kinokasse** — Nomen; Pl.: die Kinokassen `[AS]` → **cinema box office, ticket counter** ✓
+- **klagen über + Akk.** `[AD, AS]` → **to complain about** ✓
+  - Auf dem Land klagen viele über langsames Internet. `[AD]`
+- **die Klammer** — Nomen; Pl.: die Klammern `[AS]` → **bracket, parenthesis; clip, clamp; peg** ✓
+  - Setz diesen Satz lieber in Klammern. `[AS]`
+- **klammern** `[AD]` → **to clamp, to clip; to cling (sich klammern an)** ✓
+  - Er klammerte sich an die Hoffnung, dass sie zu ihm zurückkommen würde. `[AD]`
+- **die Klamotten** — Nomen; nur Plural; ugs., nur Pl. `[V1, SI]` → **clothes, gear (colloquial); old stuff, junk** ✓
+- **der Klang** — Nomen; Pl.: die Klänge `[V2, AS]` → **sound, tone** ✓
+- **klar werden** `[V2]` → **to become clear, to dawn on (someone)** ✓
+- **klären** `[AS]` → **to clarify, to resolve; to settle (problems)** ✓
+  - Probleme klären `[AS]`
+- **sich klarmachen** — Verb; reflexiv `[AS]` → **to realise, to make clear to oneself** ✓
+- **der/die Klassenbeste** — Nomen; Pl.: die Klassenbesten `[AS]` → **top student in the class** ✓
+- **der Klassiker** — Nomen; Pl.: die Klassiker `[SI]` → **classic** ✓
+- **klatschen** `[SI, AS]` → **to clap, to applaud; to gossip (colloquial)** ✓
+- **klauen** `[AS]` → **to steal, to nick (colloquial)** ✓
+- **die Klausur** — Nomen; Pl.: die Klausuren `[SI]` → **written exam (university/school); seclusion (Klausur, e.g. retreat)** ✓
+- **der/die Klavierbauer/in** — Nomen; Pl.: -/-nen `[AS]` → **piano maker** ✓
+- **die Kleiderausgabe** — Nomen; Pl.: die Kleiderausgaben `[AS]` → **clothing distribution (charity)** ·
+- **die Kleiderklappe** — Nomen; Pl.: die Kleiderklappen `[AS]` → **clothing drop-off box (Swiss)** ⚠
+  - Check: Reviewed (unsure): Regional term; Swiss label not confirmable from sources.
+- **der Kleiderladen** — Nomen; Pl.: die Kleiderläden `[AS]` → **clothing store** ·
+- **der Kleiderschrank** — Nomen; Pl.: die Kleiderschränke `[AS]` → **wardrobe** ✓
+- **das Kleidungsstück** — Nomen; Pl.: die Kleidungsstücke `[AS]` → **piece of clothing, garment** ✓
+- **die Kleinfamilie** — Nomen; Pl.: die Kleinfamilien `[V1]` → **small family, nuclear family** ✓
+- **die Kleinigkeit** — Nomen; Pl.: die Kleinigkeiten `[AD]` → **small thing, trifle; small gift or snack** ✓
+  - Für ihn war es nur eine Kleinigkeit, aber für mich hatte es große Bedeutung. `[AD]`
+- **das Kleinkind** — Nomen; Pl.: die Kleinkinder `[AS]` → **toddler, small child** ✓
+- **die Kleinkriminellenstudie** — Nomen; Pl.: die Kleinkriminellenstudien `[AS]` → **study on petty criminals** ·
+- **der Klick** — Nomen; Pl.: die Klicks `[AS]` → **click** ✓
+- **die Klimaanlage** — Nomen; Pl.: die Klimaanlagen `[AD]` → **air conditioning** ✓
+  - Die Klimaanlage reguliert die Temperatur in meinem Büro. `[AD]`
+- **der Klimawandel** — Nomen; kein Plural `[AD]` → **climate change** ✓
+  - Der Klimawandel sorgt dafür, dass die Temperaturen auf der Erde steigen. `[AD]`
+- **die Klimazone** — Nomen; Pl.: die Klimazonen `[AS]` → **climate zone** ✓
+- **die Klinik** — Nomen; Pl.: die Kliniken `[SI]` → **clinic, hospital** ✓
+- **das Klischee** — Nomen; Pl.: die Klischees `[SI, AS]` → **cliché** ✓
+- **klischeehaft** `[AS]` → **clichéd, stereotypical** ✓
+- **das Klopapier** — Nomen; Pl.: die Klopapiere; umgangssprachlich `[V2]` → **toilet paper, loo roll (colloquial)** ✓
+- **der Knecht** — Nomen; Pl.: die Knechte `[AS]` → **farmhand, servant (dated); bondsman** ✓
+- **der/die Kneipenbesitzer/in** — Nomen; Pl.: -/-nen `[AS]` → **pub owner** ✓
+- **knifflig** `[SI]` → **tricky, fiddly** ✓
+- **knirschen** `[AS]` → **to crunch, to grind; to grind one's teeth** ✓
+  - mit den Zähnen knirschen `[AS]`
+- **der Knochenjob** — Nomen; Pl.: die Knochenjobs `[SI]` → **back-breaking job, grueling job** ✓
+- **die Knospe** — Nomen; Pl.: die Knospen `[AS]` → **bud** ✓
+- **das Know-how** — Nomen; Pl.: die Know-hows `[AD, AS]` → **know-how** ✓
+  - Nicht viele haben das Know-how, um eine App zu programmieren. `[AD]`
+- **knüpfen** `[V1, SI, AS]` → **to tie, to knot; to establish (contacts, networking)** ✓
+  - Kontakte knüpfen `[AS]`
+- **knurren** `[AS]` → **to growl; to grumble** ✓
+- **die Koalition** — Nomen; Pl.: die Koalitionen `[V2, AS]` → **coalition** ✓
+- **das Koffein** — Nomen; nur Singular `[V1]` → **caffeine** ✓
+- **koffeinfrei** `[V1]` → **caffeine-free, decaffeinated** ✓
+- **das Kohlehydrat** — Nomen; Pl.: die Kohlehydrate `[AD]` → **carbohydrate** ✓
+  - Kohlehydrate stecken zum Beispiel in Nudeln, Brot und Reis. `[AD]`
+- **das Kohlendioxid** — Nomen; Pl.: die Kohlendioxide `[AD]` → **carbon dioxide** ✓
+  - CO2 nennt man auch Kohlendioxid. `[AD]`
+- **das Kohlenhydrat** — Nomen; Pl.: die Kohlenhydrate `[SI]` → **carbohydrate** ✓
+- **die Kohlensäure** — Nomen; nur Singular `[SI]` → **carbonic acid; carbonation, fizz** ✓
+- **die Kolonialisierung** — Nomen; Pl.: die Kolonialisierungen `[AD]` → **colonisation** ·
+  - Die Kolonialisierung beinhaltete die Eroberung und Ausbeutung von Ländern durch westliche Staaten. `[AD]`
+- **die Kolumne** — Nomen; Pl.: die Kolumnen `[V1]` → **column (newspaper)** ✓
+- **die Kombination** — Nomen; Pl.: die Kombinationen `[SI]` → **combination** ✓
+- **kombinieren** — Verb `[V1]` → **to combine** ✓
+- **der Komfort** — Nomen; kein Plural `[AD]` → **comfort** ✓
+  - Die neue Couch ist sehr bequem und bietet viel Komfort. `[AD]`
+- **komfortabel** `[AS]` → **comfortable** ✓
+- **der Komiker** — Nomen; Pl.: die Komiker `[SI]` → **comedian** ✓
+- **das Komma** — Nomen; Pl.: die Kommas `[AS]` → **comma; decimal point** ✓
+- **kommen** — Verb; Präteritum: kam; Perfekt: ist gekommen `[AS]` → **to come; "in Mode kommen" = to become fashionable; "in Betracht kommen" = to be considered** ✓
+  - in Mode kommen `[AS]`
+  - in Betracht kommen `[AS]`
+  - zu einer Lösung kommen `[AS]`
+  - zur Welt kommen `[AS]`
+  - auf eine Idee kommen `[AS]`
+  - ums Leben kommen `[AS]`
+- **kommen zu** `[AD]` → **to lead to, to result in; to come to** ✓
+  - Wenn man nicht gut kommuniziert, kann es leicht zu Missverständnissen kommen. `[AD]`
+- **kommentieren** — Verb `[V1, SI, AS]` → **to comment on; to annotate** ✓
+- **kommerziell** `[AD, V2, AS]` → **commercial** ✓
+  - Ein kommerzieller Anbieter möchte mit seinen Produkten Geld verdienen. `[AD]`
+- **der/der/die Kommilitone** — Nomen; Pl.: die Kommilitonen / die Kommilitonen/nen; weibl. Form: die Kommilitonin, -nen `[V2, SI, AS]` → **fellow student (male, university)** ✓
+- **die Kommilitonin** — Nomen; Pl.: die Kommilitoninnen `[SI]` → **fellow student (female, university)** ✓
+- **der/die Kommissar/in** — Nomen; Pl.: die Kommissare/nen `[AS]` → **inspector, detective; commissioner** ✓
+- **die Kommunikationsfähigkeit** — Nomen; Pl.: die Kommunikationsfähigkeiten `[V2, AS]` → **communication skills** ✓
+- **das Kommunikationsmittel** — Nomen; Pl.: die Kommunikationsmittel `[AS]` → **means of communication** ✓
+- **die Kommunikationsmöglichkeit** — Nomen; Pl.: die Kommunikationsmöglichkeiten `[AS]` → **way of communicating, communication option** ·
+- **die Kommunikationsstärke** — Nomen; Pl.: die Kommunikationsstärken `[AS]` → **communication skills; strong communication ability** ✓
+  - Check: Reviewed (changed): Stärke means a strength; usually refers to good communication skills, not literal strength.
+- **kommunikativ** `[V2]` → **communicative; sociable, outgoing** ✓
+- **kommunistisch** `[AD]` → **communist** ✓
+  - China ist ein kommunistisches Land. `[AD]`
+- **kommunizieren + Dat.** — Verb `[AD, V1, AS]` → **to communicate** ✓
+  - Sie kommunizierten hauptsächlich auf Englisch, denn diese Sprache beherrschten alle. `[AD]`
+- **die Komödie** — Nomen; Pl.: die Komödien `[SI]` → **comedy** ✓
+- **kompatibel** `[AD]` → **compatible** ✓
+- **kompensieren** — Verb `[AD]` → **to compensate for, to offset** ✓
+  - Die Chefin kompensierte seine finanziellen Einbußen großzügig. `[AD]`
+- **kompetent** `[V2]` → **competent** ✓
+- **die Kompetenz** — Nomen; Pl.: die Kompetenzen `[AD, V1, AS]` → **competence; skill; authority** ✓
+  - Interkulturelle Kompetenz ist wichtig für die internationale Zusammenarbeit. `[AD]`
+- **komplex** `[AD, V2, AS]` → **complex** ✓
+  - Über ein komplexes Thema kann man viel und lange diskutieren. `[AD]`
+- **die Komplexität** — Nomen; nur Singular `[SI]` → **complexity** ✓
+- **das Kompliment** — Nomen; Pl.: die Komplimente `[AS]` → **compliment** ✓
+- **der/die Komplize/Komplizin** — Nomen; Pl.: die Komplizen/nen `[AS]` → **accomplice** ✓
+- **der/die Komponist/in** — Nomen; Pl.: die Komponisten/nen `[AS]` → **composer** ✓
+- **komprimieren** — Verb `[AD]` → **to compress; to condense (text)** ✓
+  - Der komprimierte Text ist jetzt 200 Wörter kürzer. `[AD]`
+- **die Kondition** — Nomen; nur Singular `[V1, SI]` → **fitness, stamina; condition (also terms)** ✓
+- **die Konferenz** — Nomen; Pl.: die Konferenzen `[SI, AS]` → **conference** ✓
+- **konfiszieren** — Verb `[AS]` → **to confiscate** ✓
+- **die Konfliktlösung** — Nomen; Pl.: die Konfliktlösungen `[AS]` → **conflict resolution** ✓
+- **das Konfliktpotential** — Nomen; Pl.: die Konfliktpotentiale `[AS]` → **potential for conflict** ·
+- **die Konfrontation** — Nomen; Pl.: die Konfrontationen `[AD]` → **confrontation** ✓
+  - Die Konfrontation zwischen den beiden Männern endete in einem langen Streit. `[AD]`
+- **konfrontieren mit + Dat.** — Verb `[AS]` → **to confront with** ✓
+- **der Kongress** — Nomen; Pl.: die Kongresse `[AS]` → **congress; conference** ✓
+- **die Kongresskarte** — Nomen; Pl.: die Kongresskarten `[AS]` → **congress ticket, conference pass** ·
+- **konkret** `[AD, V2, AS]` → **concrete, specific** ✓
+- **der Konkurrent** — Nomen; Pl.: die Konkurrenten `[SI]` → **competitor, rival** ✓
+- **die Konkurrenz** — Nomen; nur Singular `[V1, AS]` → **competition, rivals** ✓
+- **die Konkurrenzanalyse** — Nomen; Pl.: die Konkurrenzanalysen `[V2]` → **competitor analysis** ·
+- **konkurrenzfähig** `[AS]` → **competitive** ✓
+- **konkurrieren mit** `[AD]` → **to compete with (for something)** ✓
+  - Die beiden Geschwister konkurrieren oft miteinander um die Aufmerksamkeit ihrer Eltern. `[AD]`
+- **der Konsens** — Nomen; nur Singular `[AS]` → **consensus; agreement** ✓
+- **die Konsequenz** — Nomen; Pl.: die Konsequenzen `[AD, SI]` → **consequence; consistency (of behaviour)** ✓
+  - Die Konsequenzen seines Handelns wurden ihm erst spät klar. `[AD]`
+- **konservativ** `[AD]` → **conservative** ✓
+  - Die Politikerin war sehr konservativ und mochte die modernen Bewegungen nicht. `[AD]`
+- **konservieren** — Verb `[AD]` → **to preserve (food); to conserve** ✓
+  - Man kann Lebensmittel mit Salz, Zucker, Hitze und Kälte konservieren. `[AD]`
+- **die Konsistenz** — Nomen; Pl.: die Konsistenzen `[SI]` → **consistency (texture); coherence** ✓
+- **konstant** `[AS]` → **constant; steady** ✓
+  - etw. konstant halten `[AS]`
+- **die Konstellation** — Nomen; Pl.: die Konstellationen `[SI]` → **constellation; combination of circumstances** ✓
+- **konstruieren** — Verb `[AD]` → **to construct; to design; to contrive (contrived, artificial)** ✓
+  - Sie konstruierte das erste deutsche Elektroauto. `[AD]`
+  - Dieses Beispiel klingt konstruiert, denn so etwas würde man in der Realität gar nicht sagen. `[AD]`
+- **konstruktiv** `[AD, AS]` → **constructive** ✓
+  - Er konnte konstruktiv mit ihnen zusammenarbeiten und sie erzielten gute Ergebnisse. `[AD]`
+- **der/die Konsument/in** — Nomen; Pl.: die Konsumenten/nen `[AD, AS]` → **consumer** ✓
+  - Die Konsumenten und Konsumentinnen mochten das neue Produkt. `[AD]`
+- **konsumieren** — Verb `[AD, SI]` → **to consume; to use up** ✓
+  - Er konsumierte eine Menge Alkohol an diesem Abend. `[AD]`
+  - Der Wohlstand erlaubt es den Menschen, viel zu konsumieren und einzukaufen. `[AD]`
+- **das Konsumverhalten** — Nomen; nur Singular `[V1]` → **consumer behaviour** ·
+- **der Kontakt nach + Dat.** — Nomen; Pl.: die Kontakte `[V1, AS]` → **contact (with/to); connection** ✓
+  - Kontakte knüpfen `[AS]`
+- **Kontakte knüpfen** `[SI]` → **to make contacts; to network** ✓
+- **Kontakte pflegen** `[SI]` → **to maintain contacts** ✓
+- **die Kontaktlinse** — Nomen; Pl.: die Kontaktlinsen `[V2, AS]` → **contact lens** ✓
+- **der Kontext** — Nomen; Pl.: die Kontexte `[AD, AS]` → **context** ✓
+  - Man kann diese Aussage nur im Kontext verstehen. `[AD]`
+- **kontinuierlich** `[AS]` → **continuous; steady** ✓
+- **die Kontodaten** — Nomen; nur Plural `[AS]` → **account details; bank details** ·
+- **die Kontrolle** — Nomen; Pl.: die Kontrollen `[V1]` → **control; check; supervision** ✓
+- **das Kontrollsystem** — Nomen; Pl.: die Kontrollsysteme `[AS]` → **control system** ✓
+- **kontrovers** `[V2]` → **controversial** ✓
+- **die Konvention** — Nomen; Pl.: die Konventionen `[AD, SI]` → **convention; custom (social norm)** ✓
+  - Konventionen sind Regeln, nach denen Menschen zusammenleben. `[AD]`
+- **das Konzentrat** — Nomen; Pl.: die Konzentrate `[SI]` → **concentrate** ✓
+- **die Konzentration** — Nomen; nur Singular `[AD, AS]` → **concentration; concentrated form** ✓
+  - Tomatenmark ist eine Konzentration aus Tomaten. `[AD]`
+  - Sie brauchte viel Konzentration, um die Erklärungen der Lehrerin zu verstehen. `[AD]`
+- **die Konzentrationsleistung** — Nomen; Pl.: die Konzentrationsleistungen `[AS]` → **concentration performance; ability to concentrate** ·
+- **konzentrieren** — Verb `[AD]` → **to concentrate (a liquid); to focus (sich konzentrieren: to concentrate on)** ✓
+  - Sie konzentrierten den Tomatensaft so lange, bis sie Tomatenmark erhielten. `[AD]`
+- **konzentriert auf + Akk.** `[AS]` → **concentrated on; focused on** ✓
+- **das Konzept** — Nomen; Pl.: die Konzepte `[AD, SI, AS]` → **concept; plan; idea; to throw someone off track** ✓
+  - Das Konzept des Restaurants zielt darauf ab, lokale Produkte zu verwenden. `[AD]`
+  - jmd. aus dem Konzept bringen `[AS]`
+- **die Konzeption** — Nomen; Pl.: die Konzeptionen `[AS]` → **conception; concept; design** ✓
+- **der Konzern** — Nomen; Pl.: die Konzerne `[AD, SI]` → **corporation; large company group** ✓
+  - Ein Konzern ist ein Zusammenschluss zweier oder mehrerer selbstständiger Firmen. `[AD]`
+- **der/die Konzertpianist** — Nomen; Pl.: die Konzertpianisten/nen `[AS]` → **concert pianist** ✓
+- **konzipieren** — Verb `[AS]` → **to design; to conceive; to draw up** ✓
+- **die Kooperation** — Nomen; Pl.: die Kooperationen `[AD]` → **cooperation** ✓
+  - Die Kooperation zwischen Ländern und Unternehmen war sehr erfolgreich. `[AD]`
+- **kooperativ** `[AS]` → **cooperative** ✓
+- **die Koordination** — Nomen; nur Singular `[SI, AS]` → **coordination** ✓
+- **der Korb** — Nomen; Pl.: die Körbe `[V1]` → **basket; (basketball) basket; rejection (einen Korb bekommen)** ✓
+- **die Körperbehaarung** — Nomen; nur Singular `[SI]` → **body hair** ✓
+- **die Körperdaten** — Nomen; nur Plural `[AS]` → **body data (e.g. measurements, heart rate)** ·
+- **die Körpergröße** — Nomen; Pl.: die Körpergrößen `[AS]` → **height (of a person); body height** ✓
+- **die Körperhaltung** — Nomen; Pl.: die Körperhaltungen `[AD]` → **posture; body language** ✓
+  - Die Körperhaltung des Mannes zeigte Arroganz und Wut. `[AD]`
+- **körperlich** `[V1]` → **physical; bodily** ✓
+- **das Körpersignal** — Nomen; Pl.: die Körpersignale `[AS]` → **body signal** ·
+- **die Körpersprache** — Nomen; nur Singular `[AS]` → **body language** ✓
+- **die Körpertemperatur** — Nomen; Pl.: die Körpertemperaturen `[AS]` → **body temperature** ✓
+- **die Korrektur** — Nomen; Pl.: die Korrekturen `[AS]` → **correction; marking (of exams)** ✓
+- **die Korruption** — Nomen; nur Singular `[AS]` → **corruption** ✓
+- **die Kosmetikerin** — Nomen; Pl.: die Kosmetikerinnen `[SI]` → **beautician; cosmetician (female)** ✓
+- **kostengünstig** `[AS]` → **cost-effective; inexpensive** ✓
+- **köstlich** `[AD]` → **delicious; (also) amusing** ✓
+  - Der Salat schmeckte köstlich. `[AD]`
+- **kostspielig** `[SI]` → **costly; expensive** ✓
+- **der Kraftstoff** — Nomen; Pl.: die Kraftstoffe `[AS]` → **fuel** ✓
+- **das Kraftwerk** — Nomen; Pl.: die Kraftwerke `[AS]` → **power plant; power station** ✓
+- **die Krankenakte** — Nomen; Pl.: die Krankenakten `[AS]` → **medical record; patient file** ·
+- **der Krankenhausaufenthalt** — Nomen; Pl.: die Krankenhausaufenthalte `[AS]` → **hospital stay** ✓
+- **die Krankenkasse** — Nomen; Pl.: die Krankenkassen `[AS]` → **health insurance (fund)** ✓
+- **der Krankenstand** — Nomen; Pl.: die Krankenstände `[AD]` → **sick-leave rate; number of sick employees** ✓
+  - Der Krankenstand in der Firma war während der Epidemie extrem hoch. `[AD]`
+- **die Krankmeldung** — Nomen; Pl.: die Krankmeldungen `[AD]` → **sick note; notification of illness** ✓
+  - Er reichte seine Krankmeldung bei seinem Arbeitgeber ein. `[AD]`
+- **kratzen** `[SI]` → **to scratch; to itch** ✓
+- **das Kraut** — Nomen; Pl.: die Kräuter `[SI]` → **herb; (also) cabbage greens; foliage** ✓
+- **kreativ** `[SI]` → **creative** ✓
+- **der Krebs** — Nomen; als Krankheit nur Sg. `[V2]` → **cancer; crab (zodiac: Krebs)** ✓
+- **krebserregend** `[AD]` → **carcinogenic; cancer-causing** ✓
+  - Die Substanz ist krebserregend. Fass sie nicht ohne Handschuhe an. `[AD]`
+- **die Kreditkarte** — Nomen; Pl.: die Kreditkarten `[AS]` → **credit card** ✓
+- **der Kreditkartenbetrug** — Nomen; nur Singular `[AS]` → **credit card fraud** ·
+- **kreieren** — Verb `[AS]` → **to create; to design** ✓
+- **der Kreis** — Nomen; Pl.: die Kreise `[SI]` → **circle; district (administrative); group of people** ✓
+  - in vielen Kreisen `[SI]`
+- **kreischen** `[V2]` → **to scream; to shriek; to screech** ✓
+- **kreisen** `[SI]` → **to circle; to revolve; to rotate** ✓
+- **kreisen um** `[AD]` → **to revolve around; to centre on** ✓
+  - Der Hund kreiste im Park nur um sein Herrchen. `[AD]`
+  - Meine Gedanken kreisen nur um die Prüfung, ich kann an nichts anderes denken. `[AD]`
+- **der Kreislauf** — Nomen; Pl.: die Kreisläufe `[AD, V1]` → **cycle; circulation (Kreislauf: circulatory system)** ✓
+  - Ein Kreislauf startet und endet immer am selben Punkt. `[AD]`
+- **der Krempel** — Nomen; ugs., nur Sg. `[V1]` → **junk; stuff (colloquial)** ✓
+- **das Kreuz** — Nomen `[V2]` → **cross; (lower) back; crucifix; (cards) clubs** ✓
+- **der/die Krieger/in** — Nomen; Pl.: -/-nen `[AS]` → **warrior** ✓
+- **die Kriminalität** — Nomen; nur Singular `[V2]` → **crime; criminality** ✓
+- **kriminell** `[AD, AS]` → **criminal; (as noun) criminal** ✓
+  - Seine Kreditkate wurde für kriminelle Zwecke missbraucht. `[AD]`
+- **der Krimskrams** — Nomen; ugs., nur Sg. `[V1]` → **odds and ends; knick-knacks (colloquial)** ✓
+- **das Kriterium** — Nomen; Pl.: die Kriterien; weibl. Form: die Kriterien `[V2, AS]` → **criterion** ✓
+- **die Kritik** — Nomen; Pl.: die Kritiken `[AS]` → **criticism; review** ✓
+  - Kritik austeilen/ einstecken `[AS]`
+- **Kritik üben an + Dat.** `[V2]` → **to criticize; to express criticism of** ✓
+- **kritikfähig** `[AS]` → **able to take criticism** ✓
+- **die Kritikfähigkeit** — Nomen; Pl.: die Kritikfähigkeiten `[AS]` → **ability to take criticism** ·
+- **kritisch sehen** `[AD]` → **to view critically; to see as problematic** ✓
+  - Als kritisch wird bei Smartphones die Datensicherheit gesehen. `[AD]`
+- **kritisieren** — Verb `[AD]` → **to criticize** ✓
+  - Frau Müller kritisiert, dass Parkplätze am Haus fehlen. `[AD]`
+- **der/die Kritisierte** — Nomen; Pl.: die Kritisierten `[AS]` → **person being criticized** ✓
+- **krumm** `[AD]` → **crooked; bent; curved** ✓
+  - Bananen sind krumm und nicht gerade. `[AD]`
+- **kühlen** `[AD]` → **to cool; to chill** ✓
+  - Milchprodukte muss man kühlen, sonst werden sie schnell schlecht. `[AD]`
+- **das Kühlfahrzeug** — Nomen; Pl.: die Kühlfahrzeuge `[AS]` → **refrigerated vehicle** ·
+- **der Kühlraum** — Nomen; Pl.: die Kühlräume `[AS]` → **cold room; cold storage room** ✓
+- **das Kühlsystem** — Nomen; Pl.: die Kühlsysteme `[AS]` → **cooling system** ✓
+- **kulinarisch** `[SI]` → **culinary** ✓
+- **das Kulturdenkmal** — Nomen; Pl.: die Kulturdenkmäler `[AS]` → **cultural monument; heritage site** ✓
+- **kulturell** `[AD]` → **cultural** ✓
+  - Über kulturelle Unterschiede sollte man offen sprechen. `[AD]`
+- **der Kulturkreis** — Nomen; Pl.: die Kulturkreise `[AD]` → **cultural sphere; cultural area** ✓
+  - Jeder Kulturkreis hat seine eigenen Traditionen, Sitten und Tabus. `[AD]`
+- **der Kulturwandel** — Nomen; Pl.: die Kulturwandel `[AS]` → **cultural change** ·
+- **das Kundengespräch** — Nomen; Pl.: die Kundengespräche `[AS]` → **customer conversation; client meeting** ✓
+- **der Kundenkontakt** — Nomen; Pl.: die Kundenkontakte `[AS]` → **customer contact** ·
+- **das Kundenkonto** — Nomen; Pl.: die Kundenkontokonten `[AS]` → **customer account** ·
+- **künftig** `[SI]` → **in future; future (adj.)** ✓
+- **die Kunstform** — Nomen; Pl.: die Kunstformen `[AS]` → **art form** ✓
+- **die Kunstikone** — Nomen; Pl.: die Kunstikonen `[AS]` → **art icon; iconic artist** ·
+- **der Kunstraub** — Nomen; Pl.: die Kunstraube `[AS]` → **art theft** ✓
+- **der Kunststoff** — Nomen; Pl.: die Kunststoffe `[AD]` → **plastic; synthetic material** ✓
+  - Ein 3-D-Drucker druckt Objekte aus Kunststoff. `[AD]`
+- **das Kunstturnen** — Nomen; nur Singular `[AS]` → **artistic gymnastics** ✓
+- **der/die Kunstturner/in** — Nomen; Pl.: -/-nen `[AS]` → **artistic gymnast** ✓
+- **das Kunstwerk** — Nomen; Pl.: die Kunstwerke `[AS]` → **work of art** ✓
+- **die Kuppel** — Nomen; Pl.: die Kuppeln `[SI]` → **dome; cupola** ✓
+- **kurios** `[AS]` → **curious; odd; strange** ✓
+- **kursiv** `[AS]` → **italic** ✓
+- **kurz und gut** `[V1]` → **in short; to sum up; long story short** ✓
+- **kurzfristig** `[AS]` → **at short notice; short-term** ✓
+- **der Kurzvortrag** — Nomen; Pl.: die Kurzvorträge `[AS]` → **short presentation** ✓
+
+## L
+
+- **das Label** — Nomen; Pl.: die Labels `[SI, AS]` → **label; (record) label; brand** ✓
+- **das Labor** — Nomen; Pl.: die Labors/e `[SI]` → **laboratory; lab** ✓
+- **der Laborkittel** — Nomen; Pl.: die Laborkittel `[AS]` → **lab coat** ✓
+- **das Lächeln** — Nomen; Pl.: die Lächeln `[AS]` → **smile** ✓
+- **der Lachs** — Nomen; Pl.: die Lachse `[V1]` → **salmon** ✓
+- **lackieren** — Verb `[SI]` → **to paint; to varnish; to lacquer** ✓
+- **die Lage** — Nomen; Pl.: die Lagen `[V1, AS]` → **situation; position; location; layer** ✓
+  - in der Lage sein `[AS]`
+- **das Lager** — Nomen; Pl.: die Lager `[AS]` → **warehouse; stock; camp; bearing; to have in stock** ✓
+  - etw. auf Lager haben `[AS]`
+- **die Lagerhaltung** — Nomen; Pl.: die Lagerhaltungen `[AS]` → **inventory management; stockkeeping** ✓
+- **lagern** `[AD, V1]` → **to store; to keep (in storage); to be stored** ✓
+  - Kartoffeln kann man in einem dunklen Keller lange lagern. `[AD]`
+- **lähmen** `[AD]` → **to paralyze; to cripple (also figurative)** ✓
+  - Die Krankheit lähmte ihn und er konnte nicht mehr laufen. `[AD]`
+  - Er fühlte sich von dem Stress überfordert und war wie gelähmt. `[AD]`
+- **lahm|legen** — Verb; trennbar `[AD]` → **to bring to a standstill; to paralyze** ✓
+  - Der Stromausfall legte die gesamte Produktion lahm. `[AD]`
+- **der Laie/Laiin** — Nomen; Pl.: die Laien/nen `[AD]` → **layperson; amateur** ✓
+  - Das Thema ist so kompliziert, dass Laien es nicht verstehen können. `[AD]`
+- **das Landesgesetz** — Nomen; Pl.: die Landesgesetze `[AS]` → **state law** ✓
+- **die Landesgrenze** — Nomen; Pl.: die Landesgrenzen `[SI]` → **national border** ✓
+- **landeskundlich** `[SI]` → **relating to cultural and regional studies of a country** ·
+- **die Landessprache** — Nomen; Pl.: die Landessprachen `[SI, AS]` → **national language** ✓
+- **die Landsleute** — Nomen; nur Plural `[SI]` → **fellow countrymen; compatriots** ✓
+- **der/die Landwirt/in** — Nomen; Pl.: die Landwirte/nen `[AD]` → **farmer** ✓
+  - Der Landwirt und die Landwirtin bauten Hafer und Weizen auf den Feldern an. `[AD]`
+- **die Längeneinheit** — Nomen; Pl.: die Längeneinheiten `[AS]` → **unit of length** ✓
+- **längerfristig** `[AS]` → **longer-term; in the longer run** ✓
+- **die Langeweile** — Nomen; nur Singular `[AS]` → **boredom** ✓
+  - sich die Langeweile vertreiben `[AS]`
+- **langfristig** `[V1, AS]` → **long-term; in the long run** ✓
+- **der Langlauf** — Nomen; nur Singular `[AS]` → **cross-country skiing; long-distance running** ✓
+- **langlebig** `[AS]` → **long-lived; durable** ✓
+- **der Langschläfer** — Nomen; Pl.: die Langschläfer; weibl. Form: die Langschläferin, -nen `[V1]` → **person who sleeps late; late riser** ✓
+- **der Langspielfilm** — Nomen; Pl.: die Langspielfilme `[AS]` → **feature film** ·
+- **langwierig** `[AS]` → **protracted; lengthy; drawn-out** ✓
+- **der/die Langzeitarbeitslose** — Nomen; Pl.: die Langzeitarbeitslosen `[AS]` → **long-term unemployed person** ✓
+- **die Last** — Nomen; Pl.: die Lasten `[V2, AS]` → **load; burden; weight** ✓
+- **das Lastenrad** — Nomen; Pl.: die Lastenräder `[V2]` → **cargo bike** ·
+- **lästig für + Akk.** `[AS]` → **annoying; troublesome (to)** ✓
+- **der Lauf** — Nomen; nur Singular `[V2, AS]` → **course; progression; run; barrel (of a gun)** ✓
+  - im Lauf der Zeit `[AS]`
+- **die Laufbahn** — Nomen; Pl.: die Laufbahnen `[AS]` → **career; (running) track** ✓
+- **laufen** — Verb; Präteritum: lief; Perfekt: ist gelaufen `[AS]` → **to run; to walk; to go (colloquial); to work (machine); to be on (film); to run the risk of** ✓
+  - Gefahr laufen `[AS]`
+- **der Laufschuh** — Nomen; Pl.: die Laufschuhe `[V1]` → **running shoe** ✓
+- **der Laufsteg** — Nomen; Pl.: die Laufstege `[SI]` → **catwalk; runway** ✓
+- **die Laus** — Nomen; Pl.: die Läuse `[AS]` → **louse** ✓
+- **der Laut** — Nomen; Pl.: die Laute `[V2]` → **sound; noise** ✓
+- **laut + Dat.** `[SI]` → **according to (formal, usually with genitive or dative)** ✓
+  - Check: Reviewed (changed): "because of" is wrong; laut means according to.
+- **die Laute** — Nomen; Pl.: die Lauten `[AS]` → **lute** ✓
+  - Im Mittelalter machte man Musik mit der Laute. `[AS]`
+- **lauten** `[AD, V1]` → **to read (as a text), to be worded; to be called (a name)** ✓
+  - Alle waren gespannt, wie ihr Vorschlag lauten würde. `[AD]`
+- **läuten** `[V2]` → **to ring (bells); to chime** ✓
+- **die Lautstärke** — Nomen; Pl.: die Lautstärken `[V2, AS]` → **volume; loudness** ✓
+- **das Leben** — Nomen; Pl.: die Leben `[AS]` → **life; to launch/found something; to die (ums Leben kommen)** ✓
+  - etw. ins Leben rufen `[AS]`
+  - ums Leben kommen `[AS]`
+- **das Leben lassen** — Nomen `[AD]` → **to lose one's life; to die** ✓
+  - Bei der Flut mussten viele Tiere ihr Leben lassen, sie starben. `[AD]`
+- **lebendig** `[V2, AS]` → **alive; lively; vivid** ✓
+- **der Lebensabschnitt** — Nomen; Pl.: die Lebensabschnitte `[SI]` → **stage of life** ✓
+- **die Lebensbedingung** — Nomen; Pl.: die Lebensbedingungen `[V1, AS]` → **living condition** ✓
+- **der Lebensentwurf** — Nomen; Pl.: die Lebensentwürfe `[AS]` → **life plan; vision of one's life** ✓
+- **die Lebenserwartung** — Nomen; Pl.: die Lebenserwartungen `[AS]` → **life expectancy** ✓
+- **die Lebensform** — Nomen; Pl.: die Lebensformen `[SI]` → **way of life; form of living (e.g. family, single)** ✓
+- **die Lebensfreude** — Nomen; Pl.: die Lebensfreuden `[V2]` → **joy of life; zest for life** ✓
+- **das Lebensglück** — Nomen; nur Singular `[AS]` → **happiness in life** ·
+- **die Lebenshaltungskosten** — Nomen `[AD, SI]` → **cost of living** ✓
+- **das Lebensjahr** — Nomen; Pl.: die Lebensjahre `[AS]` → **year of life; age** ✓
+- **die Lebenskunst** — Nomen; Pl.: die Lebenskünste `[AS]` → **art of living** ✓
+- **die Lebenslage** — Nomen; Pl.: die Lebenslagen `[AS]` → **life situation; circumstances** ✓
+- **das Lebensmotto** — Nomen; Pl.: die Lebensmottos `[SI]` → **life motto** ·
+- **die Lebensphase** — Nomen; Pl.: die Lebensphasen `[SI]` → **phase of life** ·
+- **die Lebensqualität** — Nomen; Pl.: die Lebensqualitäten `[V1]` → **quality of life** ✓
+- **der Lebensraum** — Nomen; Pl.: die Lebensräume `[AD, AS]` → **habitat; living space** ✓
+  - Der Regenwald ist der Lebensraum vieler Tiere. `[AD]`
+- **der Lebensstil** — Nomen; Pl.: die Lebensstile `[V2]` → **lifestyle** ✓
+- **der Lebensunterhalt** — Nomen; nur Singular `[V1]` → **livelihood; living; means of subsistence** ✓
+- **der Lebensverlauf** — Nomen; Pl.: die Lebensverläufe `[AS]` → **course of life; life history** ·
+- **der Lebensweg** — Nomen; Pl.: die Lebenswege `[AS]` → **life path; journey through life** ✓
+- **lebenswert** `[V2]` → **worth living; liveable** ✓
+- **die Leber** — Nomen; Pl.: die Lebern `[AD]` → **liver** ✓
+  - Die Leber ist ein Organ, das Giftstoffe aus dem Blut filtert. `[AD]`
+- **das Lebewesen** — Nomen; Pl.: die Lebewesen `[V2]` → **living being; organism** ✓
+- **lecker** `[SI]` → **tasty; delicious** ✓
+- **leeren** `[AS]` → **to empty; to drain** ✓
+- **legal** `[V2]` → **legal; lawful** ✓
+- **legendär** `[SI]` → **legendary** ✓
+- **die Lehrkraft** — Nomen; Pl.: die Lehrkräfte `[AS]` → **teacher; teaching staff member** ✓
+- **der Lehrling** — Nomen; Pl.: die Lehrlinge `[AD]` → **apprentice; trainee** ✓
+  - Ein Lehrling ist ein anderes Wort für Auszubildender. `[AD]`
+- **lehrreich** `[SI]` → **instructive; educational** ✓
+- **die Lehrveranstaltung** — Nomen; Pl.: die Lehrveranstaltungen `[SI]` → **class; lecture; seminar (university course)** ✓
+- **leiblich** `[SI]` → **biological; blood-related (e.g. own child)** ✓
+- **leicht|fallen** — Verb; trennbar; Präsens: fällt leicht; Präteritum: fiel leicht; Perfekt: ist leichtgefallen `[V1, AS]` → **to come easily; to be easy (for someone)** ✓
+- **leichtgläubig** `[AD]` → **gullible; credulous** ✓
+  - Er war sehr leichtgläubig, als er ein Auto im Internet kaufte. `[AD]`
+- **das Leid** — Nomen; kein Plural `[AD]` → **suffering; grief; sorrow** ✓
+  - Das Leid der Menschen im Kriegsgebiet ist sehr groß. `[AD]`
+- **leiden** — Verb; Präsens: leidet; Präteritum: litt; Perfekt: hat gelitten `[V1]` → **to suffer; to endure; to put up with** ✓
+- **leiden unter / an + D + Dat.** `[AD]` → **to suffer from (a condition or hardship)** ✓
+  - Sie litten sehr unter der Hitze in der Wüste. `[AD]`
+  - Sie leiden an Hunger und an ansteckenden Krankenheiten wie Cholera. `[AD]`
+- **die Leidenschaft** — Nomen; Pl.: die Leidenschaften `[V1, SI]` → **passion; (also) strong emotion** ✓
+- **der Leihopa** — Nomen; Pl.: die Leihopas `[V1]` → **rental grandpa; elderly volunteer acting as a grandfather** ·
+- **der Leihwagen** — Nomen; Pl.: die Leihwägen `[SI]` → **rental car** ✓
+- **die Leinwand** — Nomen; Pl.: die Leinwände `[AS]` → **screen; canvas (art)** ✓
+- **sich leisten** — Verb; reflexiv `[V1, SI]` → **to afford (sich etwas leisten); to treat oneself to** ✓
+- **die Leistung** — Nomen; Pl.: die Leistungen `[V1]` → **performance; achievement; service (e.g. of a machine, benefit)** ✓
+- **die Leistungsbereitschaft** — Nomen; nur Singular `[AS]` → **willingness to perform; motivation** ✓
+- **der Leistungsdruck** — Nomen; nur Singular `[AD, SI]` → **pressure to perform; performance pressure** ✓
+  - In der Firma waren der Leistungsdruck und die Erwartungen an die Arbeitnehmenden enorm hoch. `[AD]`
+- **leistungsfähig** `[AD, V1]` → **efficient; productive; capable** ✓
+  - Seitdem er so krank ist, ist er nicht mehr leistungsfähig und kann nicht mehr arbeiten. `[AD]`
+  - Es ist ein wirtschaftlich leistungsfähiges Land mit einer starken Exportindustrie. `[AD]`
+- **die Leistungsfähigkeit** — Nomen; nur Singular `[AS]` → **efficiency; productivity; capacity** ✓
+- **der/die Leiter/in** — Nomen; Pl.: -/-nen `[AS]` → **head; manager; leader (m/f)** ✓
+  - Maja Fischer ist Leiterin der allgemeinmedizinischen Abteilung. `[AS]`
+- **die Lektüre** — Nomen; Pl.: die Lektüren `[AS]` → **reading; reading material** ✓
+- **lenken** `[AD, AS]` → **to steer; to direct; to guide** ✓
+  - Er lenkte das Auto an den Straßenrand. `[AD]`
+  - Die Lehrerin lenkte seine Aufmerksamkeit auf den Fehler. `[AD]`
+  - etw./jmd. in eine Richtung lenken `[AS]`
+- **der Lerneffekt** — Nomen; Pl.: die Lerneffekte `[AS]` → **learning effect** ✓
+- **der Lernerfolg** — Nomen; Pl.: die Lernerfolge `[AS]` → **learning success** ✓
+- **der Lerninhalt** — Nomen; Pl.: die Lerninhalte `[AS]` → **learning content** ✓
+- **das Lernmaterial** — Nomen; Pl.: die Lernmaterialien `[AS]` → **learning material** ✓
+- **die Lernphase** — Nomen; Pl.: die Lernphasen `[AS]` → **learning phase** ✓
+- **der Lernstoff** — Nomen; Pl.: die Lernstoffe `[AS]` → **subject matter to be learned; curriculum material** ·
+- **die Lesedauer** — Nomen; nur Singular `[V1]` → **reading time** ·
+- **lesefreundlich** `[AS]` → **easy to read; reader-friendly** ✓
+- **die Leseratte** — Nomen; Pl.: die Leseratten `[SI]` → **bookworm** ✓
+- **der Leserbrief** — Nomen; Pl.: die Leserbriefe `[AS]` → **letter to the editor** ✓
+- **der Lesetext** — Nomen; Pl.: die Lesetexte `[AS]` → **reading text** ·
+- **die Lesung** — Nomen; Pl.: die Lesungen `[SI]` → **reading (public author reading); lecture** ✓
+- **leuchten** `[AS]` → **to shine; to glow; to light up** ✓
+- **lexikalisch** `[AS]` → **lexical; vocabulary-related** ✓
+- **der Lexikonartikel** — Nomen; Pl.: die Lexikonartikel `[AS]` → **encyclopedia article** ✓
+- **die Liberalität** — Nomen; nur Singular `[AS]` → **liberality; open-mindedness; tolerance** ✓
+- **der Lichtsensor** — Nomen; Pl.: die Lichtsensoren `[AS]` → **light sensor** ·
+- **das Lichtsignal** — Nomen; Pl.: die Lichtsignale; schweizerisch `[V2]` → **light signal; traffic light (Swiss)** ✓
+- **liebevoll** `[AS]` → **loving; affectionate; tender** ✓
+- **der Liebling** — Nomen; Pl.: die Lieblinge `[AS]` → **darling; favourite** ✓
+- **die Lieferzeit** — Nomen; Pl.: die Lieferzeiten `[AS]` → **delivery time** ✓
+- **liegen** — Verb; Präteritum: lag; Perfekt: hat gelegen `[V2, AS]` → **to lie; to be located; to suit (Die Aufgabe liegt mir = it suits me)** ✓
+  - Die Leitung von anspruchsvollen Events liegt mir. `[AS]`
+- **liegen an + Dat.** — Verb; Präsens: liegt; Präteritum: lag; Perfekt: hat gelegen `[V1]` → **to be due to; to be caused by** ✓
+- **liegen in + Dat.** — Verb; Präsens: liegt; Präteritum: lag; Perfekt: hat gelegen `[V1]` → **to lie in; to be located in; to consist in** ✓
+- **der Liegestütz** — Nomen; Pl.: die Liegestütze `[AS]` → **push-up** ✓
+- **der Lifestyle** — Nomen; Pl.: die Lifestyles `[AS]` → **lifestyle** ✓
+- **liken** `[AD]` → **to like (on social media)** ✓
+  - Influencer achten darauf, wie viele Leute ihre Posts liken. `[AD]`
+- **limitiert** `[SI, AS]` → **limited; restricted** ✓
+- **lindern** `[AD, AS]` → **to relieve; to ease; to alleviate** ✓
+  - Schmerzen lassen sich mit Salben, Medikamenten und Verbänden lindern. `[AD]`
+- **die Linie** — Nomen; Pl.: die Linien `[AS]` → **line; route; lineage; in erster Linie = primarily** ✓
+  - in erster Linie `[AS]`
+- **die Lippe** — Nomen; Pl.: die Lippen `[AS]` → **lip; an den Lippen hängen = to hang on someone's every word** ✓
+  - an den Lippen hängen `[AS]`
+- **die Liste** — Nomen; Pl.: die Listen `[AS]` → **list; auf eine Liste setzen = to put on a list** ✓
+  - auf eine Liste setzen `[AS]`
+- **die Literaturverfilmung** — Nomen; Pl.: die Literaturverfilmungen `[SI]` → **film adaptation of a literary work** ·
+- **das Lob** — Nomen; nur Singular `[AS]` → **praise** ✓
+- **das Loch** — Nomen; Pl.: die Löcher `[V1]` → **hole; gap** ✓
+- **locken** `[AS]` → **to lure; to tempt; to attract** ✓
+- **die Logik** — Nomen; nur Singular `[SI]` → **logic** ✓
+- **logisch** `[V2, AS]` → **logical; (colloquial) of course** ✓
+- **das Logo** — Nomen; Pl.: die Logos `[SI]` → **logo** ✓
+- **der Lohn** — Nomen; Pl.: die Löhne `[AD]` → **wage; pay; reward** ✓
+  - Sie bekam für ihre Arbeit einen guten und fairen Lohn. `[AD]`
+- **sich lohnen** — Verb; reflexiv `[AD]` → **to be worthwhile; to pay off** ✓
+  - Investitionen müssen sich für die Investoren und Investorinnen lohnen. `[AD]`
+- **lohnend** `[SI]` → **rewarding; worthwhile** ✓
+- **lohnenswert** `[SI]` → **worthwhile; worth the effort** ✓
+- **der/die Lokführer/in** — Nomen; Pl.: -/-nen `[AS]` → **train driver (m/f)** ✓
+- **los sein** `[AD]` → **to be going on (Was ist los? = what's wrong?); to be rid of; to be happening** ✓
+  - Was ist los, warum siehst du so traurig aus? `[AD]`
+  - In der Innenstadt ist nicht viel los, alle sind zu Hause. `[AD]`
+- **lose** `[SI]` → **loose; not packaged; casual** ✓
+- **das Lösegeld** — Nomen; Pl.: die Lösegelder `[AS]` → **ransom** ✓
+- **lösen** `[AS]` → **to solve; to loosen; to detach; to dissolve** ✓
+  - Konflikte lösen `[AS]`
+- **los|legen** — Verb; trennbar; umgangssprachlich `[AD, V1]` → **to get going; to get started (colloquial)** ✓
+  - Wir legten los und begannen zu arbeiten. `[AD]`
+- **die Lücke** — Nomen; Pl.: die Lücken `[AD, SI]` → **gap; hole; blank** ✓
+  - Eine kleine Maus kam aus der winzigen Lücke in der Mauer und verschwand im Haus. `[AD]`
+  - Bitte ergänzt die Lücken im Text. `[AD]`
+  - Der Verlust seines besten Freundes hinterließ eine schmerzhafte Lücke in seinem Herzen. `[AD]`
+- **lückenhaft** `[AD]` → **patchy; incomplete; full of gaps** ✓
+  - In Deutschland ist die Versorgung mit schnellem Internet noch lückenhaft. `[AD]`
+- **die Luftaufnahme** — Nomen; Pl.: die Luftaufnahmen `[SI]` → **aerial photograph** ✓
+- **die Luftverschmutzung** — Nomen; Pl.: die Luftverschmutzungen `[V2]` → **air pollution** ✓
+- **die Lüge** — Nomen; Pl.: die Lügen `[AD]` → **lie** ✓
+  - Erzähl keine Lügen, denn die Wahrheit kommt immer ans Licht. `[AD]`
+- **lügen** `[AD]` → **to lie; to tell a lie** ✓
+  - Sie logen alle und niemand sagte die Wahrheit. `[AD]`
+- **die Lügengeschichte** — Nomen; Pl.: die Lügengeschichten `[AS]` → **tall tale; made-up story** ✓
+- **lukrativ** `[AS]` → **lucrative; profitable** ✓
+- **die Lungenkrankheit** — Nomen; Pl.: die Lungenkrankheiten `[AS]` → **lung disease** ✓
+- **Lust wecken auf + Akk.** `[SI]` → **to arouse a desire for; to make someone want** ✓
+- **lustlos** `[AD, V2]` → **listless; unenthusiastic; unmotivated** ✓
+  - Sie war lustlos und wollte das Haus gar nicht verlassen. `[AD]`
+- **luxuriös** `[AD]` → **luxurious** ✓
+  - Die Wohnung war sehr luxuriös und verfügte sogar über einen Whirlpool und eine Dachterasse. `[AD]`
+- **der Luxus** — Nomen; kein Plural `[AD]` → **luxury** ✓
+  - Luxus war wichtig für ihn, weshalb er teure Kleidung, Schmuck und Möbel in New York kaufte. `[AD]`
+- **die Lyrik** — Nomen; nur Singular `[AS]` → **poetry; lyric poetry** ✓
+
+## M
+
+- **machen** `[AS]` → **to make; to do; to cause (Erfahrung machen = to have an experience; sich an die Arbeit machen = to get to work)** ✓
+  - die Erfahrung machen `[AS]`
+  - sich an die Arbeit machen `[AS]`
+- **die Macht** — Nomen; Pl.: die Mächte / die Machten `[V1, AS]` → **power; might; state or power (pl. Mächte = powers)** ✓
+- **machtlos** `[AS]` → **powerless; helpless** ✓
+- **der Machtwechsel** — Nomen; Pl.: die Machtwechsel `[AS]` → **change of power; change of government** ✓
+- **die Macke** — Nomen; Pl.: die Macken `[AS]` → **quirk; flaw; dent (colloquial)** ✓
+- **die Magd** — Nomen; Pl.: die Mägde `[AS]` → **maid; farmhand (female, dated)** ✓
+- **der Magen** — Nomen; Pl.: die Mägen `[AS]` → **stomach; einen Stein im Magen haben = to feel heavy in the stomach** ✓
+  - einen Stein im Magen haben `[AS]`
+- **magisch** `[V2]` → **magical; magic** ✓
+- **mahlen** `[AS]` → **to grind; to mill** ✓
+- **der Makel** — Nomen; Pl.: die Makel `[SI]` → **flaw; blemish; stain** ✓
+- **der Makler** — Nomen; Pl.: die Makler; weibl. Form: die Maklerin, -nen `[V2]` → **estate agent; broker (Austria/Germany: real-estate agent)** ✓
+- **die Malerei** — Nomen; Pl.: die Malereien `[AS]` → **painting; paintings** ✓
+- **das Management** — Nomen; Pl.: die Managements `[V1, AS]` → **management** ✓
+- **der/die Manager/in** — Nomen; Pl.: -/-nen `[AS]` → **manager (m/f)** ✓
+- **der/die Mandant/in** — Nomen; Pl.: die Mandanten/nen `[AS]` → **client (esp. of a lawyer) (m/f)** ✓
+- **die Mangelerscheinung** — Nomen; Pl.: die Mangelerscheinungen `[SI]` → **deficiency symptom** ✓
+- **mangeln an + Dat.** `[AD]` → **to be lacking in; to be short of** ✓
+  - Es mangelte an Feedback und er wusste nicht, was seine Chefin von seiner Arbeit hielt. `[AD]`
+- **mangelnd** `[AS]` → **insufficient; lacking** ✓
+- **manikürt** `[AS]` → **manicured** ✓
+- **die Manipulation** — Nomen; Pl.: die Manipulationen `[AD]` → **manipulation; tampering** ✓
+  - Die Manipulation von Daten kann zu falschen Ergebnissen führen. `[AD]`
+- **manipulieren** — Verb `[AD, AS]` → **to manipulate; to tamper with** ✓
+  - Er manipulierte seinen Freund so lange, bis er bereit war, alles für ihn zu bezahlen. `[AD]`
+- **die Manufaktur** — Nomen; Pl.: die Manufakturen `[AS]` → **manufactory; workshop; small-scale production site** ✓
+- **die Mappe** — Nomen; Pl.: die Mappen `[SI]` → **folder; portfolio; briefcase** ✓
+- **der Marathon** — Nomen; Pl.: die Marathons `[V1]` → **marathon** ✓
+- **die Marille** — Nomen; Pl.: die Marillen; österreichisch `[SI]` → **apricot (Austrian)** ✓
+- **das Markenunternehmen** — Nomen; Pl.: die Markenunternehmen `[AS]` → **brand-name company** ·
+- **das Marketing** — Nomen; kein Plural `[AD]` → **marketing** ✓
+  - Er möchte später im Marketing arbeiten und Werbung für eine Firma im Internet machen. `[AD]`
+- **der Markt** — Nomen; Pl.: die Märkte `[AS]` → **market; einen Markt haben = to have a market; auf den Markt kommen = to come onto the market** ✓
+  - einen Markt haben `[AS]`
+  - auf den Markt kommen `[AS]`
+- **die Marktforschungsfirma** — Nomen; Pl.: die Marktforschungsfirmafirmen `[AS]` → **market research company** ·
+- **der Marktführer** — Nomen; Pl.: die Marktführer `[AD]` → **market leader** ✓
+  - Sie verkauften die meisten Schokoriegel und wurden Marktführer in diesem Bereich. `[AD]`
+- **der/der/die Maskenbildner** — Nomen; Pl.: die Maskenbildner `[SI, AS]` → **make-up artist (m/f)** ✓
+- **das Maß** — Nomen; Pl.: die Maße `[AS]` → **measure; extent; size (dimension); degree** ✓
+- **die Masse** — Nomen; Pl.: die Massen `[V2]` → **mass; crowd; bulk** ✓
+- **die Massenflucht** — Nomen; Pl.: die Massenfluchten `[AS]` → **mass exodus; mass flight** ·
+- **massenhaft** `[AD]` → **in huge numbers; on a large scale; massive** ✓
+  - Check: Reviewed (changed): Core sense is in large quantities; put first.
+  - Es kam zu einem massenhaften Stellenabbau nach der Übernahme durch den Konkurrenten. `[AD]`
+- **das Massenmedium** — Nomen; Pl.: die Massenmedien `[V2]` → **mass medium** ✓
+- **das Massenprodukt** — Nomen; Pl.: die Massenprodukte `[AD]` → **mass-produced product** ✓
+  - Kühlschränke sind heute Massenprodukte, die jeder braucht und kaufen kann. `[AD]`
+- **der Massenprotest** — Nomen; Pl.: die Massenproteste `[AS]` → **mass protest** ✓
+- **die Massentierhaltung** — Nomen; Pl.: die Massentierhaltungen `[SI]` → **factory farming** ✓
+- **massenweise** `[AD]` → **in large numbers; masses of (colloquial)** ✓
+  - Check: Reviewed (changed): Added register: DWDS marks it umgangssprachlich.
+  - Er sah massenweise Elefanten, aber leider keine Giraffen. `[AD]`
+- **maßgeblich** `[AD, AS]` → **significant; decisive; authoritative** ✓
+  - Das Fließband hat die Produktion maßgeblich vereinfacht. `[AD]`
+- **maßlos** `[AD]` → **excessive; boundless; immoderate** ✓
+  - Die maßlose Verschwendung von Lebensmitteln nimmt kein Ende. `[AD]`
+- **die Maßnahme** — Nomen; Pl.: die Maßnahmen `[AD, V2]` → **measure; step; action** ✓
+  - Impfen ist eine Maßnahme gegen die Pandemie. `[AD]`
+- **die Maßnahme gegen + Akk.** — Nomen `[V2]` → **measure against** ✓
+- **maßvoll** `[SI]` → **moderate; restrained** ✓
+- **die Masterarbeit** — Nomen; Pl.: die Masterarbeiten `[V2]` → **master's thesis** ✓
+- **die Materie** — Nomen; Pl.: die Materien `[V2]` → **matter (physical substance); subject matter** ✓
+- **mathematisch** `[AS]` → **mathematical** ✓
+- **die Matratze** — Nomen; Pl.: die Matratzen `[V1, AS]` → **mattress** ✓
+- **der Mauerfall** — Nomen; nur Singular `[AS]` → **fall of the Berlin Wall** ✓
+- **die Mauerritze** — Nomen; Pl.: die Mauerritzen `[AS]` → **crack in a wall** ·
+- **mechanisch** `[AS]` → **mechanical; automatic; mindless** ✓
+- **der Mechanismus** — Nomen; Pl.: die Mechanismen `[AD]` → **mechanism** ✓
+  - Angst ist ein Schutzmechanismus, der den Menschen retten soll. `[AD]`
+- **meckern über + Akk.** `[AS]` → **to grumble about; to complain about (colloquial)** ✓
+- **die Medaille** — Nomen; Pl.: die Medaillen `[V1]` → **medal** ✓
+- **der Mediengestalter** — Nomen; Pl.: die Mediengestalter; weibl. Form: die Mediengestalterin, -nen `[V2]` → **media designer (m/f)** ·
+- **die Medieninformatik** — Nomen; nur Singular `[V2]` → **media informatics** ·
+- **der Medienwissenschaftler** — Nomen; Pl.: die Medienwissenschaftler; weibl. Form: die Medienwissenschaftlerin, -nen `[V2]` → **media studies scholar (m/f)** ✓
+- **meditieren** — Verb `[V1]` → **to meditate** ✓
+- **das Medium** — Nomen; Pl.: die Mediumien `[SI]` → **medium (means of communication; also spiritualist medium)** ✓
+- **der/die Mediziner/in** — Nomen; Pl.: -/-nen `[AS]` → **doctor; physician; medical professional (m/f)** ✓
+- **die Meerestiefe** — Nomen; Pl.: die Meerestiefen `[AS]` → **ocean depth** ·
+- **das Meerestier** — Nomen; Pl.: die Meerestiere `[AS]` → **sea creature; marine animal** ✓
+- **mehrheitlich** `[AS]` → **by a majority; mostly; predominantly** ✓
+- **mehrmals** `[AD]` → **several times; repeatedly** ✓
+  - Er klopfte mehrmals, mindestens dreimal, bevor er eintrat. `[AD]`
+- **mehrsprachig** `[SI]` → **multilingual** ✓
+- **die Mehrsprachigkeit** — Nomen; nur Singular `[SI, AS]` → **multilingualism** ✓
+- **mehrspurig** `[SI]` → **multi-lane** ✓
+- **die Mehrwertsteuer** — Nomen; Pl.: die Mehrwertsteuern `[AD]` → **value-added tax; VAT** ✓
+  - Alle Unternehmen müssen Mehrwertsteuer auf ihre Waren erheben. `[AD]`
+- **meiden** — Verb; Präsens: meidet; Präteritum: mied; Perfekt: hat gemieden `[V2, AS]` → **to avoid; to shun** ✓
+- **der Meilenstein** — Nomen; Pl.: die Meilensteine `[SI]` → **milestone** ✓
+- **meines Erachtens** `[SI]` → **in my opinion (formal)** ✓
+- **meinetwegen** `[AS]` → **for my sake; I don't mind; because of me** ✓
+- **die Meinungsfreiheit** — Nomen; nur Singular `[AS]` → **freedom of opinion; freedom of speech** ✓
+- **der/die Meisterschüler/in** — Nomen; Pl.: -/-nen `[AS]` → **master student (m/f); student of a master class** ✓
+- **das Meisterwerk** — Nomen; Pl.: die Meisterwerke `[SI]` → **masterpiece** ✓
+- **die Melancholie** — Nomen; nur Singular `[AS]` → **melancholy** ✓
+- **melancholisch** `[AS]` → **melancholic** ✓
+- **die Melange** — Nomen; Pl.: die Melangen; österreichisch `[V1]` → **coffee with milk (Austrian; a type of milky coffee)** ✓
+- **die Meldung** — Nomen; Pl.: die Meldungen `[SI]` → **report; news item; notification; registration** ✓
+- **die Melodie** — Nomen; Pl.: die Melodien `[V2]` → **melody; tune** ✓
+- **das Melodram** — Nomen; Pl.: die Melodramen `[AS]` → **melodrama** ·
+- **die Mensa** — Nomen; Pl.: die Mensen `[SI]` → **university canteen; cafeteria** ✓
+- **das Menschenleben** — Nomen; Pl.: die Menschenleben `[AS]` → **human life** ✓
+- **die Menschheit** — Nomen; nur Singular `[AD, V2, AS]` → **humankind; mankind; humanity** ✓
+  - Die Menschheit ist heute auf Technik angewiesen. `[AD]`
+- **mental** `[V2, SI]` → **mental** ✓
+- **die Mentalität** — Nomen; Pl.: die Mentalitäten `[SI]` → **mentality** ✓
+- **die Merkformel** — Nomen; Pl.: die Merkformeln `[AS]` → **mnemonic; memory formula** ·
+- **das Merkmal** — Nomen; Pl.: die Merkmale `[V1, AS]` → **characteristic; feature; distinguishing mark** ✓
+- **die Messe** — Nomen; Pl.: die Messen `[SI]` → **trade fair; Mass (Catholic church service)** ✓
+- **das Messecatering** — Nomen; Pl.: die Messecaterings `[AS]` → **trade fair catering** ·
+- **das Messegelände** — Nomen; Pl.: die Messegelände `[AS]` → **exhibition grounds; fairground** ✓
+- **die Messehalle** — Nomen; Pl.: die Messehallen `[AS]` → **exhibition hall** ✓
+- **der Messengerdienst** — Nomen; Pl.: die Messengerdienste `[AD]` → **messenger service; messaging app** ✓
+  - Mit Messengerdiensten kann man chatten, Fotos teilen und telefonieren. `[AD]`
+- **das Messgerät** — Nomen; Pl.: die Messgeräte `[AS]` → **measuring device; measuring instrument** ✓
+- **die Metropolregion** — Nomen; Pl.: die Metropolregionen `[SI]` → **metropolitan region** ✓
+- **der Mietvertrag** — Nomen; Pl.: die Mietverträge `[AS]` → **rental agreement; lease** ✓
+- **die Migrantenfamilie** — Nomen; Pl.: die Migrantenfamilien `[AS]` → **migrant family** ·
+- **das Migrantenkind** — Nomen; Pl.: die Migrantenkinder `[AS]` → **migrant child** ·
+- **das Migrationsdrama** — Nomen; Pl.: die Migrationsdramadramen `[AS]` → **migration drama (film/play about migration)** ·
+- **der Migrationshintergrund** — Nomen; nur Singular `[V1, AS]` → **migrant background** ✓
+- **die Mikrowelle** — Nomen; Pl.: die Mikrowellen `[SI]` → **microwave** ✓
+- **das Milchprodukt** — Nomen; Pl.: die Milchprodukte `[AS]` → **dairy product** ✓
+- **das Milieu** — Nomen; Pl.: die Milieus `[AS]` → **milieu; social environment** ✓
+- **die Militarisierung** — Nomen; Pl.: die Militarisierungen `[AS]` → **militarization** ✓
+- **die Mimik** — Nomen; nur Singular `[AD, V2, AS]` → **facial expressions; mimicry** ✓
+  - Gesichtsbewegungen bezeichnet man allgemein als Mimik. `[AD]`
+- **minderwertig** `[AD]` → **inferior; of poor quality** ✓
+- **der Mindestbestellwert** — Nomen; nur Singular `[AS]` → **minimum order value** ·
+- **die Mindesthaltbarkeit** — Nomen; nur Singular `[SI]` → **minimum shelf life** ✓
+- **das Mindesthaltbarkeits-datum** — Nomen; Pl.: die Mindesthaltbarkeits-datumdaten `[AD]` → **best-before date** ✓
+  - Das Mindesthaltbarkeitsdatum zeigt an, wie lange das Produkt mindestens essbar ist. `[AD]`
+- **der Mindestlohn** — Nomen; Pl.: die Mindestlöhne `[AD]` → **minimum wage** ✓
+  - Der Mindestlohn soll garantieren, dass niemand in Deutschland ausgebeutet wird. `[AD]`
+- **der Mineralstoff** — Nomen; Pl.: die Mineralstoffe `[SI]` → **mineral (nutrient)** ✓
+- **die Miniaturansicht** — Nomen; Pl.: die Miniaturansichten `[V1]` → **thumbnail view** ·
+- **minimieren** — Verb `[AD]` → **to minimize; to reduce to a minimum** ✓
+  - Um einen Burn-out zu vermeiden, sollte man versuchen, den Stress zu minimieren. `[AD]`
+- **der/die Ministerpräsident/in** — Nomen; Pl.: die Ministerpräsidenten/nen `[AS]` → **minister-president; premier (head of a German state government) (m/f)** ✓
+- **die Mischung** — Nomen; Pl.: die Mischungen `[AS]` → **mixture; blend** ✓
+- **missbrauchen** `[AD]` → **to misuse; to abuse** ✓
+  - Meine Kreditkarte wurde missbraucht und jemand hat damit Sachen im Internet gekauft. `[AD]`
+- **der Misserfolg** — Nomen; Pl.: die Misserfolge `[V1, AS]` → **failure; lack of success** ✓
+- **der Missstand** — Nomen; Pl.: die Missstände `[AD]` → **grievance; bad state of affairs; abuse** ✓
+  - Ein Missstand ist ein schlechter Zustand, den man korrigieren sollte. `[AD]`
+- **missverständlich** `[SI, AS]` → **ambiguous; easily misunderstood** ✓
+- **das Missverständnis** — Nomen; Pl.: die Missverständnisse `[AD, SI]` → **misunderstanding** ✓
+  - Mit direkten Nachfragen lassen sich Missverständnisse hoffentlich vermeiden. `[AD]`
+- **missverstehen** — Verb; Präteritum: missverstand; Perfekt: hat missverstanden `[AS]` → **to misunderstand** ✓
+- **der Mist** — Nomen; nur Singular `[AS]` → **manure; rubbish; nonsense (colloquial); Mist bauen = to mess up** ✓
+  - Mist bauen `[AS]`
+- **sich mit bringen** — Verb; reflexiv `[AD]` → **to bring with it; to entail** ·
+  - Der Winter brachte Schnee mit sich. `[AD]`
+- **mit dem Herzen dabei sein** `[AD]` → **to have one's heart in it** ·
+  - Er nahm am Familienausflug teil, aber er war nicht mit dem Herzen dabei. `[AD]`
+- **mit gutem Beispiel voran|gehen** — Verb; trennbar `[AD]` → **to set a good example** ·
+  - Eltern sollten ihren Kindern mit gutem Beispiel vorangehen, indem sie höflich und respektvoll mit anderen umgehen. `[AD]`
+- **mit jdm. / etw. nicht viel / nichts an|fangen können** — Verb; trennbar `[V2]` → **to not know what to do with someone/something; to see little in someone/something** ·
+- **die Mitarbeit** — Nomen; nur Singular `[AS]` → **cooperation; participation; collaboration** ✓
+- **der Mitbegründer** — Nomen; Pl.: die Mitbegründer; weibl. Form: die Mitbegründerin, -nen `[V2]` → **co-founder** ✓
+- **mitbestimmen** `[AS]` → **to have a say; to participate in decision-making** ✓
+- **der/die Mitbewohner/in** — Nomen; Pl.: -/-nen `[AS]` → **flatmate; housemate; roommate** ✓
+- **das Mitbringsel** — Nomen; Pl.: die Mitbringsel `[SI]` → **small gift brought back from a trip or visit** ✓
+- **mit|geben** — Verb; trennbar; Präsens: gibt mit; Präteritum: gab mit; Perfekt: hat mitgegeben `[V2]` → **to give along; to send with (someone)** ✓
+- **mithilfe von + Dat.** `[V2]` → **with the help of; by means of** ✓
+- **der/die Mitinhaber/in** — Nomen; Pl.: -/-nen `[AS]` → **co-owner** ✓
+- **das Mitleid** — Nomen; nur Singular `[AS]` → **pity; compassion; sympathy** ✓
+- **mitleidig** `[AD, V2]` → **compassionate; sympathetic (sometimes pitying)** ✓
+  - Als ihr Freund sich verletzte, schaute sie ihn mitleidig an. `[AD]`
+- **die Mitschrift** — Nomen; Pl.: die Mitschriften `[AS]` → **notes taken in class or a lecture; transcript** ✓
+- **der/die Mitschüler/in** — Nomen; Pl.: -/-nen `[AS]` → **classmate; schoolmate** ✓
+- **die Mittagspause** — Nomen; Pl.: die Mittagspausen `[AS]` → **lunch break** ✓
+- **der Mittagsschlaf** — Nomen; nur Singular `[AS]` → **afternoon nap** ✓
+- **das Mittagsschläfchen** — Nomen; Pl.: die Mittagsschläfchen `[AS]` → **little afternoon nap** ✓
+- **das Mittelalter** — Nomen; nur Singular `[AS]` → **Middle Ages** ✓
+- **mittelalterlich** `[SI, AS]` → **medieval** ✓
+- **das Mittelfeld** — Nomen; Pl.: die Mittelfelder `[AD]` → **midfield; middle of the pack (in a ranking)** ✓
+  - Er war weder unter den Besten noch den Letzten, sondern im Mittelfeld. `[AD]`
+- **mittels + Gen.** `[AD]` → **by means of; using (formal)** ✓
+  - Das Bild wurde mittels Nagel und Hammer angebracht. `[AD]`
+- **mittelständisch** `[V1]` → **medium-sized (of businesses); middle-class** ✓
+- **die Mitternacht** — Nomen; nur Singular `[AS]` → **midnight** ✓
+- **mittlerweile** `[SI, AS]` → **meanwhile; by now; in the meantime** ✓
+- **mitverantwortlich** `[AS]` → **jointly responsible; co-responsible** ✓
+- **mobil sein** `[SI]` → **to be mobile; to be able to get around** ✓
+- **der Mobilfunkanbieter** — Nomen; Pl.: die Mobilfunkanbieter `[AS]` → **mobile network provider** ·
+- **die Mobilität** — Nomen; nur Singular `[AS]` → **mobility** ✓
+- **die Mode** — Nomen; Pl.: die Moden `[AS]` → **fashion; fad; to come into fashion** ✓
+  - in Mode kommen `[AS]`
+- **der Modedesigner** — Nomen; Pl.: die Modedesigner; weibl. Form: die Modedesignerin, -nen `[V2]` → **fashion designer** ✓
+- **das Model** — Nomen; Pl.: die Models `[SI]` → **(fashion) model** ✓
+- **der/die Moderator/in** — Nomen; Pl.: die Moderatoren/nen `[AS]` → **presenter; host; moderator** ✓
+- **modernisieren** — Verb `[AD]` → **to modernize; to renovate** ✓
+  - Das Haus war sehr alt und musste komplett modernisiert werden. `[AD]`
+- **der Modus** — Nomen; Pl.: die Modi `[AD]` → **mode; way of doing something; (grammar) mood** ✓
+  - Man kann die meisten Browserfenster in einem Inkognito-Modus öffnen. `[AD]`
+- **die Mogelpackung** — Nomen; Pl.: die Mogelpackungen `[SI]` → **deceptive packaging; rip-off product (looks like more than it is)** ✓
+- **molekular** `[SI]` → **molecular** ✓
+- **die Monarchie** — Nomen; Pl.: die Monarchien `[V2]` → **monarchy** ✓
+- **monolingual** `[AS]` → **monolingual** ✓
+- **der Monoski** — Nomen; Pl.: die Monoskis `[AS]` → **monoski** ·
+- **der/die Monoskibobfahrer/in** — Nomen; Pl.: -/-nen `[AS]` → **monoski rider (monoskibob rider)** ·
+- **monoton** `[V2]` → **monotonous** ✓
+- **die Monotonie** — Nomen; nur Singular `[AS]` → **monotony** ✓
+- **moralisch** `[V2]` → **moral; ethical** ✓
+- **das Motiv** — Nomen; Pl.: die Motive `[SI, AS]` → **motive; reason; (art) motif; subject** ✓
+- **die Motivation** — Nomen; Pl.: die Motivationen `[SI]` → **motivation** ✓
+- **motivieren** — Verb `[AD, V1]` → **to motivate** ✓
+  - Ein hohes Gehalt motiviert die meisten Mitarbeitenden. `[AD]`
+- **motiviert** `[AS]` → **motivated** ✓
+- **das Motto** — Nomen; Pl.: die Mottos `[AS]` → **motto; slogan** ✓
+- **die Mücke** — Nomen; Pl.: die Mücken `[AS]` → **mosquito; gnat; midge** ✓
+- **müdegearbeitet** `[AS]` → **worn out from work; tired from working** ·
+- **die Müdigkeit** — Nomen; nur Singular `[V1]` → **tiredness; fatigue** ✓
+- **die Mühe** — Nomen; Pl.: die Mühen `[AS]` → **effort; trouble; to make an effort** ✓
+  - sich Mühe geben `[AS]`
+- **mühelos** `[SI]` → **effortless; easy** ✓
+- **mühsam** `[AD]` → **laborious; tedious; arduous** ✓
+  - Gartenarbeit ist oft mühsam und anstrengend. `[AD]`
+- **multikulturell** `[SI, AS]` → **multicultural** ✓
+- **multinational** `[AD]` → **multinational** ✓
+  - Multinationale Firmen arbeiten nicht nur in einem, sondern in verschiedenen Ländern. `[AD]`
+- **die Mundart** — Nomen; Pl.: die Mundarten `[SI]` → **dialect** ✓
+- **die Mündung** — Nomen; Pl.: die Mündungen `[SI]` → **mouth (of a river); muzzle (of a gun)** ✓
+- **das Murmeltier** — Nomen; Pl.: die Murmeltiere `[AS]` → **marmot** ✓
+- **der/die Musikant/in** — Nomen; Pl.: die Musikanten/nen `[AS]` → **musician (esp. folk/brass band); folk musician** ✓
+- **das Musikgenie** — Nomen; Pl.: die Musikgenies `[AS]` → **musical genius** ·
+- **das Musikkonzert** — Nomen; Pl.: die Musikkonzerte `[AS]` → **music concert** ·
+- **die Musikrichtung** — Nomen; Pl.: die Musikrichtungen `[AS]` → **genre of music; musical style** ·
+- **der Musikstil** — Nomen; Pl.: die Musikstile `[V2]` → **music style** ✓
+- **der/die Musiktherapeut/in** — Nomen; Pl.: die Musiktherapeuten/nen `[AS]` → **music therapist** ·
+- **der Musikunterricht** — Nomen; nur Singular `[AS]` → **music lessons; music class** ·
+- **die Musikveranstaltung** — Nomen; Pl.: die Musikveranstaltungen `[AS]` → **music event** ·
+- **der Muskel** — Nomen; Pl.: die Muskeln `[SI]` → **muscle** ✓
+- **der/die Muslim/in** — Nomen; Pl.: die Muslime/nen `[AS]` → **Muslim** ✓
+- **das Muster** — Nomen; Pl.: die Muster `[AS]` → **pattern; sample; specimen; model** ✓
+- **die Musterklausur** — Nomen; Pl.: die Musterklausuren `[AS]` → **sample exam; mock exam paper** ·
+- **der Mut** — Nomen; nur Singular `[V1]` → **courage; bravery** ✓
+- **der/die Muttersprachler/in** — Nomen; Pl.: -/-nen `[AS]` → **native speaker** ✓
+- **mythologisch** `[AS]` → **mythological** ✓
+- **der Mythos** — Nomen; Pl.: die Mythen `[AS]` → **myth** ✓
+
+## N
+
+- **n abstrakt** `[AD]` → **abstract (opposite: concrete)** ⚠
+  - Check: Reviewed (unsure): Odd entry (probably adjective abstrakt, shown with grammar marker n); translation matches the example.
+  - Check: Wiktionary: nonstandard form of 'n
+  - Check: DWDS: der Laut N · ; · der vierzehnte Buchstabe des Alphabets
+  - Für diese Behauptung brauchen Sie ein konkretes Beispiel. `[AD]`
+- **n akzeptabel** `[AD]` → **acceptable (opposite: unacceptable)** ✓
+  - Sein Verhalten war inakzeptabel und er wurde dafür bestraft. `[AD]`
+- **n behalten** `[AD]` → **to keep; to retain (in: den Überblick behalten = to keep track)** ✓
+  - Er verlor schnell den Überblick über das Projekt, weil es zu viele Länder und Menschen betraf. `[AD]`
+- **n hochwertig** `[AD]` → **high-quality (opposite: inferior, minderwertig)** ✓
+  - Ein minderwertiges Produkt ist schlecht verarbeitet und geht schnell kaputt. `[AD]`
+- **n im Voraus** `[AD]` → **in advance; beforehand (opposite: im Nachhinein = in hindsight)** ✓
+  - Im Nachhinein ist man immer schlauer als vor dem Fehler. `[AD]`
+- **n inakzeptabel** `[AD]` → **unacceptable (opposite: acceptable)** ✓
+  - Das Schnäuzen ist in Südkorea nicht akzeptabel. `[AD]`
+- **n inkompatibel** `[AD]` → **incompatible (opposite: compatible)** ✓
+  - Wenn Geräte kompatibel sind, kann man sie miteinander verbinden. `[AD]`
+- **n oberirdisch** `[AD]` → **above ground; overground (opposite: underground)** ✓
+  - Der unterirdische Bahnhof war nur mit Treppen und Aufzügen zu erreichen. `[AD]`
+- **n pessimistisch** `[AD]` → **pessimistic (opposite: optimistic)** ✓
+  - Er blickt optimistisch in die Zukunft und glaubt, dass alles gut wird. `[AD]`
+- **n reparabel** `[AD]` → **repairable (opposite: irreparable)** ✓
+  - Das Auto war irreparabel kaputt. Man konnte es nicht mehr reparieren. `[AD]`
+- **n überfordern** `[AD]` → **to overburden; to overwhelm (opposite: to underchallenge, unterfordern)** ✓
+  - Er war unterfordert und seine Arbeit langweilte ihn nur noch. `[AD]`
+  - Die Menge an Aufgaben überforderte ihn, sodass er seine Arbeit sehr stressig fand. `[AD]`
+- **n unerträglich** `[AD]` → **unbearable; intolerable (opposite: bearable)** ✓
+  - Die Arbeitsbedingungen waren aufgrund der hohen Temperaturen nur schwer erträglich. `[AD]`
+- **n unsachgemäß** `[AD]` → **improper; incorrect (opposite: proper, sachgemäß)** ✓
+  - Elektroschrott sollte sachgemäß entsorgt werden. `[AD]`
+- **n unübersichtlich** `[AD]` → **confusing; unclear; poorly organized (opposite: clear)** ✓
+  - Sie ordnete die Informationen übersichtlich in einer Tabelle an. `[AD]`
+- **n unvollständig** `[AD]` → **incomplete (opposite: complete)** ✓
+  - Die Liste der betroffenen Personen war vollständig, niemand fehlte. `[AD]`
+- **n unvorhersehbar** `[AD]` → **unpredictable (opposite: predictable)** ✓
+  - Sein Verhalten war vorhersehbar, da er schon öfter ähnlich reagiert hatte. `[AD]`
+- **n verlieren** `[AD]` → **to lose (in: an Bedeutung verlieren/gewinnen = to lose/gain importance)** ✓
+  - Die Frage nach einer gesunden Work-Life-Balance gewinnt immer mehr an Bedeutung. `[AD]`
+- **n verzichtbar** `[AD]` → **dispensable (opposite: indispensable)** ✓
+  - Ein Auto ist auf dem Land, wo es wenig öffentlichen Verkehr gibt, unverzichtbar. `[AD]`
+- **nach dem Rechten sehen** — Verb; Präteritum: sah; Perfekt: hat gesehen `[SI]` → **to check that everything is in order; to keep an eye on things** ·
+- **nach wie vor** `[V2]` → **still; as before; as ever** ·
+- **die Nachbarschaft** — Nomen; Pl.: die Nachbarschaften `[V1]` → **neighbourhood; neighbours** ✓
+- **nach|denken über + Akk.** — Verb; trennbar; Präsens: denkt nach; Präteritum: dachte nach; Perfekt: hat nachgedacht `[V1]` → **to think about; to reflect on** ✓
+- **nachdenklich** `[SI, AS]` → **thoughtful; pensive; reflective** ✓
+- **nach|empfinden** — Verb; trennbar; Präsens: empfindet nach; Präteritum: empfand nach; Perfekt: hat nachempfunden `[V2]` → **to empathize with; to feel what someone else feels** ✓
+- **der Nachfahre** — Nomen; Pl.: die Nachfahren; weibl. Form: die Nachfahrin, - nen `[V1]` → **descendant** ✓
+- **die Nachfrage** — Nomen; nur Singular `[AS]` → **demand; inquiry (economics: demand for a product)** ✓
+- **nach|gehen + Dat.** — Verb; trennbar; Präsens: geht nach; Präteritum: ging nach; Perfekt: ist nachgegangen `[V1, AS]` → **to pursue (a wish, hobby); to look into; (clock) to be slow** ✓
+  - einem Wunsch nachgehen `[AS]`
+- **nachhaken** `[AS]` → **to press (for details); to follow up; to probe** ✓
+- **nachhaltig** `[AD, V2]` → **sustainable; lasting; long-term** ✓
+  - Das Internet hat unser Leben nachhaltig verändert. `[AD]`
+  - Viele wollen heute nachhaltig leben und den Planeten für die Zukunft bewahren. `[AD]`
+- **die Nachhaltigkeit** — Nomen; nur Singular `[AD, V1]` → **sustainability** ✓
+  - Im Tourismussektor wird zunehmend auf Nachhaltigkeit und Umweltschutz geachtet. `[AD]`
+- **die Nachhilfestunde** — Nomen; Pl.: die Nachhilfestunden `[AS]` → **tutoring lesson** ✓
+- **der/die Nachmieter/in** — Nomen; Pl.: -/-nen `[AS]` → **successor tenant; next tenant** ✓
+- **das Nachrichtenmagazin** — Nomen; Pl.: die Nachrichtenmagazine `[SI]` → **news magazine** ✓
+- **der Nachtdienst** — Nomen; Pl.: die Nachtdienste `[V1]` → **night shift; night duty** ✓
+- **die Nachteule** — Nomen; Pl.: die Nachteulen `[AS]` → **night owl** ✓
+- **nachvollziehbar** `[V1]` → **understandable; comprehensible; traceable** ✓
+- **nach|vollziehen** — Verb; trennbar `[AD]` → **to comprehend; to understand; to trace; to retrace** ✓
+  - Wenn man mit Kreditkarte bezahlt, kann man später nachvollziehen, was man gekauft hat. `[AD]`
+  - Ich kann deine Entscheidung nachvollziehen und respektiere sie. `[AD]`
+- **nach|wachsen** — Verb; trennbar; Präsens: wächst nach; Präteritum: wuchs nach; Perfekt: ist nachgewachsen `[V2]` → **to grow back; to regrow** ✓
+- **nach|weisen** — Verb; trennbar; Präsens: weist nach; Präteritum: wies nach; Perfekt: hat nachgewiesen `[AD, V1, AS]` → **to prove; to demonstrate; to detect** ✓
+  - Sie wies nach, dass das Medikament nutzlos und überteuert war. `[AD]`
+- **nachweislich** `[AD]` → **demonstrably; verifiably** ✓
+  - Es ist nachweislich korrekt, dass die Erde sich um die Sonne dreht. `[AD]`
+- **der Nachwuchs** — Nomen; nur Singular `[SI, AS]` → **offspring; young talent; next generation** ✓
+- **die Nachwuchskraft** — Nomen; Pl.: die Nachwuchskräfte `[AS]` → **junior staff member; young professional** ·
+- **der Nagel** — Nomen; Pl.: die Nägel `[AS]` → **nail; to hang up one's career/hobby (an den Nagel hängen)** ✓
+  - an den Nagel hängen `[AS]`
+- **nagen** `[AS]` → **to gnaw; to nibble; (figurative) to eat away at** ✓
+  - Das Alter nagt an ihm. `[AS]`
+- **die Nähe zu + Dat.** — Nomen; nur Singular `[V1]` → **closeness; proximity to** ✓
+- **nahegelegen** `[AS]` → **nearby; close by** ✓
+- **der/die Näher/in** — Nomen; Pl.: -/-nen `[AS]` → **seamstress; tailor; sewer** ✓
+- **der Nährstoff** — Nomen; Pl.: die Nährstoffe `[V1]` → **nutrient** ✓
+- **der Nährstoffmangel** — Nomen; Pl.: die Nährstoffmängel `[SI]` → **nutrient deficiency** ·
+- **die Nahrung** — Nomen; Pl.: die Nahrungen `[V1]` → **food; nourishment** ✓
+- **die Nahrungsaufnahme** — Nomen; Pl.: die Nahrungsaufnahmen `[V1]` → **food intake** ✓
+- **der Nährwert** — Nomen; Pl.: die Nährwerte `[V1]` → **nutritional value** ✓
+- **die Naht** — Nomen; Pl.: die Nähte `[AS]` → **seam; (medical) suture** ✓
+- **das Nahverkehrssystem** — Nomen; Pl.: die Nahverkehrssysteme `[SI]` → **local public transport system** ·
+- **naiv** `[V1]` → **naive** ✓
+- **naschen** `[SI]` → **to nibble sweets; to snack on sweet things** ✓
+- **die Nation** — Nomen; Pl.: die Nationen `[AS]` → **nation** ✓
+- **der Nationalfeiertag** — Nomen; Pl.: die Nationalfeiertage `[AS]` → **national holiday** ✓
+- **die Nationalität** — Nomen; Pl.: die Nationalitäten `[AS]` → **nationality** ✓
+- **die Nationalmannschaft** — Nomen; Pl.: die Nationalmannschaften `[AS]` → **national team** ✓
+- **der Nationalpark** — Nomen; Pl.: die Nationalparks `[V1]` → **national park** ✓
+- **der Nationalsozialismus** — Nomen; nur Singular `[V2, AS]` → **National Socialism; Nazism** ✓
+- **der/der/die Nationalsozialist** — Nomen; Pl.: die Nationalsozialisten / die Nationalsozialisten/nen; weibl. Form: die Nationalistin, -nen `[V2, AS]` → **National Socialist; Nazi** ✓
+- **nationalsozialistisch** `[V2]` → **National Socialist; Nazi (adjective)** ✓
+- **die Naturerscheinung** — Nomen; Pl.: die Naturerscheinungen `[AS]` → **natural phenomenon** ✓
+- **die Naturkatastrophe** — Nomen; Pl.: die Naturkatastrophen `[AS]` → **natural disaster** ✓
+- **naturkundlich** `[AD]` → **natural-history (relating to nature study)** ✓
+  - Ein naturkundliches Museum zeigt in seinen Ausstellungen Tiere und Pflanzen. `[AD]`
+- **natürlich** `[V1]` → **naturally; of course; natural** ✓
+- **die Naturwissenschaft** — Nomen; Pl.: die Naturwissenschaften `[AS]` → **natural science** ✓
+- **naturwissenschaftlich** `[AS]` → **scientific; natural-scientific** ✓
+- **der Nazi** — Nomen; Pl.: die Nazis `[V2]` → **Nazi** ✓
+- **nebehrebü** `[SI]` → **unclear (garbled headword)** ⚠
+  - Check: Reviewed (unsure): Headword is garbled; cannot identify the word.
+  - Check: LLM was unsure and no source found
+- **nebeiebgrbüü** `[SI]` → **unclear (garbled headword)** ⚠
+  - Check: Reviewed (unsure): Headword is garbled; cannot identify the word.
+  - Check: LLM was unsure and no source found
+- **der Nebeneffekt** — Nomen; Pl.: die Nebeneffekte `[AD]` → **side effect; by-product** ✓
+  - Der Klimawandel ist nachweislich ein Nebeneffekt menschlicher Aktivitäten. `[AD]`
+- **der Nebenjob** — Nomen; Pl.: die Nebenjobs `[AS]` → **side job; part-time job** ✓
+- **die Nebenwirkung** — Nomen; Pl.: die Nebenwirkungen `[SI]` → **side effect (of medication)** ✓
+- **negativ sehen** `[AD]` → **to view negatively; to see in a negative light** ✓
+  - Manche sahen das neue Gesetz positiv, andere eher negativ. `[AD]`
+- **nehmen** — Verb; Präteritum: nahm; Perfekt: hat genommen `[AS]` → **to take; to accept; to take something personally; to show consideration; to be careful** ✓
+  - etw. persönlich nehmen `[AS]`
+  - Rücksicht nehmen `[AS]`
+  - sich in Acht nehmen `[AS]`
+- **der Neid** — Nomen; nur Singular `[AS]` → **envy; jealousy** ✓
+- **der Neid auf + Akk.** — Nomen `[V2]` → **envy of; jealousy toward** ✓
+- **neidisch sein** `[SI]` → **to be envious; to be jealous** ✓
+- **neidisch sein auf + Akk.** `[V2]` → **to be envious of; to be jealous of** ✓
+- **der Nerv** — Nomen; Pl.: die Nerven `[SI, AS]` → **nerve; nerves** ✓
+  - Meine Nerven machen das nicht mehr mit. `[AS]`
+- **nerven** — umgangssprachlich `[V1, AS]` → **to get on someone's nerves; to annoy (colloquial)** ✓
+- **nervenaufreibend** `[AD]` → **nerve-racking; stressful** ✓
+  - Die Suche nach einem neuen Job kann sehr anstrengend und nervenaufreibend sein. `[AD]`
+- **der Nervenkitzel** — Nomen; Pl.: die Nervenkitzel `[AS]` → **thrill; adrenaline rush** ✓
+- **das Nervensystem** — Nomen; Pl.: die Nervensysteme `[AD]` → **nervous system** ✓
+  - Das Nervensystem steuert unter anderem die Reaktionen des Körpers. `[AD]`
+- **die Nervenzelle** — Nomen; Pl.: die Nervenzellen `[AS]` → **nerve cell; neuron** ✓
+- **nervig** `[V1]` → **annoying; irritating (colloquial)** ✓
+- **die Nervosität** — Nomen; nur Singular `[V2, AS]` → **nervousness** ✓
+- **netterweise** `[AS]` → **kindly; nicely enough (as in "he kindly did ...")** ✓
+- **netto ↔ brutto** `[AD]` → **net (after tax; opposite: gross)** ✓
+  - Nach Abzug der Steuern und Sozialversicherungsbeiträge aus meinem Bruttogehalt bleiben mir 2.400 Euro netto. `[AD]`
+- **Neue Medien** `[AD]` → **new media** ✓
+  - Die sogenannten Neuen Medien sind digitale Medien, die das Internet benötigen. `[AD]`
+- **die Neuerung** — Nomen; Pl.: die Neuerungen `[AD, AS]` → **innovation; new development; change** ✓
+  - Eine Neuerung ist eine Weiterentwicklung oder Veränderung von etwas Bestehendem. `[AD]`
+- **die Neugier** — Nomen; nur Singular `[SI, AS]` → **curiosity** ✓
+- **neugierig auf + Akk.** `[V1]` → **curious about** ✓
+- **die Neuheit** — Nomen; Pl.: die Neuheiten `[AD, SI]` → **novelty; new product** ✓
+  - Technische Neuheiten begeistern viele. `[AD]`
+- **die Neuigkeit** — Nomen; Pl.: die Neuigkeiten `[SI]` → **piece of news; news item** ✓
+  - Neuigkeiten austauschen `[SI]`
+- **der Neukunde** — Nomen; Pl.: die Neukunden; weibl. Form: die Neukundin, -nen `[V1]` → **new customer** ✓
+- **die Neukundengewinnung** — Nomen; nur Singular `[AS]` → **acquisition of new customers** ·
+- **neulich** `[AS]` → **recently; the other day** ✓
+- **die Neutralität** — Nomen; nur Singular `[AS]` → **neutrality** ✓
+- **nicht aus dem Kopf gehen** `[V2]` → **to not be able to stop thinking about; to not get out of one's head** ·
+- **nicht nur – sondern auch** `[SI]` → **not only – but also** ·
+- **der/die Nichtschwimmer/in** — Nomen; Pl.: -/-nen `[AS]` → **non-swimmer** ✓
+- **nichtssagend** `[AS]` → **meaningless; empty; vacuous** ✓
+- **das Nickerchen** — Nomen; Pl.: die Nickerchen `[AS]` → **short nap; catnap** ✓
+- **die Niederlage** — Nomen; Pl.: die Niederlagen `[AD, V1, SI, AS]` → **defeat; loss** ✓
+  - Eine Niederlage ist das Gegenteil eines Sieges. `[AD]`
+- **sich nieder|lassen** — Verb; trennbar; reflexiv; Präsens: lässt nieder; Präteritum: ließ nieder; Perfekt: hat niedergelassen `[V1]` → **to settle (down); to set up (a practice/business); to sit down (formal)** ✓
+- **niedrig** `[SI]` → **low; (price/level) low** ✓
+- **nieseln** `[AS]` → **to drizzle** ✓
+- **das Niveau** — Nomen; Pl.: die Niveaus `[AD, SI]` → **level; standard; quality** ✓
+  - Der Unterricht hatte ein hohes Niveau, weshalb ich sehr viel und schnell gelernt habe. `[AD]`
+- **der Nobelpreis** — Nomen; Pl.: die Nobelpreise `[V1, AS]` → **Nobel Prize** ✓
+- **der/die Nobelpreisträger/in** — Nomen; Pl.: -/-nen `[AS]` → **Nobel Prize winner** ✓
+- **non-verbal** `[SI]` → **non-verbal** ✓
+- **der Nonsens** — Nomen; nur Singular `[AS]` → **nonsense** ✓
+- **nonstop** `[AD]` → **non-stop; without a break** ✓
+  - Wenn man etwas nonstop macht, macht man es ohne Pause. `[AD]`
+- **nonverbal** `[AS]` → **non-verbal** ✓
+- **nonverbal ↔ verbal** `[AD]` → **non-verbal (opposite: verbal)** ✓
+  - Er kommunizierte mit mir nonverbal, denn er konnte nicht sprechen. `[AD]`
+- **die Norm** — Nomen; Pl.: die Normen `[SI]` → **norm; standard** ✓
+- **der Normaltyp** — Nomen; Pl.: die Normaltypen `[V1]` → **average person; ordinary guy** ·
+- **der Notarzt** — Nomen; Pl.: die Notärzte; weibl. Form: die Notärztin, -nen `[V2]` → **emergency doctor** ✓
+- **der Notendurchschnitt** — Nomen; Pl.: die Notendurchschnitte `[SI]` → **grade point average** ✓
+- **der Notizblock** — Nomen; Pl.: die Notizblöcke `[AS]` → **notepad** ✓
+- **die Notlage** — Nomen; Pl.: die Notlagen `[AS]` → **emergency; plight; predicament** ✓
+- **die Notlüge** — Nomen; Pl.: die Notlügen `[AS]` → **white lie** ✓
+- **der Notruf** — Nomen; Pl.: die Notrufe `[AS]` → **emergency call** ✓
+- **die Notsituation** — Nomen; Pl.: die Notsituationen `[V2]` → **emergency situation** ·
+- **die Notversorgung** — Nomen; Pl.: die Notversorgungen `[AS]` → **emergency care; emergency supply** ·
+- **die Notwendigkeit** — Nomen; Pl.: die Notwendigkeiten `[AS]` → **necessity** ✓
+- **die Nummer** — Nomen; Pl.: die Nummern `[AS]` → **number; to play it safe** ✓
+  - auf Nummer sicher gehen `[AS]`
+- **nummerieren** — Verb `[AD]` → **to number** ✓
+  - Bitte nummerieren Sie die Reihenfolge der Bilder für die Präsentation. `[AD]`
+- **nutzbringend** `[AD]` → **beneficial; profitable** ✓
+  - Wenn man etwas nutzbringend verwendet, benutzt man es so, dass es einem selbst oder anderen hilft. `[AD]`
+- **nutzen** `[SI]` → **to use; to be of use** ✓
+- **der Nutzer** — Nomen; Pl.: die Nutzer `[SI]` → **user** ✓
+- **nützlich für + Akk.** `[AS]` → **useful for** ✓
+- **die Nutzpflanze** — Nomen; Pl.: die Nutzpflanzen `[AD]` → **useful plant; crop** ✓
+  - Der Kürbis ist nicht nur eine dekorative, sondern auch eine wichtige Nutzpflanze als Lebensmittel und für Medizin. `[AD]`
+- **das Nutztier** — Nomen; Pl.: die Nutztiere `[SI]` → **farm animal; livestock** ✓
+- **die Nutzung** — Nomen; Pl.: die Nutzungen `[SI]` → **use; utilization** ✓
+
+## O
+
+- **der Oberarm** — Nomen; Pl.: die Oberarme `[AS]` → **upper arm** ✓
+- **der Oberbegriff** — Nomen; Pl.: die Oberbegriffe `[AS]` → **generic term; umbrella term** ✓
+- **die Oberfläche** — Nomen; Pl.: die Oberflächen `[V2]` → **surface; (fig.) superficial level** ✓
+- **oberflächlich** `[SI]` → **superficial** ✓
+- **die Obergrenze** — Nomen; Pl.: die Obergrenzen `[AD]` → **upper limit; cap** ✓
+  - Die Obergrenze bei der Erhöhung der Mieten nennt man Mietpreisbremse. `[AD]`
+- **oberhalb + Gen.** — Präp., lokal `[V2]` → **above** ✓
+- **obgleich** `[AS]` → **although** ✓
+- **obligatorisch für + Akk.** `[AS]` → **mandatory for; compulsory for** ✓
+- **obsessiv** `[AD]` → **obsessive** ✓
+  - Wer obsessiv ist, ist von einer Idee oder einem Gedanken so eingenommen, dass er an nichts anderes denken kann. `[AD]`
+- **die Odyssee** — Nomen; Pl.: die Odysseen `[AS]` → **odyssey; long arduous journey** ✓
+- **offen für + Akk.** `[V1]` → **open to** ✓
+- **offenbaren** `[AD]` → **to reveal; to disclose** ✓
+  - Sie offenbarte ihm ihre Pläne und erklärte ihm ihre Ziele. `[AD]`
+- **die Offenheit** — Nomen; nur Singular `[SI, AS]` → **openness; frankness** ✓
+- **die Öffentlichkeit** — Nomen; nur Singular `[AS]` → **public; the public** ✓
+- **der Offizier** — Nomen; Pl.: die Offiziere; weibl. Form: die Offizierin, -nen `[V2]` → **officer** ✓
+- **die Öffnung** — Nomen; Pl.: die Öffnungen `[AS]` → **opening** ✓
+- **oftmals** `[AS]` → **often; frequently** ✓
+- **ohnehin** `[AD, AS]` → **anyway; in any case** ✓
+  - Sie hatte ohnehin schon viele Probleme, aber jetzt kam auch noch die Kündigung dazu. `[AD]`
+- **das Ohr** — Nomen; Pl.: die Ohren `[AS]` → **ear; to have a lot on one's plate** ✓
+  - viel um die Ohren haben `[AS]`
+- **der/die Ökologe/Ökologin** — Nomen; Pl.: die Ökologen/nen `[AS]` → **ecologist** ✓
+- **die Ökonomie** — Nomen `[AD]` → **economics; economy** ✓
+  - Ökonomie ist ein anderes Wort für Wirtschaftswissenschaften. `[AD]`
+  - Die Regierung muss Maßnahmen ergreifen, um die Ökonomie des Landes zu stützen. `[AD]`
+- **ökonomisch** `[AD]` → **economic; economical** ✓
+  - Die ökonomische Situation der Firma war besorgniserregend, sie war fast pleite. `[AD]`
+- **das Ökosystem** — Nomen; Pl.: die Ökosysteme `[AD]` → **ecosystem** ✓
+  - Ein Ökosystem ist ein Lebensraum für Tiere und Pflanzen. `[AD]`
+- **der Oldtimer** — Nomen; Pl.: die Oldtimer `[AS]` → **vintage car** ✓
+- **das Olivenöl** — Nomen; Pl.: die Olivenöle `[AS]` → **olive oil** ✓
+- **das Onlinebanking** — Nomen; nur Singular `[AS]` → **online banking** ✓
+- **der Onlineeinkauf** — Nomen; Pl.: die Onlineeinkäufe `[AS]` → **online purchase** ·
+- **die Onlinesucht** — Nomen; nur Singular `[AS]` → **online addiction** ·
+- **die Opposition** — Nomen `[V2]` → **opposition** ✓
+- **der/die Optiker/in** — Nomen; Pl.: -/-nen `[AS]` → **optician** ✓
+- **optimal** `[AD, V1]` → **optimal** ✓
+  - Die optimalen Temperaturen für den Menschen liegen bei ca. 10 bis 20 Grad Celsius. `[AD]`
+- **optimieren** — Verb `[AD, AS]` → **to optimize** ✓
+  - Produktionsprozesse in der Industrie werden durch das Internet optimiert. `[AD]`
+- **optimistisch** `[AD]` → **optimistic** ✓
+- **die Option** — Nomen; Pl.: die Optionen `[V1, AS]` → **option** ✓
+- **der Orden** — Nomen; Pl.: die Orden `[AS]` → **order (religious or knightly); medal; decoration** ✓
+- **das Organ** — Nomen; Pl.: die Organe `[AS]` → **organ** ✓
+- **die Organisation** — Nomen; Pl.: die Organisationen `[AS]` → **organization; organizing** ✓
+  - Zu meinen Aufgaben gehört die Organisation von Veranstaltungen. `[AS]`
+  - „Die Tafeln“ sind eine soziale Organisation. `[AS]`
+- **der Organismus** — Nomen; Pl.: die Organismen `[SI, AS]` → **organism** ✓
+- **sich orientieren** — Verb; reflexiv `[V1]` → **to get one's bearings; to orient oneself** ✓
+- **orientiert** `[AS]` → **oriented; geared towards** ✓
+- **die Orientierung** — Nomen; Pl.: die Orientierungen `[V2, AS]` → **orientation; sense of direction** ✓
+- **orientierungslos** `[AD]` → **disoriented; lost** ✓
+  - Er irrte orientierungslos in Berlin herum und fand den Weg zurück zum Hotel nicht. `[AD]`
+- **originell** `[V2]` → **original; inventive** ✓
+- **der Ozean** — Nomen; Pl.: die Ozeane `[AD]` → **ocean** ✓
+  - Der Pazifik und der Atlantik sind Ozeane. `[AD]`
+
+## P
+
+- **der/der/die Pädagoge** — Nomen; Pl.: die Pädagogen / die Pädagogen/nen; weibl. Form: die Pädagogin, -nen `[V1, AS]` → **educator; pedagogue** ✓
+- **der Palast** — Nomen; Pl.: die Paläste `[AS]` → **palace** ✓
+- **das Palmenhaus** — Nomen; Pl.: die Palmenhäuser `[AS]` → **palm house; greenhouse for palms** ✓
+- **die Panik** — Nomen; Pl.: die Paniken `[AD, V2, AS]` → **panic** ✓
+  - Wenn Angst zu stark wächst, spricht man von Panik. `[AD]`
+- **der Papierkorb** — Nomen; Pl.: die Papierkörbe `[V1]` → **wastepaper bin** ✓
+- **der Paradeiser** — Nomen; Pl.: die Paradeiser; österreichisch `[SI]` → **tomato (Austrian)** ✓
+- **die Parallelwelt** — Nomen; Pl.: die Parallelwelten `[AS]` → **parallel world** ✓
+- **der/die Parfümeur/in** — Nomen; Pl.: die Parfümeure/nen `[AS]` → **perfumer** ✓
+- **parkieren** — Verb; schweizerisch `[SI]` → **to park (Swiss)** ✓
+- **das Parlament** — Nomen; Pl.: die Parlamente `[AS]` → **parliament** ✓
+- **parodieren** — Verb `[AS]` → **to parody** ✓
+- **die Partei** — Nomen; Pl.: die Parteien `[AS]` → **party (political); (legal) side** ✓
+- **der Parteivorsitz** — Nomen; Pl.: die Parteivorsitze `[AS]` → **party chairmanship; leadership of a party** ✓
+- **der/die Parteivorsitzende** — Nomen; Pl.: die Parteivorsitzenden `[AS]` → **party chairperson; party leader** ✓
+- **die Partie** — Nomen; Pl.: die Partien `[AS]` → **part; round (game); match** ✓
+- **die Partnerschaft** — Nomen; Pl.: die Partnerschaften `[V2]` → **partnership; relationship** ✓
+- **der Partylöwe** — Nomen; Pl.: die Partylöwen `[AS]` → **party animal** ✓
+- **passend** `[V2]` → **fitting; suitable** ✓
+- **passgenau** `[AD]` → **precisely fitting; tailor-made** ✓
+  - Prothesen müssen passgenau sein, denn wenn sie nicht exakt passen, verursachen sie Schmerzen. `[AD]`
+- **passioniert** `[AS]` → **passionate; keen** ✓
+- **das Passwort** — Nomen; Pl.: die Passwörter `[AS]` → **password** ✓
+- **die Patchwork-Familie** — Nomen; Pl.: die Patchwork-Familien `[SI]` → **blended family; patchwork family** ·
+- **der/die Pate/Patin** — Nomen; Pl.: die Paten/nen `[AS]` → **godparent; sponsor/mentor (of a person or project)** ✓
+  - Check: Reviewed (changed): Wiktionary only godfather; DWDS also gives non-religious sponsor/mentor sense.
+- **die Patenschaft** — Nomen; Pl.: die Patenschaften `[V2]` → **sponsorship; godparenthood** ✓
+- **das Patent** — Nomen; Pl.: die Patente `[AS]` → **patent; to apply for a patent** ✓
+  - zum Patent anmelden `[AS]`
+- **pauschal** `[AD]` → **flat-rate; blanket; sweeping** ✓
+  - Die Entscheidung wurde pauschal getroffen, ohne die individuellen Umstände zu berücksichtigen. `[AD]`
+- **pauschalisieren** — Verb `[AS]` → **to generalize** ✓
+- **der Pazifismus** — Nomen; nur Singular `[AS]` → **pacifism** ✓
+- **peinlich** `[AS]` → **embarrassing; awkward** ✓
+- **pendeln** `[SI]` → **to commute; to swing back and forth** ✓
+- **perfektionieren** — Verb `[AS]` → **to perfect** ✓
+- **personalisieren** — Verb `[AD]` → **to personalize** ✓
+  - Wer private Informationen im Internet preisgibt, bekommt schnell personalisierte Werbung. `[AD]`
+- **die Persönlichkeit** — Nomen; Pl.: die Persönlichkeiten `[SI]` → **personality** ✓
+- **das Persönlichkeitstraining** — Nomen; nur Singular `[AS]` → **personality training** ·
+- **die Perspektive** — Nomen; Pl.: die Perspektiven `[V1, SI]` → **perspective; outlook** ✓
+- **der Pessimismus** — Nomen; nur Singular `[AS]` → **pessimism** ✓
+- **pessimistisch gegenüber + Dat.** `[AS]` → **pessimistic about** ✓
+- **die Pest** — Nomen; nur Singular `[AS]` → **plague** ✓
+- **das Pestizid** — Nomen; Pl.: die Pestizide `[AD]` → **pesticide** ✓
+  - Der stark gestiegene Einsatz von Pestiziden gefährdet die Insekten. `[AD]`
+- **die Pfanne** — Nomen; Pl.: die Pfannen `[SI]` → **frying pan; pan** ✓
+- **die Pfeife** — Nomen; Pl.: die Pfeifen `[AS]` → **pipe; whistle; (colloquial) loser** ✓
+- **der Pfeil** — Nomen; Pl.: die Pfeile `[AS]` → **arrow** ✓
+- **die Pflanzensammlung** — Nomen; Pl.: die Pflanzensammlungen `[AS]` → **plant collection** ·
+- **die Pflege** — Nomen; nur Singular `[AS]` → **care; nursing; upkeep** ✓
+- **pflegen** `[V1]` → **to care for; to cultivate; to be in the habit of** ✓
+- **die Pflichtveranstaltung** — Nomen; Pl.: die Pflichtveranstaltungen `[AS]` → **compulsory event** ·
+- **pflücken** `[SI]` → **to pick (flowers, fruit)** ✓
+- **das Phänomen** — Nomen; Pl.: die Phänomene / die Phänomen `[AD, SI, AS]` → **phenomenon** ✓
+  - Das Phänomen der Klimaerwärmung ist weltweit spürbar. `[AD]`
+- **pharmazeutisch** `[V1]` → **pharmaceutical** ✓
+- **die Phase** — Nomen; Pl.: die Phasen `[AD, AS]` → **phase; stage** ✓
+  - In den 1990er-Jahren setzte eine neue Phase der Globalisierung ein. `[AD]`
+- **der/die Philosoph/in** — Nomen; Pl.: die Philosophen/nen `[AS]` → **philosopher** ✓
+- **philosophisch** `[AS]` → **philosophical** ✓
+- **die Phobie** — Nomen; Pl.: die Phobien `[AD]` → **phobia** ✓
+  - Eine extreme Angst vor Spinnen nennt man eine Spinnenphobie. `[AD]`
+- **phrasieren** — Verb `[AS]` → **to phrase (music: shape phrases)** ✓
+- **physikalisch** `[AS]` → **physical (of physics)** ✓
+- **der/die Physiker/in** — Nomen; Pl.: -/-nen `[AS]` → **physicist** ✓
+- **physisch** `[AD]` → **physical; bodily** ✓
+  - Physische Schmerzen sind körperliche Schmerzen. `[AD]`
+- **der Pianist** — Nomen; Pl.: die Pianisten; weibl. Form: die Pianistin, -nen `[V1]` → **pianist** ✓
+- **das/die Pik** — Nomen `[V2]` → **spades (card suit); pique (grudge)** ✓
+- **das Piktogramm** — Nomen; Pl.: die Piktogramme `[AS]` → **pictogram** ✓
+- **der Pilot** — Nomen; Pl.: die Piloten; weibl. Form: die Pilotin, -nen `[V2]` → **pilot** ✓
+- **die Pipette** — Nomen; Pl.: die Pipetten `[AS]` → **pipette** ✓
+- **plädieren für + Akk.** `[V1, SI]` → **to plead for; to advocate** ✓
+- **plagen** `[AD, AS]` → **to plague; to torment; to trouble** ✓
+  - Rückenschmerzen können einen im Alltag stark plagen. `[AD]`
+  - jmd. plagen Probleme `[AS]`
+- **der Planet** — Nomen; Pl.: die Planeten `[AD, V2, AS]` → **planet** ✓
+  - Erde, Mars und Jupiter sind Planeten. `[AD]`
+- **die Plantage** — Nomen; Pl.: die Plantagen `[AD, SI]` → **plantation** ✓
+  - Eine Plantage ist ein größerer landwirtschaftlicher Betrieb, auf dem verschiedene Nutzpflanzen wie Baumwolle, Kaffee oder Tabak angebaut werden. `[AD]`
+- **die Plastiktüte** — Nomen; Pl.: die Plastiktüten `[AS]` → **plastic bag** ✓
+- **platt** `[AS]` → **flat; (colloquial) flabbergasted; trite** ✓
+- **das Plattdeutsch** — Nomen; nur Singular `[SI]` → **Low German** ✓
+- **die Platte** — Nomen; Pl.: die Platten `[AS]` → **plate; disc; record; slab; (colloquial) hard drive** ✓
+- **die Plattenfirma** — Nomen; Pl.: die Plattenfirmafirmen `[AS]` → **record label** ✓
+- **die Plattform** — Nomen; Pl.: die Plattformen `[V1]` → **platform** ✓
+- **das Platzproblem** — Nomen; Pl.: die Platzprobleme `[AS]` → **space problem; lack of space** ·
+- **plaudern** `[AD]` → **to chat** ✓
+  - Sie plauderten gemütlich eine Stunde bei Kaffee und Kuchen. `[AD]`
+- **plündern** `[AD]` → **to plunder; to loot** ✓
+  - Die Diebe plünderten das Lager und nahmen alles mit, was sie finden konnten. `[AD]`
+- **das Plutonium** — Nomen; nur Singular `[AS]` → **plutonium** ✓
+- **pochend** `[SI]` → **throbbing; pounding** ✓
+- **der Podcast** — Nomen; Pl.: die Podcasts `[AD, V1]` → **podcast** ✓
+  - Ein Podcast ist ein Audiobeitrag, den man herunterladen und jederzeit anhören kann. `[AD]`
+- **poetisch** `[AS]` → **poetic** ✓
+- **der Pokal** — Nomen; Pl.: die Pokale `[AS]` → **trophy; cup** ✓
+- **die Politikwissenschaft** — Nomen; Pl.: die Politikwissenschaften `[AS]` → **political science** ✓
+- **der/die Polizeimeister/in** — Nomen; Pl.: -/-nen `[AS]` → **police sergeant (rank)** ✓
+- **der Pollen** — Nomen; Pl.: die Pollen `[SI]` → **pollen** ✓
+- **populär** `[AD]` → **popular** ✓
+  - Die Sängerin ist in ihrem Heimatland sehr populär. `[AD]`
+- **die Popularität** — Nomen; nur Singular `[SI]` → **popularity** ✓
+- **das Portemonnaie** — Nomen; Pl.: die Portemonnaies `[AS]` → **wallet; purse** ✓
+- **die Position** — Nomen; Pl.: die Positionen `[SI, AS]` → **position; post; stance** ✓
+- **positiv sehen** `[AD]` → **to see positively** ✓
+  - Manche sahen das neue Gesetz positiv, andere eher negativ. `[AD]`
+- **der Post** — Nomen; Pl.: die Posts `[V2]` → **post (social media); (rare) mail** ✓
+- **posten** `[AD, V1]` → **to post (online)** ✓
+  - Er postete alle seine Erlebnisse in den Sozialen Netzwerken. `[AD]`
+- **das Posting** — Nomen; Pl.: die Postings `[AD]` → **post (online); posting** ·
+  - Vielen Leute gefiel das Posting und sie likten es. `[AD]`
+- **das Potenzial** — Nomen; Pl.: die Potenziale `[AD, V2]` → **potential** ✓
+  - Er hat das Potenzial, ein guter Musiker zu werden, wenn er viel übt. `[AD]`
+- **prägen** `[V2, SI, AS]` → **to shape; to influence; to mint (coins)** ✓
+- **die Prägung** — Nomen; Pl.: die Prägungen `[V2]` → **imprint; formative influence; minting** ✓
+- **die Praktikumsbörse** — Nomen; Pl.: die Praktikumsbörsen `[AS]` → **internship exchange** ·
+- **die Praktikumszeit** — Nomen; Pl.: die Praktikumszeiten `[AS]` → **internship period** ·
+- **praktizieren** — Verb `[SI]` → **to practise; to carry out** ✓
+- **die Präsentation** — Nomen; Pl.: die Präsentationen `[AS]` → **presentation** ✓
+- **die Präsentationssoftware** — Nomen; Pl.: die Präsentationssoftwares `[AS]` → **presentation software** ·
+- **die Präsenz** — Nomen; Pl.: die Präsenzen `[V1]` → **presence** ✓
+- **der/die Präsident/in** — Nomen; Pl.: die Präsidenten/nen `[AS]` → **president** ✓
+- **der Preis** — Nomen; Pl.: die Preise `[AS]` → **price; prize; at all costs; to award a prize to sb** ✓
+  - um jeden Preis `[AS]`
+  - jmd. einen Preis verleihen `[AS]`
+- **preisen** — Verb; Präteritum: pries; Perfekt: hat gepriesen `[AS]` → **to praise; to extol; to advertise** ✓
+  - Geschäfte preisen ihre Produkte. `[AS]`
+- **der Preisvergleich** — Nomen; Pl.: die Preisvergleiche `[AS]` → **price comparison** ✓
+- **die Pressekonferenz** — Nomen; Pl.: die Pressekonferenzen `[AS]` → **press conference** ✓
+- **der/die Pressesprecher/in** — Nomen; Pl.: -/-nen `[AS]` → **press spokesperson** ✓
+- **das Prestige** — Nomen; nur Singular `[SI]` → **prestige** ✓
+- **prickelnd** `[SI]` → **sparkling; tingling; thrilling** ✓
+- **primär** `[AD]` → **primary; main** ✓
+  - Sein primäres Ziel war es, glücklich zu sein. `[AD]`
+- **das Printmedium** — Nomen; Pl.: die Printmediumien `[SI]` → **print medium** ✓
+- **das Prinzip** — Nomen; Pl.: die Prinzipien `[AS]` → **principle** ✓
+- **prinzipiell** `[V1, AS]` → **in principle; fundamentally** ✓
+- **das Privatauto** — Nomen; Pl.: die Privatautos `[AS]` → **private car** ✓
+- **der Privathaushalt** — Nomen; Pl.: die Privathaushalte `[V2]` → **private household** ✓
+- **das Privatleben** — Nomen; nur Singular `[AS]` → **private life** ✓
+- **die Privatsphäre** — Nomen; nur Singular `[AS]` → **privacy** ✓
+- **die Privatwohnung** — Nomen; Pl.: die Privatwohnungen `[AS]` → **private apartment** ✓
+- **der/die Proband/in** — Nomen; Pl.: die Probanden/nen `[AS]` → **test subject; participant** ✓
+- **die Probe** — Nomen; Pl.: die Proben `[AS]` → **sample; test; rehearsal** ✓
+- **der Probenraum** — Nomen; Pl.: die Probenräume `[AS]` → **rehearsal room** ·
+- **probeweise** `[SI]` → **on a trial basis** ✓
+- **problematisch** `[V1]` → **problematic** ✓
+- **problemlos** `[V1, AS]` → **problem-free; without problems** ✓
+- **die Problemlösung** — Nomen; Pl.: die Problemlösungen `[AS]` → **problem solution** ✓
+- **die Produktbeschreibung** — Nomen; Pl.: die Produktbeschreibungen `[AS]` → **product description** ✓
+- **die Produktion** — Nomen; Pl.: die Produktionen `[AD]` → **production; (film) production** ✓
+  - Die Produktion von Autos ist ein wichtiger Wirtschaftszweig in Deutschland. `[AD]`
+  - Die Filmproduktion beschäftigte viele Schauspieler und Schauspielerinnen, Kameraleute, Tontechniker und -technikerinnen. `[AD]`
+- **die Produktionsstätte** — Nomen; Pl.: die Produktionsstätten `[AD]` → **production site; factory** ✓
+  - Viele Produktionsstätten liegen heute im Ausland. `[AD]`
+- **produktiv** `[AD]` → **productive** ✓
+  - Manche Menschen sind nachts am produktivsten. `[AD]`
+- **die Produktivität** — Nomen; kein Plural `[AD]` → **productivity** ✓
+  - Motivierte und zufriedene Mitarbeitende erhöhen die Produktivität. `[AD]`
+- **der/der/die Produzent** — Nomen; Pl.: die Produzenten / die Produzenten/nen; weibl. Form: die Produzentin, -nen `[AD, V2, AS]` → **producer** ✓
+  - Ausländische Produzenten müssen bei der Einfuhr nach Deutschland Zölle bezahlen. `[AD]`
+- **professionell** `[V1]` → **professional** ✓
+- **die Professur** — Nomen; Pl.: die Professuren `[AS]` → **professorship; chair** ✓
+- **das Profil** — Nomen; Pl.: die Profile `[SI, AS]` → **profile; tread** ✓
+- **die Profimannschaft** — Nomen; Pl.: die Profimannschaften `[AS]` → **professional team** ✓
+- **der Profit** — Nomen; Pl.: die Profite `[AD]` → **profit** ✓
+  - Er erzielte mit seinen Mietwohnungen einen hohen Profit. `[AD]`
+- **profitieren von** `[AD]` → **to profit from; to benefit from** ✓
+  - Sie profitierte von den hohen Umsatzzahlen und verdiente mit ihrer Firma viel Geld. `[AD]`
+- **proﬁtieren von + Dat.** `[V1]` → **to profit from; to benefit from** ✓
+- **die Prognose** — Nomen; Pl.: die Prognosen `[AD, AS]` → **forecast; prognosis** ✓
+  - Die Wetterprognose für morgen ist gut. `[AD]`
+- **prognostizieren** — Verb `[AD]` → **to forecast; to predict** ✓
+  - Wissenschaftler und Wissenschaftlerinnen prognostizieren, dass der Anteil von Elektroautos auf deutschen Straßen in den nächsten Jahren stark ansteigen wird. `[AD]`
+- **die Programmankündigung** — Nomen; Pl.: die Programmankündigungen `[AS]` → **programme announcement** ·
+- **programmieren** — Verb `[AD, V1]` → **to program; to code** ✓
+  - Sie programmierte ihre Webseite selbst. `[AD]`
+- **der Programmierer** — Nomen; Pl.: die Programmierer; weibl. Form: die Programmiererin, - nen `[V1]` → **programmer** ✓
+- **die Programmierung** — Nomen; Pl.: die Programmierungen `[SI]` → **programming** ✓
+- **der Projektleiter** — Nomen; Pl.: die Projektleiter `[SI]` → **project manager** ✓
+- **die Projektleitung** — Nomen; Pl.: die Projektleitungen `[AS]` → **project management; project leadership** ✓
+- **das Projektmanagement** — Nomen; Pl.: die Projektmanagements `[AS]` → **project management** ✓
+- **prominent** `[AS]` → **prominent; well-known** ✓
+- **die/der Prominente** — Nomen; Pl.: die Prominenten `[SI]` → **celebrity; prominent person** ·
+- **die Prominenz** — Nomen; Pl.: die Prominenzen `[SI]` → **prominent figures; celebrities (collective); prominence** ✓
+- **die Promotion** — Nomen; Pl.: die Promotionen `[AD]` → **doctorate; PhD; (also: promotion in a company or sales promotion)** ✓
+  - Nach seinem Studium begann er eine Promotion. `[AD]`
+- **promovieren** — Verb `[SI, AS]` → **to earn a doctorate; to do a PhD** ✓
+- **der Protest** — Nomen; Pl.: die Proteste `[SI]` → **protest** ✓
+- **die Protestaktion** — Nomen; Pl.: die Protestaktionen `[AS]` → **protest action; demonstration** ✓
+- **die Prothese** — Nomen; Pl.: die Prothesen `[AD]` → **prosthesis; artificial limb** ✓
+  - Nachdem er sein Bein verloren hatte, lernte er schnell, mit der Prothese zu laufen. `[AD]`
+- **der Prototyp** — Nomen; Pl.: die Prototypen `[AD]` → **prototype** ✓
+  - Ein Prototyp ist ein vereinfachtes Versuchsmodell eines geplanten Produkts. `[AD]`
+- **die Provokation** — Nomen; Pl.: die Provokationen `[SI]` → **provocation** ✓
+- **der Prozess** — Nomen; Pl.: die Prozesse `[V2]` → **process; trial; lawsuit** ✓
+- **der/die Prüfer/in** — Nomen; Pl.: -/-nen `[AS]` → **examiner; tester** ✓
+- **die Prüfungsangst** — Nomen; Pl.: die Prüfungsängste `[AS]` → **exam anxiety; test anxiety** ✓
+- **die Psyche** — Nomen; Pl.: die Psychen `[AD, AS]` → **psyche; mind** ✓
+  - Die Psyche eines Menschen umfasst seine Gedanken und Gefühle. `[AD]`
+- **psychisch** `[AD]` → **mental; psychological** ✓
+  - Er bekam eine Depression und wurde psychisch krank. `[AD]`
+- **der/der/die Psychologe** — Nomen; Pl.: die Psychologen / die Psychologen/nen; weibl. Form: die Psychologin, -nen `[V1, AS]` → **psychologist** ✓
+- **die Psychologie** — Nomen; kein Plural `[AD]` → **psychology** ✓
+  - Er studiert Psychologie, um besser zu verstehen, wie Menschen denken und fühlen. `[AD]`
+- **psychologisch** `[AD]` → **psychological** ✓
+  - Sie wurde vom Arzt psychologisch betreut. `[AD]`
+- **der/die Psychotherapeut/in** — Nomen; Pl.: die Psychotherapeuten/nen `[AD]` → **psychotherapist** ✓
+  - Ein Psychotherapeut oder eine Psychotherapeutin heilt und behandelt psychische Krankheiten. `[AD]`
+- **der/die Pubertierende** — Nomen; Pl.: die Pubertierenden `[AS]` → **adolescent going through puberty; teenager** ·
+- **publizieren** — Verb `[AS]` → **to publish** ✓
+- **der Puderzucker** — Nomen; nur Singular `[SI]` → **powdered sugar; icing sugar** ✓
+- **der Puffertag** — Nomen; Pl.: die Puffertage `[AS]` → **buffer day; spare day (in a schedule)** ✓
+- **der Puls** — Nomen; Pl.: die Pulse `[AS]` → **pulse** ✓
+- **das Pulsieren** — Nomen; nur Singular `[V1]` → **pulsation; throbbing; pulsing** ✓
+- **der Pulsschlag** — Nomen; Pl.: die Pulsschläge `[AS]` → **heartbeat; pulse beat** ✓
+- **die Pumpe** — Nomen; Pl.: die Pumpen `[AS]` → **pump** ✓
+- **die Putzgewohnheit** — Nomen; Pl.: die Putzgewohnheiten `[AS]` → **cleaning habit** ·
+
+## Q
+
+- **quadratisch** `[V1]` → **square** ✓
+- **die Qual** — Nomen; Pl.: die Qualen `[AD]` → **torment; agony; pain** ✓
+  - Er litt unter starken Qualen, weil die Schmerzen so groß waren. `[AD]`
+- **die Qualifikation** — Nomen; Pl.: die Qualifikationen `[SI]` → **qualification** ✓
+- **qualifizieren** — Verb `[AD, AS]` → **to qualify; (sich) to qualify (for); to acquire further qualifications** ✓
+  - Sie qualifizierte sich für die Olympischen Spiele. `[AD]`
+  - Ich möchte mich weiterqualifizieren, weshalb ich mich für eine Fortbildung angemeldet habe. `[AD]`
+- **qualitativ** `[AS]` → **qualitative** ✓
+- **die Qualle** — Nomen; Pl.: die Quallen `[AS]` → **jellyfish** ✓
+- **qualvoll** `[AD]` → **agonizing; excruciating** ✓
+  - Seine Schmerzen waren qualvoll und unerträglich. `[AD]`
+- **quatschen** `[SI]` → **to chat; to babble; to talk nonsense (colloquial)** ✓
+- **die Quelle** — Nomen; Pl.: die Quellen `[AD, SI]` → **source; spring (of water)** ✓
+  - Informationsquellen im Internet sollte man genau prüfen. `[AD]`
+  - Die Quelle seiner Freude ist seine Frau, weil sie ihn so glücklich macht. `[AD]`
+- **der Quereinsteiger** — Nomen; Pl.: die Quereinsteiger; weibl. Form: die Quereinsteigerin, -nen `[V2]` → **career changer (someone entering a field without the usual training)** ✓
+- **der Quereinstieg** — Nomen; Pl.: die Quereinstiege `[V2]` → **lateral entry; career change into a field without the usual training** ✓
+  - Check: Reviewed (changed): Shortened/clarified.
+- **die Querschnittslähmung** — Nomen; Pl.: die Querschnittslähmungen `[AS]` → **paraplegia; spinal cord paralysis** ✓
+- **quietschen** `[V2, AS]` → **to squeak; to squeal; to screech** ✓
+- **das Quiz** — Nomen; Pl.: die Quiz `[AS]` → **quiz** ✓
+
+## R
+
+- **der Rabatt** — Nomen; Pl.: die Rabatte `[SI]` → **discount** ✓
+- **der/das Radar** — Nomen `[AD]` → **radar** ✓
+  - Man sah viele Flugzeuge auf dem Radar. `[AD]`
+- **radikal** `[V1, SI]` → **radical** ✓
+- **radioaktiv** `[AS]` → **radioactive** ✓
+- **das Radiofeature** — Nomen; Pl.: die Radiofeatures `[AS]` → **radio feature (documentary-style programme)** ·
+- **der Radschnellweg** — Nomen; Pl.: die Radschnellwege `[V2]` → **cycle superhighway; fast cycle route** ·
+- **der Radweg** — Nomen; Pl.: die Radwege `[V2]` → **bike path; cycle lane** ✓
+- **der Rahmen** — Nomen; Pl.: die Rahmen `[V2, AS]` → **frame; framework; scope (im Rahmen = within the scope of)** ✓
+  - Im Rahmen einer Untersuchung wurden viele Vermutungen bestätigt. `[AS]`
+- **der Rand** — Nomen; Pl.: die Ränder `[AS]` → **edge; rim; margin; outskirts** ✓
+- **randalieren** — Verb `[AS]` → **to riot; to rampage; to run amok** ✓
+- **rasant** `[AD, V2, AS]` → **rapid; fast; breathtaking** ✓
+  - Die Veränderungen geschahen so rasant, dass man ihnen kaum folgen konnte. `[AD]`
+- **rasend** `[V1]` → **raging; furious; frantic; terrific** ✓
+- **der Rassismus** — Nomen; nur Singular `[V2]` → **racism** ✓
+- **rastlos** `[AS]` → **restless; tireless; incessant** ✓
+- **der Rat** — Nomen; nur Singular `[AS]` → **advice; council (sich Rat holen bei = to seek advice from)** ✓
+  - sich Rat holen bei `[AS]`
+- **der Ratgeber** — Nomen; Pl.: die Ratgeber `[SI]` → **advice book; guide; adviser** ✓
+- **die Ratgebersendung** — Nomen; Pl.: die Ratgebersendungen `[AS]` → **advice programme (TV/radio)** ·
+- **rätoromanisch** `[SI]` → **Romansh; Rhaeto-Romance** ✓
+- **ratsam** `[AD, AS]` → **advisable** ✓
+  - Es ist ratsam, sich gut zu informieren, bevor man Geld investiert. `[AD]`
+- **das Rätsel** — Nomen; Pl.: die Rätsel `[AS]` → **riddle; puzzle; mystery** ✓
+- **die Ratte** — Nomen; Pl.: die Ratten `[AS]` → **rat** ✓
+- **rau** `[V2]` → **rough; coarse; harsh; hoarse** ✓
+- **das Rauchen** — Nomen; nur Singular `[AS]` → **smoking** ✓
+- **der Rauchmelder** — Nomen; Pl.: die Rauchmelder `[V2]` → **smoke detector** ✓
+- **die Raumtemperatur** — Nomen; Pl.: die Raumtemperaturen `[AS]` → **room temperature** ✓
+- **das Rauschen** — Nomen; nur Singular `[AS]` → **rushing sound; rustling; noise (of water, wind)** ✓
+  - Ich höre das Rauschen von Wasser. `[AS]`
+- **rauschen** `[V2]` → **to rush; to rustle; to roar (water, wind)** ✓
+- **die Raute** — Nomen; Pl.: die Rauten `[SI]` → **diamond shape; rhombus; hash symbol (#)** ✓
+- **reagieren auf + Akk.** `[V1]` → **to react to** ✓
+- **die Reaktion** — Nomen; Pl.: die Reaktionen `[SI]` → **reaction; response** ✓
+- **die Reaktionszeit** — Nomen; Pl.: die Reaktionszeiten `[AS]` → **reaction time** ✓
+- **reaktivieren** — Verb `[AS]` → **to reactivate; to restart** ✓
+- **realisierbar** `[V1]` → **feasible; realizable** ✓
+- **realisieren** — Verb `[AD, AS]` → **to realize; to achieve; to make come true; to grasp (understand)** ✓
+  - Er wollte dem Alltag entfliehen und seine Urlaubsträume realisieren. `[AD]`
+  - Er hat noch nicht realisiert, was passiert ist. `[AD]`
+- **die Rechenschaft** — Nomen; nur Singular `[AS]` → **account; accountability (Rechenschaft ablegen = to account for oneself)** ✓
+  - jmd. Rechenschaft ablegen `[AS]`
+- **die Recherche** — Nomen; Pl.: die Recherchen `[SI, AS]` → **research; investigation** ✓
+- **recherchieren** — Verb `[V2]` → **to research; to investigate** ✓
+- **rechnen mit + Dat.** `[AS]` → **to expect; to reckon with (damit gerechnet = expected it)** ✓
+  - Damit hatte ich nicht im Traum gerechnet. `[AS]`
+- **rechnerisch** `[AD]` → **arithmetical; mathematical; on paper; purely in numbers** ✓
+  - Rein rechnerisch gibt es genug für alle zu essen, aber die Verteilung stimmt nicht. `[AD]`
+- **der Rechnungsbetrag** — Nomen; Pl.: die Rechnungsbeträge `[AS]` → **invoice amount; total due** ✓
+- **recht** `[AS]` → **right; proper; quite; rather (colloquial)** ✓
+  - Ein Lob zur rechten Zeit kann Wunder wirken. `[AS]`
+- **die Rechtfertigung** — Nomen; Pl.: die Rechtfertigungen `[SI]` → **justification** ✓
+- **rechtlich** `[AD]` → **legal; judicial** ✓
+  - Bei einem Start-up muss man sich nicht nur um das Produkt, sondern auch um rechtliche Fragen kümmern. `[AD]`
+- **der Rechtschreibfehler** — Nomen; Pl.: die Rechtschreibfehler `[AS]` → **spelling mistake** ✓
+- **die Rechtswissenschaft** — Nomen; Pl.: die Rechtswissenschaften `[AS]` → **law (as a field of study); jurisprudence** ✓
+- **rechtzeitig** `[AS]` → **in time; punctual; on time** ✓
+- **recyceln** `[AD]` → **to recycle** ✓
+  - Man kann auch Toilettenpapier aus recyceltem Papier kaufen. `[AD]`
+- **der Redakteur** — Nomen; Pl.: die Redakteure `[SI]` → **editor** ✓
+- **reden über + Akk.** `[AS]` → **to talk about** ✓
+  - schlecht über jmd. reden `[AS]`
+- **reden mit + Dat.** `[V2]` → **to talk to; to speak with** ✓
+- **die Redensart** — Nomen; Pl.: die Redensarten `[SI]` → **saying; expression; idiom** ✓
+- **das Referat** — Nomen; Pl.: die Referate `[V1]` → **presentation; report (in school/university); department (in an authority)** ✓
+- **reflektieren** — Verb `[AD]` → **to reflect on; to reflect (light); to think about** ✓
+  - Sie reflektierte ihr Verhalten und veränderte ihre Maßnahmen. `[AD]`
+  - Der Diamant reflektierte das Licht in alle Richtungen. `[AD]`
+- **reformieren** — Verb `[AS]` → **to reform** ✓
+- **der Refrain** — Nomen; Pl.: die Refrains `[AS]` → **refrain; chorus** ✓
+- **regelmäßig** `[AS]` → **regular; regularly** ✓
+- **die Regelung** — Nomen; Pl.: die Regelungen `[AD, AS]` → **regulation; rule; arrangement** ✓
+  - In Deutschland gibt es strenge Regelungen zur Arbeitszeit. `[AD]`
+- **regierend** `[V2]` → **ruling; governing; in power** ✓
+- **der/die Regierungssprecher/in** — Nomen; Pl.: -/-nen `[AS]` → **government spokesperson** ✓
+- **die Regierungszeit** — Nomen; Pl.: die Regierungszeiten `[AS]` → **reign; term of office** ✓
+- **das Regime** — Nomen; Pl.: die Regime `[V2]` → **regime** ✓
+- **der/der/die Regisseur** — Nomen; Pl.: die Regisseure / die Regisseure/nen; weibl. Form: die Regisseurin, -nen `[V2, SI, AS]` → **director (film, theatre)** ✓
+- **regulär ↔ irregulär** `[AD]` → **regular; normal; proper ↔ irregular** ✓
+  - Aufgrund seines Fehlverhaltens wurde er regulär gekündigt. `[AD]`
+- **regulieren** — Verb `[AD, SI, AS]` → **to regulate; to control** ✓
+  - Klimaanlagen regulieren die Temperatur im Raum. `[AD]`
+- **reichen** `[AS]` → **to be enough; to suffice; to reach; to hand, pass** ✓
+  - Check: Reviewed (changed): Added common transitive sense "hand/pass" (DWDS first sense).
+  - Ich habe eingesehen, dass mein Talent nicht reicht. `[AS]`
+- **die Reichweite** — Nomen; Pl.: die Reichweiten `[AD]` → **range; reach; coverage** ✓
+  - Der Router hat nur eine begrenzte Reichweite, sodass es nur in der Wohnung Internet gibt. `[AD]`
+- **reif ↔ unreif** `[AD]` → **ripe; mature ↔ unripe; immature** ✓
+  - Reife Früchte sind süßer als unreife. `[AD]`
+- **reifen** `[AS]` → **to ripen; to mature** ✓
+- **reihum** `[SI]` → **in turn; round (all of them); in rotation** ✓
+- **rein** `[AS]` → **pure; clean; sheer; just (eine reine Last sein = to be nothing but a burden)** ✓
+  - eine reine Last sein `[AS]`
+- **die Reinheit** — Nomen; nur Singular `[AS]` → **purity** ✓
+- **rein|hören** — Verb; trennbar `[V1]` → **to listen in; to sample (music, a radio programme); to have a listen** ✓
+- **reißerisch** `[SI]` → **sensationalist; lurid** ✓
+- **der Reiz** — Nomen; Pl.: die Reize `[AD, AS]` → **stimulus; charm; appeal; attraction (den Reiz ausmachen = to be the appeal of it)** ✓
+  - Ein Reiz stimuliert und provoziert eine Reaktion. `[AD]`
+  - den Reiz ausmachen `[AS]`
+- **reizen** `[V1, SI]` → **to irritate; to provoke; to tempt; to appeal to; to bid (cards)** ✓
+- **die Reklamation** — Nomen; Pl.: die Reklamationen `[AS]` → **complaint (about goods or service); claim** ✓
+- **relativ** `[SI]` → **relative; relatively** ✓
+- **relevant** `[SI, AS]` → **relevant** ✓
+- **religiös** `[V2]` → **religious** ✓
+- **das Rennen** — Nomen; Pl.: die Rennen `[AS]` → **race** ✓
+- **das Rennpferd** — Nomen; Pl.: die Rennpferde `[AS]` → **racehorse** ✓
+- **das Rennrad** — Nomen; Pl.: die Rennräder `[V2]` → **racing bike; road bike** ✓
+- **renommiert** `[AD, SI]` → **renowned; reputable** ✓
+  - Er war Serviceleiter in einem renommierten und sehr bekannten Hotel. `[AD]`
+- **die Reportage** — Nomen; Pl.: die Reportagen `[SI]` → **report; reportage (media)** ✓
+- **der/die Reporter/in** — Nomen; Pl.: -/-nen `[AS]` → **reporter** ✓
+- **reproduzieren** — Verb `[AS]` → **to reproduce; to copy** ✓
+- **die Republik** — Nomen; Pl.: die Republiken `[V2, AS]` → **republic** ✓
+- **die Resignation** — Nomen; nur Singular `[AS]` → **resignation (feeling of giving up); resignedness** ✓
+- **der Respekt** — Nomen; nur Singular `[V1, SI, AS]` → **respect** ✓
+- **respektieren** — Verb `[AS]` → **to respect** ✓
+- **respektvoll** `[AS]` → **respectful** ✓
+- **die Ressource** — Nomen; Pl.: die Ressourcen `[AD, V1, SI]` → **resource** ✓
+  - Die Verschwendung von Ressourcen ist eines der größten Umweltprobleme. `[AD]`
+  - Die finanziellen Mittel sind begrenzte Ressourcen, die sorgfältig verwaltet werden müssen. `[AD]`
+- **restaurieren** — Verb `[AS]` → **to restore; to renovate** ✓
+- **restlich** `[AS]` → **remaining; rest of** ✓
+- **das Resultat** — Nomen; Pl.: die Resultate `[AS]` → **result** ✓
+- **das Resümee** — Nomen; Pl.: die Resümees `[AS]` → **summary; conclusion (ein Resümee ziehen = to sum up; to draw conclusions)** ✓
+  - ein Resümee ziehen `[AS]`
+- **der Retter** — Nomen; Pl.: die Retter; weibl. Form: die Retterin –nen `[V2]` → **rescuer; saviour** ✓
+- **rettungslos** `[AS]` → **hopelessly; irretrievably** ·
+- **die Reue** — Nomen; nur Singular `[AS]` → **remorse; regret; repentance** ✓
+- **die Revolution** — Nomen; Pl.: die Revolutionen `[AD, AS]` → **revolution** ✓
+  - Eine Revolution ist eine radikale Veränderung. `[AD]`
+- **revolutionär** `[AD, V2]` → **revolutionary** ✓
+  - Der 3-D-Druck ist revolutionär und im Gegensatz zu traditionellen Methoden nachhaltig. `[AD]`
+- **revolutionieren** — Verb `[V2, AS]` → **to revolutionize** ✓
+- **das Revuetheater** — Nomen; Pl.: die Revuetheater `[V2]` → **revue theatre; variety theatre** ·
+- **die Rezeptur** — Nomen; Pl.: die Rezepturen `[AS]` → **formula; recipe; prescription (pharmacy)** ✓
+- **der Rhythmus** — Nomen; Pl.: die Rhythmen `[V1]` → **rhythm** ✓
+- **sich richten nach + Dat.** — Verb; reflexiv `[AS]` → **to follow; to be guided by; to depend on; to adapt to** ✓
+  - Ich richte mich ganz nach den Wünschen meiner Kunden. `[AS]`
+- **richten an + Akk.** `[AS]` → **to address to; to direct to** ✓
+  - Richten Sie Ihre Bestellung bitte an die folgende Adresse: … `[AS]`
+- **die Richtigkeit** — Nomen; nur Singular `[AS]` → **correctness; accuracy** ✓
+- **das Rind** — Nomen; Pl.: die Rinder `[AD]` → **cattle; bovine; beef (animal)** ✓
+  - Familie Rind besteht aus Mutter Kuh, Vater Stier und Kind Kalb. `[AD]`
+- **rinnen** — Verb; Präteritum: rann; Perfekt: ist geronnen `[AS]` → **to run; to flow; to trickle** ✓
+  - Das Wasser rinnt die Straße hinunter. `[AS]`
+- **das Risiko** — Nomen; Pl.: die Risiken `[V1]` → **risk** ✓
+- **risikofreudig** `[SI]` → **willing to take risks; risk-taking** ✓
+- **riskant** `[V1]` → **risky** ✓
+- **riskant sein** `[SI]` → **to be risky** ✓
+- **riskieren** — Verb `[AD, V1, AS]` → **to risk; to venture** ✓
+  - Durch sein Investment riskierte er viel Geld. `[AD]`
+- **der Ritter** — Nomen; Pl.: die Ritter `[AS]` → **knight** ✓
+- **der Road Movie** — Nomen; Pl.: -s `[AS]` → **road movie** ·
+- **der Roboter** — Nomen; Pl.: die Roboter `[AD, AS]` → **robot** ✓
+  - Roboter sollen in der Zukunft auch im Pflegebereich eingesetzt werden, um die Menschen zu entlasten. `[AD]`
+- **der Robotertyp** — Nomen; Pl.: die Robotertypen `[AS]` → **robot type** ·
+- **roh** `[SI]` → **raw; crude; brutal** ✓
+- **der Rohstoff** — Nomen; Pl.: die Rohstoffe `[AD]` → **raw material** ✓
+  - Um Möbel herzustellen, braucht man den Rohstoff Holz. `[AD]`
+- **das Rohwarenlager** — Nomen; Pl.: die Rohwarenlager `[AS]` → **raw materials warehouse** ·
+- **die Rolle** — Nomen; Pl.: die Rollen `[AS]` → **role; roll; pulley; caster (eine Rolle spielen = to play a part; to matter)** ✓
+  - eine Rolle spielen `[AS]`
+- **der Rollentausch** — Nomen; Pl.: die Rollentausche `[AS]` → **role reversal** ·
+- **der Rollstuhl** — Nomen; Pl.: die Rollstühle `[AS]` → **wheelchair** ✓
+- **die Rolltreppe** — Nomen; Pl.: die Rolltreppen `[V1]` → **escalator** ✓
+- **die Romantik** — Nomen; nur Singular `[AS]` → **romance; romanticism (the movement)** ✓
+- **der/die Romantiker/in** — Nomen; Pl.: -/-nen `[AS]` → **romantic (person); Romantic (artist of the movement)** ✓
+- **romantisch** `[AS]` → **romantic** ✓
+- **röntgen** `[AD]` → **to X-ray** ✓
+  - Der Arzt musste sein Bein röntgen, um zu sehen, ob es gebrochen war. `[AD]`
+- **rosig** `[AS]` → **rosy; promising** ✓
+- **der Rost** — Nomen; nur Singular `[V2]` → **rust; grate; grill** ✓
+- **rösten** `[AD]` → **to roast; to toast** ✓
+  - Die Kakaobohnen werden geröstet, bevor sie zu Schokolade verarbeitet werden. `[AD]`
+- **rötlich** `[V1]` → **reddish** ✓
+- **sich rotschämen für + Akk.** — Verb; reflexiv `[AS]` → **to blush with shame about; to be deeply ashamed of** ·
+- **rot|sehen** — Verb; trennbar `[V2]` → **to see red; to lose one's temper (colloquial)** ✓
+- **der Router** — Nomen; Pl.: die Router `[AD]` → **router** ✓
+  - Über einen Router kann man sich ins Internet einwählen. `[AD]`
+- **die Routine** — Nomen; Pl.: die Routinen `[AS]` → **routine** ✓
+- **rüber|kommen** — Verb; trennbar; Präsens: kommt rüber; Präteritum: kam rüber; Perfekt: ist rübergekommen; umgangssprachlich `[V1]` → **to come across (make an impression); to come over; to come through (colloquial)** ✓
+- **die Rubrik** — Nomen; Pl.: die Rubriken `[AS]` → **section; category; heading** ✓
+- **rückgängig** `[AD]` → **undone; reversed (rückgängig machen = to undo; to cancel)** ✓
+  - Mach keine Fehler mit der Datenbank, denn man kann sie nicht mehr rückgängig machen. `[AD]`
+- **die Rückmeldung** — Nomen; Pl.: die Rückmeldungen `[AD]` → **feedback; response; reply** ✓
+  - Seitdem es E-Mails gibt, bekommt man deutlich schneller Rückmeldungen auf seine Anliegen. `[AD]`
+- **die Rückseite** — Nomen; Pl.: die Rückseiten `[SI]` → **back; reverse side; rear** ✓
+- **die Rücksicht** — Nomen; nur Singular `[AS]` → **consideration (Rücksicht nehmen auf = to show consideration for)** ✓
+  - auf etw./jmd. Rücksicht nehmen `[AS]`
+- **rücksichtslos** `[AS]` → **inconsiderate; ruthless** ✓
+- **rücksichtslos/-voll** `[SI]` → **inconsiderate/considerate (rücksichtslos or rücksichtsvoll)** ·
+- **rücksichtsvoll** `[AS]` → **considerate; thoughtful** ✓
+- **die Rückversicherung** — Nomen; Pl.: die Rückversicherungen `[AS]` → **reinsurance; safeguard; double-checking (colloquial)** ·
+- **der Rückzug** — Nomen; nur Singular `[AS]` → **retreat; withdrawal** ✓
+- **rudern** `[AS]` → **to row; to paddle** ✓
+- **der Ruf** — Nomen; Pl.: die Rufe `[V2, AS]` → **call; reputation; offer of a professorship (einen Ruf an eine Universität erhalten)** ✓
+  - einen Ruf an eine Universität erhalten `[AS]`
+- **rufen** — Verb; Präteritum: rief; Perfekt: hat gerufen `[AS]` → **to call; to shout; to summon (ins Leben rufen = to found; to set up)** ✓
+  - etw. ins Leben rufen `[AS]`
+- **ruhen** `[AS]` → **to rest; to lie; to be suspended** ✓
+- **der Ruheraum** — Nomen; Pl.: die Ruheräume `[AS]` → **rest room; quiet room** ✓
+- **die Ruhezeit** — Nomen; Pl.: die Ruhezeiten `[AD, AS]` → **rest period** ·
+  - Es gibt gesetzlich vorgeschriebene Pausen- und Ruhezeiten. `[AD]`
+- **ruhig** `[AS]` → **calm; quiet; (colloquial) feel free to; go ahead** ✓
+  - Bleiben Sie ruhig und regen Sie sich nicht auf. `[AS]`
+- **rund** `[SI]` → **round; circular; approximately; about** ✓
+- **rund um + Akk.** `[V2]` → **around; all around; round (e.g. 'rund um die Uhr' = around the clock)** ✓
+- **der Rundfunk** — Nomen; nur Singular `[V2]` → **broadcasting; radio (and TV) broadcasting** ✓
+- **die Rundfunkanstalt** — Nomen; Pl.: die Rundfunkanstalten `[AS]` → **broadcasting corporation; public broadcaster** ✓
+- **der Rundfunksender** — Nomen; Pl.: die Rundfunksender `[V2]` → **broadcasting station; radio/TV transmitter** ✓
+- **runter|fallen** — Verb; trennbar; Präteritum: fiel runter; Perfekt: ist runtergefallen `[AS]` → **to fall down; to drop (colloquial)** ✓
+- **rustikal** `[AS]` → **rustic** ✓
+- **die Rüstung** — Nomen; Pl.: die Rüstungen `[AS]` → **armour; armaments industry (arms production)** ✓
+- **rutschen** `[SI]` → **to slide; to slip; to skid** ✓
+
+## S
+
+- **die S-Bahn-Linie** — Nomen; Pl.: die S-Bahn-Linien `[AS]` → **suburban railway line; S-Bahn line** ·
+- **das S-Bahn-Netz** — Nomen; Pl.: die S-Bahn-Netze `[AS]` → **suburban railway network; S-Bahn network** ✓
+- **die Sachbeschädigung** — Nomen; Pl.: die Sachbeschädigungen `[AS]` → **damage to property; criminal damage** ✓
+- **das Sachbuch** — Nomen; Pl.: die Sachbücher `[V1, SI]` → **non-fiction book** ✓
+- **die Sache** — Nomen; Pl.: die Sachen `[AS]` → **thing; matter; affair; (bei der Sache bleiben/sein) to stay on topic; to concentrate on the matter** ✓
+  - bei der Sache bleiben `[AS]`
+  - bei der Sache sein `[AS]`
+- **sachgemäß** `[AD]` → **proper; appropriate; correct** ✓
+- **sachlich** `[V1]` → **objective; factual; matter-of-fact** ✓
+- **der Sachverhalt** — Nomen; Pl.: die Sachverhalte `[AS]` → **facts of the case; state of affairs** ✓
+- **die Säge** — Nomen; Pl.: die Sägen `[AS]` → **saw** ✓
+- **sagenhaft** `[AS]` → **fabulous; incredible (colloquial)** ✓
+- **der Salat** — Nomen; Pl.: die Salate `[AS]` → **salad; (colloquial) mess ('jetzt hast du den Salat' = now you're in a mess)** ✓
+  - Du hast dich nicht bemüht und jetzt hast du den Salat! `[AS]`
+- **samt** `[AS]` → **together with; complete with** ✓
+- **samt / + G + Dat.** `[AD]` → **together with; complete with (+ dative)** ✓
+  - Er aß den ganzen Apfel samt den Kernen und dem Stiel. `[AD]`
+- **sämtlich** `[AS]` → **all; all of the; entire (formal)** ✓
+- **sanft** `[SI, AS]` → **gentle; soft; mild** ✓
+- **sanieren** — Verb `[SI]` → **to renovate; to redevelop; to restructure (finances, a company)** ✓
+- **der/die Satiriker/in** — Nomen; Pl.: -/-nen `[AS]` → **satirist** ✓
+- **satirisch** `[AS]` → **satirical** ✓
+- **der Sauerstoff** — Nomen; nur Singular `[AD, V2, AS]` → **oxygen** ✓
+  - Wird die Atmung schneller, kommt mehr Sauerstoff ins Blut. `[AD]`
+- **der Sauerstoffanteil** — Nomen; Pl.: die Sauerstoffanteile `[AS]` → **oxygen content; proportion of oxygen** ✓
+- **der Sauerstoffverbrauch** — Nomen; nur Singular `[AS]` → **oxygen consumption** ·
+- **der Säugling** — Nomen; Pl.: die Säuglinge `[AD]` → **infant; baby** ✓
+  - Säuglinge sind Babys, die sich ausschließlich von Milch ernähren. `[AD]`
+- **die Säuglingssterblichkeit** — Nomen; nur Singular `[AS]` → **infant mortality** ✓
+- **die Säule** — Nomen; Pl.: die Säulen `[V1]` → **column; pillar** ✓
+- **die Sauna** — Nomen; Pl.: die Saunas; weibl. Form: die Saunen `[V1]` → **sauna** ✓
+- **der Schaden** — Nomen; Pl.: die Schäden `[AD]` → **damage; harm; injury** ✓
+  - Nach dem Unfall war der Schaden an dem Auto nicht so groß wie erwartet. `[AD]`
+- **schadhaft** `[SI]` → **defective; damaged; dilapidated** ✓
+- **schädigen** `[AD]` → **to damage; to harm** ✓
+  - Stress kann die psychische und physische Gesundheit schädigen. `[AD]`
+- **schädlich** `[AD]` → **harmful; damaging** ✓
+  - Der zunehmende Autoverkehr wurde immer schädlicher für die Umwelt. `[AD]`
+- **schaffen** `[AS]` → **to manage; to succeed in; to pass (an exam); to create; to make** ✓
+  - Peer hat gestern die Führerscheinprüfung geschafft. `[AS]`
+  - Arbeitgeber sollten den Angestellten ein angenehmes Arbeitsumfeld schaffen. `[AS]`
+- **die Schaffensperiode** — Nomen; Pl.: die Schaffensperioden `[AS]` → **creative period** ✓
+- **die Schale** — Nomen; Pl.: die Schalen `[AS]` → **shell; peel; skin; bowl; (sich in Schale schmeißen) to dress up** ✓
+  - sich in Schale schmeißen `[AS]`
+- **schälen** `[SI]` → **to peel; to shell** ✓
+- **die Scham** — Nomen; kein Plural `[AD]` → **shame** ✓
+  - Scham empfindet man, wenn man etwas Peinliches oder Unangenehmes erlebt hat. `[AD]`
+- **sich schämen für + Akk.** — Verb; reflexiv `[V2]` → **to be ashamed of** ✓
+- **scharf** `[V2]` → **sharp; spicy, hot (food); keen** ✓
+- **schätzen** `[AS]` → **to value; to appreciate; to estimate; to reckon** ✓
+  - Herr Moser schätzt gebildete Leute sehr. `[AS]`
+- **die Schätzung** — Nomen; Pl.: die Schätzungen `[V2, AS]` → **estimate; estimation** ✓
+- **das Schaubild** — Nomen; Pl.: die Schaubilder `[SI]` → **diagram; chart; graph** ✓
+- **der Schauplatz** — Nomen; Pl.: die Schauplätze `[AS]` → **scene; setting (of events); venue** ✓
+- **die Schauspielschule** — Nomen; Pl.: die Schauspielschulen `[AS]` → **drama school; acting school** ✓
+- **die Scheidungsrate** — Nomen; Pl.: die Scheidungsraten `[SI]` → **divorce rate** ·
+- **scheinbar** `[V2]` → **apparent; seeming; supposedly** ✓
+- **die Scheinehe** — Nomen; Pl.: die Scheinehen `[AS]` → **sham marriage; marriage of convenience** ✓
+- **das Scheitern** — Nomen; nur Singular `[V1]` → **failure** ✓
+- **scheitern** `[SI, AS]` → **to fail; to founder** ✓
+- **scheitern an + Dat.** `[AD, V1]` → **to fail because of; to founder on** ✓
+  - Das Projekt scheiterte an den hohen Kosten. `[AD]`
+- **schenken** `[AD]` → **to give (attention); to give as a gift** ✓
+  - Erst jetzt wird der Elektromobilität wieder größere Aufmerksamkeit geschenkt. `[AD]`
+- **scheren** `[AS]` → **to shear; to shave; (alles über einen Kamm scheren) to lump everything together** ✓
+  - alles über einen Kamm scheren `[AS]`
+- **scherzhaft** `[AD]` → **jokingly; facetious; humorous** ✓
+  - Scherzhafte Kommentare sollen lustig sein, können aber auch verletzen. `[AD]`
+- **die Scheu** — Nomen; nur Singular `[AS]` → **shyness; fear; reluctance** ✓
+- **scheuen** `[V1]` → **to shy away from; to avoid; to spare (no effort/cost)** ✓
+- **die Schicht** — Nomen; Pl.: die Schichten `[SI]` → **layer; shift (work); social class** ✓
+- **die Schichtarbeit** — Nomen; Pl.: die Schichtarbeiten `[V1]` → **shift work** ✓
+- **der Schichtdienst** — Nomen; Pl.: die Schichtdienste `[SI]` → **shift work; shift (a work shift)** ✓
+  - Check: Reviewed (changed): DWDS: work in alternating shifts, or the single shift.
+- **das Schicksal** — Nomen; Pl.: die Schicksale `[AS]` → **fate; destiny** ✓
+- **der Schicksalsschlag** — Nomen; Pl.: die Schicksalsschläge `[AS]` → **stroke of fate; blow; setback** ✓
+- **der Schiedsrichter** — Nomen; Pl.: die Schiedsrichter; weibl. Form: die Schiedsrichterin, -nen `[V2]` → **referee; umpire** ✓
+- **schief|laufen** — Verb; trennbar; Präteritum: lief schief; Perfekt: ist schiefgelaufen `[SI]` → **to go wrong; to fail** ✓
+- **schildern** `[AS]` → **to describe; to portray** ✓
+- **schimmelig** `[AD]` → **mouldy** ✓
+  - Die vergessenen Lebensmittel im Kühlschrank waren bereits schimmelig. `[AD]`
+- **schlachten** `[AD]` → **to slaughter; to butcher** ✓
+  - Tiere werden geschlachtet, damit wir sie essen können. `[AD]`
+- **das Schläfchen** — Nomen; Pl.: die Schläfchen `[AS]` → **nap; short sleep** ✓
+- **der/die Schlafexperte/Schlafexpertin** — Nomen; Pl.: die Schlafexperten/nen `[AS]` → **sleep expert** ·
+- **das Schlaflabor** — Nomen; Pl.: die Schlaflabore `[AS]` → **sleep laboratory; sleep lab** ✓
+- **schlaflos** `[AS]` → **sleepless** ✓
+- **der Schlafmangel** — Nomen; nur Singular `[AS]` → **lack of sleep; sleep deprivation** ✓
+- **das Schlafmittel** — Nomen; Pl.: die Schlafmittel `[V1]` → **sleeping aid; sleeping pill** ✓
+- **der Schlafraum** — Nomen; Pl.: die Schlafräume `[AS]` → **bedroom; dormitory; sleeping quarters** ✓
+- **die Schlafstörung** — Nomen; Pl.: die Schlafstörungen `[V1, AS]` → **sleep disorder** ✓
+- **der Schlag** — Nomen; Pl.: die Schläge `[AS]` → **blow; hit; stroke; beat; (auf einen Schlag) all at once; suddenly** ✓
+  - auf einen Schlag `[AS]`
+- **der Schlaganfall** — Nomen; Pl.: die Schlaganfälle `[AS]` → **stroke (medical)** ✓
+- **schlagartig** `[AS]` → **suddenly; abruptly** ✓
+- **schlagen** — Verb; Präteritum: schlug; Perfekt: hat geschlagen `[AS]` → **to hit; to beat; to flap; to beat (heart); to defeat** ✓
+  - Die Fliege schlägt mit ihren Flügeln. `[AS]`
+  - Mein Herz schlägt ganz schnell `[AS]`
+- **die Schlagzeile** — Nomen; Pl.: die Schlagzeilen `[AD, V2]` → **headline** ✓
+  - Die Schlagzeilen der Tageszeitungen beschäftigen sich mit dem Skandal. `[AD]`
+- **schleichen** — Verb; Präteritum: schlich; Perfekt: ist geschlichen `[AS]` → **to creep; to sneak; to prowl** ✓
+- **schlemmen** `[SI]` → **to feast; to indulge in good food** ✓
+- **schlendern** `[V1]` → **to stroll; to saunter** ✓
+- **schlicht und einfach** `[V1]` → **plain and simple; pure and simple** ✓
+- **schließen auf + Akk.** `[AS]` → **to conclude from; to infer** ✓
+- **schließen** — Verb; Präteritum: schloss; Perfekt: hat geschlossen `[AS]` → **to close; to shut; to conclude; (ins Herz schließen) to take to one's heart; to grow fond of** ✓
+  - etw./jmd. ins Herz schließen `[AS]`
+- **die Schließung** — Nomen; Pl.: die Schließungen `[AS]` → **closure; closing; shutdown** ✓
+- **der Schließzylinder** — Nomen; Pl.: die Schließzylinder `[AS]` → **lock cylinder** ✓
+- **schlimmstenfalls** `[AS]` → **at worst; if the worst comes to the worst** ✓
+- **die Schlossanlage** — Nomen; Pl.: die Schlossanlagen `[AS]` → **castle complex; palace grounds** ·
+- **die Schlossbesichtigung** — Nomen; Pl.: die Schlossbesichtigungen `[AS]` → **castle/palace tour; visit to a castle** ·
+- **der/die Schlossbesucher/in** — Nomen; Pl.: -/-nen `[AS]` → **castle/palace visitor** ·
+- **der Schlossgarten** — Nomen; Pl.: die Schlossgärten `[AS]` → **castle garden; palace garden** ✓
+- **schlummerlos** `[AS]` → **sleepless (without slumber) [?]** ⚠
+  - Check: Reviewed (unsure): Rare/odd word; DWDS glosses it as sleepless, no examples to confirm.
+  - Check: DWDS: ohne Schlaf, schlaflos
+- **schlüpfen in + Akk.** `[AS]` → **to slip into; to slide into (a role)** ✓
+  - in eine Rolle schlüpfen `[AS]`
+- **der Schluss** — Nomen; Pl.: die Schlüsse `[V1]` → **end; conclusion; close; (logical) conclusion** ✓
+- **das Schlüsselerlebnis** — Nomen; Pl.: die Schlüsselerlebnisse `[V2]` → **key experience; formative experience** ✓
+- **das Schlüsselwort** — Nomen; Pl.: die Schlüsselwörter `[AD, AS]` → **keyword; key word** ✓
+  - Achten Sie beim Lesen von Texten auf die Schlüsselwörter. `[AD]`
+- **die Schlussformel** — Nomen; Pl.: die Schlussformeln `[AS]` → **closing formula; complimentary close (of a letter)** ✓
+- **schlüssig** `[SI]` → **conclusive; coherent; logical** ✓
+- **sich schmeißen** — Verb; reflexiv; Präteritum: schmiss; Perfekt: hat geschmissen `[AS]` → **to throw oneself; (sich in Schale schmeißen) to dress up smartly (colloquial)** ✓
+  - sich in Schale schmeißen `[AS]`
+- **schmelzen** — Verb; Vokalwechsel e→i `[AD]` → **to melt; to thaw (transitive: to melt something)** ✓
+  - Die Sonne schmolz das Eis in seiner Hand. `[AD]`
+  - Das Eis in seiner Hand schmolz in der Sonne. `[AD]`
+- **das Schmerzempfinden** — Nomen; nur Singular `[AS]` → **sensation of pain; pain perception** ✓
+- **schmerzlindernd** `[AS]` → **pain-relieving; analgesic** ✓
+- **schmerzlos** `[AS]` → **painless** ✓
+- **der Schmetterling** — Nomen; Pl.: die Schmetterlinge `[AS]` → **butterfly; (Schmetterlinge im Bauch haben) to have butterflies in one's stomach** ✓
+  - Schmetterlinge im Bauch haben `[AS]`
+- **der/die Schmied/in** — Nomen; Pl.: die Schmiede/nen `[AS]` → **blacksmith; smith** ✓
+- **das Schnäppchen** — Nomen; Pl.: die Schnäppchen `[SI, AS]` → **bargain; good buy** ✓
+- **schnappen** `[AS]` → **to snatch; to grab; to catch (colloquial)** ✓
+- **sich schnäuzen** — Verb; reflexiv `[AD]` → **to blow one's nose** ✓
+  - Sich die Nase zu schnäuzen, ist in Südkorea ein großes Tabu. `[AD]`
+- **der Schneeball** — Nomen; Pl.: die Schneebälle `[AS]` → **snowball** ✓
+- **der/die Schneider/in** — Nomen; Pl.: -/-nen `[AS]` → **tailor; dressmaker** ✓
+- **die Schnelligkeit** — Nomen; nur Singular `[AS]` → **speed; quickness** ✓
+- **der Schnitt** — Nomen; Pl.: die Schnitte `[AS]` → **cut; average; slice; (im Schnitt) on average** ✓
+  - Im Schnitt schlafen die Menschen sieben Stunden pro Nacht. `[AS]`
+- **die Schnittstelle** — Nomen; Pl.: die Schnittstellen `[AD, V2]` → **interface; intersection point** ✓
+  - Eine Schnittstelle verbindet zwei verschiedene Teile. `[AD]`
+- **schnitzen** `[AS]` → **to carve (wood)** ✓
+- **der Schock** — Nomen; nur Singular `[AD, V1]` → **shock** ✓
+  - Der Schock nach dem Autounfall war sehr groß. `[AD]`
+- **schockieren** — Verb `[V2]` → **to shock; to scandalize** ✓
+- **schockiert** `[AD]` → **shocked** ✓
+  - Sie sah schockiert, wie der Mann auf dem Eis ausrutschte. `[AD]`
+- **das Schönheitsideal** — Nomen; Pl.: die Schönheitsideale `[SI]` → **ideal of beauty; beauty standard** ✓
+- **die Schranke** — Nomen; Pl.: die Schranken `[AS]` → **barrier; level-crossing gate; (jmd. in die Schranken weisen) to put someone in their place** ✓
+  - jmd. in die Schranken weisen `[AS]`
+- **der Schrebergarten** — Nomen; weibl. Form: die Schrebergärten `[V2]` → **allotment garden; community garden plot** ✓
+- **schrecklich** `[AS]` → **terrible; awful; (colloquial intensifier) terribly; extremely** ✓
+  - sich schrecklich um etw. bemühen `[AS]`
+- **die Schreibtischplatte** — Nomen; Pl.: die Schreibtischplatten `[AS]` → **desktop; desk top; work surface of a desk** ✓
+- **die Schriftart** — Nomen; Pl.: die Schriftarten `[V1]` → **font; typeface** ✓
+- **der/die Schriftsteller/in** — Nomen; Pl.: -/-nen `[AS]` → **writer; author** ✓
+- **das Schriftzeichen** — Nomen; Pl.: die Schriftzeichen `[AS]` → **written character; symbol** ✓
+- **schrill** `[V2]` → **shrill; piercing; garish** ✓
+- **der Schritt zu + Dat.** — Nomen; Pl.: die Schritte `[V1]` → **step towards; move towards** ✓
+- **schrumpfen** `[AS]` → **to shrink; to dwindle** ✓
+- **die Schublade** — Nomen; Pl.: die Schubladen `[V1]` → **drawer** ✓
+- **der Schuhabdruck** — Nomen; Pl.: die Schuhabdrücke `[AS]` → **shoe print; footprint** ·
+- **der Schulabgänger** — Nomen; Pl.: die Schulabgänger `[SI]` → **school leaver; school graduate** ✓
+- **der Schulabschluss** — Nomen; Pl.: die Schulabschlüsse `[AS]` → **school-leaving qualification; school diploma** ✓
+- **die Schulbildung** — Nomen; Pl.: die Schulbildungen `[V2]` → **schooling; school education** ✓
+- **die Schuld** — Nomen; nur Singular `[SI]` → **guilt; blame; fault; (die Schuld an etw.) responsibility for** ✓
+  - die Schuld an (+ Dat.) `[SI]`
+- **die Schulden** — Nomen; nur Plural `[AS]` → **debts** ✓
+- **schulden** `[V1]` → **to owe** ✓
+- **die Schulmedizin** — Nomen; nur Singular `[SI]` → **conventional medicine; orthodox medicine** ✓
+- **die Schulpflicht** — Nomen; nur Singular `[AS]` → **compulsory school attendance** ✓
+- **die Schulung** — Nomen; Pl.: die Schulungen `[V2]` → **training session; course; instruction** ✓
+- **die Schuluniform** — Nomen; Pl.: die Schuluniformen `[AS]` → **school uniform** ✓
+- **die Schulzeit** — Nomen; nur Singular `[AS]` → **school days; time at school** ✓
+- **der Schuss** — Nomen; Pl.: die Schüsse `[V1]` → **shot; gunshot; dash (small amount of liquid)** ✓
+- **schütteln** `[SI]` → **to shake** ✓
+- **der Schutz** — Nomen; nur Singular `[V1]` → **protection; shelter** ✓
+- **schützenswert** `[AS]` → **worth protecting; deserving protection** ✓
+- **schutzlos** `[AS]` → **defenceless; unprotected** ✓
+- **die Schutzmaßnahme** — Nomen; Pl.: die Schutzmaßnahmen `[AS]` → **protective measure; precaution** ✓
+- **schwach** `[AS]` → **weak; feeble; (sozial schwach) socially disadvantaged, low-income** ✓
+  - ein sozial schwacher Stadtteil `[AS]`
+- **die Schwäche** — Nomen; Pl.: die Schwächen `[AD, V1, SI, AS]` → **weakness; weak point; (Schwäche für) soft spot for** ✓
+  - Die Krankheit führte zu Husten, Schnupfen und allgemeiner körperlicher Schwäche. `[AD]`
+- **der/die Schwager/Schwägerin** — Nomen; Pl.: die Schwäger/nen `[AS]` → **brother-in-law/sister-in-law** ✓
+- **schwanken** `[AD]` → **to sway; to stagger; to fluctuate; to vary** ✓
+  - Der Mann schwankte nach dem letzten Bier deutlich. `[AD]`
+  - Die Temperaturen schwankten zwischen 10 und 15 Grad Celsius. `[AD]`
+- **schwänzen** `[AD]` → **to skip (school, class); to play truant** ✓
+  - Er schwänzte die Schule zu oft, sodass er Probleme bekam. `[AD]`
+- **der Schwarm** — Nomen; Pl.: die Schwärme `[AS]` → **swarm; flock; (colloquial) crush, heartthrob** ✓
+- **schwarz** `[AS]` → **black; (sich schwarz ärgern) to be furious; (schwarz arbeiten) illegal, undeclared** ✓
+  - sich schwarz ärgern `[AS]`
+- **schwarz|sehen** — Verb; trennbar `[V2]` → **to be pessimistic; to see no hope; to expect the worst** ✓
+- **der Schweinehund** — Nomen; Pl.: die Schweinehunde `[V1]` → **(colloquial) lazy dog; inner couch potato (weak will, 'inner demon')** ✓
+- **der Schweiß** — Nomen; kein Plural `[AD]` → **sweat; perspiration** ✓
+  - Schweiß dient dazu, den Körper abzukühlen. `[AD]`
+- **schwerelos** `[AS]` → **weightless** ✓
+- **schwer|fallen** — Verb; trennbar; Präsens: fällt schwer; Präteritum: fiel schwer; Perfekt: ist schwergefallen `[V1, AS]` → **to be difficult (for someone); to find hard** ✓
+- **der Schwerpunkt** — Nomen; Pl.: die Schwerpunkte `[V2, SI]` → **focus; main emphasis; centre of gravity** ✓
+- **schwerwiegend** `[AD]` → **serious; grave; far-reaching** ✓
+  - Die Folgen der Krise waren schwerwiegend, sodass die Leute sehr litten. `[AD]`
+- **das Schwesterherz** — Nomen; Pl.: die Schwesterherzen `[V1]` → **dear sister; sis (affectionate)** ✓
+- **die Schwiegermutter** — Nomen; Pl.: die Schwiegermütter `[AS]` → **mother-in-law** ✓
+- **die Schwierigkeit** — Nomen; Pl.: die Schwierigkeiten `[V1]` → **difficulty; trouble** ✓
+- **der/die Schwimmer/in** — Nomen; Pl.: -/-nen `[AS]` → **swimmer** ✓
+- **schwindeln** `[AS]` → **to tell a fib; to fib; to feel dizzy (as in 'mir schwindelt')** ✓
+- **schwitzen** `[AD, AS]` → **to sweat; to perspire** ✓
+  - Er schwitzte sehr, weil er sich zu warm angezogen hatte. `[AD]`
+- **schwören** — Verb; Präteritum: schwor; Perfekt: hat geschworen `[AS]` → **to swear; to vow; (schwören auf) to swear by** ✓
+- **schwungvoll** `[SI]` → **lively; vigorous; spirited** ✓
+- **die Seele** — Nomen; Pl.: die Seelen `[AD, V2, SI, AS]` → **soul; psyche** ✓
+  - Liebeskummer tut der Seele und dem Körper weh. `[AD]`
+- **seelisch** `[AD]` → **mental; emotional; psychological** ✓
+  - Seelische Folge von chronischem Stress ist oft innere Unruhe. `[AD]`
+- **sich sehnen nach + Dat.** — Verb; reflexiv `[V1, AS]` → **to long for; to yearn for** ✓
+- **die Sehnsucht** — Nomen; Pl.: die Sehnsüchte `[SI]` → **longing; yearning** ✓
+- **sehnsüchtig nach + Dat.** `[AS]` → **longing for; yearning for; wistful** ✓
+- **die Seide** — Nomen; Pl.: die Seiden `[V2]` → **silk** ✓
+- **sein lassen** — Verb; Präteritum: ließ sein; Perfekt: hat sein gelassen `[SI]` → **to leave alone; to stop doing; to let be** ✓
+- **die Seite** — Nomen; Pl.: die Seiten `[AS]` → **side; page; aspect; (jmd. zur Seite stehen) to support someone** ✓
+  - Auf der einen Seite …, auf der anderen Seite … `[AS]`
+  - jmd. zur Seite stehen `[AS]`
+- **sekundär** `[AD]` → **secondary; of minor importance** ✓
+  - Wenn etwas sekundär ist, dann ist es nur von zweitrangiger Bedeutung und etwas anderes ist wichtiger. `[AD]`
+- **selbst bei + Dat.** — Ausdruck mit Präposition, konzessiv `[V2]` → **even with; even in the case of** ✓
+- **selbst verfasst** `[SI]` → **self-written; written by oneself** ✓
+- **selbst wenn** — Nebensatz- Konnektor, konzessiv `[V2]` → **even if** ✓
+- **die Selbstbedienung** — Nomen; nur Singular `[SI]` → **self-service** ✓
+- **die Selbstbeherrschung** — Nomen; Pl.: die Selbstbeherrschungen `[AS]` → **self-control; self-restraint** ✓
+- **selbstbewusst** `[V2, SI, AS]` → **self-confident; assertive** ✓
+- **das Selbstbewusstsein** — Nomen; nur Singular `[AS]` → **self-confidence; self-awareness** ✓
+- **die Selbstdarstellung** — Nomen; Pl.: die Selbstdarstellungen `[AS]` → **self-presentation; self-promotion** ✓
+- **die Selbsthilfegruppe** — Nomen; Pl.: die Selbsthilfegruppen `[AD]` → **self-help group; support group** ·
+  - Kranke Menschen schließen sich oft in Selbsthilfegruppen zusammen, um über ihre Probleme zu reden. `[AD]`
+- **die Selbstinszenierung** — Nomen; Pl.: die Selbstinszenierungen `[V1]` → **self-staging; self-presentation (to create an image)** ✓
+- **die Selbstoptimierung** — Nomen; Pl.: die Selbstoptimierungen `[V1]` → **self-optimization; self-improvement** ✓
+- **selbstsicher** `[AS]` → **self-assured; confident** ✓
+- **sich selbstständig machen als + Akk.** — Verb; reflexiv `[V1]` → **to become self-employed as; to set up one's own business as** ✓
+- **die Selbstverwirklichung** — Nomen; Pl.: die Selbstverwirklichungen `[V1]` → **self-fulfilment; self-realization** ✓
+- **das Selfie** — Nomen; Pl.: die Selfies `[AD]` → **selfie** ✓
+  - Man sollte kein Selfie als Bewerbungsfoto verwenden. `[AD]`
+- **seltsam** `[AS]` → **strange; odd; peculiar** ✓
+- **das Seminar** — Nomen; Pl.: die Seminare `[SI, AS]` → **seminar; university course** ✓
+- **die Seminararbeit** — Nomen; Pl.: die Seminararbeiten `[SI]` → **term paper; seminar paper** ✓
+- **der/die Senior/in** — Nomen; Pl.: die Senioren/nen `[AS]` → **senior (citizen); elderly person** ✓
+- **senken** `[AD, V1, AS]` → **to lower; to reduce; to cut** ✓
+  - Sie versuchen den Stromverbrauch zu senken, um Geld zu sparen. `[AD]`
+- **die Sensation** — Nomen; Pl.: die Sensationen `[AD, V2, AS]` → **sensation; something sensational** ✓
+  - Die neue Operationsmethode war eine Sensation in der Medizin. `[AD]`
+- **sensationell** `[V2]` → **sensational; spectacular** ✓
+- **sensibel** `[AD]` → **sensitive; delicate (of data)** ✓
+  - Er ist sehr sensibel und wurde traurig über die Kritik. `[AD]`
+  - Sensible Daten wie Sozialversicherungsnummern oder Passwörter sollten nicht öffentlich weitergegeben werden. `[AD]`
+- **der Sensor** — Nomen; Pl.: die Sensoren `[V1]` → **sensor** ✓
+- **seriös** `[V1, AS]` → **respectable; reputable; serious; trustworthy** ✓
+- **seriös ↔ unseriös** `[AD]` → **respectable ↔ disreputable; dubious** ✓
+  - Flipflops wirken bei einem Bewerbungsgespräch nicht seriös. `[AD]`
+- **das Service-Unternehmen** — Nomen; Pl.: die Service-Unternehmen `[AS]` → **service company** ·
+- **der Sessellift** — Nomen; Pl.: die Sessellifte `[V2]` → **chairlift** ✓
+- **sesshaft** `[AD]` → **settled; sedentary** ✓
+  - Als die Menschen sesshaft wurden, bauten sie sich Häuser aus Stein. `[AD]`
+- **setzen** `[AS]` → **to put; to place; to set; to put on a list; to set limits for someone** ✓
+  - auf eine Liste setzen `[AS]`
+  - jmd. Grenzen setzen `[AS]`
+- **seufzen** `[AD]` → **to sigh** ✓
+  - Er seufzte, als er an die viele Arbeit dachte, die ihn im Büro erwartete. `[AD]`
+- **das Shampoo** — Nomen; Pl.: die Shampoos `[AS]` → **shampoo** ✓
+- **shoppen** `[AS]` → **to shop; to go shopping** ✓
+- **das Shopping** — Nomen; nur Singular `[AS]` → **shopping** ✓
+- **der/die Sicherheitsleiter/in** — Nomen; Pl.: -/-nen `[AS]` → **head of security; security manager** ·
+- **sicherlich** `[AD, V2, AS]` → **surely; certainly; probably** ✓
+  - Du hast das Gewitter gestern Nacht sicherlich auch gehört, oder? `[AD]`
+- **sicherstellen** `[AS]` → **to ensure; to secure; to make sure; to seize (evidence)** ✓
+- **die Sicht** — Nomen; nur Singular `[AD, V1, SI, AS]` → **visibility; view; point of view; from my/your point of view** ✓
+  - Die Sicht war durch den Nebel eingeschränkt. `[AD]`
+  - Aus meiner Sicht war die Operation ein Fehler. `[AD]`
+  - aus meiner / Ihrer Sicht `[SI]`
+  - Aus meiner Sicht … `[AS]`
+- **die Sicht auf + Akk.** — Nomen; in dieser Bedeutung nur Sg. `[V1]` → **view of; view onto** ✓
+- **sichtbar für + Akk.** `[AS]` → **visible to** ✓
+- **die Siedlung** — Nomen; Pl.: die Siedlungen `[V2]` → **settlement; housing estate** ✓
+- **siegessicher** `[AS]` → **confident of victory; sure of winning** ✓
+- **das Signal** — Nomen; Pl.: die Signale `[V2, AS]` → **signal** ✓
+- **signalisieren** — Verb `[V1]` → **to signal; to indicate; to convey** ✓
+- **signifikant** `[SI]` → **significant** ✓
+- **das Silber** — Nomen; Pl.: die Silber `[AS]` → **silver** ✓
+- **das Silvester** — Nomen; Pl.: die Silvester `[AS]` → **New Year's Eve** ✓
+- **simpel** `[AD, AS]` → **simple; plain; simplistic** ✓
+  - Der Test ist relativ simpel, den schaffst du bestimmt. `[AD]`
+- **der Single** — Nomen; Pl.: die Singles `[SI]` → **single (person); single (music release)** ✓
+- **sinken** — Verb; Präteritum: sank; Perfekt: ist gesunken `[SI]` → **to sink; to fall; to drop; to decline** ✓
+- **der Sinn** — Nomen; Pl.: die Sinne `[AS]` → **sense; meaning; point; to give something meaning** ✓
+  - etw. einen Sinn verleihen `[AS]`
+- **sinnvoll** `[AS]` → **sensible; meaningful; useful** ✓
+- **sinnvollerweise** `[SI]` → **sensibly; wisely (as is sensible)** ✓
+- **die Sitte** — Nomen; Pl.: die Sitten `[SI]` → **custom; tradition; (pl.) manners** ✓
+- **die Sitzung** — Nomen; Pl.: die Sitzungen `[AS]` → **meeting; session; sitting** ✓
+- **der Skandal** — Nomen; Pl.: die Skandale `[AD]` → **scandal** ✓
+  - Die Veröffentlichung so vieler privater Daten war ein großer Skandal. `[AD]`
+- **skandalös** `[AD]` → **scandalous; shocking** ✓
+  - Die ersten Bikinis fanden die meisten Leute skandalös. `[AD]`
+- **die Skepsis** — Nomen; nur Singular `[AS]` → **scepticism; doubt** ✓
+- **skeptisch** `[AD, V2]` → **sceptical; doubtful** ✓
+  - Als sie ihr Start-up gründete, waren viele Leute skeptisch und glaubten nicht an einen Erfolg. `[AD]`
+- **skeptisch gegenüber + Dat.** `[AS]` → **sceptical of; sceptical towards** ✓
+- **das Skript** — Nomen; Pl.: die Skripts/e `[SI]` → **script; lecture notes; (course) handout** ✓
+- **smart** `[AS]` → **smart; clever; stylish (colloquial); connected (tech)** ✓
+- **smarte Technologie** `[AD]` → **smart technology** ✓
+  - Smarte Technologie kann man über das Internet ansteuern und programmieren. `[AD]`
+- **der Snack** — Nomen; Pl.: die Snacks `[AS]` → **snack** ✓
+- **das Snowboard** — Nomen; Pl.: die Snowboards `[AS]` → **snowboard** ✓
+- **sobald** `[SI]` → **as soon as** ✓
+- **sofern** — Nebensatz- Konnektor, konditional `[V1]` → **provided that; if; insofar as** ✓
+- **die Soft Skills** — Nomen; nur Plural `[AD]` → **soft skills** ✓
+  - Soft Skills sind zum Beispiel Teamfähigkeit, Stressresistenz und Disziplin. `[AD]`
+- **sogenannt** `[AS]` → **so-called** ✓
+- **solange** `[SI]` → **as long as; while** ✓
+- **der Soldat** — Nomen; Pl.: die Soldaten; weibl. Form: die Soldatin, -nen `[V2]` → **soldier** ✓
+- **solide** `[AD, AS]` → **solid; sturdy; sound; reliable** ✓
+  - Das Dach ist solide gebaut und wird nicht schnell kaputt gehen. `[AD]`
+  - Wir benötigen eine solide Statistik ohne Fehler. `[AD]`
+- **der Sonnenbrand** — Nomen; Pl.: die Sonnenbrände `[SI]` → **sunburn** ✓
+- **die Sonnencreme** — Nomen; Pl.: die Sonnencremes `[AS]` → **sunscreen; sun cream** ✓
+- **die Sonnenfinsternis** — Nomen; nur Singular `[AS]` → **solar eclipse** ✓
+- **das Sonnenlicht** — Nomen; Pl.: die Sonnenlichter `[AS]` → **sunlight** ✓
+- **das Sonnensystem** — Nomen; Pl.: die Sonnensysteme `[V2]` → **solar system** ✓
+- **sorgen für** `[SI]` → **to take care of; to provide for; to ensure; to cause** ✓
+- **sorgenfrei** `[V1]` → **carefree; worry-free** ✓
+- **sortieren** — Verb `[V1]` → **to sort; to arrange** ✓
+- **das Sortiment** — Nomen; Pl.: die Sortimente `[SI]` → **range of goods; product range; assortment** ✓
+- **souverän** `[SI]` → **confident; self-assured; superior; sovereign** ✓
+- **soweit** `[V2]` → **as far as; insofar as** ✓
+- **sowieso** `[AS]` → **anyway; in any case; anyhow** ✓
+- **sowohl – als auch** `[SI]` → **both ... and; as well as** ✓
+- **sozial** `[AS]` → **social; (also) sociable** ✓
+- **die Soziale Arbeit** — Nomen `[V2]` → **social work** ✓
+- **die soziale Marktwirtschaft** — Nomen; kein Plural `[AD]` → **social market economy** ✓
+  - Deutschlands Wirtschaft ist eine soziale Marktwirtschaft. `[AD]`
+- **soziales Engagement** `[AD]` → **social commitment; community involvement** ✓
+  - Durch ihr soziales Engagement setzt sie sich aktiv für die Rechte von benachteiligten Gruppen ein. `[AD]`
+- **die Sozialforschung** — Nomen; Pl.: die Sozialforschungen `[AS]` → **social research** ✓
+- **der/die Sozialhilfeempfänger/in** — Nomen; Pl.: -/-nen `[AS]` → **welfare recipient; person receiving social assistance** ✓
+- **sozialistisch** `[AS]` → **socialist** ✓
+- **die Sozialwissenschaft** — Nomen; Pl.: die Sozialwissenschaften `[AS]` → **social science** ✓
+- **die Sozialwohnung** — Nomen; Pl.: die Sozialwohnungen `[AD]` → **social housing flat; council flat** ✓
+  - Sozialwohnungen werden von der Stadt angeboten und sind billiger als normale Wohnungen. `[AD]`
+- **der Soziologe** — Nomen; Pl.: die Soziologen; weibl. Form: die Soziologin, -nen `[V2]` → **sociologist** ✓
+- **sozusagen** `[V2, AS]` → **so to speak; as it were; in a way** ✓
+- **die Spalte** — Nomen; Pl.: die Spalten `[SI, AS]` → **column** ✓
+  - Setzen Sie die Überschrift in die zweite Spalte der Tabelle. `[AS]`
+- **spärlich** `[V1]` → **sparse; scanty; meagre** ✓
+- **der Spaß an + Dat.** — Nomen `[V2]` → **enjoyment of; fun in** ✓
+- **der Spätaussiedler** — Nomen; Pl.: die Spätaussiedler; weibl. Form: die Spätaussiedlerin, -nen `[V1]` → **late repatriate (ethnic German resettler from Eastern Europe)** ✓
+- **der Speck** — Nomen; nur Singular `[AS]` → **bacon; fat (on the body, colloquial)** ✓
+- **das Spektakel** — Nomen; Pl.: die Spektakel `[SI]` → **spectacle; show; commotion** ✓
+- **spektakulär** `[SI]` → **spectacular** ✓
+- **die Spende** — Nomen; Pl.: die Spenden `[AS]` → **donation** ✓
+- **spenden** `[V1, AS]` → **to donate; to give** ✓
+- **die Spendenbereitschaft** — Nomen; nur Singular `[AS]` → **willingness to donate** ·
+- **sperren** `[AD, AS]` → **to close off; to block; to lock; to freeze (an account)** ✓
+  - Sie sperrten nach dem Unfall die Straße. `[AD]`
+  - Das System ist nach dem Hackerangriff gesperrt. `[AD]`
+  - das Konto sperren `[AS]`
+  - Die gesamte Innenstadt wurde für Autos gesperrt. `[AS]`
+- **sich spezialisieren auf + Akk.** — Verb; reflexiv `[AD, SI]` → **to specialise in** ✓
+  - Ihr Start-up spezialisierte sich auf IT-Produkte. `[AD]`
+- **die Spezies** — Nomen; Pl.: die Spezien `[AS]` → **species** ✓
+- **spezifisch** `[V2]` → **specific; characteristic** ✓
+- **der Spieleabend** — Nomen; Pl.: die Spieleabende `[V1]` → **games night** ·
+- **das Spielfeld** — Nomen; Pl.: die Spielfelder `[V2]` → **playing field; pitch** ✓
+- **der Spielfilm** — Nomen; Pl.: die Spielfilme `[AS]` → **feature film** ✓
+- **der Spielplan** — Nomen; Pl.: die Spielpläne `[SI]` → **schedule; fixture list; programme (theatre)** ✓
+- **der Spielraum** — Nomen; Pl.: die Spielräume `[AS]` → **room to manoeuvre; leeway; scope** ✓
+- **die Spielregel** — Nomen; Pl.: die Spielregeln `[AS]` → **rule of the game; rules (of a game)** ✓
+- **der (Spitzen)Forscher** — Nomen; Pl.: - `[SI]` → **(top) researcher; leading scientist** ✓
+- **der/die Sponsor/in** — Nomen; Pl.: die Sponsoren/nen `[AS]` → **sponsor** ✓
+- **spontan** `[AS]` → **spontaneous; on the spur of the moment** ✓
+- **die Spontaneität** — Nomen; Pl.: die Spontaneitäten `[SI]` → **spontaneity** ✓
+- **das Sportereignis** — Nomen; Pl.: die Sportereignisse `[AS]` → **sporting event** ·
+- **das Sportpensum** — Nomen; Pl.: die Sportpensumpensen `[AS]` → **sports workload; amount of exercise** ·
+- **die Sportveranstaltung** — Nomen; Pl.: die Sportveranstaltungen `[AS]` → **sports event** ✓
+- **der Spott** — Nomen; nur Singular `[AS]` → **mockery; ridicule** ✓
+- **die Sprachenpolitik** — Nomen; nur Singular `[AS]` → **language policy** ✓
+- **das Sprachensterben** — Nomen; nur Singular `[AS]` → **language death; extinction of languages** ·
+- **die Sprachentwicklung** — Nomen; Pl.: die Sprachentwicklungen `[AS]` → **language development** ✓
+- **die Sprachenvielfalt** — Nomen; nur Singular `[AS]` → **linguistic diversity** ·
+- **der/die Sprachforscher/in** — Nomen; Pl.: -/-nen `[AS]` → **linguist; language researcher** ✓
+- **das Sprachgebiet** — Nomen; Pl.: die Sprachgebiete `[AS]` → **language area; linguistic region** ✓
+- **die Sprachkenntnisse** — Nomen; nur Plural `[AS]` → **language skills; knowledge of languages** ✓
+- **die Sprachregion** — Nomen; Pl.: die Sprachregionen `[AS]` → **language region** ·
+- **der Sprachschatz** — Nomen; nur Singular `[AS]` → **vocabulary; stock of words** ✓
+- **die Sprachstörung** — Nomen; Pl.: die Sprachstörungen `[AS]` → **speech disorder** ✓
+- **der/die Sprachwissenschaftler/in** — Nomen; Pl.: -/-nen `[AS]` → **linguist** ✓
+- **sprechen für / gegen etwas + Akk.** — Verb; Präteritum: sprach; Perfekt: hat gesprochen `[SI]` → **to speak for / against something; to argue in favour of / against** ✓
+- **das Sprichwort** — Nomen; Pl.: die Sprichwörter `[AD, V1, AS]` → **proverb** ✓
+  - „Arbeit ist das halbe Leben“ ist ein bekanntes Sprichwort. `[AD]`
+- **die Spritze** — Nomen; Pl.: die Spritzen `[SI]` → **injection; syringe; shot** ✓
+- **spritzen** `[AS]` → **to spray; to squirt; to inject; to splash** ✓
+- **der Spruch** — Nomen; Pl.: die Sprüche `[AS]` → **saying; slogan; (cheap) remark** ✓
+- **sprudeln** `[AD]` → **to bubble; to gush; to fizz** ✓
+  - Das Wasser sprudelte aus der Quelle. `[AD]`
+- **sprühen** `[AS]` → **to spray; to spray paint; to sprinkle** ✓
+  - Graffiti sprühen `[AS]`
+- **das Sprungbrett** — Nomen; Pl.: die Sprungbretter `[V1]` → **springboard; stepping stone** ✓
+- **spüren** `[SI, AS]` → **to feel; to sense; to notice** ✓
+- **der Staatsbesuch** — Nomen; Pl.: die Staatsbesuche `[AS]` → **state visit** ✓
+- **der Staatsbürger** — Nomen; Pl.: die Staatsbürger; weibl. Form: die Staatsbürgerin, -nen `[V1]` → **citizen; national** ✓
+- **die Staatsbürgerschaft** — Nomen; Pl.: die Staatsbürgerschaften `[V1]` → **citizenship; nationality** ✓
+- **der/die Staatschef/in** — Nomen; Pl.: die Staatschefs/nen `[AS]` → **head of state** ✓
+- **der Staatsfeiertag** — Nomen; Pl.: die Staatsfeiertage `[AS]` → **national holiday (Austrian)** ✓
+- **der/die Staatsführer/in** — Nomen; Pl.: -/-nen `[AS]` → **state leader; head of state** ·
+- **die Staatsgeschäfte** — Nomen; nur Plural `[AS]` → **affairs of state; to run the affairs of state** ✓
+  - die Staatsgeschäfte führen `[AS]`
+- **stabil** `[AD, V2]` → **stable; sturdy; robust; steady** ✓
+  - Der Stuhl muss so stabil sein, dass er auch schwere Personen aushält. `[AD]`
+  - Für den Online-Unterricht brauchen Sie eine stabile Internet verbindung. `[AD]`
+- **die Stadtbibliothek** — Nomen; Pl.: die Stadtbibliotheken `[AS]` → **city library; public library** ✓
+- **der Stadtführer** — Nomen; Pl.: die Stadtführer; weibl. Form: die Stadtführerin, -nen `[V1]` → **city guide; tour guide** ✓
+- **die Stadtführung** — Nomen; Pl.: die Stadtführungen `[V1]` → **guided city tour** ✓
+- **die Stadtplanung** — Nomen; Pl.: die Stadtplanungen `[V2]` → **urban planning; town planning** ✓
+- **der Stadtrand** — Nomen; Pl.: die Stadtränder `[SI]` → **outskirts of a town; city edge** ✓
+- **der Stadtrat** — Nomen; Pl.: die Stadträte `[V2]` → **city council; city councillor** ✓
+- **das Stadttor** — Nomen; Pl.: die Stadttore `[SI]` → **city gate** ✓
+- **stagnieren** — Verb `[SI]` → **to stagnate** ✓
+- **der Stamm** — Nomen; Pl.: die Stämme `[AS]` → **trunk (of a tree); tribe; stem (grammar); core group** ✓
+- **stammen aus** `[SI]` → **to come from; to originate from (place or material)** ✓
+- **stammen von** `[SI]` → **to date from; to be written by; to originate from (a person)** ✓
+- **der Stammkunde** — Nomen; Pl.: die Stammkunden `[SI]` → **regular customer** ✓
+- **das Stammlokal** — Nomen; Pl.: die Stammlokale `[V1]` → **regular pub; favourite haunt; local** ✓
+- **der Stand** — Nomen; Pl.: die Stände; hier nur Sg. `[V1, AS]` → **status; social standing; level; (also: stand, stall)** ✓
+  - Der soziale Status hängt oft mit dem Stand der Familie zusammen. `[AS]`
+- **der Standard** — Nomen; Pl.: die Standards `[SI]` → **standard** ✓
+- **ständig** `[SI, AS]` → **constant; continual; permanent** ✓
+- **der Standort** — Nomen; Pl.: die Standorte `[AD]` → **location; site; base (of a company)** ✓
+  - Die Firma hat einen neuen Standort in Peking eröffnet. `[AD]`
+- **der Standpunkt** — Nomen; Pl.: die Standpunkte `[AD, AS]` → **point of view; position; stance; to hold a view** ✓
+  - Er vertrat den Standpunkt, dass die Stadt zu wenig im Bereich Naturschutz unternahm. `[AD]`
+  - einen Standpunkt vertreten `[AS]`
+- **der Stapel** — Nomen; Pl.: die Stapel `[SI]` → **pile; stack** ✓
+- **stapfen** `[AS]` → **to trudge; to tramp** ✓
+- **die Stärke** — Nomen; Pl.: die Stärken `[V1]` → **strength; strong point; starch** ✓
+- **stärken** `[V1, AS]` → **to strengthen; to boost** ✓
+- **die Stärkung** — Nomen; Pl.: die Stärkungen `[AD]` → **strengthening; refreshment; snack** ✓
+  - Sie brauchten eine Stärkung und gingen erst einmal zum Mittagessen ins Restaurant. `[AD]`
+  - Die Stärkung der Arbeitnehmerrechte ist eine Aufgabe der Gewerkschaften. `[AD]`
+- **starr** `[AD, V1]` → **rigid; stiff; fixed; inflexible** ✓
+  - Sie stand ganz starr und bewegte sich nicht mehr. `[AD]`
+  - Das System ist zu starr, um wirkliche Innovationen zu ermöglichen. `[AD]`
+- **starren** `[SI]` → **to stare; to be full of (e.g. dirt)** ✓
+- **das Start-up** — Nomen; Pl.: die Start-ups `[AD, V2, AS]` → **start-up (new company)** ✓
+  - Für ein Start-up braucht man eine innovative Idee und viel Kapital. `[AD]`
+- **die Startchance** — Nomen; Pl.: die Startchancen `[AS]` → **starting chances; head start** ·
+- **die Startseite** — Nomen; Pl.: die Startseiten `[AS]` → **home page; start page** ✓
+- **die Statistik** — Nomen; Pl.: die Statistiken `[SI]` → **statistics; statistic** ✓
+- **statistisch** `[AS]` → **statistical** ✓
+- **stattdessen** — Hauptsatz- Konnektor, modal `[V1, AS]` → **instead; in its place** ✓
+- **der Status** — Nomen; Pl.: die Status `[AD]` → **status; standing; state (e.g. social media status)** ✓
+  - Ein niedriger gesellschaftlicher Status kann zu sozialer Ausgrenzung führen. `[AD]`
+  - Sie aktualisierte ihren Status in den Sozialen Medien ständig. `[AD]`
+- **die Staubschicht** — Nomen; Pl.: die Staubschichten `[AS]` → **layer of dust** ✓
+- **staunen über + Akk.** `[SI, AS]` → **to be amazed at; to marvel at** ✓
+- **stechend** `[SI]` → **piercing; stabbing; pungent** ✓
+- **stecken** `[AS]` → **to be stuck; to be in; to be behind something; to put (colloquial)** ✓
+  - hinter etw. stecken `[AS]`
+- **stehen** — Verb; Präteritum: stand; Perfekt: hat gestanden `[AS]` → **to stand; to be (in a situation); to be under pressure; to be financially independent; to be flooded** ✓
+  - unter Druck stehen `[AS]`
+  - finanziell auf eigenen Beinen stehen `[AS]`
+  - unter Wasser stehen `[AS]`
+- **stehen für + Akk.** — Verb; Präsens: steht; Präteritum: stand; Perfekt: habe gestanden `[V2]` → **to stand for; to represent; to mean** ✓
+- **stehen zu + Dat.** `[V2]` → **to stand by; to support; to admit to** ✓
+- **steigen** — Verb; Präteritum: stieg; Perfekt: ist gestiegen `[SI]` → **to climb; to rise; to increase; to get on/in** ✓
+- **steigern** `[AD, AS]` → **to increase; to raise; to boost** ✓
+  - Die Umsatzzahlen steigerte sie durch ein besseres Marketing. `[AD]`
+- **die Steigerung** — Nomen; Pl.: die Steigerungen `[SI]` → **increase; rise; intensification** ✓
+- **der Stein** — Nomen; Pl.: die Steine `[AS]` → **stone; to have a heavy feeling in one's stomach** ✓
+  - einen Stein im Magen haben `[AS]`
+- **stellen** `[AS]` → **to put; to place; to set; to ask (a question); to confront with a choice; to question** ✓
+  - eine Frage stellen `[AS]`
+  - vor die Wahl stellen `[AS]`
+  - etw. in Frage stellen `[AS]`
+  - die Weichen für etw. stellen `[AS]`
+  - zur Verfügung stellen `[AS]`
+- **der Stellenabbau** — Nomen; kein Plural `[AD]` → **job cuts; staff reduction** ✓
+  - Bei einem Stellenabbau werden viele Menschen entlassen und keine neuen eingestellt. `[AD]`
+- **die Stellenanzeige** — Nomen; Pl.: die Stellenanzeigen `[AS]` → **job advertisement; job ad** ✓
+- **die Stellenausschreibung** — Nomen; Pl.: die Stellenausschreibungen `[AS]` → **job advertisement; job posting** ✓
+- **der Stellenwechsel** — Nomen; Pl.: die Stellenwechsel `[AS]` → **change of job** ✓
+- **stellenweise** `[SI]` → **in places; here and there** ✓
+- **die Stellung** — Nomen; Pl.: die Stellungen `[AS]` → **position; stance; posture; to comment on something** ✓
+  - zu etw. Stellung nehmen `[AS]`
+- **Stellung nehmen zu + Akk.** `[V2]` → **to comment on; to take a stand on** ✓
+- **Stellung nehmen zu etwas** — Verb; Präteritum: nahm; Perfekt: hat genommen `[SI]` → **to comment on something; to state one's position on something** ✓
+- **die Stellungnahme** — Nomen; Pl.: die Stellungnahmen `[SI, AS]` → **statement; comment; opinion** ✓
+- **stellvertretend für + Akk.** `[AS]` → **on behalf of; representing; in place of** ✓
+- **der/die Stellvertreter/in** — Nomen; Pl.: -/-nen `[AS]` → **deputy; substitute; representative** ✓
+- **stetig** `[SI, AS]` → **steady; constant; continuous** ✓
+- **stets** `[AS]` → **always; constantly** ✓
+- **der Steuerberater** — Nomen; Pl.: die Steuerberater; weibl. Form: die Steuerberaterin, -nen `[V1]` → **tax advisor; accountant** ✓
+- **steuern** `[AD, AS]` → **to control; to steer; to drive; to operate** ✓
+  - Bei einem Smarthome kann man Haushaltsgeräte mit einer App steuern. `[AD]`
+  - Die Fahrschülerin lernte, wie man ein Auto sicher steuert. `[AD]`
+- **der Stich** — Nomen; Pl.: die Stiche `[SI]` → **sting; bite; stab; engraving; (card game) trick** ✓
+- **das Stichwort** — Nomen; Pl.: die Stichwörter / die Stichworte `[V1, SI]` → **keyword; cue; prompt; headword** ✓
+- **die Stieftochter / der -sohn** — Nomen `[SI]` → **stepdaughter / stepson** ✓
+- **die Stil** — Nomen; Pl.: die Stile `[AD]` → **style; manner; fashion** ✓
+  - Check: Reviewed (changed): GENDER: the list article "die" is wrong; it is der Stil (plural die Stile).
+  - Sein Text war informativ, aber er hat keinen schönen Sprachstil. `[AD]`
+  - Der Stil des Hauses ist sehr traditionell. `[AD]`
+- **die Stille** — Nomen; nur Singular `[V2]` → **silence; quiet; stillness** ✓
+- **stillen** `[AD]` → **to breastfeed; to quench; to satisfy; to stop (bleeding)** ✓
+  - Die Mutter stillte ihr Baby, weil es hungrig war. `[AD]`
+- **stimmen** `[AS]` → **to tune (an instrument); to put someone in a (romantic) mood; to vote (stimmen = be correct)** ✓
+  - ein Instrument stimmen `[AS]`
+  - jmd. romantisch stimmen `[AS]`
+- **die Stimmung** — Nomen; Pl.: die Stimmungen `[AD]` → **mood; atmosphere** ✓
+  - Die Stimmung auf der Party war sehr ausgelassen und fröhlich, es wurde viel gelacht. `[AD]`
+- **der Stipendiengeber** — Nomen; Pl.: die Stipendiengeber `[SI]` → **scholarship provider; grantor of a scholarship** ·
+- **der Stoffwechsel** — Nomen; Pl.: die Stoffwechsel `[AD, AS]` → **metabolism** ✓
+  - Die Vorgänge, die im Körper Energie erzeugen, nennt man Stoffwechsel. `[AD]`
+- **stolz sein auf + Akk.** `[SI]` → **to be proud of** ✓
+- **der Stopp** — Nomen; Pl.: die Stopps `[AS]` → **stop; halt** ✓
+- **stoßen an + Akk.** `[V1]` → **to bump into; to border on; to clink glasses (stoßen an)** ✓
+- **stoßen auf + Akk.** — Verb; Vokalwechsel o→ö `[AD]` → **to come across; to encounter (criticism, resistance)** ✓
+  - Die Demonstranten und Demonstrantinnen stießen auf viel Kritik bei den Politikern und Politikerinnen. `[AD]`
+- **die Straftat** — Nomen; Pl.: die Straftaten `[V2, AS]` → **criminal offence; crime** ✓
+- **die Strahlung** — Nomen; Pl.: die Strahlungen `[AD]` → **radiation** ✓
+  - Strahlung bezeichnet die Ausbreitung von Energie. `[AD]`
+- **der Strandurlaub** — Nomen; Pl.: die Strandurlaube `[AS]` → **beach holiday** ·
+- **die Strategie** — Nomen; Pl.: die Strategien `[AD, V2, AS]` → **strategy** ✓
+  - Sie entwickelten neue Strategien, um den asiatischen Markt zu erobern. `[AD]`
+- **sich sträuben gegen + Akk.** — Verb; reflexiv `[AS]` → **to resist; to balk at** ✓
+- **der Strauch** — Nomen; Pl.: die Sträucher `[V2, SI]` → **shrub; bush** ✓
+- **der Strauß** — Nomen; Pl.: die Sträuße `[AS]` → **bouquet; bunch (of flowers)** ✓
+  - ein Strauß Blumen `[AS]`
+- **streben nach** `[AD]` → **to strive for; to aspire to** ✓
+  - Er strebte nach Zufriedenheit im Job, nicht nach dem maximalen Verdienst. `[AD]`
+- **die Strecke** — Nomen; Pl.: die Strecken `[AS]` → **route; stretch; distance (auf der Strecke bleiben: to fall by the wayside)** ✓
+  - auf der Strecke bleiben `[AS]`
+- **streiken** `[AS]` → **to strike (stop work)** ✓
+- **sich streiten mit + Dat.** — Verb; reflexiv; Präsens: streitet; Präteritum: stritt; Perfekt: hat gestritten `[V1]` → **to argue with; to quarrel with** ✓
+- **stressen** `[V2]` → **to stress; to put under pressure (colloquial); to be stressful** ✓
+- **stressig** `[AD]` → **stressful** ✓
+  - Ihr Tag war sehr stressig, denn sie hatte keine Minute Pause. `[AD]`
+- **strikt** `[AD, AS]` → **strict; strictly** ✓
+  - Man sollte zwischen Arbeit und Freizeit strikt trennen. `[AD]`
+- **die Stromleitung** — Nomen; Pl.: die Stromleitungen `[AS]` → **power line; electricity cable** ✓
+- **der Stromstoß** — Nomen; Pl.: die Stromstöße `[AD]` → **electric shock** ✓
+  - Er bekam einen kleinen Stromstoß, als er die Steckdose überprüfte und erlitt leichte Verletzungen. `[AD]`
+- **die Strömung** — Nomen; Pl.: die Strömungen `[AS]` → **current (water, air); trend; movement (in art, politics)** ✓
+  - Die „Neue Leipziger Schule“ ist eine Strömung der modernen Malerei. `[AS]`
+- **die Struktur** — Nomen; Pl.: die Strukturen `[AS]` → **structure** ✓
+- **strukturieren** — Verb `[AD]` → **to structure; to organize** ✓
+  - Sein Text war nicht gut strukturiert, sondern sehr chaotisch und unlogisch. `[AD]`
+- **strukturiert** `[SI, AS]` → **structured; organized** ✓
+- **die Strukturierung** — Nomen; Pl.: die Strukturierungen `[AS]` → **structuring; organization** ✓
+- **das Studentenwerk** — Nomen; Pl.: die Studentenwerke `[SI]` → **student services organization (runs canteens, dorms)** ✓
+- **das Studentenwohnheim** — Nomen; Pl.: die Studentenwohnheime `[AS]` → **student residence; hall of residence** ✓
+- **die Studie** — Nomen; Pl.: die Studien `[AD, SI]` → **study; (research) survey** ✓
+  - Das Ministerium gab eine große Studie in Auftrag, um die Zufriedenheit der Deutschen zu ermitteln. `[AD]`
+- **der Studienabbrecher** — Nomen; Pl.: die Studienabbrecher; weibl. Form: die Studien abbrecherin, -nen `[V1]` → **student who drops out; university dropout** ✓
+- **der Studienabschluss** — Nomen; Pl.: die Studienabschlüsse `[V1, SI]` → **degree; university qualification** ✓
+- **das Studienfach** — Nomen; Pl.: die Studienfächer `[V1, SI]` → **subject of study; (university) major** ✓
+- **der Studiengang** — Nomen; Pl.: die Studiengänge `[V1, SI]` → **degree programme; course of study** ✓
+- **der Stummfilm** — Nomen; Pl.: die Stummfilme `[V2]` → **silent film** ✓
+- **stundenlang** `[V1]` → **for hours; hour-long** ✓
+- **der/die Stuntman/Stuntfrau** — Nomen; Pl.: die Stuntmanmen/en `[AS]` → **stuntman/stuntwoman; stunt performer** ✓
+- **die Stuntschule** — Nomen; Pl.: die Stuntschulen `[AS]` → **stunt school** ·
+- **stürmen** `[AS]` → **to storm; to rush; to charge (sports: to attack)** ✓
+- **stylen** `[SI]` → **to style; to do someone's hair/outfit** ✓
+- **das Styling** — Nomen; Pl.: die Stylings `[SI]` → **styling; hair and outfit design** ✓
+- **der Stylist** — Nomen; Pl.: die Stylisten `[SI]` → **stylist** ✓
+- **subjektiv** `[V2]` → **subjective** ✓
+- **die Subjektivität** — Nomen; nur Singular `[V2]` → **subjectivity** ✓
+- **die Substanz** — Nomen; Pl.: die Substanzen `[AD]` → **substance; (also) essence, substance of something** ✓
+  - Die Wissenschaftlerin untersuchte die chemische Struktur der unbekannten Substanz im Labor. `[AD]`
+- **die Subvention** — Nomen; Pl.: die Subventionen `[AD]` → **subsidy** ✓
+  - Subventionen sind finanzielle Unterstützungen des Staates für Unternehmen. `[AD]`
+- **die Suche nach + Dat.** — Nomen `[V2]` → **search for; quest for** ✓
+- **suchen nach + Dat.** `[V1]` → **to search for; to look for** ✓
+- **die Suchmaschine** — Nomen; Pl.: die Suchmaschinen `[AD, AS]` → **search engine** ✓
+  - Eine Suchmaschine durchsucht das Internet nach Informationen. `[AD]`
+- **die Sucht** — Nomen; Pl.: die Süchte `[AS]` → **addiction** ✓
+- **die Suchtkrankheit** — Nomen; Pl.: die Suchtkrankheiten `[AS]` → **addiction (illness); substance-abuse disorder** ·
+- **die Summe** — Nomen; Pl.: die Summen `[AD, AS]` → **sum; amount (of money)** ✓
+  - Er investierte eine große Summe in das neue Bauprojekt. `[AD]`
+- **surreal** `[AS]` → **surreal** ✓
+- **symbolisch** `[AS]` → **symbolic** ✓
+- **die Sympathie** — Nomen; Pl.: die Sympathien `[AS]` → **liking; sympathy (not pity); affinity** ✓
+- **das Symptom** — Nomen; Pl.: die Symptome `[SI]` → **symptom** ✓
+- **das Synonym** — Nomen; Pl.: die Synonyme `[AD, AS]` → **synonym** ✓
+  - „Erwerben“ ist ein Synonym für „kaufen“. `[AD]`
+- **systematisch** `[AS]` → **systematic** ✓
+- **das Szenario** — Nomen; Pl.: die Szenarien `[AD]` → **scenario** ✓
+  - Ein Szenario ist eine Geschichte über eine mögliche Zukunft. `[AD]`
+- **die Szene** — Nomen; Pl.: die Szenen `[SI]` → **scene; (also) scene/milieu (e.g. music scene)** ✓
+
+## T
+
+- **das Tabu** — Nomen; Pl.: die Tabus `[AD, V1]` → **taboo** ✓
+  - Es gilt als Tabu, Witze über bestimmte Gruppen oder Minderheiten zu machen. `[AD]`
+- **tabu sein** `[AD, SI]` → **to be taboo** ✓
+  - Es ist in Deutschland tabu, anderen vor ihrem tatsächlichen Geburtstag zu gratulieren. `[AD]`
+- **das Taekwondo** — Nomen; nur Singular `[AS]` → **taekwondo** ✓
+- **das Tagebuch** — Nomen; Pl.: die Tagebücher `[V2, AS]` → **diary; journal** ✓
+- **der Tagesausflug** — Nomen; Pl.: die Tagesausflüge `[AS]` → **day trip** ✓
+- **das Tageslicht** — Nomen; nur Singular `[V1]` → **daylight** ✓
+- **der Tagesrhythmus** — Nomen; Pl.: die Tagesrhythmen `[V1]` → **daily rhythm; daily routine** ·
+- **die Tagesstätte** — Nomen; Pl.: die Tagesstätten `[SI]` → **day care centre; day facility** ✓
+- **tagsüber** `[AS]` → **during the day; in the daytime** ✓
+- **der Takt** — Nomen; Pl.: die Takte `[AS]` → **beat; bar (music); tact** ✓
+- **taktlos ↔ taktvoll** `[AD]` → **tactless (opposite: tactful)** ✓
+  - Jemand, der taktlos ist, respektiert nicht die Gefühle einer anderen Person. `[AD]`
+- **das Talent** — Nomen; Pl.: die Talente `[SI, AS]` → **talent** ✓
+- **talentlos** `[AS]` → **untalented** ✓
+- **talentvoll** `[AS]` → **talented** ✓
+- **tatenlos** `[AS]` → **inactive; idle; without taking action** ✓
+- **tätig** `[AD]` → **working; active; employed** ✓
+  - Er war lange als Journalist tätig, bevor er in die Politik wechselte. `[AD]`
+- **tätig sein** `[V2, SI]` → **to work (as); to be employed; to be active** ✓
+- **die Tatsache** — Nomen; Pl.: die Tatsachen `[AS]` → **fact** ✓
+- **tatsächlich** `[AS]` → **actually; really; in fact** ✓
+- **taub** `[AD]` → **deaf** ✓
+  - Wer taub ist, kann nicht hören. `[AD]`
+- **taufen** `[AS]` → **to baptize; to christen** ✓
+- **die Tauschbörse** — Nomen; Pl.: die Tauschbörsen `[V1]` → **exchange platform; swap meet** ✓
+- **tauschen** `[SI]` → **to swap; to exchange** ✓
+- **täuschen** `[AD]` → **to deceive; to mislead; to cheat (in an exam); to be deceptive** ✓
+  - Er täuschte uns und alle glaubten seine Lügen. `[AD]`
+  - Der Student wurde disqualifiziert, weil er versuchte, in der Prüfung zu täuschen. `[AD]`
+- **der Tauschhandel** — Nomen; kein Plural `[AD]` → **barter (trade)** ✓
+  - Bevor es Geld gab, war der Tauschhandel von Bedeutung, bei dem man z. B. Milch gegen Eier tauschte. `[AD]`
+- **die Täuschung** — Nomen; Pl.: die Täuschungen `[SI, AS]` → **deception; illusion; delusion** ✓
+- **die Teamarbeit** — Nomen; Pl.: die Teamarbeiten `[V1]` → **teamwork** ✓
+- **die Teambesprechung** — Nomen; Pl.: die Teambesprechungen `[AS]` → **team meeting** ·
+- **die Teambildung** — Nomen; Pl.: die Teambildungen `[AS]` → **team building** ·
+- **die Teambildungsaktivität** — Nomen; Pl.: die Teambildungsaktivitäten `[AS]` → **team-building activity** ·
+- **das Teamevent** — Nomen; Pl.: die Teamevents `[AS]` → **team event** ·
+- **teamfähig** `[SI, AS]` → **good at working in a team; team-oriented** ✓
+- **die Teamfähigkeit** — Nomen; nur Singular `[AS]` → **ability to work in a team; teamwork skills** ·
+- **der Teamgeist** — Nomen; nur Singular `[AS]` → **team spirit** ✓
+- **der Teamleiter** — Nomen; Pl.: die Teamleiter; weibl. Form: die Teamleiterin, -nen `[V1]` → **team leader** ✓
+- **der/die Techniker/in** — Nomen; Pl.: -/-nen `[AS]` → **technician** ✓
+- **der Technikkonzern** — Nomen; Pl.: die Technikkonzerne `[AS]` → **tech company; technology corporation** ·
+- **die Technologie** — Nomen; Pl.: die Technologien `[AS]` → **technology** ✓
+- **der Teenager** — Nomen; Pl.: die Teenager `[SI]` → **teenager** ✓
+- **teilen** `[AD]` → **to share; to divide; to split** ✓
+  - Sie teilte den Kuchen mit ihrem Bruder. `[AD]`
+  - Sie teilte das Video mit ihren Followern im Internet. `[AD]`
+  - Die Lehrerin bat die Schüler und Schülerinnen, ihre Ideen zu teilen. `[AD]`
+- **das Teilthema** — Nomen; Pl.: die Teilthemathemen `[AS]` → **subtopic; sub-topic** ·
+- **die Teilung** — Nomen; Pl.: die Teilungen `[AS]` → **division; partition; splitting** ✓
+- **teilweise** `[AD]` → **partly; partially** ✓
+  - Das Geld kam teilweise aus einem Kredit und teilweise hatte sie es selbst angespart. `[AD]`
+- **die Teilzeit** — Nomen; kein Plural `[AD]` → **part-time (work)** ✓
+  - Er arbeitete nur Teilzeit, damit er sich nachmittags um die Kinder kümmern konnte. `[AD]`
+- **der/die Telefonist/in** — Nomen; Pl.: die Telefonisten/nen `[AS]` → **telephone operator; call-centre agent** ✓
+- **die Telemedizin** — Nomen; nur Singular `[AS]` → **telemedicine** ✓
+- **die Tendenz** — Nomen; Pl.: die Tendenzen `[V2, SI, AS]` → **tendency; trend** ✓
+- **der Tennisplatz** — Nomen; Pl.: die Tennisplätze `[AS]` → **tennis court** ✓
+- **der Tennisprofi** — Nomen; Pl.: die Tennisprofis `[AS]` → **professional tennis player** ·
+- **der Terminkalender** — Nomen; Pl.: die Terminkalender `[AS]` → **appointment calendar; diary; planner** ✓
+- **der Terminvorschlag** — Nomen; Pl.: die Terminvorschläge `[AS]` → **suggested appointment date/time** ·
+- **die Terrakottafliese** — Nomen; Pl.: die Terrakottafliesen `[AS]` → **terracotta tile** ·
+- **das Territorium** — Nomen; Pl.: die Territorien `[AD]` → **territory** ✓
+  - Ein Territorium ist ein Gebiet, das ein Mensch oder ein Tier beherrscht. `[AD]`
+- **der Textilbereich** — Nomen; Pl.: die Textilbereiche `[AS]` → **textile sector; textile field** ·
+- **der Textilhersteller** — Nomen; Pl.: die Textilhersteller `[AS]` → **textile manufacturer** ·
+- **die Textilie** — Nomen; Pl.: die Textilien `[AS]` → **textile; fabric** ✓
+- **der/die Textilunternehmer/in** — Nomen; Pl.: -/-nen `[AS]` → **textile entrepreneur** ·
+- **die Textstelle** — Nomen; Pl.: die Textstellen `[AS]` → **passage (in a text)** ✓
+- **der Textzusammenhang** — Nomen; Pl.: die Textzusammenhänge `[AS]` → **context (of a text)** ·
+- **das Theaterstück** — Nomen; Pl.: die Theaterstücke `[V2, AS]` → **play (theatre)** ✓
+- **thematisch** `[AD]` → **thematically; in terms of subject matter** ✓
+  - Thematisch ging es bei der Konferenz um neue Technologien zur Wettervorhersage. `[AD]`
+- **thematisieren** — Verb `[AD, V2, AS]` → **to raise as a topic; to address; to discuss** ✓
+  - Sie thematisierte ihr Problem beim nächsten Gespräch mit ihrer Chefin. `[AD]`
+- **die Themen-Tour** — Nomen; Pl.: die Themen-Touren `[AS]` → **themed tour** ·
+- **die Theologie** — Nomen; nur Singular `[AS]` → **theology** ✓
+- **die Theorie** — Nomen; Pl.: die Theorien `[AS]` → **theory** ✓
+- **der/der/die Therapeut** — Nomen; Pl.: die Therapeuten / die Therapeuten/nen `[SI, AS]` → **therapist** ✓
+- **der Thron** — Nomen; Pl.: die Throne `[AS]` → **throne (den Thron besteigen: to ascend the throne)** ✓
+  - den Thron besteigen `[AS]`
+- **ticken** `[AS]` → **to tick; to work (colloquial: wie jmd. tickt = how someone ticks)** ✓
+- **das Tief** — Nomen; Pl.: die Tiefs `[V1]` → **low (weather: low-pressure area); low point; slump** ✓
+- **das Tiefseetauchen** — Nomen; nur Singular `[V1]` → **deep-sea diving** ·
+- **der Tiergarten** — Nomen; Pl.: die Tiergärten `[AS]` → **zoo (esp. a large park-like zoo, e.g. Berlin)** ✓
+- **das Tiergehege** — Nomen; Pl.: die Tiergehege `[AS]` → **animal enclosure; pen** ✓
+- **die Tierspur** — Nomen; Pl.: die Tierspuren `[AS]` → **animal track; animal trail** ·
+- **das Timing** — Nomen; Pl.: die Timings `[V1]` → **timing** ✓
+- **das Todesurteil** — Nomen; Pl.: die Todesurteile `[AS]` → **death sentence** ✓
+- **tödlich** `[AD]` → **fatal; deadly; lethal** ✓
+  - Der Verkehrsunfall war tödlich, und es gab keine Überlebenden. `[AD]`
+- **die Toilettenspülung** — Nomen; Pl.: die Toilettenspülungen `[AS]` → **toilet flush** ✓
+- **die Toleranz** — Nomen; nur Singular `[V2]` → **tolerance** ✓
+- **tolerieren** — Verb `[AD, SI]` → **to tolerate; to put up with** ✓
+  - Er kann die Partys seines Nachbarn nur schwer tolerieren, denn er kann nicht schlafen. `[AD]`
+- **der Ton** — Nomen; Pl.: die Töne `[V1, AS]` → **sound; tone; clay (also: tone of voice, manner)** ✓
+- **die Tonne** — Nomen; Pl.: die Tonnen; Maßeinheit `[SI]` → **tonne; metric ton; (also) bin (large container)** ✓
+- **der Topfen** — Nomen; Pl.: die Topfen; österreichisch `[SI]` → **quark; curd cheese (Austrian)** ✓
+- **der Touchscreen** — Nomen; Pl.: die Touchscreens `[AD]` → **touchscreen** ✓
+  - Einen Touchscreen kann man mit den Fingern bedienen. `[AD]`
+- **touren** `[AS]` → **to tour; to be on tour** ✓
+- **die Tournee** — Nomen; Pl.: die Tourneen `[V2]` → **tour (of a band, theatre company)** ✓
+- **die Tradition** — Nomen; Pl.: die Traditionen `[V1]` → **tradition** ✓
+- **tragen** — Verb; Präteritum: trug; Perfekt: hat getragen `[AS]` → **to carry; to wear; to bear (ein Risiko tragen: to bear a risk)** ✓
+  - ein Risiko tragen `[AS]`
+- **die Traktanden** — Nomen; nur Plural; schweizerisch `[SI]` → **agenda items (Swiss)** ✓
+- **die Träne** — Nomen; Pl.: die Tränen `[AS]` → **tear** ✓
+- **die Tränenflüssigkeit** — Nomen; Pl.: die Tränenflüssigkeiten `[AS]` → **tear fluid; lacrimal fluid** ·
+- **der Tränensack** — Nomen; Pl.: die Tränensäcke `[AS]` → **bag under the eye; lacrimal sac** ✓
+- **die Transparenz** — Nomen; nur Singular `[AS]` → **transparency** ✓
+- **die Transplantation** — Nomen; Pl.: die Transplantationen `[AD]` → **transplant; transplantation** ✓
+  - Bei einer Transplantation wird einem Menschen ein Organ entnommen und einem anderen eingesetzt. `[AD]`
+- **der Traubenzucker** — Nomen; Pl.: die Traubenzucker `[AS]` → **glucose; dextrose** ✓
+- **trauen** `[AD]` → **to trust; (also) to dare; to marry (traut: to officiate a wedding)** ✓
+  - Viele Menschen trauen den Informationen aus dem Internet nicht, denn sie sind oft unzuverlässig. `[AD]`
+- **die Trauer** — Nomen; nur Singular `[AS]` → **grief; mourning** ✓
+- **die Traurigkeit** — Nomen; kein Plural `[AD]` → **sadness** ✓
+  - Sie verspürte eine große Traurigkeit, als sie ihre Heimatstadt verlassen musste. `[AD]`
+- **treffen** — Verb; Präteritum: traf; Perfekt: hat getroffen `[AS]` → **to hit; to meet; to make (Entscheidungen treffen: to make decisions)** ✓
+  - Entscheidungen treffen `[AS]`
+- **treiben** — Verb; Präteritum: trieb; Perfekt: hat getrieben `[AD, AS]` → **to drive; to push; to float, drift; to do (Sport treiben: to do sport)** ✓
+  - Die Neugier treibt sie dazu, alles wissen zu wollen. `[AD]`
+  - Im Meer treiben viele Plastiktüten, die die Umwelt verschmutzen. `[AD]`
+  - Sport treiben `[AS]`
+- **der Treibhauseffekt** — Nomen; Pl.: die Treibhauseffekte `[AD]` → **greenhouse effect** ✓
+  - Der Treibhauseffekt sorgt dafür, dass die Erde sich immer weiter erwärmt. `[AD]`
+- **der Trend zu + Dat.** — Nomen; Pl.: die Trends `[V1]` → **trend toward** ✓
+- **der/die Trendforscher/in** — Nomen; Pl.: -/-nen `[AS]` → **trend researcher; futurologist** ·
+- **trennbar** `[AS]` → **separable** ✓
+- **sich trennen von + Dat.** — Verb; reflexiv `[V1]` → **to part with; to separate from; to break up with** ✓
+- **treu** `[AS]` → **loyal; faithful; true (treu bleiben: to remain loyal to)** ✓
+  - etw./jmd. treu bleiben `[AS]`
+- **die Treue** — Nomen; nur Singular `[AS]` → **loyalty; fidelity; faithfulness** ✓
+- **der Trick** — Nomen; Pl.: die Tricks `[V2]` → **trick** ✓
+- **trödeln** `[V1]` → **to dawdle; to dilly-dally (colloquial)** ✓
+- **der Trojaner** — Nomen; Pl.: die Trojaner `[AD]` → **Trojan (malware); Trojan (inhabitant of ancient Troy)** ✓
+  - Ein Trojaner ist ein Miniprogramm, das auf deinem Computer Schaden anrichten kann. `[AD]`
+  - Ein Trojaner war ein Bewohner der antiken Stadt Troja, die in der heutigen Türkei liegt. `[AD]`
+- **die Trophäe** — Nomen; Pl.: die Trophäen `[AS]` → **trophy** ✓
+- **trösten** `[AD, AS]` → **to comfort; to console** ✓
+  - Er tröstete seinen Freund, der nach dem verlorenen Rennen sehr traurig war. `[AD]`
+- **tüfteln** — umgangssprachlich `[AD]` → **to tinker; to fiddle with something to get it right (colloquial)** ✓
+  - Er tüftelte lange an seiner neuen Erfindung, bis sie endlich funktionierte. `[AD]`
+- **der Tunnel** — Nomen; Pl.: die Tunnels `[AS]` → **tunnel** ✓
+- **turbulent** `[V2, SI]` → **turbulent; hectic** ✓
+- **das Türenknallen** — Nomen; nur Singular `[AS]` → **door slamming** ·
+- **der Türflügel** — Nomen; Pl.: die Türflügel `[AS]` → **door leaf; door panel** ✓
+- **das Turnier** — Nomen; Pl.: die Turniere `[AS]` → **tournament** ✓
+- **der Turnschuh** — Nomen; Pl.: die Turnschuhe `[AS]` → **sneaker; gym shoe; trainer** ✓
+- **der Türöffner** — Nomen; Pl.: die Türöffner `[V2]` → **door opener; (figurative) door-opener, something that gets you access** ✓
+- **das Tutorial** — Nomen; Pl.: die Tutorials `[V2]` → **tutorial** ✓
+
+## U
+
+- **die Übelkeit** — Nomen; nur Singular `[SI]` → **nausea** ✓
+- **üben** `[AS]` → **to practise; to exercise (Kritik üben: to criticize)** ✓
+  - Kritik üben `[AS]`
+- **über den Kopf wachsen** — Verb; Präteritum: wuchs; Perfekt: ist gewachsen `[SI]` → **to get out of one's depth; to become overwhelming; to outgrow someone's control** ·
+- **über sechs Ecken kennen** — Verb; Präteritum: kannte; Perfekt: hat gekannt `[SI]` → **to know through a friend of a friend; to have a distant connection to** ·
+- **das Überangebot** — Nomen; Pl.: die Überangebote `[AD]` → **oversupply; surplus** ✓
+  - Bei einem Überangebot an Waren muss nach Ladenschluss oft viel entsorgt werden. `[AD]`
+- **überarbeiten** `[SI]` → **to revise; to rework; to overwork** ✓
+- **überaus** `[AS]` → **extremely; exceedingly** ✓
+- **der Überblick über + Akk.** — Nomen; nur Singular `[V1, AS]` → **overview of** ✓
+  - sich einen Überblick verschaffen `[AS]`
+- **überdenken** `[AD]` → **to reconsider; to rethink** ✓
+  - Wir müssen unser Konzept überdenken, weil es offensichtlich nicht funktioniert. `[AD]`
+- **übereinander** `[AS]` → **about each other; on top of each other** ✓
+  - schlecht übereinander reden `[AS]`
+- **übereinstimmen mit + Dat.** `[AS]` → **to agree with; to match; to correspond to** ✓
+- **überfliegen** `[AD]` → **to fly over; to skim; to glance through (a text)** ✓
+  - Sie überflogen Kanada auf dem Weg nach Mexiko. `[AD]`
+  - Es reicht, den Text kurz zu überfliegen, denn Details sind nicht wichtig. `[AD]`
+- **der Überfluss** — Nomen; nur Singular `[SI]` → **abundance; excess; surplus** ✓
+- **überflüssig** `[AD]` → **superfluous; unnecessary** ✓
+  - Wir haben genug Stühle, weshalb der neue Stuhl überflüssig ist und wir ihn nicht brauchen. `[AD]`
+- **überfordern** `[AS]` → **to overtax; to overburden; to be too much for** ✓
+- **die Überforderung** — Nomen; Pl.: die Überforderungen `[AD]` → **excessive demands; being overwhelmed** ✓
+  - Ständige Überforderung und Stress können zu Burn-out führen. `[AD]`
+- **der Übergang** — Nomen; Pl.: die Übergänge `[SI]` → **transition; crossing; passage** ✓
+- **übergeben** — Verb; Präteritum: übergab; Perfekt: hat übergeben `[AS]` → **to hand over; to deliver (sich übergeben: to vomit)** ✓
+  - Er übergibt die Jugendlichen der Polizei. `[AS]`
+- **überlassen** — Verb; Präsens: überlässt; Präteritum: überließ; Perfekt: hat überlassen `[V2, AS]` → **to leave (to someone); to let have; to hand over** ✓
+- **überlastet** `[AS]` → **overworked; overloaded; overburdened** ✓
+- **überleben** `[AD, V1, AS]` → **to survive; to outlive** ✓
+  - Er überlebte den Flugzeugabsturz, aber verletzte sich stark. `[AD]`
+- **überlebenswichtig** `[AD]` → **vital; essential for survival** ✓
+  - Wasser und Sauerstoff sind für den Menschen überlebenswichtig. `[AD]`
+- **überlebenswichtig für + Akk.** `[AS]` → **vital for; essential to** ✓
+- **überlegen** `[V2]` → **superior; (adj.) smug, condescending** ✓
+- **überlegen sein** `[AD]` → **to be superior (to)** ✓
+  - Das schnelle, gut trainierte Pferd war den anderen beim Rennen weit überlegen. `[AD]`
+- **die Überlegung** — Nomen; Pl.: die Überlegungen `[AS]` → **consideration; reflection; thought** ✓
+- **die Übermittlung** — Nomen; Pl.: die Übermittlungen `[AD]` → **transmission; conveyance; relaying** ✓
+  - Die Übermittlung von Informationen geschieht heute digital und damit viel schneller als früher. `[AD]`
+- **überraschen** `[AD]` → **to surprise** ✓
+  - Ihre Gäste überraschen sie mit einer Torte. `[AD]`
+- **überraschend** `[V1]` → **surprising; unexpected; surprisingly** ✓
+- **überraschenderweise** `[SI]` → **surprisingly; unexpectedly** ✓
+- **überrascht** `[AD]` → **surprised** ✓
+  - Sie war überrascht von den vielen Gästen auf ihrer Party. `[AD]`
+- **überrascht sein über + Akk.** `[SI]` → **surprised at/by** ✓
+- **überregional** `[SI, AS]` → **nationwide; supraregional** ✓
+- **der Überrest** — Nomen; Pl.: die Überreste `[AS]` → **remnant; remains; relic** ✓
+- **überschatten** `[AS]` → **to overshadow; to cast a shadow over** ✓
+- **überschreiten** — Verb; Präteritum: überschritt; Perfekt: hat überschritten `[SI]` → **to exceed; to cross; to go beyond** ✓
+- **überschüssig** `[AS]` → **surplus; excess** ✓
+- **die Überschwemmung** — Nomen; Pl.: die Überschwemmungen `[AD]` → **flood; inundation** ✓
+  - Nach den vielen Regenfällen kam es zu Überschwemmungen in der Umgebung des Flusses. `[AD]`
+- **übersehen** — Verb; Präteritum: übersah; Perfekt: hat übersehen `[AS]` → **to overlook; to miss; to fail to notice** ✓
+- **übersetzbar** `[AS]` → **translatable** ·
+- **die Übersicht** — Nomen; Pl.: die Übersichten `[V2, SI]` → **overview; summary; survey** ✓
+- **übersichtlich** `[AD, SI, AS]` → **clear; well laid out; easy to survey** ✓
+- **übertragen** — Verb; Vokalwechsel a→ä `[AD]` → **to transfer; to transmit; to broadcast; to apply (to), transfer** ✓
+  - Wir übertragen die Informationen aus dem Text in eine Tabelle. `[AD]`
+  - Man kann die Vorstellungen der Vergangenheit nicht einfach auf die heutige Zeit übertragen. `[AD]`
+- **die Übertragung** — Nomen; Pl.: die Übertragungen `[AS]` → **transmission; broadcast; transfer** ✓
+- **übertreiben** — Verb; Präteritum: übertrieb; Perfekt: hat übertrieben `[V1, SI]` → **to exaggerate** ✓
+- **die Übertreibung** — Nomen; Pl.: die Übertreibungen `[AS]` → **exaggeration** ✓
+- **über|treten** — Verb; trennbar; Vokalwechsel e→i `[AD]` → **to switch over; to defect (to another party); to pass (into a state)** ✓
+  - Er trat in die andere Partei über, nachdem er seine Überzeungen geändert hatte. `[AD]`
+  - Bei Hitze tritt Wasser in einen gasförmigen Zustand über. `[AD]`
+- **übertrieben** — Verb; Präteritum: übertrieb; Perfekt: hat übertrieben `[AS]` → **exaggerated; excessive; overdone** ✓
+- **überwachen** `[AD, AS]` → **to monitor; to supervise; to keep under surveillance** ✓
+  - Die U-Bahn-Station wird von Kameras überwacht. `[AD]`
+- **überwiegen** `[AD]` → **to predominate; to outweigh; to prevail** ✓
+  - Die Vorteile überwiegen die Nachteile, daher unterstütze ich den Antrag. `[AD]`
+- **überwiegend** `[AS]` → **predominantly; mainly; mostly** ✓
+- **überwinden** — Verb; Präsens: überwindet; Präteritum: überwand; Perfekt: hat überwunden `[AD, V1, AS]` → **to overcome; to surmount; to get over** ✓
+  - Er überwand seine Ängste und fuhr mit der Achterbahn. `[AD]`
+- **die Überzeugung** — Nomen; Pl.: die Überzeugungen `[V1]` → **conviction; belief** ✓
+- **die Überzeugungskraft** — Nomen; Pl.: die Überzeugungskräfte `[AS]` → **persuasiveness; power of persuasion** ✓
+- **üblich** `[AS]` → **usual; customary; common** ✓
+- **üblicherweise** `[V2]` → **usually; as a rule** ✓
+- **übrigens** `[AS]` → **by the way; incidentally** ✓
+- **das Uhrwerk** — Nomen; Pl.: die Uhrwerke `[SI]` → **clockwork; watch movement** ✓
+- **um … herum + Akk.** — Präp., lokal `[V2]` → **around (something)** ·
+- **um jeden Preis** `[V2]` → **at any price; at all costs** ·
+- **um|bauen** — Verb; trennbar `[V2]` → **to rebuild; to convert; to renovate** ✓
+- **um|bringen** — Verb; trennbar; Präteritum: brachte um; Perfekt: hat umgebracht `[AS]` → **to kill; to murder** ✓
+- **um|denken** — Verb; trennbar `[AD]` → **to change one's thinking; to rethink; to reconsider** ✓
+  - Die zahlreichen Proteste ließen die Regierung umdenken. `[AD]`
+- **um|fallen** — Verb; trennbar; Präteritum: fiel um; Perfekt: ist umgefallen `[AS]` → **to fall over; to collapse; to keel over** ✓
+- **der Umfang** — Nomen; Pl.: die Umfänge `[AS]` → **extent; scope; size; circumference** ✓
+  - in vollem Umfang `[AS]`
+- **umfangreich** `[AS]` → **extensive; comprehensive; voluminous** ✓
+- **umfassen** `[AD, V2]` → **to include; to comprise; to cover; to embrace** ✓
+  - Das Angebot im Supermarkt umfasst auch asiatische Produkte. `[AD]`
+- **umfassend** `[AD]` → **comprehensive; extensive; thorough** ✓
+  - Wir wurden umfassend und gründlich informiert. `[AD]`
+- **das Umfeld** — Nomen; Pl.: die Umfelder `[AS]` → **surroundings; environment; social circle** ✓
+- **die Umfrage** — Nomen; Pl.: die Umfragen `[SI]` → **survey; poll** ✓
+- **der Umgang** — Nomen; nur Singular `[AD, SI]` → **dealings; contact; handling (of); association** ✓
+  - Der Umgang mit Kriminellen erfordert viel Erfahrung und Mut. `[AD]`
+- **Umgang mit + Dat.** `[AS]` → **dealing with; handling of; contact with** ✓
+- **der Umgang mit + Dat.** — Nomen; nur Singular `[V1]` → **dealing with; handling of; contact with** ✓
+- **umgangssprachlich** `[AD, AS]` → **colloquial; informal (language)** ✓
+- **der Umgangston** — Nomen; Pl.: die Umgangstöne `[AS]` → **tone (of conversation); manner of speaking** ✓
+- **die Umgebung** — Nomen; Pl.: die Umgebungen `[SI]` → **surroundings; vicinity; environment** ✓
+- **um|gehen mit mit + Dat.** — Verb; trennbar; Präteritum: ging um; Perfekt: ist umgegangen `[SI, AS]` → **to deal with; to treat; to handle; to haunt (um|gehen: ghosts)** ✓
+  - Wie gehst du mit deinen Kindern um? `[AS]`
+  - In diesem Haus geht ein Geist um. `[AS]`
+- **um|gestalten** — Verb; trennbar `[V1, AS]` → **to redesign; to remodel; to rearrange** ✓
+- **der Umkreis** — Nomen; Pl.: die Umkreise `[AS]` → **vicinity; radius; surrounding area** ✓
+  - im Umkreis von `[AS]`
+- **umrunden** `[AS]` → **to go around; to circle; to lap** ✓
+- **der Umsatz** — Nomen; Pl.: die Umsätze `[V2, SI]` → **turnover; sales; revenue** ✓
+- **die Umsatzsteuer** — Nomen; Pl.: die Umsatzsteuern `[AD]` → **value-added tax (VAT); sales tax** ✓
+  - Mehrwert- oder Umsatzsteuer muss jede Firma auf ihre Produkte erheben. `[AD]`
+- **um|schreiben** — Verb; trennbar; Präteritum: schrieb um; Perfekt: hat umgeschrieben `[SI]` → **to rewrite; to transcribe; to reassign; to paraphrase** ✓
+- **die Umschulung** — Nomen; Pl.: die Umschulungen `[AS]` → **retraining; vocational retraining** ✓
+- **um|setzen** — Verb; trennbar `[AD, V2, AS]` → **to implement; to put into practice; to convert; to move (someone/something)** ✓
+  - Jetzt müssen wir unsere schönen Ideen nur noch in die Realität umsetzen. `[AD]`
+- **die Umsetzung** — Nomen; Pl.: die Umsetzungen `[SI]` → **implementation; realization; conversion** ✓
+- **der Umsteigebahnhof** — Nomen; Pl.: die Umsteigebahnhöfe `[AS]` → **transfer station; interchange station** ✓
+- **der Umsteigeweg** — Nomen; Pl.: die Umsteigewege `[AS]` → **transfer route; interchange walkway** ·
+- **um|stellen auf + Akk.** — Verb; trennbar `[AD, V1]` → **to switch to; to convert to; to change over to** ✓
+  - Wir stellen unser Auto auf Elektrobetrieb um. `[AD]`
+- **umstritten** `[AD, V2, AS]` → **controversial; disputed** ✓
+  - Das neue Gesetz ist vor allem in der Industrie umstritten. `[AD]`
+- **der Umweg** — Nomen; Pl.: die Umwege `[V2]` → **detour; roundabout way** ✓
+- **umweltfreundlich** `[V1]` → **environmentally friendly; eco-friendly** ✓
+- **das Umweltministerium** — Nomen; Pl.: die Umweltministeriumien `[SI]` → **Ministry of the Environment** ✓
+- **umweltschädlich** `[AD]` → **harmful to the environment; environmentally damaging** ✓
+  - Plastik in der Natur ist sehr umweltschädlich. `[AD]`
+- **umweltverträglich** `[AS]` → **environmentally compatible; eco-friendly** ✓
+- **(un)sachlich** `[SI]` → **(un)objective; (un)factual; (not) matter-of-fact** ✓
+- **(un)üblich** `[SI]` → **(un)usual; (un)common** ✓
+- **unabhängig** `[SI]` → **independent; regardless (of)** ✓
+- **die Unabhängigkeit** — Nomen; Pl.: die Unabhängigkeiten `[V2]` → **independence** ✓
+- **unangebracht** `[AS]` → **inappropriate; out of place; uncalled-for** ✓
+- **unangemessen** `[AS]` → **inappropriate; unreasonable; disproportionate** ✓
+- **unbedingt** `[AS]` → **absolutely; at all costs; necessarily** ✓
+- **unbekümmert** `[SI]` → **carefree; unconcerned; easygoing** ✓
+- **unbeschreiblich** `[AD]` → **indescribable; indescribably** ✓
+  - Der Palast ist unbeschreiblich schön. `[AD]`
+- **unbestritten** `[V1]` → **undisputed; indisputable** ✓
+- **unbewusst** `[AS]` → **unconscious; unintentional; subconscious** ✓
+- **unbezahlt** `[AS]` → **unpaid** ✓
+- **undenkbar** `[V2, AS]` → **unthinkable; inconceivable** ✓
+- **unempfindlich gegen + Akk.** `[V2]` → **insensitive to; resistant to** ✓
+- **die Unendlichkeit** — Nomen; nur Singular `[AS]` → **infinity; endlessness** ✓
+- **unentgeltlich** `[AS]` → **free of charge; unpaid; gratuitous (formal)** ✓
+- **unentschlossen** `[AS]` → **indecisive; undecided; irresolute** ✓
+- **unerfüllt** `[AS]` → **unfulfilled; unrealized** ✓
+- **unerlässlich** `[AD]` → **essential; indispensable** ✓
+  - Ein Führerschein ist für jeden, der Auto fahren will, unerlässlich. `[AD]`
+- **unersetzlich** `[SI]` → **irreplaceable** ✓
+- **unerträglich** `[V2]` → **unbearable; intolerable** ✓
+- **unerwartet** `[AS]` → **unexpected; unexpectedly** ✓
+- **unförmig** `[AD]` → **shapeless; misshapen; bulky** ✓
+  - Unförmiges Gemüse, zum Beispiel krumme Möhren, lassen sich nur schlecht verkaufen. `[AD]`
+- **die Unfreiheit** — Nomen; nur Singular `[AS]` → **lack of freedom; unfreedom** ✓
+- **ungeahnt** `[AD]` → **unforeseen; undreamt-of** ✓
+  - Er kam zu ungeahntem Reichtum, als er im Lotto gewann. `[AD]`
+- **ungebräuchlich** `[AS]` → **uncommon; not in use; obsolete** ✓
+- **ungebrochen** `[AS]` → **unbroken; undiminished; continuing** ✓
+- **ungefragt** `[AS]` → **unasked; without being asked** ✓
+- **ungeheuer** `[AD]` → **tremendous; enormous; immense; (adv.) extremely** ✓
+  - Es kam zu einer ungeheuren Katastrophe, als der Tsunami das Land traf. `[AD]`
+- **ungehindert** `[AD, AS]` → **unhindered; unimpeded; freely** ✓
+  - Der Dieb kam ungehindert ins Haus, weil die Tür offen stand. `[AD]`
+- **ungehört** `[AS]` → **unheard; unheeded** ✓
+- **ungeliebt** `[AS]` → **unloved; unwanted** ✓
+- **ungeschlagen** `[AS]` → **unbeaten; undefeated** ✓
+- **ungewiss** `[AS]` → **uncertain; unsure; undetermined** ✓
+- **ungezwungen** `[SI]` → **relaxed; informal; casual; unconstrained** ✓
+- **unglaubwürdig für + Akk.** `[AS]` → **not credible for; unconvincing for** ✓
+- **unglaubwürdig** `[V1]` → **implausible; not credible; unconvincing** ✓
+- **universell** `[V2]` → **universal; general** ✓
+- **die Unklarheit über + Akk.** — Nomen; Pl.: die Unklarheiten `[V2]` → **lack of clarity about; uncertainty about** ✓
+- **unkonventionell** `[V1, SI]` → **unconventional; unorthodox** ✓
+- **das Unkraut** — Nomen `[AD]` → **weeds** ✓
+  - Das Unkraut wächst sehr schnell und es nimmt meinen Tomaten den Platz und das Licht weg. `[AD]`
+- **unleserlich** `[AS]` → **illegible** ✓
+- **die Unmenschlichkeit** — Nomen; Pl.: die Unmenschlichkeiten `[V2]` → **inhumanity; brutality** ✓
+- **unpassend** `[AS]` → **unsuitable; inappropriate; ill-fitting** ✓
+- **die Unruhe** — Nomen; nur Singular `[V2]` → **unrest; restlessness; anxiety; disquiet** ✓
+- **unschlagbar** `[SI]` → **unbeatable** ✓
+- **unsterblich** `[AS]` → **immortal** ✓
+- **die Unstimmigkeit** — Nomen; Pl.: die Unstimmigkeiten `[AS]` → **discrepancy; disagreement; friction** ✓
+- **die Untätigkeit** — Nomen `[AD]` → **inactivity; failure to act** ✓
+  - Die Untätigkeit der Polizei während der gewaltsamen Proteste machte uns alle wütend. `[AD]`
+- **unter Berücksichtigung + Gen.** `[AD]` → **taking into account; in consideration of** ·
+  - Studienbewerbende sollen einen Studiengang unter Berücksichtigung ihrer Interessen und Fähigkeiten wählen. `[AD]`
+- **unter Beweis stellen** `[V2]` → **to prove (oneself); to demonstrate** ·
+- **die Unterbringung** — Nomen; Pl.: die Unterbringungen `[SI]` → **accommodation; housing; placing; lodging** ✓
+- **unterdessen** `[AD]` → **meanwhile; in the meantime** ✓
+  - Drinnen gab es Kaffee für die Erwachsenen, unterdessen spielten die Kinder im Garten. `[AD]`
+- **die Unterdrückung** — Nomen; Pl.: die Unterdrückungen `[AS]` → **oppression; suppression** ✓
+- **untereinander** `[SI]` → **among themselves/each other; mutually** ✓
+- **unterfordern** `[AD, AS]` → **to under-challenge; to demand too little of** ✓
+- **unter|gehen** — Verb; trennbar; Präteritum: ging unter; Perfekt: ist untergegangen `[AS]` → **to go under; to sink; to set (sun); to perish** ✓
+  - Die Welt geht davon nicht unter. `[AS]`
+- **unterhalb + Gen.** — Präp., lokal `[V2]` → **below; beneath** ✓
+- **der Unterhalt** — Nomen; nur Singular `[AS]` → **maintenance; alimony; upkeep; livelihood** ✓
+- **sich unterhalten mit + Dat.** — Verb; reflexiv; Präsens: unterhält; Präteritum: unterhielt; Perfekt: hat unterhalten `[V1]` → **to talk with; to converse with; to enjoy oneself, have a good time** ✓
+- **unterhaltsam** `[SI]` → **entertaining; amusing; enjoyable** ✓
+- **der Unterhaltungswert** — Nomen; nur Singular `[AS]` → **entertainment value** ✓
+- **unterirdisch** `[AD]` → **underground; subterranean** ✓
+- **die Unterlage** — Nomen; Pl.: die Unterlagen `[SI]` → **document; papers; pad/mat (underlay)** ✓
+- **das Unternehmen** — Nomen; Pl.: die Unternehmen `[AD, V1, SI, AS]` → **company; business; enterprise; undertaking** ✓
+  - In immer mehr Unternehmen gibt es flache Hierarchien. `[AD]`
+- **der Unternehmensberater** — Nomen; Pl.: die Unternehmensberater; weibl. Form: die Unternehmensberaterin, -nen `[V1]` → **management consultant** ✓
+- **die Unternehmenskultur** — Nomen; Pl.: die Unternehmenskulturen `[AD]` → **corporate culture** ✓
+  - Zur Unternehmenskultur gehören bestimmte Umgangsformen und ungeschriebene Regeln innerhalb des Unternehmens. `[AD]`
+- **der/die Unternehmer/in** — Nomen; Pl.: -/-nen `[AS]` → **entrepreneur; businessperson; employer** ✓
+- **unterschätzen** `[AD]` → **to underestimate** ✓
+  - Die Menge an benötigtem Papier ist nicht zu unterschätzen. `[AD]`
+- **unterscheiden von + Dat.** — Verb; Präsens: unterscheidet; Präteritum: unterschied; Perfekt: hat unterschieden `[V2]` → **to distinguish from; to differentiate from; to tell apart from** ✓
+- **unterstreichen** — Verb; Präsens: unterstreicht; Präteritum: unterstrich; Perfekt: hat unterstrichen `[V2]` → **to underline; to emphasize; to stress** ✓
+- **die Unterteilung** — Nomen; Pl.: die Unterteilungen `[AS]` → **subdivision; division; classification** ·
+- **untertreiben** — Verb; Präteritum: untertrieb; Perfekt: hat untertrieben `[AS]` → **to understate; to downplay** ✓
+- **unübertroffen** `[SI]` → **unsurpassed; unrivalled** ✓
+- **unumgänglich** `[AD]` → **unavoidable; indispensable** ✓
+  - Um erfolgreich zu sein, ist es unumgänglich, eine gute Internetseite zu haben. `[AD]`
+- **unverändert** `[AS]` → **unchanged** ✓
+- **unvergesslich** `[AD]` → **unforgettable** ✓
+  - Der Anblick des königlichen Schlosses war für alle unvergesslich. `[AD]`
+- **unverpackt** `[V1]` → **unpackaged; package-free** ·
+- **unverschlossen** `[AS]` → **unlocked; open** ✓
+- **das Unverständnis** — Nomen; nur Singular `[AS]` → **lack of understanding; incomprehension; disapproval** ✓
+- **unverzichtbar** `[AD]` → **indispensable; essential** ✓
+- **unverzichtbar für + Akk.** `[AS]` → **indispensable for; essential for** ✓
+- **unzählig** `[AS]` → **countless; innumerable** ✓
+- **unzureichend** `[AD, SI]` → **inadequate; insufficient** ✓
+  - Eine E-Mail kann ein persönliches Gespräch oft nur unzureichend ersetzen. `[AD]`
+- **das Update** — Nomen; Pl.: die Updates `[AD]` → **update; software update** ✓
+  - Ohne ein Update kann man die App nicht mehr nutzen. `[AD]`
+- **üppig** `[AS]` → **lush; luxuriant; opulent; lavish** ✓
+- **urban** `[SI]` → **urban** ✓
+- **die Urform** — Nomen; Pl.: die Urformen `[AD]` → **original form; prototype** ✓
+  - Die Urform des Geräts wurde 1968 entwickelt. `[AD]`
+- **der Urgroßvater** — Nomen; Pl.: die Urgroßväter `[V1]` → **great-grandfather** ✓
+- **ursprünglich** `[SI]` → **originally; initially; original** ✓
+- **urteilen über + Akk.** `[V2]` → **to judge; to give an opinion about** ✓
+- **die Urteilsfindung** — Nomen; Pl.: die Urteilsfindungen; weibl. Form: die Befragte, -n `[V2]` → **reaching a verdict; judgment-forming** ✓
+- **das Urteilsvermögen** — Nomen; nur Singular `[AS]` → **judgment; discernment** ✓
+
+## V
+
+- **der Vandalismus** — Nomen; nur Singular `[V2]` → **vandalism** ✓
+- **variieren** — Verb `[SI]` → **to vary; to differ** ✓
+- **der Veganer** — Nomen; Pl.: die Veganer `[SI]` → **vegan (person)** ✓
+- **der Vegetarier** — Nomen; Pl.: die Vegetarier `[SI]` → **vegetarian (person)** ✓
+- **vegetarisch** `[SI]` → **vegetarian** ✓
+- **vehement** `[AS]` → **vehement; fierce; forceful** ✓
+- **das Velo** — Nomen; Pl.: die Velos; schweizerisch `[SI]` → **bicycle (Swiss)** ✓
+- **der Ventilator** — Nomen; Pl.: die Ventilatoren `[AD]` → **fan; ventilator** ✓
+  - Ein Ventilator sorgt an heißen Tagen für kühlere Luft. `[AD]`
+- **verabreichen** `[SI]` → **to administer (medicine, etc.); to give** ✓
+- **die Verabschiedung** — Nomen; Pl.: die Verabschiedungen `[AS]` → **farewell; adoption/passing (of a law); discharge (from service)** ✓
+- **die Verabschiedungshalle** — Nomen; Pl.: die Verabschiedungshallen `[AS]` → **farewell hall (at a funeral home, for the wake)** ✓
+  - Check: Reviewed (changed): Not a departure hall; it is a hall for saying goodbye to the deceased.
+- **verallgemeinern** `[AS]` → **to generalize** ✓
+- **die Veränderung** — Nomen; Pl.: die Veränderungen `[V1, SI, AS]` → **change; alteration** ✓
+- **verankern** `[AS]` → **to anchor; to embed; to establish firmly; to enshrine** ✓
+- **veranschaulichen** `[AD]` → **to illustrate; to visualize; to make clear** ✓
+  - Die Zahlen wurden durch ein Diagramm veranschaulicht. `[AD]`
+- **veranstalten** `[AS]` → **to organize; to hold; to put on (an event)** ✓
+- **der/die Veranstalter/in** — Nomen; Pl.: -/-nen `[AS]` → **organizer; promoter** ✓
+- **die Veranstaltungsagentur** — Nomen; Pl.: die Veranstaltungsagenturen `[AS]` → **event agency** ·
+- **das Veranstaltungskonzept** — Nomen; Pl.: die Veranstaltungskonzepte `[AS]` → **event concept** ·
+- **verantworten** `[AS]` → **to answer for; to take responsibility for; to justify** ✓
+- **die Verantwortung** — Nomen; nur Singular `[V1]` → **responsibility** ✓
+- **die Verantwortung tragen** — Nomen `[AD]` → **to bear responsibility** ✓
+  - Nicht nur auf dem Spielplatz tragen Eltern die Verantwortung für ihre Kinder. `[AD]`
+- **Verantwortung übernehmen** — Verb; Präteritum: übernahm; Perfekt: hat übernommen `[SI]` → **to take responsibility** ✓
+- **verantwortungsbewusst** `[V2]` → **responsible; conscientious** ✓
+- **verantwortungsvoll** `[V1]` → **responsible; entailing responsibility** ✓
+- **verarbeiten** `[AD, V1, V2, AS]` → **to process; to turn into; to cope with; to come to terms with** ✓
+  - Sie verarbeitete das Gemüse zu einem leckeren Salat. `[AD]`
+  - Es fiel ihr schwer, den Tod ihrer Freundin zu verarbeiten. `[AD]`
+- **die Verarbeitung** — Nomen; Pl.: die Verarbeitungen `[AS]` → **processing; handling; workmanship** ✓
+- **verärgern** `[AS]` → **to annoy; to irritate; to anger** ✓
+- **die Verärgerung** — Nomen; Pl.: die Verärgerungen `[AS]` → **annoyance; irritation** ✓
+- **verbalisieren** — Verb `[AD]` → **to verbalize; to put into words** ✓
+  - Die Therapeutin half ihr dabei, ihre Ängste zu verbalisieren. `[AD]`
+- **der Verband** — Nomen; Pl.: die Verbände `[SI, AS]` → **association; federation; bandage, dressing** ✓
+  - „Die Tafeln“ sind ein Verband. `[AS]`
+- **verbauen** `[AS]` → **to block off; to obstruct (sich die Zukunft verbauen = to ruin one's future prospects)** ✓
+  - sich die Zukunft verbauen `[AS]`
+- **verbergen** — Verb; Vokalwechsel e→i; Präteritum: verbarg; Perfekt: hat verborgen `[AD, AS]` → **to hide; to conceal** ✓
+  - Er verbarg sich im Schrank, damit sie ihn nicht finden konnte. `[AD]`
+- **sich verbergen hinter + Dat.** — Verb; reflexiv `[V2]` → **to hide behind; to be concealed behind** ✓
+- **die Verbesserung** — Nomen; Pl.: die Verbesserungen `[AS]` → **improvement** ✓
+- **verbinden mit + Dat.** `[V1]` → **to connect with; to combine with; to link to** ✓
+- **verbittern** `[AD]` → **to embitter; to become embittered** ✓
+  - Nach dem Verlust seines Jobs war er verbittert. `[AD]`
+  - Seine pessimistische Einstellung verbitterte auch seine Kollegen und Kolleginnen. `[AD]`
+- **verbleiben** — Verb; Präteritum: verblieb; Perfekt: ist verblieben `[AS]` → **to remain; to agree on (verbleiben wir so = let's leave it at that)** ✓
+  - Dann verbleiben wir so, dass wir uns am Mittwoch treffen. `[AS]`
+- **der/die Verbraucher/in** — Nomen; Pl.: -/-nen `[AD]` → **consumer** ✓
+  - Die Verbraucher und Verbraucherinnen leiden unter den hohen Stromkosten. `[AD]`
+- **das Verbrechen** — Nomen; Pl.: die Verbrechen `[V2, AS]` → **crime** ✓
+- **verbreiten** `[AD, AS]` → **to spread; to disseminate** ✓
+  - Wir müssen die gute Nachricht verbreiten, damit alle sie hören. `[AD]`
+- **verbreitet** `[AS]` → **widespread; common** ✓
+  - weit verbreitet `[AS]`
+- **die Verbreitung** — Nomen; nur Singular `[SI, AS]` → **spread; distribution; dissemination** ✓
+- **verbunden mit + Dat.** `[V1, AS]` → **connected with; associated with (falsch verbunden = wrong number)** ✓
+  - Ich glaube, ich bin falsch verbunden. `[AS]`
+- **der/die Verdächtige** — Nomen; Pl.: die Verdächtigen `[AS]` → **suspect** ✓
+- **verdächtigen für + Akk.** `[AS]` → **to suspect of; to cast suspicion on** ✓
+- **verdammt** — umgangssprachlich `[V2]` → **damn; damned; bloody (colloquial)** ✓
+- **die Verdauung** — Nomen; kein Plural `[AD]` → **digestion** ✓
+  - Bei Verdauungsproblemen sollte man besser auf seine Ernährung achten. `[AD]`
+- **verdeckt** `[AS]` → **hidden; covert; concealed** ✓
+- **verderben** — Verb; Vokalwechsel e→i `[AD]` → **to spoil; to go bad; to ruin** ✓
+  - Bei Hitze verderben Lebensmittel schneller. `[AD]`
+  - Ein falsches Wort kann eine Freundschaft schnell verderben. `[AD]`
+- **verderblich** `[SI, AS]` → **perishable** ✓
+- **verdeutlichen** `[AD]` → **to clarify; to illustrate; to make clear** ✓
+  - Er verdeutlichte seine Argumente mit einer Tabelle und einer Grafik. `[AD]`
+- **der Verdienst** — Nomen; Pl.: die Verdienste `[SI]` → **earnings, income (der Verdienst); credit, merit (das Verdienst)** ✓
+- **sich verdoppeln** — Verb; reflexiv `[V2]` → **to double** ✓
+- **verdrängen** `[AD, AS]` → **to displace; to replace; to repress, suppress (memories)** ✓
+  - Kunststoffe haben das Holz weitgehend verdrängt, da sie kostengünstiger und vielseitiger in der Anwendung sind. `[AD]`
+  - Sie verdrängte die schlechten Erinnerungen und sah nur noch nach vorne. `[AD]`
+- **verdreifachen** `[SI]` → **to triple** ✓
+- **sich vereinbaren lassen** — Verb; reflexiv `[AD]` → **to be compatible; to be reconcilable** ✓
+  - Regelmäßiges Reisen lässt sich selten mit einem Vollzeitjob vereinbaren. `[AD]`
+- **vereinbaren mit** `[AD]` → **to reconcile with; to combine with; to agree on (e.g. an appointment)** ✓
+  - Die Erziehung von drei Kindern konnte er nur schwer mit seinem Job als Pilot vereinbaren. `[AD]`
+- **die Vereinbarkeit** — Nomen; nur Singular `[AS]` → **compatibility; reconcilability (e.g. of work and family)** ✓
+- **vereinen mit + Dat.** `[AS]` → **to unite with; to combine with** ✓
+- **vereinen** `[SI]` → **to unite; to combine** ✓
+- **vereinfachen** `[AD]` → **to simplify** ✓
+  - Wir vereinfachen den Text, damit ihn jeder verstehen kann. `[AD]`
+- **die Vereinsamung** — Nomen; Pl.: die Vereinsamungen `[V1]` → **loneliness; social isolation** ✓
+- **vereint** `[SI]` → **united; joint** ✓
+- **vererben** `[AS]` → **to bequeath; to pass on (genes); to leave in a will** ✓
+- **das Verfahren** — Nomen; Pl.: die Verfahren `[AD, AS]` → **procedure; method; process; (legal) proceedings** ✓
+  - Der 3-D-Druck ist ein neues Verfahren, das auch zu Hause möglich ist. `[AD]`
+- **sich verfahren** — Verb; reflexiv; Präteritum: verfuhr sich; Perfekt: hat sich verfahren `[SI]` → **to take a wrong turn; to get lost (driving)** ✓
+- **das Verfallsdatum** — Nomen; Pl.: die Verfallsdatumdaten `[SI]` → **expiry date; best-before date** ✓
+- **sich verfangen** — Verb; reflexiv `[AD]` → **to get caught; to get entangled** ✓
+  - Der Fisch verfing sich im Netz. `[AD]`
+- **verfassen** `[AD, SI]` → **to write; to compose; to draft** ✓
+  - Er verfasste einen Kommentar zu dem Artikel, der ihm nicht gefiel. `[AD]`
+- **die Verfassung** — Nomen; Pl.: die Verfassungen `[V2]` → **constitution; condition, state (of health or mind)** ✓
+- **verfeinern** `[AD]` → **to refine; to improve; to add finesse to** ✓
+  - Er verfeinerte seine Soße noch mit Kräutern und etwas Zitrone. `[AD]`
+- **die Verflechtung** — Nomen; Pl.: die Verflechtungen `[AD]` → **interconnection; interdependence; entanglement** ✓
+  - Die Globalisierung ist eine weltweite Verflechtung zwischen Privatpersonen, Unternehmen und Regierungen. `[AD]`
+- **verfolgen** `[SI, AS]` → **to pursue; to follow; to persecute; to chase** ✓
+- **verfügen über + Akk.** `[AD, SI, AS]` → **to have at one's disposal; to possess** ✓
+  - Sie verfügt über viel Wissen und viel Geld. `[AD]`
+- **die Verfügung** — Nomen; nur Singular `[V1, AS]` → **disposal; order, ruling (zur Verfügung stehen = to be available)** ✓
+  - zur Verfügung haben `[AS]`
+  - zur Verfügung stellen `[AS]`
+- **verführerisch** `[SI]` → **seductive; tempting; alluring** ✓
+- **vergammeln** — umgangssprachlich `[AD]` → **to rot; to go bad; to decay (colloquial)** ✓
+  - Das Obst ist leider draußen in der Sonne vergammelt. `[AD]`
+- **vergangen** `[AS]` → **past; gone; last (e.g. year)** ✓
+- **vergehen** — Verb; Präteritum: verging; Perfekt: ist vergangen `[AS]` → **to pass; to elapse; to go away, fade (pain)** ✓
+- **vergeuden** `[AD]` → **to waste; to squander** ✓
+  - Derzeit werden in Deutschland zu viele Ressourcen vergeudet. `[AD]`
+- **sich vergewissern** — Verb; reflexiv `[AS]` → **to make sure; to check; to satisfy oneself** ✓
+- **vergießen** — Verb; Präteritum: vergoss; Perfekt: hat vergossen `[AS]` → **to shed; to spill (blood, tears)** ✓
+  - Blut vergießen `[AS]`
+- **der Vergleich mit + Dat.** — Nomen `[V2]` → **comparison with** ✓
+- **vergleichen mit + Dat.** `[V2]` → **to compare with** ✓
+- **vergleichsweise** `[AD, SI]` → **comparatively; relatively** ✓
+  - Die Lebenshaltungskosten sind vergleichsweise hoch in dieser Stadt. `[AD]`
+- **das Vergnügen** — Nomen; Pl.: die Vergnügen `[AS]` → **pleasure; enjoyment; fun** ✓
+- **vergolden** `[AS]` → **to gild; to cover with gold** ✓
+- **vergraben** — Verb; Vokalwechsel a→ä `[AD]` → **to bury (something in the ground)** ✓
+  - Er vergrub den Schatz am Strand der Insel. `[AD]`
+- **das Verhaltensmuster** — Nomen; Pl.: die Verhaltensmuster `[AD]` → **behavioural pattern; pattern of behaviour** ✓
+  - Das Kind zeigte Verhaltensmuster, die dem Lehrer nicht gefielen. `[AD]`
+- **die Verhaltensregel** — Nomen; Pl.: die Verhaltensregeln `[AS]` → **rule of conduct; code of behaviour** ·
+- **das Verhältnis** — Nomen; Pl.: die Verhältnisse `[SI, AS]` → **relationship; ratio, proportion; (Pl.) circumstances, conditions** ✓
+  - aus einfachen Verhältnissen stammen `[AS]`
+- **die Verhandlung** — Nomen; Pl.: die Verhandlungen `[V2, AS]` → **negotiation; (court) hearing** ✓
+  - eine Verhandlung führen `[AS]`
+- **das Verhandlungsgeschick** — Nomen; nur Singular `[AS]` → **negotiating skill** ✓
+- **verhandlungssicher** `[AS]` → **fluent enough for negotiations; proficient at a business-negotiation level** ·
+  - Ihre Englischkenntnisse sind verhandlungssicher. `[AS]`
+- **verheeren** `[AD]` → **to devastate; to ravage** ✓
+  - Der Tornado verheerte das Land und zerstörte die Natur. `[AD]`
+- **verhindern** `[AS]` → **to prevent; to stop** ✓
+- **der/die Verkaufsassistent/in** — Nomen; Pl.: die Verkaufsassistenten/nen `[AS]` → **sales assistant** ·
+- **die Verkaufsausstellung** — Nomen; Pl.: die Verkaufsausstellungen `[AS]` → **sales exhibition; trade show with sales** ✓
+- **die Verkaufsleiterin** — Nomen; Pl.: die Verkaufsleiterinnen `[V2]` → **sales manager (female)** ·
+- **das Verkehrsschild** — Nomen; Pl.: die Verkehrsschilder `[AS]` → **traffic sign; road sign** ✓
+- **verklagen** `[V2]` → **to sue** ✓
+- **verknüpfen** `[AD]` → **to link; to connect; to combine** ✓
+  - Sie verknüpfte alle Informationen im Kopf und erkannte schließlich die Lösung. `[AD]`
+- **die Verknüpfung** — Nomen; Pl.: die Verknüpfungen `[SI]` → **link; connection; linking** ✓
+- **verkürzen** `[AD]` → **to shorten; to cut short; to reduce** ✓
+  - Der Unterricht wird heute wegen der Hitze um eine Stunde verkürzt. `[AD]`
+- **verkürzt** `[V1]` → **shortened; abridged; reduced** ✓
+- **verlagern** `[AS]` → **to shift; to relocate; to move** ✓
+- **verlangen** `[AS]` → **to demand; to ask for; to require** ✓
+- **verlangsamen** `[AD]` → **to slow down; to decelerate** ✓
+  - Tempolimits sollen die Autos verlangsamen. `[AD]`
+- **sich verlassen auf + Akk.** — Verb; reflexiv; Präteritum: verließ; Perfekt: hat verlassen `[SI]` → **to rely on; to depend on** ✓
+- **verlässlich** `[AS]` → **reliable; dependable** ✓
+- **der Verlauf** — Nomen; Pl.: die Verläufe `[SI, AS]` → **course; progress; development; (road/river) route** ✓
+- **verlaufen** — Verb; Präteritum: verlief; Perfekt: ist verlaufen `[AS]` → **to proceed; to go (well/badly); to run (path); to get lost (sich verlaufen)** ✓
+  - Das Gespräch mit dem Chef ist gut verlaufen. `[AS]`
+- **verlegen** `[AD]` → **to move; to relocate; to misplace; to publish; to lay (cables, pipes)** ✓
+  - Die Produktion wurde von Großbritannien nach Spanien verlegt. `[AD]`
+  - Er hat seinen Schlüssel verlegt und jetzt findet er ihn nicht. `[AD]`
+  - In diesem Verlag werden Romane, Kursbücher und wissenschaftliche Literatur verlegt. `[AD]`
+- **die Verlegenheit** — Nomen; Pl.: die Verlegenheiten `[AD]` → **embarrassment; awkward situation; predicament** ✓
+  - Er wurde rot vor Verlegenheit, weil er sie mit dem falschen Namen angesprochen hatte. `[AD]`
+- **verleihen** — Verb; Präteritum: verlieh; Perfekt: hat verliehen `[AS]` → **to award; to grant; to confer; to lend** ✓
+  - jmd. einen Preis verleihen `[AS]`
+  - etw. einen Sinn verleihen `[AS]`
+- **verletzend** `[V2]` → **hurtful; offensive; insulting** ✓
+- **der/die Verlierer/in** — Nomen; Pl.: -/-nen `[AS]` → **loser** ✓
+- **verlinken** `[V1]` → **to link (to a web page); to hyperlink** ✓
+- **verlockend klingen** — Verb; Präteritum: klang; Perfekt: hat geklungen `[SI]` → **to sound tempting; to sound enticing** ✓
+- **verloren gehen** `[AD]` → **to get lost; to go missing** ✓
+  - Ich kann meine Schlüssel nicht finden, sie sind verloren gegangen! `[AD]`
+- **vermarkten** `[AD]` → **to market; to commercialise** ✓
+  - Sie vermarkteten den Kühlschrank nicht nur in Europa, sondern auch in Amerika. `[AD]`
+- **vermehren** `[AS]` → **to increase; to multiply; to propagate** ✓
+- **vermehrt** `[AD, AS]` → **increasingly; more often; more frequently** ✓
+  - Aufgrund der hohen Belastung kam es vermehrt zu Krankmeldungen. `[AD]`
+- **vermeidbar** `[SI]` → **avoidable; preventable** ✓
+- **vermeiden** — Verb; Präteritum: vermied; Perfekt: hat vermieden `[SI]` → **to avoid** ✓
+- **vermessen** — Verb; Präteritum: vermaß; Perfekt: hat vermessen `[AS]` → **to measure; to survey (land); to mismeasure** ✓
+- **der/die Vermieter/in** — Nomen; Pl.: -/-nen `[AS]` → **landlord; landlady; lessor** ✓
+- **die Verminderung** — Nomen `[AD]` → **reduction; decrease; diminution** ✓
+  - Die Verminderung von CO2-Emissionen ist ein wichtiges Ziel der Politik. `[AD]`
+- **vermitteln** `[V2, SI, AS]` → **to arrange; to mediate; to convey; to impart; to place (someone in a job)** ✓
+- **vermitteln in + Dat.** `[AD]` → **to mediate in; to arbitrate in; to convey; to impart** ✓
+  - Er vermittelte in diesem Konflikt und es kam zu einem Kompromiss. `[AD]`
+  - Seine Mutter vermittelte ihm alles, was er über Pflanzen wissen musste. `[AD]`
+- **das Vermögen** — Nomen; Pl.: die Vermögen `[AS]` → **wealth; fortune; assets; ability** ✓
+- **vermögen** `[AD]` → **to be able to; to be capable of (formal)** ✓
+  - Smartwatches vermögen die Schlafdauer zu messen. `[AD]`
+- **vermögend** `[AD]` → **wealthy; well-off** ✓
+  - Vermögende Menschen können sich teurere Häuser und Autos leisten. `[AD]`
+- **sich vernetzen + Dat.** — Verb; reflexiv `[AD, V1]` → **to network; to become interconnected** ✓
+  - Die Länder der Welt sind ökonomisch vernetzt und verbunden. `[AD]`
+- **vernetzt sein** `[SI]` → **to be networked; to be interconnected** ✓
+- **vernichten** `[SI, AS]` → **to destroy; to annihilate; to eradicate** ✓
+- **vernünftig** `[AS]` → **sensible; reasonable; rational** ✓
+- **veröffentlichen** `[AS]` → **to publish; to release** ✓
+- **die Verpackung** — Nomen; Pl.: die Verpackungen `[AD, SI, AS]` → **packaging** ✓
+  - Verpackungen sind oft aus Plastik, Papier oder Metall. `[AD]`
+- **verpennen** `[AS]` → **to oversleep (colloquial); to forget (colloquial)** ✓
+- **die Verpflegung** — Nomen; nur Singular `[SI]` → **catering; food provision; board** ✓
+- **verpflichten** `[AD]` → **to oblige; to commit; to engage (e.g. an artist)** ✓
+  - Seine Chefin verpflichtete ihn zu 10 Überstunden im Monat. `[AD]`
+- **verraten** — Verb; Präteritum: verriet; Perfekt: hat verraten `[AS]` → **to betray; to give away; to reveal (a secret)** ✓
+- **sich verringern** — Verb; reflexiv `[AD, SI]` → **to decrease; to reduce; to diminish** ✓
+  - Die Temperatur verringerte sich um 3 Grad Celsius. `[AD]`
+  - Man muss den Ausstoß von Kohlendioxid verringern. `[AD]`
+- **die Verringerung** — Nomen; kein Plural `[AD]` → **reduction; decrease** ✓
+  - Die Verringerung des Müllaufkommens ist eines der wichtigsten Ziele des Umweltschutzes. `[AD]`
+- **versagen** `[AD]` → **to fail; to give out; to break down** ✓
+  - Er hatte Angst, in der Prüfung zu versagen und sie nicht zu bestehen. `[AD]`
+- **die Versandkosten** — Nomen; nur Plural `[AS]` → **shipping costs; postage and packing** ✓
+- **das Versandrisiko** — Nomen; Pl.: die Versandrisikorisiken `[AS]` → **shipping risk; risk in transit** ·
+- **das Versäumnis** — Nomen; Pl.: die Versäumnisse `[AD]` → **omission; failure; negligence** ✓
+  - Die Versäumnisse in der Verkehrspolitik führten zu schlechten Straßen und kaputten Brücken. `[AD]`
+- **sich verschaffen** — Verb; reflexiv `[AD, AS]` → **to obtain; to get oneself; to gain (access, an advantage)** ✓
+  - Er konnte sich Zugang zu dem Gebäude verschaffen, indem er die Tür aufbrach. `[AD]`
+  - einen Vorteil verschaffen `[AS]`
+  - sich einen Überblick verschaffen `[AS]`
+- **verschärfen** `[AS]` → **to intensify; to tighten; to aggravate** ✓
+- **verschenken** `[V1]` → **to give away** ✓
+- **verschlafen** — Verb; Präsens: verschläft; Präteritum: verschlief; Perfekt: hat verschlafen `[V1]` → **to oversleep; to sleep through** ✓
+- **verschlechtern** `[AD]` → **to worsen; to deteriorate; to make worse** ✓
+  - Die wirtschaftliche Lage verschlechterte sich und die Menschen hatten immer weniger Geld zur Verfügung. `[AD]`
+- **verschleißen** `[AD]` → **to wear out; to wear down** ✓
+  - Bei häufigem Gebrauch verschleißen Elektrogeräte schnell. `[AD]`
+- **verschlucken** `[SI]` → **to swallow the wrong way; to swallow; to choke on** ✓
+- **die Verschlüsselung** — Nomen; Pl.: die Verschlüsselungen `[AS]` → **encryption; encoding** ✓
+- **verschränken** `[SI]` → **to cross (arms); to interlock; to entwine** ✓
+- **verschuldet** `[AS]` → **in debt; indebted** ✓
+- **verschwenden** `[AD, SI]` → **to waste; to squander** ✓
+  - Energie zu verschwenden ist nicht nur teuer, sondern auch schlecht für die Umwelt. `[AD]`
+- **die Verschwendung** — Nomen; nur Singular `[SI, AS]` → **waste; squandering** ✓
+- **versetzen** `[AS]` → **to put someone in (a state); to transfer; to stand up (colloquial); to reply (to)** ✓
+  - jmd. in Aufregung versetzen `[AS]`
+- **versetzen in + Akk.** `[V1]` → **to put into (a state); to transfer to** ✓
+- **versetzt** `[V1]` → **offset; staggered; transferred** ✓
+- **versinken** — Verb; Präteritum: versank; Perfekt: ist versunken `[AS]` → **to sink; to be absorbed (in thought); to be engrossed** ✓
+- **versorgen** `[AD, SI]` → **to provide; to supply; to look after; to take care of** ✓
+  - Er versorgte seine Mutter mit Lebensmitteln und Medikamenten. `[AD]`
+- **versorgen mit** `[AD]` → **to supply with; to provide with; to stock up on** ✓
+  - Sie versorgten sich mit Getränken und Essen. `[AD]`
+- **die Versorgung** — Nomen; nur Singular `[SI, AS]` → **supply; provision; care** ✓
+  - medizinische Versorgung `[AS]`
+- **verspielt** `[V1]` → **playful** ✓
+- **verspüren** `[AD]` → **to feel; to sense; to experience** ✓
+  - Vor der Prüfung verspürte er große Nervosität. `[AD]`
+- **der Verstand** — Nomen; nur Singular `[AS]` → **reason; intellect; common sense; mind** ✓
+- **sich verständigen mit + Dat.** — Verb; reflexiv `[V2]` → **to communicate with; to come to an understanding with** ✓
+- **sich verständigen über + Akk.** — Verb; reflexiv `[V2]` → **to agree on; to come to an understanding about** ✓
+- **verständlich machen** `[V2]` → **to make understood; to make clear** ✓
+- **verständlicherweise** `[SI]` → **understandably; naturally** ✓
+- **die Verständlichkeit** — Nomen; nur Singular `[SI, AS]` → **comprehensibility; intelligibility** ✓
+- **das Verständnis für + Akk.** — Nomen; nur Singular `[V1]` → **understanding for; sympathy for** ✓
+- **Verständnis wecken für** `[AD]` → **to create understanding for; to raise awareness of** ✓
+  - Er versuchte, mit Erklärungen Verständnis für seine Entscheidungen zu wecken. `[AD]`
+- **verständnislos** `[V1]` → **uncomprehending; unsympathetic; blank** ✓
+- **verstärken** `[AD, V2, AS]` → **to reinforce; to strengthen; to intensify** ✓
+  - Damit die Tasche hält, müssen wir die Nähte verstärken. `[AD]`
+  - Die Polizei führt verstärkt Kontrollen am Bahnhof durch. `[AD]`
+- **verstärkt** `[AS]` → **increased; intensified; (adv.) increasingly, to a greater extent** ✓
+  - Check: Reviewed (changed): Often used as adverb meaning increasingly.
+- **das Verstecken** — Nomen `[V2]` → **hide-and-seek (game); hiding** ✓
+- **verstehen unter + Dat.** — Verb; Präteritum: verstand; Perfekt: hat verstanden `[SI]` → **to understand by (a term); to mean by** ✓
+- **verstehen unter / von + Dat.** `[AD]` → **to understand by (a term); to know about; to be knowledgeable about** ✓
+  - Er verstand unter dem Begriff Lohngerechtigkeit etwas anderes als sie. `[AD]`
+  - Sie versteht viel von Arbeitsrecht. `[AD]`
+- **versterben** — Verb; Präteritum: verstarb; Perfekt: ist verstorben `[AS]` → **to pass away; to die (formal)** ✓
+- **verstoßen** — Verb; Präsens: verstößt; Präteritum: verstieß; Perfekt: hat verstoßen `[V2]` → **to violate; to infringe; to go against (verstoßen gegen); to expel; to disown** ✓
+- **der Versuch** — Nomen; Pl.: die Versuche `[V1]` → **attempt; try; experiment; test** ✓
+- **die Versuchsgruppe** — Nomen; Pl.: die Versuchsgruppen `[AS]` → **test group; experimental group** ✓
+- **die Versuchsperson** — Nomen; Pl.: die Versuchspersonen `[AS]` → **test subject; participant (in an experiment)** ✓
+- **die Versuchsreihe** — Nomen; Pl.: die Versuchsreihen `[AS]` → **series of experiments; test series** ✓
+- **die Verteilung** — Nomen; Pl.: die Verteilungen `[AS]` → **distribution; allocation** ✓
+- **verteuern** `[AD]` → **to make more expensive; to raise the price of** ✓
+  - Die Krise verteuerte das Benzin extrem. `[AD]`
+- **vertiefen** `[AS]` → **to deepen; to intensify; to consolidate** ✓
+- **vertonen** `[AS]` → **to set to music; to score; to add a soundtrack to** ✓
+- **das Vertrauen** — Nomen; nur Singular; auch: in + A `[AD, SI]` → **trust; confidence** ✓
+  - Sie hatte großes Vertrauen in die Zuverlässigkeit ihres Mannes. `[AD]`
+- **vertrauenswürdig** `[AD]` → **trustworthy; reliable** ✓
+  - Viele Informationsquellen im Internet sind nicht vertrauenswürdig. `[AD]`
+- **vertraut** `[V1, AS]` → **familiar; intimate; close (jmd. mit etw. vertraut machen = to familiarise someone with sth)** ✓
+  - jmd. mit etw. vertraut machen `[AS]`
+- **sich vertraut machen mit** — Verb; reflexiv `[SI]` → **to familiarise oneself with; to get acquainted with** ✓
+- **vertraut mit + Dat.** `[V1]` → **familiar with; accustomed to** ✓
+- **die Vertrautheit** — Nomen; nur Singular `[AS]` → **familiarity; intimacy** ✓
+- **vertreiben** — Verb; Präteritum: vertrieb; Perfekt: hat vertrieben `[AS]` → **to drive away; to chase away; to sell, distribute; to pass (time)** ✓
+  - sich die Langeweile vertreiben `[AS]`
+- **Vertreten** — Verb; Präsens: vertritt; Präteritum: vertrat; Perfekt: hat vertreten `[V1]` → **to stand in for; to cover for; to represent (written with capital V)** ✓
+- **vertreten** — Verb; Präteritum: vertrat; Perfekt: hat vertreten `[AS]` → **to represent; to stand in for; to hold (an opinion); to be responsible for** ✓
+  - eine Meinung vertreten `[AS]`
+- **der/die Vertreter/in** — Nomen; Pl.: -/-nen `[AS]` → **representative; substitute; deputy; salesperson** ✓
+- **verunsichern** `[V2, AS]` → **to unsettle; to make insecure** ✓
+- **die Verunsicherung** — Nomen; Pl.: die Verunsicherungen `[SI]` → **uncertainty; insecurity; unease** ✓
+- **vervollständigen** `[AD]` → **to complete; to make complete** ✓
+  - Es fehlen noch Informationen im Text, deshalb müssen wir ihn vervollständigen. `[AD]`
+- **sich verwählen** — Verb; reflexiv `[AS]` → **to dial the wrong number** ✓
+- **verwahrlost** `[AS]` → **neglected; run-down; unkempt; dilapidated** ✓
+- **verwalten** `[AS]` → **to administer; to manage** ✓
+- **die Verwaltung** — Nomen; Pl.: die Verwaltungen `[AS]` → **administration; management; authorities** ✓
+- **das Verwaltungsgebiet** — Nomen; Pl.: die Verwaltungsgebiete `[SI]` → **administrative area; administrative district** ✓
+- **die Verwaltungssprache** — Nomen; Pl.: die Verwaltungssprachen `[AS]` → **administrative language; officialese** ✓
+- **verwandeln** `[AS]` → **to transform; to change; to turn (into)** ✓
+- **die Verwandtschaft mit + Dat.** — Nomen `[AS]` → **relationship (family or similarity) with; kinship with** ✓
+- **verwechseln mit + Dat.** `[AS]` → **to confuse with; to mix up with** ✓
+- **verweigern** `[AD]` → **to refuse; to deny; to withhold** ✓
+  - Sie verweigerte die Auskunft und antwortete dem Richter nicht. `[AD]`
+- **verweilen** `[SI]` → **to linger; to stay; to dwell (formal)** ✓
+- **verweisen auf + Akk.** — Verb; Präteritum: verwies; Perfekt: hat verwiesen `[AS]` → **to refer to; to point to; to expel (from)** ✓
+- **verwerten** `[AD]` → **to use; to make use of; to utilise; to recycle** ✓
+  - Viele Lebensmittel kann man auch nach dem Mindesthaltbarkeitsdatum noch verwerten. `[AD]`
+- **verwirklichen** `[V1]` → **to realise; to make come true; to fulfil** ✓
+- **verwirren** `[SI]` → **to confuse; to bewilder; to tangle** ✓
+- **verwirrend** `[V2]` → **confusing; bewildering** ✓
+- **die Verwirrung** — Nomen; nur Singular `[SI]` → **confusion; bewilderment** ✓
+- **verwöhnen** `[AS]` → **to spoil; to pamper; to indulge** ✓
+- **verwunderlich** `[AS]` → **surprising; astonishing; odd** ✓
+- **verzehren** `[AD, SI]` → **to eat; to consume (formal)** ✓
+  - Fleisch und Milchprodukte sollte man schnell verzehren, denn sie verderben schnell. `[AD]`
+- **der Verzicht** — Nomen; nur Singular `[SI]` → **renunciation; abstention; doing without** ✓
+- **verzichten auf + Akk.** `[SI]` → **to do without; to give up; to waive** ✓
+- **verzweifelt** `[AD, V2, AS]` → **desperate; despairing** ✓
+  - Als sein Vermieter ihm die Wohnung kündigte, war er sehr verzweifelt. `[AD]`
+- **die Verzweiflung** — Nomen; nur Singular `[AS]` → **despair; desperation** ✓
+- **verzwickt** `[AS]` → **tricky; complicated; intricate** ✓
+- **der Videokanal** — Nomen; Pl.: die Videokanäle `[V1]` → **video channel** ·
+- **vielbeschäftigt** `[AS]` → **very busy** ✓
+- **vielfach** `[AS]` → **many times; frequently; in many cases** ✓
+- **die Vielfalt** — Nomen; nur Singular `[AD, V2, SI, AS]` → **diversity; variety** ✓
+  - Es gibt eine große Vielfalt an Gemüse in ihrem Garten. `[AD]`
+  - Durch die gesellschaftliche Vielfalt können wir voneinander lernen und uns gegenseitig bereichern. `[AD]`
+- **vielfältig** `[AD, V1, SI]` → **diverse; varied; versatile** ✓
+  - Die neuen Technologien sind vielfältig einsetzbar. `[AD]`
+- **vielmehr** `[V2, AS]` → **rather; on the contrary; more precisely** ✓
+- **vielseitig** `[AD, SI]` → **versatile; varied; many-sided** ✓
+  - Die Neuen Medien haben die Kommunikation vielseitiger gemacht. `[AD]`
+- **vielsprachig** `[AS]` → **multilingual** ✓
+- **die Vielsprachigkeit** — Nomen; nur Singular `[AS]` → **multilingualism** ·
+- **die Vielzahl** — Nomen; nur Singular `[AS]` → **large number; multitude** ✓
+- **der Vierbeiner** — Nomen; Pl.: die Vierbeiner `[SI]` → **four-legged friend (colloquial, esp. dog); quadruped** ✓
+- **das Viertel** — Nomen; Pl.: die Viertel `[SI]` → **quarter; fourth part; district (neighborhood)** ✓
+- **das Virenschutzprogramm** — Nomen; Pl.: die Virenschutzprogramme `[AS]` → **antivirus program** ·
+- **virtuell** `[AS]` → **virtual** ✓
+- **der/das Virus** — Nomen; Pl.: die Viren `[SI, AS]` → **virus** ✓
+- **die Visabestimmungen** — Nomen; nur Plural `[AS]` → **visa regulations** ·
+- **das Visier** — Nomen; Pl.: die Visiere `[V2]` → **visor; sight (of a weapon); (im Visier haben: to have in one's sights)** ✓
+- **die Vision** — Nomen; Pl.: die Visionen `[AS]` → **vision; idea of the future** ✓
+- **die Visite** — Nomen; Pl.: die Visiten `[SI]` → **ward round (doctor's visit in hospital); visit** ✓
+- **die Visitenkarte** — Nomen; Pl.: die Visitenkarten `[SI]` → **business card** ✓
+- **visuell** `[AS]` → **visual** ✓
+- **das Vitamin** — Nomen; Pl.: die Vitamine `[AD, SI]` → **vitamin** ✓
+  - Die meisten Vitamine stecken in der Schale der Früchte. `[AD]`
+- **vitaminreich** `[V1]` → **rich in vitamins** ·
+- **das Volk** — Nomen; Pl.: die Völker `[AS]` → **people (nation); folk** ✓
+- **das Volkslied** — Nomen; Pl.: die Volkslieder `[AS]` → **folk song** ✓
+- **voller** `[AS]` → **full of** ✓
+- **völlig** `[AS]` → **completely; totally; entirely** ✓
+- **vollkommen** `[AS]` → **perfect; complete; absolutely** ✓
+- **vollständig** `[AD, SI, AS]` → **complete; full; entire** ✓
+- **das Volontariat** — Nomen; Pl.: die Volontariate `[AS]` → **traineeship (typically in journalism or publishing); internship** ✓
+- **das Volumen** — Nomen; Pl.: die Volumen `[AD]` → **volume; scope; amount** ✓
+  - Das Stundenvolumen des Jobs beträgt 20 Stunden. `[AD]`
+  - Das Volumen gibt man z. B. in Kubikmetern (m3) an. `[AD]`
+- **von … aus + Dat.** — Präp., lokal `[V2]` → **from … (a place, viewpoint); from … on** ·
+- **von Bedeutung sein** `[AD]` → **to be of importance; to be significant** ·
+  - Bei dieser Konferenz ist die Rede der Vorstandsvorsitzenden von besonderer Bedeutung. `[AD]`
+- **von etw. / jdn. die Nase voll haben** `[V2]` → **to be fed up with sth. / sb. (colloquial)** ·
+- **von etw. genug haben** `[V2]` → **to have had enough of sth.** ·
+- **von heute auf morgen** `[V2]` → **overnight; from one day to the next; suddenly** ·
+- **von Kopf bis Fuß** `[SI]` → **from head to toe** ·
+- **von Vorteil ↔ Nachteil sein** `[AD]` → **to be an advantage ↔ disadvantage; to be advantageous ↔ disadvantageous** ·
+  - Sich gut mit Sozialen Medien auszukennen, ist in vielen Berufen von Vorteil. `[AD]`
+  - Die Lage am Stadtrand war von Nachteil, weil er lange mit dem Bus fahren musste. `[AD]`
+- **vor + Dat.** — Präp., kausal `[V1]` → **with; out of; from; because of (causal, e.g. vor Angst)** ✓
+- **vor allem** `[AD]` → **above all; especially; mainly** ·
+  - Sie mag Gemüse, vor allem Bohnen und Zwiebeln. `[AD]`
+- **vorangegangen** `[AD, AS]` → **preceding; previous; earlier** ✓
+  - Das Essen war friedlich, obwohl die vorangegangenen Diskussionen heftig gewesen waren. `[AD]`
+- **voranstellen** `[AS]` → **to put in front; to give priority to** ✓
+- **voraus|denken** — Verb; trennbar; Präteritum: dachte voraus; Perfekt: hat vorausgedacht `[AS]` → **to think ahead; to plan ahead** ✓
+- **voraus|gehen** — Verb; trennbar; Präteritum: ging voraus; Perfekt: ist vorausgegangen `[AS]` → **to go ahead; to go first; to precede** ✓
+- **voraussagen** `[SI]` → **to predict; to foretell; to forecast** ✓
+- **voraussetzen** `[AS]` → **to presuppose; to take for granted; to assume** ✓
+- **die Voraussetzung** — Nomen; Pl.: die Voraussetzungen `[AS]` → **prerequisite; condition; requirement** ✓
+- **voraussichtlich** `[AS]` → **probably; expected; likely** ✓
+- **sich vor|beugen** — Verb; trennbar; reflexiv `[AD, SI]` → **to lean forward; to bend forward; (+ Dat.) to prevent; to take precautions against** ✓
+  - Wir müssen der Langeweile vorbeugen und Spiele und Bücher mitnehmen. `[AD]`
+- **die Vorbeugung** — Nomen; nur Singular `[SI]` → **prevention; precaution** ✓
+- **das Vorbild** — Nomen; Pl.: die Vorbilder `[V1, SI, AS]` → **role model; model; example** ✓
+- **die Vorbildfunktion** — Nomen; Pl.: die Vorbildfunktionen `[SI]` → **role-model function; exemplary role** ✓
+- **vorbildlich** `[AS]` → **exemplary; model** ✓
+- **der Vordergrund** — Nomen; Pl.: die Vordergründe `[SI, AS]` → **foreground; to be in the foreground; to be the main focus** ✓
+  - im Vordergrund stehen `[AS]`
+- **vordergründig** `[AS]` → **superficial; on the surface; apparent** ✓
+- **die Vorderseite** — Nomen; Pl.: die Vorderseiten `[SI]` → **front side; front; face** ✓
+- **der Vorfahr** — Nomen; Pl.: die Vorfahren; auch: die Vorfahrin `[V1]` → **ancestor; forefather** ✓
+- **vorführen** `[SI]` → **to demonstrate; to present; to show (a film, a product); to perform** ✓
+- **der Vorgang** — Nomen; Pl.: die Vorgänge `[AD, AS]` → **process; procedure; event; operation** ✓
+  - Der Ladevorgang muss erst abgeschlossen sein, bevor man das Gerät starten darf. `[AD]`
+- **der/die Vorgänger/in** — Nomen; Pl.: -/-nen `[AD]` → **predecessor** ✓
+  - Ein Vorgänger ist eine ältere Version eines Gerätes. `[AD]`
+  - Meine Vorgängerin in diesem Job hat alles gut für mich vorbereitet. `[AD]`
+- **vor|geben** — Verb; trennbar; Präteritum: gab vor; Perfekt: hat vorgegeben `[AS]` → **to pretend; to claim; to specify; to set (a requirement)** ✓
+- **vor|gehen** — Verb; trennbar; Präteritum: ging vor; Perfekt: ist vorgegangen `[SI, AS]` → **to proceed; to act; to take precedence; to go ahead; (clock) to be fast** ✓
+- **der/die Vorgesetzte** — Nomen; Pl.: die Vorgesetzten `[V1, AS]` → **superior; boss; supervisor** ✓
+- **vorhanden** `[AD, AS]` → **available; present; existing** ✓
+  - Leider ist kein Papier mehr zum Drucken vorhanden. `[AD]`
+- **vorhersagen** `[AS]` → **to predict; to forecast** ✓
+- **vorhersehbar** `[AD]` → **foreseeable; predictable** ✓
+- **sich vor|kommen** — Verb; trennbar; reflexiv; Präsens: kommt vor; Präteritum: kam vor; Perfekt: ist vorgekommen `[V2, AS]` → **to feel like; to seem to oneself; (+ no reflexive) to occur; to happen; to appear (in a text)** ✓
+  - Streit kommt in den besten Familien vor. `[AS]`
+  - Es kommt mir so vor, als würde ich nicht in dieses Team passen. `[AS]`
+- **die Vorlage** — Nomen; Pl.: die Vorlagen `[SI]` → **template; model; submission (of a document); (Austrian/Swiss: bill, motion)** ✓
+- **der Vorläufer** — Nomen; Pl.: die Vorläufer `[AD]` → **forerunner; precursor** ✓
+  - Die Kutsche war der Vorläufer des Autos. `[AD]`
+- **vorleben** `[AS]` → **to set an example by one's own life; to live out (as an example)** ✓
+- **die Vorlesung** — Nomen; Pl.: die Vorlesungen `[SI, AS]` → **lecture (university); lecture course** ✓
+- **das Vorlesungsverzeichnis** — Nomen; Pl.: die Vorlesungsverzeichnisse `[SI]` → **course catalogue (university)** ·
+- **die Vorliebe für + Akk.** — Nomen; Pl.: die Vorlieben `[SI, AS]` → **preference for; fondness for; penchant for** ✓
+- **vor|liegen** — Verb; trennbar `[AD]` → **to be available; to exist; to be present (e.g. a document); to be pending** ✓
+  - Das vorliegende Dokument sollten Sie aufmerksam lesen. `[AD]`
+- **der Vormarsch** — Nomen; Pl.: die Vormärsche `[AS]` → **advance; on the advance; to be gaining ground** ✓
+  - auf dem Vormarsch sein `[AS]`
+- **der Vormund** — Nomen; Pl.: die Vormunde `[AS]` → **legal guardian** ✓
+- **vornehm** `[AD, SI]` → **distinguished; refined; elegant; noble** ✓
+  - Vornehme Leute kennen alle Regeln der Höflichkeit. `[AD]`
+- **sich vor|nehmen** — Verb; trennbar; reflexiv; Präsens: nimmt sich vor; Präteritum: nahm sich vor; Perfekt: hat sich vorgenommen `[V1]` → **to plan; to resolve to do; to intend; to undertake** ✓
+- **der Vorrat** — Nomen; Pl.: die Vorräte `[SI]` → **stock; supply; reserve** ✓
+- **vorschnell** `[AD, V2]` → **hasty; rash; premature** ✓
+  - Man sollte nicht vorschnell reagieren, sondern sich gut überlegen, was man sagt. `[AD]`
+- **vor|schreiben** — Verb; trennbar; Präteritum: schrieb vor; Perfekt: hat vorgeschrieben `[AD, SI]` → **to prescribe; to stipulate; to require; to dictate** ✓
+  - Das Gesetz schreibt vor, dass alle Autofahrer und -fahrerinnen einen Führerschein besitzen müssen. `[AD]`
+- **die Vorschrift** — Nomen; Pl.: die Vorschriften `[V1]` → **regulation; rule; instruction** ✓
+- **vor|spielen** — Verb; trennbar `[V2]` → **to play for sb. (music); to perform; to feign; to put on an act** ✓
+- **vor|sprechen** — Verb; trennbar; Präteritum: sprach vor; Perfekt: hat vorgesprochen `[AS]` → **to call on sb.; to make a personal visit; (vor Gericht: to appear in court)** ✓
+  - vor Gericht vorsprechen `[AS]`
+- **die Vorstellung** — Nomen; Pl.: die Vorstellungen `[SI, AS]` → **idea; notion; imagination; performance; show; presentation** ✓
+  - Meine Vorstellung von Heimat ist … `[AS]`
+- **das Vorstellungsgespräch** — Nomen; Pl.: die Vorstellungsgespräche `[AS]` → **job interview** ✓
+- **der Vortrag** — Nomen; Pl.: die Vorträge `[V1, AS]` → **lecture; talk; presentation** ✓
+- **vor|tragen** — Verb; trennbar; Präteritum: trug vor; Perfekt: hat vorgetragen `[AS]` → **to present; to perform; to recite; to deliver (a lecture or poem)** ✓
+- **die Vortragsreihe** — Nomen; Pl.: die Vortragsreihen `[AS]` → **lecture series** ✓
+- **vorüber** `[AS]` → **over; past; finished; by (to pass by)** ✓
+- **das Vorurteil gegen + Akk.** — Nomen; Pl.: die Vorurteile `[V2]` → **prejudice against; bias against** ✓
+- **die Vorversion** — Nomen; Pl.: die Vorversionen `[AD]` → **previous version** ·
+  - Die Vorversion des Browsers war besser als die aktuelle Version. `[AD]`
+- **die Vorwarnung** — Nomen; Pl.: die Vorwarnungen `[AS]` → **advance warning; prior notice** ✓
+- **vor|weisen** — Verb; trennbar; Präsens: weist vor; Präteritum: wies vor; Perfekt: hat vorgewiesen `[V2]` → **to show; to present; to produce (a document, ticket); to have (qualifications)** ✓
+- **vor|werfen** — Verb; trennbar; Vokalwechsel e→i `[AD]` → **to reproach sb. for sth.; to accuse sb. of sth.** ✓
+  - Man warf dem Politiker Lügen und Korruption vor. `[AD]`
+- **das Vorwissen** — Nomen; kein Plural `[AD]` → **prior knowledge; background knowledge** ✓
+  - Bei einem Bewerbungsgespräch sollte man Vorwissen über die Firma und die Stelle mitbringen. `[AD]`
+- **der Vorwurf** — Nomen; Pl.: die Vorwürfe `[AS]` → **reproach; accusation** ✓
+- **vorzeitig** `[AD]` → **premature; early; ahead of time** ✓
+  - Das Projekt wurde aufgrund von Erfolgslosigkeit vorzeitig abgebrochen. `[AD]`
+- **vorzeitlich** `[AD]` → **prehistoric; of ancient times** ✓
+  - In vorzeitlichen Kulturen lebten die Menschen als Jäger und Sammler. `[AD]`
+- **der Vorzug** — Nomen; Pl.: die Vorzüge `[AS]` → **preference; advantage; merit; to prefer sth./sb.** ✓
+  - etw./jmd. den Vorzug geben `[AS]`
+- **der Vulkanausbruch** — Nomen; Pl.: die Vulkanausbrüche `[AS]` → **volcanic eruption** ✓
+
+## W
+
+- **wach halten** — Verb; Präteritum: hielt wach; Perfekt: hat wachgehalten `[AS]` → **to keep awake; to keep alive (e.g. interest)** ✓
+- **der Wachturm** — Nomen; Pl.: die Wachtürme `[AS]` → **watchtower** ✓
+- **wackeln** `[AS]` → **to wobble; to shake; to be loose** ✓
+- **wacklig** `[AS]` → **wobbly; shaky; unstable; rickety** ✓
+- **die Waffe** — Nomen; Pl.: die Waffen `[AD, AS]` → **weapon** ✓
+  - Mit einer Waffe kann man einen anderen Menschen verletzen oder töten. `[AD]`
+- **wagen + Akk.** `[V1, AS]` → **to dare; to venture; to risk** ✓
+- **die Wahl** — Nomen; Pl.: die Wahlen `[AS]` → **choice; election; vote** ✓
+  - jmd. vor die Wahl stellen `[AS]`
+- **der Wahlkampf** — Nomen; Pl.: die Wahlkämpfe `[V2]` → **election campaign** ✓
+- **das Wahlrecht** — Nomen; Pl.: die Wahlrechte `[V2]` → **right to vote; electoral law** ✓
+- **während** — Nebensatz- Konnektor, adversativ `[V1]` → **while; whereas (contrast); during (+ Gen.)** ✓
+- **währenddessen** — Hauptsatz- Konnektor, temporal `[V1]` → **meanwhile; in the meantime** ✓
+- **wahr|nehmen** — Verb; trennbar; Vokalwechsel e→i; Präteritum: nahm wahr; Perfekt: hat wahrgenommen `[AD, AS]` → **to perceive; to notice; to take up (an appointment, opportunity); to exercise (a right)** ✓
+  - Er nimmt den Klimawandel als die größte Bedrohung wahr. `[AD]`
+  - Er war so krank, dass er den Termin bei der Bank nicht wahrnehmen konnte. `[AD]`
+- **wahr|nehmen als + Akk.** — Verb; trennbar; Präsens: nimmt wahr; Präteritum: nahm war; Perfekt: hat wahrgenommen `[V1]` → **to perceive as; to see as** ✓
+- **die Wahrnehmung** — Nomen; Pl.: die Wahrnehmungen `[V2, AS]` → **perception** ✓
+- **der Wahrnehmungsbereich** — Nomen; Pl.: die Wahrnehmungsbereiche `[AS]` → **range of perception** ·
+- **der/die Waise** — Nomen; Pl.: die Waisen `[AS]` → **orphan** ✓
+- **wälzen** `[AS]` → **to roll; to turn over; to toss (e.g. problems around in one's mind)** ✓
+- **der Walzer** — Nomen; Pl.: die Walzer `[AS]` → **waltz** ✓
+- **der Wandel** — Nomen; Pl.: die Wandel `[AD, AS]` → **change; transformation** ✓
+  - Die Mode unterliegt einem ständigen Wandel, jedes Jahr ist etwas anderes modern. `[AD]`
+- **sich wandeln** — Verb; reflexiv `[AD, SI]` → **to change; to be transformed; to shift** ✓
+  - Die Tabus wandelten sich im Laufe der Zeit. `[AD]`
+- **der/die Wanderarbeiter/in** — Nomen; Pl.: -/-nen `[AS]` → **migrant worker** ✓
+- **die Wange** — Nomen; Pl.: die Wangen `[AS]` → **cheek** ✓
+- **der Warenstrom** — Nomen; Pl.: die Warenströme `[AD]` → **flow of goods** ·
+  - Durch internationale Warenströme, bei denen Produkte über die ganze Welt verschickt werden, steigt die Umweltbelastung. `[AD]`
+- **das Warnsignal** — Nomen; Pl.: die Warnsignale `[AS]` → **warning signal** ✓
+- **die Wartezeit** — Nomen; Pl.: die Wartezeiten `[AS]` → **waiting time** ✓
+- **das Wartezimmer** — Nomen; Pl.: die Wartezimmer `[AS]` → **waiting room** ✓
+- **die Wasserleitung** — Nomen; Pl.: die Wasserleitungen `[SI]` → **water pipe; water supply line** ✓
+- **wasserscheu** `[SI]` → **afraid of water; hydrophobic** ✓
+- **die Webseite** — Nomen; Pl.: die Webseiten `[AS]` → **website; web page** ✓
+- **der Wechsel** — Nomen; Pl.: die Wechsel `[AS]` → **change; exchange; switch; shift** ✓
+- **wechseln** `[AS]` → **to change; to exchange; to swap (e.g. a glance with sb.)** ✓
+  - einen Blick mit jmd. wechseln `[AS]`
+- **wecken** `[V2]` → **to wake (up); to awaken; to arouse** ✓
+- **weder – noch** `[SI]` → **neither … nor** ✓
+- **der Weg** — Nomen; Pl.: die Wege `[V1, AS]` → **way; path; route; errand** ✓
+  - jmd. auf den richtigen Weg bringen `[AS]`
+  - etw./jmd. aus dem Weg gehen `[AS]`
+- **weg|bleiben** — Verb; trennbar; Präteritum: blieb weg; Perfekt: ist weggeblieben `[AS]` → **to stay away; to not appear; (Atem: to be taken away, e.g. from shock)** ✓
+  - Ihm blieb vor Schreck der Atem weg. `[AS]`
+- **weg|fallen** — Verb; trennbar; Vokalwechsel a→ä; Präsens: fällt weg; Präteritum: fiel weg; Perfekt: ist weggefallen `[AD, V2, AS]` → **to be dropped; to cease to apply; to be omitted; to fall away** ✓
+  - Wenn das Gesetz wegfällt, haben die Firmen wieder mehr Freiheiten. `[AD]`
+- **das Weggeben** — Nomen; nur Singular `[V1]` → **giving away; handing over** ✓
+- **weg|geben** — Verb; trennbar; Präsens: gibt weg; Präteritum: gab weg; Perfekt: hat weggegeben `[V1]` → **to give away; to put away; to give up (e.g. a child, a pet)** ✓
+- **weg|klicken** — Verb; trennbar `[V1]` → **to click away; to close with a click** ·
+- **weg|kommen** — Verb; trennbar; Präteritum: kam weg; Perfekt: ist weggekommen `[AS]` → **to get away; to get lost; to come off (well/badly) (colloquial)** ✓
+  - Mach, dass du wegkommst. `[AS]`
+- **weg|lassen** — Verb; trennbar; Vokalwechsel a→ä `[AD]` → **to leave out; to omit; to let go; to skip** ✓
+  - Er ließ den Alkohol abends weg und fühlte sich schnell viel gesünder. `[AD]`
+- **weg|schmeißen** — Verb; trennbar `[AD]` → **to throw away (colloquial)** ✓
+  - Er schmiss den Rest des Essens weg, denn es war verdorben. `[AD]`
+- **weg|sehen** — Verb; trennbar; Vokalwechsel e→ie `[AD]` → **to look away; to turn a blind eye** ✓
+  - Wenn Menschen diskrimiert werden, sollte die Gesellschaft nicht einfach wegsehen. `[AD]`
+- **weg|tun** — Verb; trennbar; Präsens: tut weg; Präteritum: tat weg; Perfekt: hat weggetan; umgangssprachlich `[V1]` → **to put away; to throw away (colloquial)** ✓
+- **weg|werfen** — Verb; trennbar; Präteritum: warf weg; Perfekt: hat weggeworfen `[AS]` → **to throw away; to discard** ✓
+- **sich wehren gegen** — Verb; reflexiv `[AD]` → **to defend oneself against; to resist; to fight back** ✓
+  - Wenn man angegriffen wird, sollte man sich wehren. `[AD]`
+- **die Weiche** — Nomen; Pl.: die Weichen `[AS]` → **points (railway switch); to set the course for sth.** ✓
+  - die Weichen für etw. stellen `[AS]`
+- **das Weideland** — Nomen; kein Plural `[AD]` → **pastureland; grazing land** ✓
+  - Viel Regenwald wird abgeholzt, um Weideland für Kühe zu schaffen. `[AD]`
+- **die Weile** — Nomen; nur Singular `[V2]` → **while; a while; short time** ✓
+- **die Weise** — Nomen; Pl.: die Weisen `[V2, SI]` → **way; manner; melody (old-fashioned); in this way** ✓
+  - auf diese Weise `[SI]`
+- **weisen** — Verb; Präteritum: wies; Perfekt: hat gewiesen `[AS]` → **to show; to point; to direct; to put sb. in their place** ✓
+  - jmd. in die Schranken weisen `[AS]`
+  - in eine Richtung weisen `[AS]`
+- **weiter|bringen** — Verb; trennbar; Präteritum: brachte weiter; Perfekt: hat weitergebracht `[SI]` → **to help sb. get ahead; to advance; to move forward** ✓
+- **weiter|empfehlen** — Verb; trennbar; Präsens: empfiehlt weiter; Präteritum: empfahl weiter; Perfekt: hat weiterempfohlen `[V2]` → **to recommend to others; to pass on a recommendation** ✓
+- **die Weiterentwicklung** — Nomen; Pl.: die Weiterentwicklungen `[AD]` → **further development; advancement** ✓
+  - Die Weiterentwicklung des Telefons ist das Smartphone. `[AD]`
+- **weiter|geben an + Akk.** — Verb; trennbar; Präsens: gibt weiter; Präteritum: gab weiter; Perfekt: hat weitergegeben `[V2, AS]` → **to pass on to; to hand on to; to forward to** ✓
+- **weiter|gehen** — Verb; trennbar; Präteritum: ging weiter; Perfekt: ist weitergegangen `[AS]` → **to go on; to continue; to walk on** ✓
+- **weiterhin** `[AS]` → **continue to; still; furthermore; also** ✓
+- **weiter|schlafen** — Verb; trennbar; Präsens: schläft weiter; Präteritum: schlief weiter; Perfekt: hat weitergeschlafen `[V1]` → **to go on sleeping; to sleep on** ✓
+- **weitreichend** `[AD]` → **far-reaching; extensive** ✓
+  - Der weitreichende Einfluss der smarten Technologie auf Politik, Kunst und Kultur ist unbestreitbar. `[AD]`
+- **die Welle** — Nomen; Pl.: die Wellen `[V1, SI]` → **wave** ✓
+- **die Welt** — Nomen; Pl.: die Welten `[AS]` → **world** ✓
+  - Davon geht die Welt nicht unter. `[AS]`
+- **das Weltall** — Nomen; nur Singular `[V2]` → **space; universe; outer space** ✓
+- **die Weltbank** — Nomen; Pl.: die Weltbanken `[AS]` → **World Bank** ✓
+- **weltbekannt** `[AS]` → **world-famous** ✓
+- **das Weltbild** — Nomen; Pl.: die Weltbilder `[AS]` → **worldview** ✓
+- **das Welterbe** — Nomen; nur Singular `[AS]` → **world heritage** ✓
+- **die Weltformel** — Nomen; Pl.: die Weltformeln `[AS]` → **theory of everything; universal formula** ·
+- **die Weltgeschichte** — Nomen; nur Singular `[AS]` → **world history** ✓
+- **der Welthandel** — Nomen; kein Plural `[AD]` → **world trade** ✓
+  - Der Welthandel besteht aus dem Import und Export zwischen allen Staaten. `[AD]`
+- **der Weltkrieg** — Nomen; Pl.: die Weltkriege `[V2]` → **world war** ✓
+- **das Weltkulturerbe** — Nomen; nur Singular `[V2, AS]` → **World Heritage (site); world cultural heritage** ✓
+- **der Weltmeistertitel** — Nomen; Pl.: die Weltmeistertitel `[AS]` → **world championship title; world champion title** ·
+- **die Weltwirtschaft** — Nomen; kein Plural `[AD]` → **global economy; world economy** ✓
+  - Vor 1990 nahmen kommunistische Staaten gar nicht an der Weltwirtschaft teil. `[AD]`
+- **die Wende** — Nomen; nur Singular `[AS]` → **turning point; change (in Germany: the fall of the GDR in 1989/90, "Die Wende")** ✓
+  - Die Wende in Deutschland fand 1989 statt. `[AS]`
+- **sich wenden gegen + Akk.** — Verb; reflexiv `[AS]` → **to turn against; to oppose** ✓
+- **sich wenden an + Akk.** — Verb; reflexiv `[AD, V1, SI]` → **to turn to; to contact; to address (sb.)** ✓
+  - Bei Problemen wenden Sie sich bitte an unsere Hotline. `[AD]`
+- **der Wendepunkt** — Nomen; Pl.: die Wendepunkte `[V1]` → **turning point** ✓
+- **die Werbeagentur** — Nomen; Pl.: die Werbeagenturen `[AS]` → **advertising agency** ✓
+- **die Werbeaktion** — Nomen; Pl.: die Werbeaktionen `[SI]` → **advertising campaign; promotion** ✓
+- **die Werbeanzeige** — Nomen; Pl.: die Werbeanzeigen `[AS]` → **advertisement; ad** ·
+- **die Werbegrafik** — Nomen; Pl.: die Werbegrafiken `[AS]` → **advertising graphics** ✓
+- **werben für + Akk.** — Verb; Präteritum: warb; Perfekt: hat geworben `[AS]` → **to advertise; to promote; to campaign for; to recruit** ✓
+- **der/die Werbepartner/in** — Nomen; Pl.: -/-nen `[AS]` → **advertising partner** ·
+- **der Werbespruch** — Nomen; Pl.: die Werbesprüche `[SI]` → **advertising slogan** ✓
+- **die Werbestrategie** — Nomen; Pl.: die Werbestrategien `[AD]` → **advertising strategy** ·
+  - Die Werbestrategie konzentriert sich jetzt mehr auf das Marketing in den sozialen Medien. `[AD]`
+- **die Werbung** — Nomen; Pl.: die Werbungen `[V2]` → **advertising; advertisement; commercial** ✓
+- **werfen** — Verb; Präteritum: warf; Perfekt: hat geworfen `[AS]` → **to throw; to cast (e.g. a glance); to toss** ✓
+  - einen Blick in die Zukunft werfen `[AS]`
+- **die Werkstatt** — Nomen; Pl.: die Werkstätten `[AD]` → **workshop; garage (car repair shop)** ✓
+  - Er baut in seiner Werkstatt Möbel und repariert Autos. `[AD]`
+- **der Werkstudent** — Nomen; Pl.: die Werkstudenten `[SI]` → **working student; student with a job in their field of study** ✓
+- **der Wert** — Nomen; Pl.: die Werte `[AS]` → **value; worth; reading (measured value); figure** ✓
+  - Sie weicht nicht von ihren Werten und Einstellungen ab. `[AS]`
+  - Das Thermometer zeigt einen hohen Wert an. `[AS]`
+- **der Wertewandel** — Nomen; Pl.: die Wertewandel `[AS]` → **change in values** ✓
+- **der Wertgegenstand** — Nomen; Pl.: die Wertgegenstände `[AD]` → **valuable item; valuables** ✓
+  - Bitte lassen Sie keine Wertgegenstände wie Schmuck, Handys und Kameras im Auto. `[AD]`
+- **die Wertschätzung** — Nomen; nur Singular `[V1, AS]` → **appreciation; esteem; respect** ✓
+- **der Wertstoffhof** — Nomen; Pl.: die Wertstoffhöfe `[V1]` → **recycling center; recycling yard** ✓
+- **das Wesen** — Nomen; Pl.: die Wesen `[V2]` → **being; creature; nature; essence; character** ✓
+- **wesentlich** `[AD, V1, AS]` → **considerably; substantially; essential; significant** ✓
+  - Das Colosseum in Rom ist wesentlich älter als der Eiffelturm in Paris. `[AD]`
+- **die Weste** — Nomen; Pl.: die Westen `[AS]` → **waistcoat, vest; clean record (eine weiße Weste haben = to have a spotless reputation)** ✓
+  - eine weiße Weste haben `[AS]`
+- **weswegen** `[SI]` → **why; for which reason; which is why** ✓
+- **der Wettbewerb** — Nomen; Pl.: die Wettbewerbe `[AD, SI]` → **competition; contest; competition (between companies, market)** ✓
+  - Er gewann den ersten Preis im Malwettbewerb. `[AD]`
+  - Die Firmen befinden sich im stetigen Wettbewerb mit der Konkurrenz. `[AD]`
+- **wettbewerbsfähig** `[AD]` → **competitive** ✓
+  - Die Firma war nach der Pandemie nicht mehr wettbewerbsfähig. `[AD]`
+- **die Wette** — Nomen; Pl.: die Wetten `[AS]` → **bet; wager (um die Wette laufen = to race each other)** ✓
+  - um die Wette laufen `[AS]`
+- **wichtig nehmen** — Verb; Vokalwechsel e→i `[AD]` → **to take seriously; to consider important** ✓
+  - Er nahm die neuen Regeln sehr wichtig und folgte jeder einzelnen. `[AD]`
+- **die Wichtigkeit** — Nomen; nur Singular `[AS]` → **importance; significance** ✓
+- **widerrufen** — Verb; Präteritum: widerrief; Perfekt: hat widerrufen `[AS]` → **to revoke; to retract; to withdraw (a statement or declaration)** ✓
+- **der Widerspruch** — Nomen; Pl.: die Widersprüche `[SI]` → **contradiction; objection; protest** ✓
+- **der Widerstand gegen + Akk.** — Nomen; Pl.: die Widerstände `[V2]` → **resistance to/against; opposition to** ✓
+- **Widerstand leisten** `[V2]` → **to resist; to put up resistance** ✓
+- **widmen** `[AD, V1, AS]` → **to dedicate; to devote; (sich widmen) to devote oneself to, to deal with** ✓
+  - Er widmete sein Buch seiner Mutter. `[AD]`
+  - Unsere Talkshow widmet sich heute der Frage, wie der Krieg beendet werden kann. `[AD]`
+- **die Wiederaufbereitung** — Nomen `[AD]` → **reprocessing; recycling; treatment (of waste water, nuclear fuel)** ✓
+  - Die Wiederaufbereitung des Abwassers ist ein langer und komplizierter Prozess. `[AD]`
+- **wieder|erkennen** — Verb; trennbar; Präteritum: erkannte wieder; Perfekt: hat wiedererkannt `[AS]` → **to recognize (again); to know again** ✓
+- **das Wiedersehen + Dat.** — Nomen; Pl.: die Wiedersehenmit `[V1]` → **reunion; seeing each other again (Auf Wiedersehen = goodbye)** ✓
+- **wieder|treffen** — Verb; trennbar; Präteritum: traf wieder; Perfekt: hat wiedergetroffen `[AS]` → **to meet again** ✓
+- **die Wiedervereinigung** — Nomen; Pl.: die Wiedervereinigungen `[AS]` → **reunification** ✓
+- **wild** `[AS]` → **wild; untamed; fierce; furious (colloquial)** ✓
+- **willig** `[AD]` → **willing; ready; compliant** ✓
+  - Er war nicht willig, die Wohnung zu renovieren. `[AD]`
+- **wimmeln von** `[SI]` → **to teem with; to swarm with; to be crawling with** ✓
+- **die Wimper** — Nomen; Pl.: die Wimpern `[SI]` → **eyelash** ✓
+- **die Windel** — Nomen; Pl.: die Windeln `[AS]` → **nappy (UK); diaper (US)** ✓
+- **die Windeseile** — Nomen; nur Singular `[AS]` → **lightning speed (in Windeseile = in no time, very fast)** ✓
+- **wirken** `[SI]` → **to have an effect; to work; to appear, seem; to act (on)** ✓
+- **wirksam** `[AD]` → **effective; in force (of a law); valid** ✓
+  - Es ist wichtig, seine digitalen Geräte wirksam gegen Viren und Trojaner zu schützen. `[AD]`
+  - Seit seiner Verabschiedung ist das Gesetz wirksam und bindend für alle Bürger und Bürgerinnen. `[AD]`
+- **der Wirkstoff** — Nomen; Pl.: die Wirkstoffe `[AD]` → **active ingredient; active substance** ✓
+  - Es sind verschiedene Medikamente, aber der Wirkstoff ist gleich. `[AD]`
+- **die Wirkung** — Nomen; Pl.: die Wirkungen `[V2, AS]` → **effect; impact; action** ✓
+  - eine Wirkung haben `[AS]`
+- **wirkungsvoll** `[AS]` → **effective; striking; impressive** ✓
+- **wirtschaftlich** `[AD, V1, AS]` → **economic; financial; economical, profitable** ✓
+  - Die wirtschaftliche Situation des Staates war stabil. `[AD]`
+- **der Wirtschaftsprozess** — Nomen; Pl.: die Wirtschaftsprozesse `[AS]` → **economic process** ·
+- **der Wirtschaftssektor** — Nomen; Pl.: die Wirtschaftssektoren `[AS]` → **economic sector** ✓
+- **das Wirtschaftswunder** — Nomen; Pl.: die Wirtschaftswunder `[SI]` → **economic miracle (esp. West Germany's postwar recovery)** ✓
+- **Wissen erwerben** — Verb; Präteritum: erwarb; Perfekt: hat erworben `[SI]` → **to acquire knowledge** ✓
+- **die Wissensbeschaffung** — Nomen; nur Singular `[AS]` → **acquisition of knowledge; gathering information** ·
+- **der/die Wissenschaftler/in** — Nomen; Pl.: -/-nen `[AS]` → **scientist; researcher; academic** ✓
+- **wissenschaftlich** `[AD, V2, SI]` → **scientific; scientifically** ✓
+  - Das Phänomen wurde wissenschaftlich untersucht und ein Artikel darüber geschrieben. `[AD]`
+- **die Wissenschaftssprache** — Nomen; Pl.: die Wissenschaftssprachen `[AS]` → **language of science; academic language** ✓
+- **das Wissenschaftszentrum** — Nomen; Pl.: die Wissenschaftszentrumzentren `[AS]` → **science centre** ·
+- **der/die Wissensmanager/in** — Nomen; Pl.: -/-nen `[AS]` → **knowledge manager** ·
+- **der/die Witwer/Witwe** — Nomen; Pl.: die Witwern/nen `[AS]` → **widower/widow** ✓
+- **witzig** `[SI, AS]` → **funny; witty; amusing; (colloquial) odd, peculiar** ✓
+- **die Wochenendbeziehung** — Nomen; Pl.: die Wochenendbeziehungen `[AS]` → **weekend relationship; long-distance relationship (meeting only at weekends)** ·
+- **das Wohlbefinden** — Nomen; nur Singular `[V2]` → **well-being; comfort** ✓
+- **sich wohl|fühlen** — Verb; trennbar; reflexiv `[V1]` → **to feel comfortable; to feel at ease; to feel well** ✓
+- **wohltuend** `[AS]` → **soothing; pleasant; beneficial** ✓
+- **wohlwollend** `[AS]` → **benevolent; favourable; well-disposed** ✓
+- **die Wohnform** — Nomen; Pl.: die Wohnformen `[AS]` → **form of housing; living arrangement** ·
+- **der Wohnsitz** — Nomen; Pl.: die Wohnsitze `[AS]` → **place of residence; domicile** ✓
+- **die Wohnungsnot** — Nomen; Pl.: die Wohnungsnöte `[V2]` → **housing shortage** ·
+- **die Wohnungssuche** — Nomen; Pl.: die Wohnungssuchen `[AS]` → **flat-hunting; search for housing** ✓
+- **der Workaholic** — Nomen; Pl.: die Workaholics `[AD]` → **workaholic** ✓
+  - Er war ein Workaholic und fühlte sich ohne Arbeit nie wohl. `[AD]`
+- **das Wort erteilen** — Nomen `[AD]` → **to give the floor to; to let speak** ✓
+  - Der Moderator erteilte der Politikerin das Wort. `[AD]`
+- **das Wort richten an + Akk.** — Nomen `[AD]` → **to address (someone); to direct one's words to** ✓
+  - Er richtete dann das Wort an seine Kollegin und bat sie um ihre Meinung. `[AD]`
+- **das Wortfeld** — Nomen; Pl.: die Wortfelder `[SI]` → **word field; semantic field** ✓
+- **wörtlich** `[V2]` → **literal; verbatim; word for word** ✓
+- **wortreich** `[V1]` → **wordy; verbose; eloquent** ✓
+- **der Wühltisch** — Nomen; Pl.: die Wühltische `[SI]` → **bargain table; bargain bin (heap of discounted goods)** ✓
+- **die Wunde** — Nomen; Pl.: die Wunden `[SI]` → **wound** ✓
+- **das Wunder** — Nomen; Pl.: die Wunder `[SI]` → **miracle; wonder** ✓
+- **sich wundern über + Akk.** — Verb; reflexiv `[V2]` → **to be surprised at; to wonder about; to be amazed by** ✓
+- **wundervoll** `[AS]` → **wonderful; marvellous** ✓
+- **der Wunsch nach + Dat.** — Nomen; Pl.: die Wünsche `[V1, AS]` → **wish for; desire for; request** ✓
+  - einen Wunsch haben `[AS]`
+- **wünschenswert** `[AS]` → **desirable** ✓
+- **würdigen** `[AS]` → **to honour; to acknowledge; to appreciate; to pay tribute to** ✓
+- **die Wurzel** — Nomen; Pl.: die Wurzeln `[AD, SI]` → **root; (Austrian/regional) carrot or root vegetable** ✓
+  - Sie verwerten das Gemüse vom Blatt bis zur Wurzel. `[AD]`
+- **würzen** `[SI]` → **to season; to spice** ✓
+- **die Wüste** — Nomen; Pl.: die Wüsten `[AS]` → **desert** ✓
+- **Wut auf + Akk.** `[AS]` → **rage at; anger at** ✓
+- **die Wut** — Nomen; nur Singular `[SI]` → **rage; fury; anger** ✓
+
+## Z
+
+- **die Zahl an + Dat.** — Nomen; Pl.: die Zahlen `[V1]` → **number of** ✓
+- **zählen zu** `[AD]` → **to count among; to be one of; to belong to** ✓
+  - Katzen und Hunde zählen zu den Säugetieren. `[AD]`
+- **das Zahlungsmittel** — Nomen; Pl.: die Zahlungsmittel `[AD]` → **means of payment; legal tender** ✓
+  - Im Euroraum gilt der Euro als gesetzliches Zahlungsmittel. `[AD]`
+- **die Zahlungsmöglichkeit** — Nomen; Pl.: die Zahlungsmöglichkeiten `[AS]` → **payment option** ·
+- **der Zahlungsverkehr** — Nomen; kein Plural `[AD]` → **payment transactions; payments** ✓
+  - Der Zahlungsverkehr beschreibt den Weg des Geldes von einem Besitzer zum nächsten. `[AD]`
+- **die Zahnpastatube** — Nomen; Pl.: die Zahnpastatuben `[AS]` → **tube of toothpaste** ✓
+- **das Zäpfchen** — Nomen; Pl.: die Zäpfchen `[SI]` → **suppository; (small) uvula (anatomy, diminutive)** ✓
+- **der Zauber** — Nomen; Pl.: die Zauber `[SI]` → **magic; spell; charm** ✓
+- **der Zaun** — Nomen; Pl.: die Zäune `[AS]` → **fence** ✓
+- **der Zeigefinger** — Nomen; Pl.: die Zeigefinger `[AS]` → **index finger; forefinger** ✓
+- **die Zeit ein|teilen** — Nomen `[AD]` → **to manage one's time; to schedule one's time** ✓
+  - Da er im Homeoffice arbeitet, kann er sich seine Zeit frei einteilen. `[AD]`
+- **das Zeitalter** — Nomen; Pl.: die Zeitalter `[AD, AS]` → **age; era** ✓
+  - Wir leben im digitalen Zeitalter. `[AD]`
+- **zeitaufwendig** `[AD]` → **time-consuming** ✓
+  - Eine Marketingstrategie zu entwickeln, ist sehr zeitaufwendig. `[AD]`
+- **der Zeitdruck** — Nomen; nur Singular `[V2]` → **time pressure** ✓
+- **die Zeiterscheinung** — Nomen; Pl.: die Zeiterscheinungen `[AS]` → **phenomenon of the times; sign of the times** ✓
+- **zeitgemäß** `[AD]` → **up to date; in keeping with the times; modern** ✓
+  - Die Kommunikation per Brief und Telegramm ist heute nicht mehr zeitgemäß. `[AD]`
+- **zeitgenössisch** `[SI]` → **contemporary; of the same period** ✓
+- **zeitintensiv** `[AS]` → **time-intensive; time-consuming** ·
+- **der Zeitmangel** — Nomen; nur Singular `[V1]` → **lack of time** ✓
+- **zeitnah** `[AD]` → **prompt; promptly; in a timely manner** ✓
+  - Wir müssen zeitnah Kontakt mit dem Kunden aufnehmen, weil er auf eine Antwort wartet. `[AD]`
+- **der Zeitplan** — Nomen; Pl.: die Zeitpläne `[AS]` → **schedule; timetable; timeline** ✓
+- **der Zeitraum** — Nomen; Pl.: die Zeiträume `[AS]` → **period; time span** ✓
+- **die Zeitreise** — Nomen; Pl.: die Zeitreisen `[AS]` → **time travel** ✓
+- **der Zeitstrahl** — Nomen; Pl.: die Zeitstrahlen `[AS]` → **timeline** ✓
+- **die Zeitverschiebung** — Nomen; Pl.: die Zeitverschiebungen `[V1]` → **time difference; time shift** ✓
+- **der Zeitvertreib** — Nomen; Pl.: die Zeitvertreibe `[AS]` → **pastime; hobby** ✓
+- **der/die Zeitzeuge/Zeitzeugin** — Nomen; Pl.: die Zeitzeugen/nen `[AS]` → **witness to the times (of a historical period); eyewitness of history** ✓
+- **die Zelle** — Nomen; Pl.: die Zellen `[AD]` → **cell (prison, body, spreadsheet); cell** ✓
+  - Er saß in seiner Gefängniszelle und bereute seine Tat. `[AD]`
+  - Alle Zellen in dieser Tabelle müssen ausgefüllt sein. `[AD]`
+  - Die kleinste lebende Einheit in einem pflanzlichen oder tierischen Lebewesen nennt man Zelle. `[AD]`
+- **die Zensur** — Nomen; nur Singular `[AS]` → **censorship; (Swiss/Austrian) school grade** ✓
+- **der Zerfall** — Nomen; nur Singular `[AS]` → **decay; decline; disintegration** ✓
+- **zerfallen** — Verb; Präteritum: zerfiel; Perfekt: ist zerfallen `[AS]` → **to disintegrate; to fall apart; to decay; to break down into** ✓
+- **zerrissen** `[AS]` → **torn; ragged; (zerrissen sein) torn apart, conflicted** ✓
+- **zerschneiden** — Verb; Präteritum: zerschnitt; Perfekt: hat zerschnitten `[AS]` → **to cut up; to cut into pieces; to cut through** ✓
+- **zerstörerisch** `[AD]` → **destructive; devastating** ✓
+  - Der Sturm war zerstörerisch und ließ nichts mehr von dem Dorf übrig. `[AD]`
+- **zeugen von** `[AD]` → **to testify to; to bear witness to; to be evidence of** ✓
+  - Von den ausgestorbenen Dinosauriern zeugen heute nur noch Knochen. `[AD]`
+- **ziehen** — Verb; Präteritum: zog; Perfekt: hat gezogen / ist gezogen `[AS]` → **to pull; to draw; to move (house, travel); to conclude (ein Resümee ziehen); to be draughty (es zieht)** ✓
+  - ein Resümee ziehen `[AS]`
+  - Es zieht. Mach das Fenster zu. `[AS]`
+  - von Ort zu Ort ziehen `[AS]`
+  - eine Grenze ziehen `[AS]`
+- **ziehend** `[SI]` → **pulling; dragging (of pain)** ✓
+- **das Ziel** — Nomen; Pl.: die Ziele `[V1]` → **goal; aim; target; destination; finish line** ✓
+- **zielorientiert** `[AS]` → **goal-oriented** ·
+- **zielstrebig** `[AD]` → **purposeful; determined; single-minded** ✓
+  - Sie war sehr zielstrebig, hatte immer gute Noten und studierte schneller als alle anderen. `[AD]`
+- **der Zinssatz** — Nomen; Pl.: die Zinssätze `[SI]` → **interest rate** ✓
+- **zirkulieren** — Verb `[AD]` → **to circulate** ✓
+  - Der Ventilator lässt die Luft im Raum zirkulieren. `[AD]`
+- **das Zitat** — Nomen; Pl.: die Zitate `[AS]` → **quotation; quote** ✓
+- **zittern** `[AS]` → **to tremble; to shake; to shiver** ✓
+- **das Zöpfchen** — Nomen; Pl.: die Zöpfchen `[AS]` → **little braid; little plait; pigtail** ·
+- **sich zu bitten** — Verb; reflexiv `[AD]` → **to ask someone to come to one's place/office (jdn. zu sich bitten)** ✓
+  - Check: Reviewed (changed): Reflexive form is odd; example shows "jdn. zu sich bitten".
+  - Der Kollege bat mich zu sich in sein Büro, um das Problem in Ruhe zu besprechen. `[AD]`
+- **zu Gast sein bei** `[V2]` → **to be a guest at; to be visiting** ·
+- **zu guter Letzt** `[V2]` → **last but not least; finally; in the end** ·
+- **sich zu Hause fühlen** — Verb; reflexiv `[V1]` → **to feel at home** ·
+- **zu sprechen kommen** `[AD]` → **to come to talk about; to touch on; to get round to discussing** ·
+- **zu|bereiten** — Verb; trennbar `[AD, SI]` → **to prepare; to cook (food)** ✓
+  - Das Essen ist exzellent zubereitet und schmeckt sehr gut. `[AD]`
+- **zudem** `[AD, AS]` → **moreover; in addition; besides** ✓
+  - Sie ist ausgebildete Juristin und hat zudem eine Ausbildung als Steuerberaterin abgeschlossen. `[AD]`
+- **zufolge + Dat.** — + Dat., nachgestellt `[AD, V2, SI, AS]` → **according to; as stated by (placed after the noun)** ✓
+  - Einer Studie zufolge ist die Leistungsfähigkeit von der Raumtemperatur abhängig. `[AD]`
+- **zufrieden sein mit** `[SI]` → **to be satisfied with; to be happy with** ✓
+- **die Zufriedenheit** — Nomen; nur Singular `[AD, V1, AS]` → **satisfaction; contentment** ✓
+  - Ein Lächeln ist oft ein Zeichen von Zufriedenheit. `[AD]`
+- **zu|frieren** — Verb; trennbar `[AD]` → **to freeze over; to ice over** ✓
+  - Auf zugefrorenen Seen kann man Schlittschuh laufen. `[AD]`
+- **die Zugabe** — Nomen; Pl.: die Zugaben `[AS]` → **encore; extra; bonus; free addition** ✓
+- **der Zugang zu + Dat.** — Nomen; Pl.: die Zugänge `[AS]` → **access to; entry to; approach to** ✓
+  - einen Zugang zu etw./jmd. haben `[AS]`
+- **zugänglich für + Akk.** `[AS]` → **accessible to; open to** ✓
+- **zu|geben** — Verb; trennbar; Vokalwechsel e→i; Präteritum: gab zu; Perfekt: hat zugegeben `[AD, SI]` → **to admit; to confess; to concede; to add** ✓
+  - Er gab den Fehler nicht zu, sondern versuchte, ihn zu verstecken. `[AD]`
+- **zügeln** — schweizerisch `[SI]` → **to move house (Swiss); to restrain, to curb (rare)** ✓
+- **der/die Zugewanderte** — Nomen; Pl.: die Zugewanderten `[AS]` → **immigrant; newcomer** ·
+- **zugleich** `[AS]` → **at the same time; simultaneously; also** ✓
+- **zu|greifen** — Verb; trennbar; Präteritum: griff zu; Perfekt: hat zugegriffen `[AS]` → **to help oneself (to food); to grab; to take the opportunity; to access** ✓
+- **zugrunde liegen** — Verb; Präteritum: lag zugrunde; Perfekt: ist zugrunde gelegen `[AS]` → **to underlie; to be the basis of** ✓
+- **das Zugunglück** — Nomen; Pl.: die Zugunglücke `[AS]` → **train accident; rail crash** ✓
+- **zu|jubeln** — Verb; trennbar `[V2]` → **to cheer (at); to acclaim** ✓
+- **zukommen auf + Akk.** — Verb; Präteritum: kam ist; Perfekt: ist zugekommen `[AS]` → **to approach; to be in store for; to be heading toward (etw. auf sich zukommen lassen = to wait and see)** ✓
+  - etw. auf sich zukommen lassen `[AS]`
+- **zukunftssicher** `[AS]` → **future-proof** ✓
+- **die Zukunftsvision** — Nomen; Pl.: die Zukunftsvisionen `[AS]` → **vision of the future** ·
+- **zukunftsweisend** `[AS]` → **pioneering; forward-looking; trend-setting** ·
+- **zu|lassen** — Verb; trennbar; Präteritum: ließ zu; Perfekt: hat zugelassen `[AS]` → **to allow; to permit; to leave room for; to leave closed** ✓
+  - Ihr Terminkalender lässt viel Freizeit zu. `[AS]`
+- **zulässig ↔ unzulässig** `[AD]` → **permissible; allowed; admissible (↔ unzulässig = not permitted)** ✓
+  - Der Mindestlohn ist der niedrigste gesetzlich zulässige Lohn. `[AD]`
+- **die Zulassung** — Nomen; Pl.: die Zulassungen `[SI]` → **admission; approval; licence; registration (of a vehicle)** ✓
+- **zum Ende kommen** `[AD]` → **to come to an end; to wrap up** ·
+  - Wir müssen zum Ende kommen, denn unsere Zeit ist bald um. `[AD]`
+- **zumauern** `[AS]` → **to wall up; to brick up** ✓
+- **zumeist** `[AS]` → **mostly; for the most part** ✓
+- **zumindest** `[SI, AS]` → **at least; at any rate** ✓
+- **zu|nehmen** — Verb; trennbar; Präteritum: nahm zu; Perfekt: hat zugenommen `[SI]` → **to increase; to grow; to put on weight** ✓
+- **zunehmend** `[AS]` → **increasing; increasingly** ✓
+- **die Zuneigung** — Nomen; nur Singular `[AD, AS]` → **affection; fondness** ✓
+  - Er empfand ihr gegenüber eine starke Zuneigung, vielleicht sogar Liebe. `[AD]`
+- **die Zuordnung** — Nomen; Pl.: die Zuordnungen `[AS]` → **assignment; allocation; classification** ✓
+- **zur Verfügung haben** `[SI]` → **to have at one's disposal** ·
+- **zur Verfügung stehen** `[AD]` → **to be available; to be at one's disposal** ·
+  - Die Informationen stehen online zur Verfügung und können heruntergeladen werden. `[AD]`
+- **zurückerobern** `[AS]` → **to reconquer; to win back** ✓
+- **zurück|fallen** — Verb; trennbar; Präteritum: fällt zurück; Perfekt: ist zurückgefallen `[AS]` → **to fall behind; to drop back; to revert to** ✓
+- **zurück|geben** — Verb; trennbar; Präteritum: gab zurück; Perfekt: hat zurückgegeben `[AS]` → **to give back; to return** ✓
+- **zurück|gehen auf + Akk.** — Verb; trennbar; Präteritum: ging zurück; Perfekt: ist zurückgegangen `[AS]` → **to date back to; to go back to; to be due to; to be traced to** ✓
+- **sich zurück|halten** — Verb; trennbar; reflexiv; Vokalwechsel a→ä; Präsens: hält sich zurück; Präteritum: hielt sich zurück; Perfekt: hat sich zurückgehalten `[AD, V2]` → **to hold back; to restrain oneself; to be reserved** ✓
+  - Da sie das Projekt nicht kannte, hielt sie sich zuerst einmal zurück und hörte nur zu. `[AD]`
+- **zurückhaltend** `[AS]` → **reserved; restrained; cautious** ✓
+- **zurück|kehren nach + Dat.** — Verb; trennbar `[V1, AS]` → **to return to; to come back to** ✓
+- **zurück|lassen** — Verb; trennbar; Präsens: lässt zurück; Präteritum: ließ zurück; Perfekt: hat zurückgelassen `[V1]` → **to leave behind; to abandon** ✓
+- **zurück|legen** — Verb; trennbar `[AD]` → **to put back; to cover (a distance); to set aside** ✓
+  - Er legte die Hose ins Regal zurück, denn sie war zu teuer. `[AD]`
+  - Mit einer Tankladung kann das Auto 700 km zurücklegen. `[AD]`
+- **zurück|tragen** — Verb; trennbar; Präsens: trägt zurück; Präteritum: trug zurück; Perfekt: hat zurückgetragen `[V2]` → **to carry back; to take back** ✓
+- **die Zusage** — Nomen; Pl.: die Zusagen `[V2]` → **acceptance; confirmation; promise; commitment** ✓
+- **zusammenarbeiten mit + Dat.** `[AS]` → **to work together with; to cooperate with** ✓
+- **zusammenbinden** — Verb; Präteritum: band zusammen; Perfekt: hat zusammengebunden `[AS]` → **to tie together; to bind together** ✓
+- **zusammen|brechen** — Verb; trennbar; Vokalwechsel e→i; Präteritum: brach zusammen; Perfekt: ist zusammengebrochen `[AD, AS]` → **to collapse; to break down; to cave in** ✓
+  - Die Brücke brach mit einem lauten Knall zusammen. `[AD]`
+  - Er brach unter der Belastung zusammen und war für Wochen krankgeschrieben. `[AD]`
+- **der Zusammenbruch** — Nomen; Pl.: die Zusammenbrüche `[AD, SI, AS]` → **collapse; breakdown** ✓
+  - Der Zusammenbruch der Börsen war eine Katastrophe für viele Anleger und Unternehmen. `[AD]`
+  - Nach der Trennung von ihrem Partner hatte sie einen schweren emotionalen Zusammenbruch. `[AD]`
+- **zusammenfassend** `[V1]` → **in summary; summing up; to sum up** ✓
+- **die Zusammenfassung** — Nomen; Pl.: die Zusammenfassungen `[AS]` → **summary** ✓
+- **zusammengehören** `[AS]` → **to belong together** ✓
+- **der Zusammenhalt der Stolz** — Nomen; nur Singular `[V1]` → **cohesion; solidarity; togetherness** ✓
+- **zusammen|halten** — Verb; trennbar; Präsens: hält zusammen; Präteritum: hielt zusammen; Perfekt: hat zusammengehalten `[V2]` → **to stick together; to hold together; to keep together** ✓
+- **der Zusammenhang** — Nomen; Pl.: die Zusammenhänge `[AS]` → **connection; context; relationship** ✓
+  - mit etw. im Zusammenhang stehen `[AS]`
+- **zusammen|hängen mit + Dat.** — Verb; trennbar; Präsens: hängt zusammen; Präteritum: hing zusammen; Perfekt: hat zusammengehangen `[AD, V1, AS]` → **to be connected with; to be related to; to be linked to** ✓
+  - Die hohen Lebensmittelpreise hängen mit der Inflation und der Wirtschaftslage zusammen. `[AD]`
+- **zusammenkommen mit** — Verb; Präteritum: kam zusammen; Perfekt: ist zusammengekommen `[SI]` → **to meet (with); to get together (with); to become a couple** ✓
+- **das Zusammenleben** — Nomen `[V2]` → **living together; coexistence; cohabitation** ✓
+- **zusammen|legen** — Verb; trennbar `[V1]` → **to pool (money); to fold up; to combine** ✓
+- **zusammen|nehmen** — Verb; trennbar; Präsens: nimmt zusammen; Präteritum: nahm zusammen; Perfekt: hat zusammengenommen `[V1]` → **to pull oneself together; to take together; to gather up** ✓
+- **zusammen|rechnen** — Verb; trennbar `[V1]` → **to add up; to total** ✓
+- **zusammen|rücken** — Verb; trennbar `[AD]` → **to move closer together; to squeeze up; to come closer** ✓
+  - Sie rückten enger zusammen, damit auch Peter noch Platz auf der Bank hatte. `[AD]`
+  - Durch die Globalisierung können Kulturen enger zusammenrücken und voneinander profitieren. `[AD]`
+- **zusammen|schließen** — Verb; trennbar `[AD]` → **to merge; to join together; to form an alliance** ✓
+  - Beide Firmen schlossen sich zu einem großen Konzern zusammen. `[AD]`
+- **zusammenschreiben** — Verb; Präteritum: schrieb zusammen; Perfekt: hat zusammengeschrieben `[AS]` → **to write as one word; to write together; to write up** ✓
+  - Den Konnektor „indem“ wird immer zusammengeschrieben. `[AS]`
+- **zusammensetzen** `[AS]` → **to put together; to sit together; (sich zusammensetzen) to consist of, to sit down together** ✓
+- **zusammen|tragen** — Verb; trennbar; Vokalwechsel a→ä; Präteritum: trug zusammen; Perfekt: hat zusammengetragen `[AD, AS]` → **to collect; to gather; to compile** ✓
+  - Sie trugen Holz zusammen, um ein Feuer zu machen. `[AD]`
+  - Die Informationen, die sie im Internet zusammengetragen hatten, konnten sie für ihre Präsentation nutzen. `[AD]`
+- **der Zusatz** — Nomen; Pl.: die Zusätze `[AD, SI]` → **addition; additive; supplement; amendment** ✓
+  - In Fertigprodukten sind viele Zusätze, die die Lebensmittel haltbar machen sollen. `[AD]`
+  - Die Regierung erließ einen Zusatz zu dem Gesetz. `[AD]`
+- **zu|schlagen** — Verb; trennbar; Präteritum: schlug zu; Perfekt: hat zugeschlagen `[AS]` → **to slam shut; to strike; to hit out; to pounce** ✓
+- **der Zuschuss** — Nomen; Pl.: die Zuschüsse `[SI]` → **subsidy; grant; allowance; contribution** ✓
+- **der Zustand** — Nomen; Pl.: die Zustände `[SI]` → **state; condition; situation; (Pl.) conditions** ✓
+- **zustande kommen** — Verb; Präteritum: kam zustande; Perfekt: ist zustande gekommen `[AS]` → **to come about; to materialize; to be achieved** ✓
+- **die Zuständigkeit** — Nomen; Pl.: die Zuständigkeiten `[SI]` → **responsibility; competence; jurisdiction** ✓
+- **zustimmen** `[SI]` → **to agree; to consent** ✓
+- **die Zutat** — Nomen; Pl.: die Zutaten `[SI]` → **ingredient** ✓
+- **zutiefst** `[V2]` → **deeply; profoundly** ✓
+- **zutrauen** `[AS]` → **to credit someone with; to think someone capable of** ✓
+- **zuversichtlich** `[V2, AS]` → **confident; optimistic** ✓
+- **der/die Zuwanderer/Zuwanderin** — Nomen; Pl.: -/-nen `[AD]` → **immigrant** ✓
+  - Es ist eine große Aufgabe, Zuwanderer und Zuwanderinnen in die Gesellschaft zu integrieren. `[AD]`
+- **die Zuwanderung** — Nomen; Pl.: die Zuwanderungen `[SI]` → **immigration** ✓
+- **der Zuzug** — Nomen; Pl.: die Zuzüge `[AD]` → **influx; arrival; moving in (of new residents)** ✓
+  - Der Zuzug von Menschen aus dem Ausland bietet die Chance, dem Fachkräftemangel entgegenzuwirken. `[AD]`
+- **der Zwang** — Nomen; Pl.: die Zwänge `[V2]` → **compulsion; constraint; coercion; pressure** ✓
+- **zwanglos** `[V1]` → **informal; casual; relaxed, without formality** ✓
+- **zwar – aber** `[SI]` → **admittedly ... but; it is true that ... but** ✓
+- **zwei linke Hände haben** `[SI]` → **to have two left hands (to be clumsy, all thumbs)** ✓
+- **der Zweifel** — Nomen; Pl.: die Zweifel `[AS]` → **doubt; misgiving** ✓
+- **der Zweig** — Nomen; Pl.: die Zweige `[AS]` → **branch; twig** ✓
+- **zweisprachig** `[SI, AS]` → **bilingual** ✓
+- **zwinkern** `[AD, SI]` → **to wink; to blink** ✓
+  - Er zwinkerte ihr mit einem Auge zu und lächelte sie an. `[AD]`
+- **zwischen + Dat.** `[V2]` → **between; among** ✓
+- **zwischendurch** `[AS]` → **in between times; now and then; meanwhile** ✓
+- **der Zwischenfall** — Nomen; Pl.: die Zwischenfälle `[AS]` → **incident; mishap** ✓
+- **zwischen|lagern** — Verb; trennbar `[V1]` → **to store temporarily; to put into interim storage** ✓
+- **die Zwischenüberschrift** — Nomen; Pl.: die Zwischenüberschriften `[V1]` → **subheading; intermediate heading** ·
+- **zwitschern** `[V2]` → **to chirp; to twitter; to tweet (birds)** ✓
