@@ -44,3 +44,4 @@ kbd { font: 11px monospace; opacity: .6; margin-left: 4px; }
 footer { margin-top: 20px; font-size: 13px; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 footer button { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
 @media (max-width: 480px) { kbd { display: none; } #word { font-size: 2rem; } .row .label { width: 84px; } }
+#menu h3 { font-size: .9rem; margin: 12px 0 4px; }
