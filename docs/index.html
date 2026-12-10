@@ -3,42 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deutsch B2 Karteikarten</title>
+  <title>Deutscher B2-Wortschatz</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
+    <div class="topbar">
+      <h1 id="title">Deutscher B2-Wortschatz</h1>
+      <button id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Menü">☰</button>
+    </div>
+
+    <section id="menu" hidden>
+      <h2>Über diese Seite</h2>
+      <p>Karteikarten für den B2-Wortschatz. Wortliste, Artikel, Plural, Verbformen und Beispielsätze stammen aus veröffentlichten Lehrwerken bzw. aus Wiktionary. Die englischen Übersetzungen sind die Ausnahme: Sie wurden von einer KI geschrieben und mit Wiktionary und DWDS abgeglichen. Es werden nur Karten gezeigt, bei denen sich Übersetzung und Wiktionary-Eintrag in mindestens einem Wort überschneiden. Das fängt falsche Bedeutungen und falsche Artikel ab, aber keine fehlenden Bedeutungen oder Nuancen. Die Seite selbst und die Skripte zum Abrufen der Quellen wurden mit KI-Unterstützung erstellt.</p>
+      <h3>Quellen</h3>
+      <ul>
+        <li><strong>Wortliste, Artikel, Plural, Verbformen, Beispielsätze:</strong> Hueber, <em>Akademie Deutsch B2+</em> (Wortliste, Band 4, ab Kapitel 28), <em>Vielfalt B2.1</em> und <em>B2.2</em> (Glossar), <em>Sicher! B2</em> (Lernwortschatz); Klett, <em>Aspekte neu B2</em> (Wortliste).</li>
+        <li><strong>Fehlende Verbformen</strong> (bei regelmäßigen Verben, die in den Listen nicht angegeben sind): Wiktionary, abgerufen über kaikki.org.</li>
+        <li><strong>Abgleich der Übersetzungen:</strong> Wiktionary (kaikki.org) und DWDS (Digitales Wörterbuch der deutschen Sprache).</li>
+      </ul>
+      <h3>So funktioniert es</h3>
+      <ul>
+        <li>Es erscheint zufällig ein Wort mit Beispielsatz. Übersetzung, Artikel, Plural bzw. Verbformen sind zunächst verborgen.</li>
+        <li>Mit „Gewusst“ oder „Falsch“ merkt sich die Seite deinen Fortschritt. Falsch beantwortete Wörter kommen häufiger dran.</li>
+        <li>Der Fortschritt wird nur in diesem Browser gespeichert. Mit „Fortschritt kopieren“ und „Fortschritt einfügen“ kannst du ihn auf ein anderes Gerät übertragen.</li>
+      </ul>
+      <p><strong>Tastenkürzel:</strong> <kbd>Leertaste</kbd> alles aufdecken, <kbd>1</kbd>–<kbd>9</kbd> einzelnes Feld aufdecken, <kbd>→</kbd> / <kbd>Enter</kbd> gewusst, <kbd>M</kbd> falsch.</p>
+    </section>
+
     <header>
       <span id="stats"></span>
       <span class="controls">
-        <select id="filter" aria-label="Word type">
-          <option value="all">All</option>
-          <option value="noun">Nouns</option>
-          <option value="verb">Verbs</option>
-          <option value="other">Other</option>
+        <select id="filter" aria-label="Wortart">
+          <option value="all">Alle</option>
+          <option value="noun">Nomen</option>
+          <option value="verb">Verben</option>
+          <option value="other">Sonstige</option>
         </select>
-        <label><input type="checkbox" id="missedOnly"> missed only</label>
-        <label><input type="checkbox" id="hideEx"> hide example</label>
+        <label><input type="checkbox" id="missedOnly"> nur falsche</label>
+        <label><input type="checkbox" id="hideEx"> Beispiel ausblenden</label>
       </span>
     </header>
 
     <section id="card" aria-live="polite">
       <div id="badge"></div>
-      <h1 id="word"></h1>
+      <h2 id="word"></h2>
       <div id="example"></div>
       <div id="rows"></div>
     </section>
 
     <div class="actions">
-      <button id="reveal">Reveal all <kbd>Space</kbd></button>
-      <button id="missed" class="bad">Missed <kbd>M</kbd></button>
-      <button id="next" class="good">Knew it <kbd>→</kbd></button>
+      <button id="reveal">Alles aufdecken <kbd>Leertaste</kbd></button>
+      <button id="missed" class="bad">Falsch <kbd>M</kbd></button>
+      <button id="next" class="good">Gewusst <kbd>→</kbd></button>
     </div>
 
     <footer>
-      <button id="export">Copy progress</button>
-      <button id="import">Paste progress</button>
-      <button id="reset">Reset</button>
+      <button id="export">Fortschritt kopieren</button>
+      <button id="import">Fortschritt einfügen</button>
+      <button id="reset">Zurücksetzen</button>
       <span id="msg"></span>
     </footer>
   </main>
