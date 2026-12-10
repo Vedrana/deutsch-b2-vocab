@@ -16,17 +16,17 @@ const saveSettings = () => localStorage.setItem(SETTINGS, JSON.stringify(setting
 
 // Fields to guess, in display order. Only fields the card has data for are shown.
 function fieldsFor(c) {
-  const f = [{ label: "Translation", value: c.en }];
+  const f = [{ label: "Übersetzung (EN)", value: c.en }];
   if (c.pos === "noun") {
-    if (c.art) f.push({ label: "Article", value: c.art });
+    if (c.art) f.push({ label: "Artikel", value: c.art });
     if (c.pl) f.push({ label: "Plural", value: c.pl });
   } else if (c.pos === "verb") {
     if (c.pr) f.push({ label: "Präsens (er/sie/es)", value: c.pr });
     if (c.pt) f.push({ label: "Präteritum", value: c.pt });
     if (c.pf) f.push({ label: "Perfekt", value: c.pf });
   }
-  if (c.lm) f.push({ label: "DWDS definition", dwds: true });
-  if (settings.hideEx) f.unshift({ label: "Example", value: c.ex.join("\n"), example: true });
+  if (c.lm) f.push({ label: "DWDS-Definition", dwds: true });
+  if (settings.hideEx) f.unshift({ label: "Beispiel", value: c.ex.join("\n"), example: true });
   return f;
 }
 
@@ -90,7 +90,7 @@ function showDwds(box) {
   link.href = dwdsUrl(current);
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  link.textContent = "Open on DWDS ↗";
+  link.textContent = "Auf DWDS öffnen ↗";
   const f = document.createElement("iframe");
   f.src = dwdsUrl(current);
   f.title = `DWDS: ${current.lm}`;
@@ -103,12 +103,12 @@ function render() {
   $("rows").textContent = "";
   $("example").textContent = "";
   if (!c) {
-    $("word").textContent = "No cards";
+    $("word").textContent = "Keine Karten";
     $("badge").textContent = "";
     updateStats();
     return;
   }
-  $("badge").textContent = { noun: "Noun", verb: "Verb", other: "Word" }[c.pos];
+  $("badge").textContent = { noun: "Nomen", verb: "Verb", other: "Wort" }[c.pos];
   $("word").textContent = c.de;
   if (!settings.hideEx) {
     c.ex.forEach((e) => {
@@ -126,7 +126,7 @@ function render() {
     const value = document.createElement("div");
     value.className = "value";
     const btn = document.createElement("button");
-    btn.innerHTML = `Reveal <kbd>${i + 1}</kbd>`;
+    btn.innerHTML = `Aufdecken <kbd>${i + 1}</kbd>`;
     btn.onclick = () => reveal(i);
     value.appendChild(btn);
     row.append(label, value);
@@ -139,7 +139,7 @@ function render() {
 function updateStats() {
   const seen = cards.filter((c) => progress[cardKey(c)]).length;
   const missed = cards.filter((c) => (progress[cardKey(c)]?.miss || 0) > 0).length;
-  $("stats").textContent = `${seen} / ${cards.length} seen · ${missed} missed before`;
+  $("stats").textContent = `${seen} / ${cards.length} gesehen · ${missed} schon mal falsch`;
 }
 
 function next(missed) {
@@ -162,18 +162,23 @@ $("next").onclick = () => next(false);
 $("missed").onclick = () => next(true);
 $("reveal").onclick = revealAll;
 $("filter").onchange = $("missedOnly").onchange = () => { current = null; current = pick(); render(); };
+$("menuBtn").onclick = () => {
+  const open = $("menu").hidden;
+  $("menu").hidden = !open;
+  $("menuBtn").setAttribute("aria-expanded", String(open));
+};
 $("hideEx").onchange = () => { settings.hideEx = $("hideEx").checked; saveSettings(); render(); };
 
 $("export").onclick = async () => {
   try {
     await navigator.clipboard.writeText(JSON.stringify(progress));
-    say("Progress copied to clipboard");
+    say("Fortschritt in die Zwischenablage kopiert");
   } catch {
-    prompt("Copy this progress JSON:", JSON.stringify(progress));
+    prompt("Diesen Fortschritt (JSON) kopieren:", JSON.stringify(progress));
   }
 };
 $("import").onclick = () => {
-  const text = prompt("Paste progress JSON (replaces current progress):");
+  const text = prompt("Fortschritt (JSON) einfügen – ersetzt den aktuellen Fortschritt:");
   if (!text) return;
   try {
     const data = JSON.parse(text);
@@ -181,13 +186,13 @@ $("import").onclick = () => {
     progress = data;
     save();
     updateStats();
-    say("Progress imported");
+    say("Fortschritt importiert");
   } catch {
-    say("That is not valid progress JSON");
+    say("Das ist kein gültiger Fortschritt (JSON)");
   }
 };
 $("reset").onclick = () => {
-  if (!confirm("Delete all saved progress?")) return;
+  if (!confirm("Gesamten gespeicherten Fortschritt löschen?")) return;
   progress = {};
   save();
   updateStats();
@@ -210,4 +215,4 @@ fetch("cards.json")
     current = pick();
     render();
   })
-  .catch(() => ($("word").textContent = "Could not load cards.json"));
+  .catch(() => ($("word").textContent = "cards.json konnte nicht geladen werden"));
