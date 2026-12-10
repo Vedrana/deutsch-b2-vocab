@@ -24,3 +24,18 @@
 - Words are merged by exact headword, so spelling variants can appear twice.
 - A verb is marked separable only if a source shows it.
 - Generated from the PDFs by script, so some line-wrap or layout errors may remain.
+
+## Translations (work in progress)
+
+`b2-wortschatz-translations.md` is a copy of the list with an English translation appended to each entry (`→ translation`). The original list is left unchanged.
+
+Pipeline (scripts in `tools/`, caches in `.cache/`, which is not committed):
+
+1. `parse_wordlist.py` reads `b2-wortschatz.md` and picks a lookup lemma per entry.
+2. `fetch_wiktionary.py` downloads English Wiktionary entries per lemma from kaikki.org.
+3. `fetch_dwds.py` downloads DWDS article summaries (German definitions, about 1 request per second). Lemmas that need a second opinion are fetched first.
+4. Translations were written by an LLM without looking at the other sources (so the comparison is independent).
+5. `build_translations.py` compares them. `✓` = shares meaning words with a Wiktionary gloss; `⚠` = needs a human look (no overlap, gender mismatch, or LLM unsure), with a `Check:` line showing Wiktionary/DWDS wording; `·` = no Wiktionary or DWDS entry (mostly phrases and compounds), LLM only.
+6. Every non-`✓` entry went through a second review pass that compared the LLM translation with Wiktionary and DWDS side by side and kept, corrected or flagged it. Review output is in `.cache/review_out/`.
+
+`✓` is a weak check: one shared word counts as agreement. It catches wrong senses and wrong genders, not missing senses or nuance.
