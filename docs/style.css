@@ -8,6 +8,14 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.45 system-ui, sans-serif; }
 main { max-width: 620px; margin: 0 auto; padding: 16px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.topbar h1 { margin: 0; font-size: 1.4rem; }
+#menuBtn { font-size: 1.3rem; line-height: 1; padding: 6px 10px; background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+#menuBtn:hover { border-color: var(--accent); }
+#menu { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px 8px; margin-bottom: 12px; font-size: 14px; }
+#menu[hidden] { display: none; }
+#menu h2 { font-size: 1rem; }
+#menu kbd { opacity: 1; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; margin: 0; }
 header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 14px; }
 .controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 select, button { font: inherit; }
