@@ -26,6 +26,11 @@ select { padding: 2px 4px; }
 .row button:hover { border-color: var(--accent); color: var(--accent); }
 .row .value.shown { color: var(--fg); }
 
+.row.wide { flex-wrap: wrap; }
+.row.wide .value.shown { flex-basis: 100%; font-size: 14px; }
+.row.wide .value a { color: var(--accent); }
+.row.wide iframe { display: block; width: 100%; height: 480px; margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+
 .actions { display: flex; gap: 8px; }
 .actions button { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
 .actions button.good { border-color: var(--good); color: var(--good); }
