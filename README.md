@@ -1,5 +1,22 @@
 # Deutsch B2 Vocabulary
 
+A German B2 vocabulary list with English translations, plus a flashcard web app to practise it.
+
+**Try it: [vedrana.github.io/deutsch-b2-vocab](https://vedrana.github.io/deutsch-b2-vocab)**
+
+**What's inside**
+
+- `b2-wortschatz.md`: one A–Z word list merged from five public B2 textbook lists (Hueber and Klett), with articles, plurals, verb forms and example sentences.
+- `b2-wortschatz-translations.md`: the same list with an English translation for each entry. The translations were written by an LLM and cross-checked against Wiktionary and DWDS.
+- `docs/`: the flashcard site. It reveals each field step by step and saves your progress in the browser.
+- `tools/`: Python scripts that build the lists, translations and cards.
+
+**Known limits:** the lists were generated from PDFs, so some spelling variants and layout errors remain.
+
+The sections below give the details.
+
+## The word list
+
 `b2-wortschatz.md` is one alphabetical list (A–Z) combining five public German B2 word lists. There are no translations.
 
 ## Sources
