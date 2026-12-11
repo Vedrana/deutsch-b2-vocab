@@ -4,13 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Deutscher B2-Wortschatz</title>
+  <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}})()</script>
+  <link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <div class="topbar">
       <h1 id="title">Deutscher B2-Wortschatz</h1>
-      <button id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Menü">☰</button>
+      <div class="topbtns">
+        <button id="themeBtn" aria-label="Farbschema"></button>
+        <button id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Menü">☰</button>
+      </div>
     </div>
 
     <section id="menu" hidden>
@@ -68,6 +73,7 @@
     </footer>
     <p class="credit">Erstellt von <a href="https://vedri.ca" target="_blank" rel="noopener">Vedrana Jankovic</a></p>
   </main>
+  <script src="theme.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
