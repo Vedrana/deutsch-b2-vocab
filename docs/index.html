@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Deutscher B2-Wortschatz</title>
   <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}})()</script>
-  <link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,6 +39,8 @@
       <p><strong>Tastenkürzel:</strong> <kbd>Leertaste</kbd> alles aufdecken, <kbd>1</kbd>–<kbd>9</kbd> einzelnes Feld aufdecken, <kbd>D</kbd> DWDS-Definition aufdecken (bei „Alles aufdecken“ nicht enthalten), <kbd>→</kbd> / <kbd>Enter</kbd> gewusst, <kbd>M</kbd> falsch.</p>
     </section>
 
+    <div id="ticks" aria-hidden="true"></div>
+
     <header>
       <span id="stats"></span>
       <span class="controls">
@@ -53,10 +56,15 @@
     </header>
 
     <section id="card" aria-live="polite">
-      <div id="badge"></div>
-      <h2 id="word"></h2>
-      <div id="example"></div>
-      <div id="rows"></div>
+      <div class="left">
+        <div class="meta"><span id="badge"></span><span id="num"></span></div>
+        <div>
+          <h2 id="word"></h2>
+          <div id="example"></div>
+        </div>
+      </div>
+      <div id="rows" class="right"></div>
+      <div id="dwds"></div>
     </section>
 
     <div class="actions">
