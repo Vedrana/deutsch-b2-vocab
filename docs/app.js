@@ -11,6 +11,8 @@ let current = null;
 let fields = [];
 
 const cardKey = (c) => `${c.art || ""} ${c.de}`.trim();
+// A card is "wrong" until it is answered correctly; older saved data has no flag, so fall back to its miss count.
+const isWrong = (p) => !!p && (p.wrong ?? p.miss > 0);
 const save = () => localStorage.setItem(STORE, JSON.stringify(progress));
 const saveSettings = () => localStorage.setItem(SETTINGS, JSON.stringify(settings));
 
@@ -61,6 +63,7 @@ function record(missed) {
   const p = progress[k] || { miss: 0, ok: 0 };
   if (missed) p.miss++; else p.ok++;
   p.last = Date.now();
+  p.wrong = !!missed;
   progress[k] = p;
   save();
 }
@@ -170,7 +173,7 @@ function updateTicks() {
     const p = progress[cardKey(c)];
     total[b]++;
     if (p) seen[b]++;
-    if (p && p.miss > 0) miss[b]++;
+    if (isWrong(p)) miss[b]++;
   });
   const box = $("ticks");
   while (box.children.length < TICKS) box.appendChild(document.createElement("span"));
