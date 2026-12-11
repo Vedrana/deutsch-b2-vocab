@@ -101,13 +101,16 @@ function showDwds(box) {
 function render() {
   const c = current;
   $("rows").textContent = "";
+  $("dwds").textContent = "";
   $("example").textContent = "";
   if (!c) {
     $("word").textContent = "Keine Karten";
     $("badge").textContent = "";
+    $("num").textContent = "";
     updateStats();
     return;
   }
+  $("num").textContent = String(cards.indexOf(c) + 1).padStart(4, "0");
   $("badge").textContent = { noun: "Nomen", verb: "Verb", other: "Wort" }[c.pos];
   $("word").textContent = c.de;
   if (!settings.hideEx) {
@@ -117,29 +120,73 @@ function render() {
       $("example").appendChild(d);
     });
   }
+  $("dwds").textContent = "";
   fields = fieldsFor(c).map((f, i) => {
     const row = document.createElement("div");
     row.className = f.dwds ? "row wide" : "row";
+    const n = document.createElement("span");
+    n.className = "n";
+    n.textContent = i + 1;
+    const body = document.createElement("div");
     const label = document.createElement("div");
     label.className = "label";
     label.textContent = f.label;
     const value = document.createElement("div");
     value.className = "value";
     const btn = document.createElement("button");
-    btn.innerHTML = `Aufdecken <kbd>${i + 1}</kbd>`;
+    btn.textContent = "Aufdecken";
     btn.onclick = () => reveal(i);
     value.appendChild(btn);
-    row.append(label, value);
-    $("rows").appendChild(row);
+    body.append(label, value);
+    row.append(n, body);
+    // the DWDS article needs the full width, so it sits below both columns
+    (f.dwds ? $("dwds") : $("rows")).appendChild(row);
     return { ...f, valueEl: value, shown: false };
   });
   updateStats();
+  fitWord();
+}
+
+// Keep the word on a single line by shrinking the font until it fits.
+function fitWord() {
+  const w = $("word");
+  let size = 64;
+  w.style.fontSize = size + "px";
+  const max = w.parentNode.clientWidth;
+  while (w.scrollWidth > max && size > 20) w.style.fontSize = --size + "px";
+}
+
+const TICKS = 70;
+
+// One tick per slice of the deck: height = share seen, orange = contains a card you missed.
+function updateTicks() {
+  const type = $("filter").value;
+  const list = cards.filter((c) => type === "all" || c.pos === type);
+  const seen = new Array(TICKS).fill(0);
+  const miss = new Array(TICKS).fill(0);
+  const total = new Array(TICKS).fill(0);
+  list.forEach((c, i) => {
+    const b = Math.floor((i * TICKS) / list.length);
+    const p = progress[cardKey(c)];
+    total[b]++;
+    if (p) seen[b]++;
+    if (p && p.miss > 0) miss[b]++;
+  });
+  const box = $("ticks");
+  while (box.children.length < TICKS) box.appendChild(document.createElement("span"));
+  for (let b = 0; b < TICKS; b++) {
+    const t = box.children[b];
+    t.style.height = 10 + Math.round((22 * seen[b]) / (total[b] || 1)) + "px";
+    t.className = miss[b] ? "m" : seen[b] ? "s" : "";
+    t.title = `${seen[b]} / ${total[b]} gesehen` + (miss[b] ? ` · ${miss[b]} falsch` : "");
+  }
 }
 
 function updateStats() {
   const seen = cards.filter((c) => progress[cardKey(c)]).length;
   const missed = cards.filter((c) => (progress[cardKey(c)]?.miss || 0) > 0).length;
   $("stats").textContent = `${seen} / ${cards.length} gesehen · ${missed} schon mal falsch`;
+  updateTicks();
 }
 
 function next(missed) {
@@ -206,6 +253,9 @@ document.addEventListener("keydown", (e) => {
   else if (e.key === "d" || e.key === "D") reveal(fields.findIndex((r) => r.dwds));
   else if (/^[1-9]$/.test(e.key)) reveal(Number(e.key) - 1);
 });
+
+addEventListener("resize", fitWord);
+document.fonts.ready.then(fitWord);
 
 fetch("cards.json")
   .then((r) => r.json())
